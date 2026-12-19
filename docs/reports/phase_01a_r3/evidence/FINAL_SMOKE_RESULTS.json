@@ -1,0 +1,41 @@
+{
+  "matrix": [
+    {
+      "widthDp": 360,
+      "heightPx": 1560,
+      "fontScale": 1.0,
+      "result": "PASS for navigation and captures; owner visual UAT pending"
+    },
+    {
+      "widthDp": 360,
+      "heightPx": 1560,
+      "fontScale": 1.3,
+      "result": "PASS for navigation and captures; owner visual UAT pending"
+    },
+    {
+      "widthDp": 393,
+      "heightPx": 1704,
+      "fontScale": 1.3,
+      "result": "PASS for navigation and captures; owner visual UAT pending"
+    }
+  ],
+  "protectedPriorRowsIdentical": true,
+  "retainedR3Composition": {
+    "schemaVersion": 1,
+    "balls": 8,
+    "bpm": 84,
+    "delta": 16,
+    "root": 9,
+    "scale": "MINOR_PENTATONIC",
+    "timbre": "KALIMBA",
+    "intensity": 70,
+    "masterVolume": 71
+  },
+  "finalApkTitleFixRecaptured": true,
+  "finalLicenseScreenOpened": true,
+  "expandedAudioCaptured": true,
+  "backgroundPaused": true,
+  "confirmedDeleteOfDisposableTestRow": true,
+  "ownerUat": "PENDING",
+  "finalDisplay": "393dp, font 1.0, English, Home, paused"
+}

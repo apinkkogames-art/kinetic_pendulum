@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kineticmusic.pendulum.music.FullCatalogTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-13T00:45:36.205Z" hostname="APINKKO" time="4.011">
+  <properties/>
+  <testcase name="allTwentyProgramsHaveUniquePcmAndSafeRepresentativeLevels" classname="com.kineticmusic.pendulum.music.FullCatalogTest" time="3.187"/>
+  <testcase name="palettesHaveStableDistinctColorAssignments" classname="com.kineticmusic.pendulum.music.FullCatalogTest" time="0.007"/>
+  <testcase name="catalogAndNonDestructiveCodecContracts" classname="com.kineticmusic.pendulum.music.FullCatalogTest" time="0.012"/>
+  <testcase name="extremeControlsSilenceAndLiveVisualEditsAreSafe" classname="com.kineticmusic.pendulum.music.FullCatalogTest" time="0.769"/>
+  <testcase name="nineteenMovingGeometriesAreFiniteBoundedAndDifferent" classname="com.kineticmusic.pendulum.music.FullCatalogTest" time="0.034"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+{
+  "phase": "03B-R2",
+  "ownerAuthorization": "Ya, otorisasi PHASE 03B-R2 saja",
+  "authorizationSource": "Owner reply in this conversation to the explicit phase-conflict question",
+  "continuationSource": "Owner requested continuation after the previous Codex limit",
+  "scopeSource": "C:/Users/apinkkoo/Downloads/CODEX_PHASE_03B_R2_REALTIME_PERFORMANCE_AUDIO_AND_LEAN_DELTA.md",
+  "historicalConflict": "AGENTS.md, README and bootstrap authority still refer to 00C-00",
+  "resolution": "Explicit scoped owner authorization supersedes the old phase restriction for this task only. Historical files remain intact.",
+  "constraints": "No next phase, Git mutation, wipe, uninstall, clear-data, system volume change, or owner-creation modification"
+}

@@ -1,0 +1,11 @@
+# ADR 08B-R1: three ad formats and startup opportunity
+
+15 November 2026, Asia/Jakarta. Latest owner instruction removes banners entirely and requests App Open at initial opening. The current formats are **App Open, Native and Interstitial only**. This supersedes BA-01/BA-02 and the previous banner UX acceptance. Historical banner tests remain historical, never an active placement claim.
+
+- Remove the app's banner request/render code, banner demo unit and placement mapping. Pinning of the existing GMA SDK is unchanged; bundled SDK APIs are not separate active placements. Home uses one native slot after its genuine CTAs.
+- A new launch uses the existing true-black startup surface for its first native traversal while loading onboarding/preferences. The model hands over to the real destination immediately after that traversal, or after an already-ready App Open finishes. There is no timer, ad-loading wait, fake progress or delay to wait out a frequency limit.
+- App Open is checked once before Home becomes interactive. Existing consent/eligibility, prior meaningful engagement, third-entry first-user safeguard, real SDK cache age, fullscreen lock and frequency guards remain. No App Open is inserted over an already interactive Home. First-ever onboarding/consent still deliberately skips it.
+- A true process-death cold launch has no in-memory creative, so an immediate ad cannot be guaranteed; it must skip promptly if not ready. A genuine fresh Activity/task launch in a retained process can use the actual ready SDK object during startup. Warm short switching still skips; no system Hz/network/clock settings are changed.
+- QA may exercise a real Activity finish/relaunch in the same app process after actual SDK preload, with existing genuine engagement. It must not inject cache objects, policy state, synthetic callbacks, fake elapsed time or fake loading. Positive proof requires the actual SDK show/impression/dismiss callbacks and a real device creative.
+
+Recording timing remains governed by ADR 09: final verified MP4/Lottie completion -> one recording-family interstitial opportunity -> Save/Share. The owner explicitly confirmed that Hand sequence. Whole-phase owner acceptance remains pending; no 08C or release operation is authorized.

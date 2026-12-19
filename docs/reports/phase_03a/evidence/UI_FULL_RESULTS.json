@@ -1,0 +1,87 @@
+{
+  "discoverable": [
+    "Neon Nocturne",
+    "Glass Horizon",
+    "Electric Bloom",
+    "Moonlit Clock",
+    "Solar Waltz",
+    "Rain Ribbon",
+    "Violet Drift",
+    "Golden Tide",
+    "Orbit Runner",
+    "Midnight Arcade",
+    "Lumen Garden",
+    "Paper Comet"
+  ],
+  "categories": {
+    "Ambient": 3,
+    "Relax": 3,
+    "Groove": 3,
+    "Classic": 3
+  },
+  "layouts": [
+    {
+      "widthDp": 360,
+      "fontScale": "1.0",
+      "useSongReachable": true
+    },
+    {
+      "widthDp": 360,
+      "fontScale": "1.3",
+      "useSongReachable": true
+    },
+    {
+      "widthDp": 393,
+      "fontScale": "1.0",
+      "useSongReachable": true
+    },
+    {
+      "widthDp": 393,
+      "fontScale": "1.3",
+      "useSongReachable": true
+    },
+    {
+      "locale": "de-DE",
+      "widthDp": 360,
+      "fontScale": "1.3",
+      "useSongReachable": true
+    },
+    {
+      "locale": "ja-JP",
+      "widthDp": 360,
+      "fontScale": "1.3",
+      "useSongReachable": true
+    }
+  ],
+  "liveOutput": [
+    {
+      "avd": "POCO_F5_PRO",
+      "seconds": 18.008895833333334,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -44.82584171392076,
+      "rmsDbfs": -57.18990462118779,
+      "clippingCount": 0,
+      "sha256": "19fcad89ef2e3fa0fe1661132b6e7dac86af47132de824e62869d52904f544e7",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    {
+      "avd": "POCO_F5_PRO",
+      "seconds": 18.007229166666665,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -42.07660457992976,
+      "rmsDbfs": -55.56225545673192,
+      "clippingCount": 0,
+      "sha256": "fe4ab39397259b5874c9071e1de8436af8a700f362b65532e426ea5b26da9b78",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    }
+  ],
+  "favoriteRestartAndRemove": true,
+  "status": "PASS_EXECUTED_UI_ASSERTIONS_OWNER_UAT_PENDING",
+  "previousHarnessFailure": "<_MultiThreadedRendezvous of RPC that terminated with:\n\tstatus = StatusCode.DEADLINE_EXCEEDED\n\tdetails = \"Deadline Exceeded\"\n\tdebug_error_string = \"DEADLINE_EXCEEDED:Deadline Exceeded\"\n>",
+  "live_electric_bloomPreviewStops": true,
+  "live_solar_waltzPreviewStops": true,
+  "previewStopsOnNavigation": true,
+  "previewPausesInBackground": true
+}

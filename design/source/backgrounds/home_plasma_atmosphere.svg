@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1400" viewBox="0 0 1080 1400" fill="none">
+ <title>Kinetic Music: Pendulum — home plasma atmosphere</title><desc>Original editable geometric light study, phase 00B-02. Transparent background; separate localized UI text. Owner visual acceptance pending.</desc>
+ <defs>
+ <linearGradient id="home-plasma-atmosphere-spectrum" x1="180" y1="600" x2="880" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#8854FF" stop-opacity=".05"/><stop offset=".32" stop-color="#FF2BB5"/><stop offset=".7" stop-color="#FF2BB5"/><stop offset="1" stop-color="#19F1FF" stop-opacity=".2"/></linearGradient>
+ <linearGradient id="home-plasma-atmosphere-arm" x1="400" y1="180" x2="680" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#19F1FF" stop-opacity=".4"/><stop offset=".5" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5"/></linearGradient>
+ <radialGradient id="home-plasma-atmosphere-pearl" cx=".31" cy=".23" r=".78"><stop stop-color="#FCFAFF"/><stop offset=".14" stop-color="#FF2BB5"/><stop offset=".7" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5" stop-opacity=".45"/></radialGradient>
+ <radialGradient id="home-plasma-atmosphere-mist"><stop stop-color="#FF2BB5" stop-opacity=".2"/><stop offset=".45" stop-color="#8854FF" stop-opacity=".07"/><stop offset="1" stop-color="#8854FF" stop-opacity="0"/></radialGradient>
+ <radialGradient id="home-plasma-atmosphere-cyan-mist"><stop stop-color="#19F1FF" stop-opacity=".12"/><stop offset="1" stop-color="#19F1FF" stop-opacity="0"/></radialGradient>
+ <filter id="home-plasma-atmosphere-light" x="-120%" y="-120%" width="340%" height="340%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="22" result="bloom"/><feComponentTransfer in="bloom" result="low"><feFuncA type="linear" slope=".3"/></feComponentTransfer><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="halo"/><feMerge><feMergeNode in="low"/><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <g id="home_plasma_atmosphere-localized-refraction" transform="translate(0 0)">
+ <ellipse cx="430" cy="560" rx="380" ry="285" fill="url(#home-plasma-atmosphere-mist)"/>
+ <ellipse cx="760" cy="445" rx="235" ry="240" fill="url(#home-plasma-atmosphere-cyan-mist)"/>
+ <g stroke="#8854FF" stroke-width="1.2" opacity=".18"><path d="M 105 710 C 79 358 675 144 937 389"/><path d="M 166 782 C 437 899 943 633 946 438"/></g>
+ <g filter="url(#home-plasma-atmosphere-light)" stroke-linecap="round">
+ <path d="M 117 674 C 65 474 404 258 676 310 C 809 333 892 382 918 442" stroke="url(#home-plasma-atmosphere-spectrum)" stroke-width="3.5" opacity=".6"/>
+ <path d="M 176 740 C 351 889 795 707 917 482" stroke="url(#home-plasma-atmosphere-spectrum)" stroke-width="5" opacity=".5"/>
+ <path d="M 741 335 Q 882 363 914 441" stroke="#19F1FF" stroke-width="2" opacity=".45"/>
+ <path d="M 152 661 Q 185 725 265 738" stroke="#FF2BB5" stroke-width="2" opacity=".65"/>
+ <path d="M 202 329 L 329 282" stroke="#FF2BB5" stroke-width="1.5" opacity=".32"/>
+ <path d="M 790 753 L 882 710" stroke="#19F1FF" stroke-width="1.4" opacity=".32"/>
+ </g><g fill="#FF2BB5" opacity=".65"><circle cx="211" cy="420" r="2"/><circle cx="340" cy="749" r="2.5"/></g><circle cx="864" cy="486" r="2" fill="#19F1FF" opacity=".5"/>
+ </g>
+</svg>

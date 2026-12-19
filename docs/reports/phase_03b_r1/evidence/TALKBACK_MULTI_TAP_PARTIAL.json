@@ -1,0 +1,24 @@
+{
+  "original": {
+    "enabled_accessibility_services": "null",
+    "accessibility_enabled": "0"
+  },
+  "originalNotificationPermission": "android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED]",
+  "scope": "Technical service binding and action behavior; human speech/listening approval pending",
+  "notificationPromptSuppressedForQa": true,
+  "principalActionsNamed": [
+    "Save",
+    "Undo",
+    "Redo",
+    "Audition",
+    "Back"
+  ],
+  "talkBackServicePresent": true,
+  "auditionActivated": true,
+  "pauseActivated": true,
+  "saveDialogOpened": false,
+  "status": "PARTIAL",
+  "settingsRestored": true,
+  "finalNotificationPermission": "android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED]",
+  "notificationPermissionRestored": true
+}

@@ -1,0 +1,107 @@
+{
+  "assets": [
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_composer_premium.webp",
+      "width": 1440,
+      "height": 540,
+      "bytes": 7700,
+      "decodedRgbaBytes": 3110400,
+      "sha256": "f17ebcfebfeb5a5736f3033ab62b0d9023e15d1c116f17bb03c8d96fac4aa340",
+      "mode": "RGB"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_home_cyberfunk_full.webp",
+      "width": 887,
+      "height": 1774,
+      "bytes": 81658,
+      "decodedRgbaBytes": 6294152,
+      "sha256": "9bb6f4bfad48d948df2190c900e6e5a70eb1e77b674352b0c4317e2f7ec46c52",
+      "mode": "RGB"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_home_premium.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 163038,
+      "decodedRgbaBytes": 5529600,
+      "sha256": "7eee90cbf2a6703d9dcab89ae252be2be8b8717f57240750de9b6550c023c059",
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_settings_premium.webp",
+      "width": 1440,
+      "height": 540,
+      "bytes": 12064,
+      "decodedRgbaBytes": 3110400,
+      "sha256": "779a0ae97050de7cd1126783b56ef52ced6a231093dbaf0ec3adb62a0c1beec4",
+      "mode": "RGB"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_songs_premium.webp",
+      "width": 1440,
+      "height": 540,
+      "bytes": 4948,
+      "decodedRgbaBytes": 3110400,
+      "sha256": "8f04d203684871da38e68f78583d24a72ce00719ed2136b583755b861010b641",
+      "mode": "RGB"
+    }
+  ],
+  "totalRuntimeBytes": 269408,
+  "maximumDecodedRgbaBytes": 21154952,
+  "contrast": [
+    {
+      "role": "main/card gradient start",
+      "foreground": "FCFAFF",
+      "background": "211026",
+      "ratio": 17.36
+    },
+    {
+      "role": "main/card gradient end",
+      "foreground": "FCFAFF",
+      "background": "100B1E",
+      "ratio": 18.61
+    },
+    {
+      "role": "secondary/card",
+      "foreground": "BCAAD0",
+      "background": "211026",
+      "ratio": 8.4
+    },
+    {
+      "role": "primary gradient start",
+      "foreground": "FCFAFF",
+      "background": "C21597",
+      "ratio": 5.26
+    },
+    {
+      "role": "primary gradient end",
+      "foreground": "FCFAFF",
+      "background": "713ED6",
+      "ratio": 6.03
+    },
+    {
+      "role": "control gradient start",
+      "foreground": "FCFAFF",
+      "background": "2D1234",
+      "ratio": 16.24
+    },
+    {
+      "role": "error/panel",
+      "foreground": "FF8097",
+      "background": "211026",
+      "ratio": 7.53
+    }
+  ],
+  "opaqueRoleContrast": "PASS",
+  "scope": "Opaque tokens only, not a complete pixel audit"
+}

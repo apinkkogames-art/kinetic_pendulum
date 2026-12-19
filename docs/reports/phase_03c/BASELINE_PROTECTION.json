@@ -1,0 +1,21 @@
+{
+  "inventoryEntries": 874,
+  "preexistingFiles": 873,
+  "unchangedPreexistingFiles": 863,
+  "modified": [
+    "app/build.gradle.kts",
+    "app/src/androidTest/java/com/kineticmusic/pendulum/AdaptiveFpsVerification.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/audio/AudioEngine.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/data/Storage.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/ArrangementScreen.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/KineticConfiguration.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt",
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/InstrumentPrograms.kt",
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/Music.kt",
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/SongArrangement.kt"
+  ],
+  "missing": [],
+  "onlyAuthorizedModifications": true,
+  "bootstrapNote": "The new scoped 03C ADR was written immediately before inventory and is explicitly classified ADD, not preexisting evidence.",
+  "protectedAuthoritiesAssetsCatalogsHistoricalReportsUnchanged": true
+}

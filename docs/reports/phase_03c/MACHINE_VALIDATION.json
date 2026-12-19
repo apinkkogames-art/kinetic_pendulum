@@ -1,0 +1,205 @@
+{
+  "jvm": {
+    "tests": 58,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Error": 0,
+    "Fatal": 0,
+    "Warning": 69
+  },
+  "legacy20NativePcmExact": true,
+  "oldOwnerRowsExact": true,
+  "native": {
+    "mixer_core.json": true,
+    "mixer_exports.json": true,
+    "03c_ui_delivered.json": true,
+    "03c_smoke_smoke.json": true,
+    "03c_catalog_catalog_live.json": true,
+    "03c_gl_gl.json": true,
+    "03c_persist_persist_write.json": true,
+    "03c_persist_persist_read.json": true,
+    "editor_regression.json": true,
+    "single_export_regression.json": true,
+    "POST_PROFILE.json": true
+  },
+  "gl27ReadbacksExactR3": true,
+  "performance": [
+    {
+      "label": "R3 baseline",
+      "cases": 9,
+      "glCallbacks": 1803,
+      "fps30": [
+        29.998441149912225,
+        30.014351759984198
+      ],
+      "fpsAuto60": [
+        59.97499261628794,
+        60.053144074888934
+      ],
+      "audioBlocks": 5218,
+      "maxCaseP95RenderMs": 6.425893,
+      "maxCaseOverBudgetPct": 1.3769363166953528,
+      "underruns": 0,
+      "writeErrors": 0,
+      "peak": 0.9200000166893005,
+      "longGlGaps": 0
+    },
+    {
+      "label": "03C Single",
+      "cases": 9,
+      "glCallbacks": 1795,
+      "fps30": [
+        29.98628877708031,
+        30.01287908632007
+      ],
+      "fpsAuto60": [
+        59.48847613901597,
+        60.02131422891714
+      ],
+      "audioBlocks": 5219,
+      "maxCaseP95RenderMs": 5.164789,
+      "maxCaseOverBudgetPct": 0.5172413793103449,
+      "underruns": 0,
+      "writeErrors": 0,
+      "peak": 0.9200000166893005,
+      "longGlGaps": 5
+    },
+    {
+      "label": "03C Layered",
+      "cases": 12,
+      "glCallbacks": 2401,
+      "fps30": [
+        29.99392559238156,
+        30.005416840395426
+      ],
+      "fpsAuto60": [
+        59.793212430389225,
+        60.04054146371055
+      ],
+      "audioBlocks": 6982,
+      "maxCaseP95RenderMs": 5.707323,
+      "maxCaseOverBudgetPct": 0.8576329331046312,
+      "underruns": 0,
+      "writeErrors": 0,
+      "peak": 0.9199999570846558,
+      "longGlGaps": 2
+    },
+    {
+      "label": "03C Single dense",
+      "cases": 9,
+      "glCallbacks": 1801,
+      "fps30": [
+        29.998915128308603,
+        30.005549198532556
+      ],
+      "fpsAuto60": [
+        59.952680813986056,
+        60.050686878184564
+      ],
+      "audioBlocks": 5209,
+      "maxCaseP95RenderMs": 3.895232,
+      "maxCaseOverBudgetPct": 0,
+      "underruns": 0,
+      "writeErrors": 0,
+      "peak": 0.9199994206428528,
+      "longGlGaps": 0
+    },
+    {
+      "label": "03C Layered dense",
+      "cases": 12,
+      "glCallbacks": 2390,
+      "fps30": [
+        29.992123125857567,
+        30.00362521196871
+      ],
+      "fpsAuto60": [
+        58.18705154347446,
+        60.02809238369833
+      ],
+      "audioBlocks": 6974,
+      "maxCaseP95RenderMs": 3.640727,
+      "maxCaseOverBudgetPct": 0,
+      "underruns": 0,
+      "writeErrors": 0,
+      "peak": 0.9199944734573364,
+      "longGlGaps": 4
+    }
+  ],
+  "sourceProtection": true,
+  "hostDecode": true,
+  "boundedCallbackTargetsWithinTwoPercent": false,
+  "allCaseRenderP95BelowBlockBudget": true,
+  "noObservedFullScaleClipping": true,
+  "focusedFollowUp": [
+    {
+      "label": "03c_focus_final_layered",
+      "seconds": 20.001600192,
+      "layered": true,
+      "glFps": 59.936966531679786,
+      "glCallbacks": 1199,
+      "maxCallbackGapMs": 42.487562,
+      "longGaps": 2,
+      "drawP95Ms": 2.834738,
+      "audioRenderP95Ms": 1.621531,
+      "underruns": 0
+    },
+    {
+      "label": "03c_focus_layered1",
+      "seconds": 20.000246585,
+      "layered": true,
+      "glFps": 60.00262508031698,
+      "glCallbacks": 1200,
+      "maxCallbackGapMs": 22.601299,
+      "longGaps": 0,
+      "drawP95Ms": 4.25688,
+      "audioRenderP95Ms": 2.009437,
+      "underruns": 0
+    },
+    {
+      "label": "03c_focus_layered2",
+      "seconds": 20.001236581,
+      "layered": true,
+      "glFps": 59.70262913327672,
+      "glCallbacks": 1194,
+      "maxCallbackGapMs": 61.977541,
+      "longGaps": 5,
+      "drawP95Ms": 2.713743,
+      "audioRenderP95Ms": 1.513507,
+      "underruns": 0
+    },
+    {
+      "label": "03c_focus_single1",
+      "seconds": 20.000412604,
+      "layered": false,
+      "glFps": 59.69134308078853,
+      "glCallbacks": 1194,
+      "maxCallbackGapMs": 58.701872,
+      "longGaps": 3,
+      "drawP95Ms": 3.425776,
+      "audioRenderP95Ms": 1.732941,
+      "underruns": 0
+    },
+    {
+      "label": "03c_focus_single2",
+      "seconds": 20.000662446,
+      "layered": false,
+      "glFps": 59.998381834134264,
+      "glCallbacks": 1200,
+      "maxCallbackGapMs": 20.261521,
+      "longGaps": 0,
+      "drawP95Ms": 3.947045,
+      "audioRenderP95Ms": 1.807643,
+      "underruns": 0
+    }
+  ],
+  "verdict": "PARTIAL",
+  "ownerGate": "PENDING",
+  "physicalDeviceListening": "NOT RUN",
+  "fullMp460120": "NOT RUN",
+  "functionalLegacyStorageMediaVerdict": "PASS",
+  "performanceOpenItem": "A 4-second dense Layered Auto/Lissajous window contains a 138.317 ms callback gap and 58.187 FPS. Cause unresolved; short-window no-jank/no-regression certification remains open. Original measurements retained even if focused follow-up improves.",
+  "finalSourceBuildLog": "handover/phase_03c/evidence_optional/BUILD_FINAL_POST_DIRTY_GUARD.log"
+}

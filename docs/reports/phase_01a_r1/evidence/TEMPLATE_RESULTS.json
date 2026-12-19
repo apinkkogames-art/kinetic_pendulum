@@ -1,0 +1,22 @@
+[
+  {
+    "template": "Magenta Current",
+    "balls": 8,
+    "open_play_pause": "PASS"
+  },
+  {
+    "template": "Glass Garden",
+    "balls": 6,
+    "open_play_pause": "PASS"
+  },
+  {
+    "template": "Violet Cascade",
+    "balls": 10,
+    "open_play_pause": "PASS"
+  },
+  {
+    "template": "Cyan Constellation",
+    "balls": 12,
+    "open_play_pause": "PASS"
+  }
+]

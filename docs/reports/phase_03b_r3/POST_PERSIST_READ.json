@@ -1,0 +1,10 @@
+{
+  "mode": "persist_read",
+  "label": "post",
+  "displayHz": 60.000004,
+  "supportedModes": [
+    60.000004
+  ],
+  "selectedAfterProcessRestart": "FPS_30",
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

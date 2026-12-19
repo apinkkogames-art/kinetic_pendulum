@@ -1,0 +1,250 @@
+{
+  "baseline": [
+    {
+      "label": "r3_before_cold",
+      "cases": [
+        {
+          "pattern": "pendulum",
+          "master": 50,
+          "fps": 59.33370290709071,
+          "p50Ms": 16.6538,
+          "p95Ms": 20.2526,
+          "underrunDelta": 0
+        },
+        {
+          "pattern": "pendulum",
+          "master": 100,
+          "fps": 60.00705367830416,
+          "p50Ms": 16.6635,
+          "p95Ms": 18.1517,
+          "underrunDelta": 0
+        },
+        {
+          "pattern": "flower",
+          "master": 50,
+          "fps": 59.995891281378746,
+          "p50Ms": 16.6748,
+          "p95Ms": 17.9872,
+          "underrunDelta": 0
+        },
+        {
+          "pattern": "flower",
+          "master": 100,
+          "fps": 59.99953404261585,
+          "p50Ms": 16.6661,
+          "p95Ms": 18.0877,
+          "underrunDelta": 0
+        },
+        {
+          "pattern": "wave",
+          "master": 50,
+          "fps": 59.99433713618887,
+          "p50Ms": 16.6701,
+          "p95Ms": 17.8348,
+          "underrunDelta": 0
+        },
+        {
+          "pattern": "wave",
+          "master": 100,
+          "fps": 59.99770003245725,
+          "p50Ms": 16.6636,
+          "p95Ms": 18.2685,
+          "underrunDelta": 0
+        }
+      ]
+    },
+    {
+      "label": "r3_before_warm",
+      "cases": [
+        {
+          "pattern": "pendulum",
+          "master": 50,
+          "fps": 60.0189780342912,
+          "p50Ms": 16.6711,
+          "p95Ms": 18.2373,
+          "underrunDelta": 0
+        },
+        {
+          "pattern": "pendulum",
+          "master": 100,
+          "fps": 59.997622823991506,
+          "p50Ms": 16.6323,
+          "p95Ms": 18.0918,
+          "underrunDelta": 0
+        },
+        {
+          "pattern": "flower",
+          "master": 50,
+          "fps": 59.97540206615761,
+          "p50Ms": 16.6499,
+          "p95Ms": 18.3796,
+          "underrunDelta": 0
+        },
+        {
+          "pattern": "flower",
+          "master": 100,
+          "fps": 60.013753681254514,
+          "p50Ms": 16.6541,
+          "p95Ms": 17.9546,
+          "underrunDelta": 0
+        },
+        {
+          "pattern": "wave",
+          "master": 50,
+          "fps": 60.000631092988876,
+          "p50Ms": 16.6022,
+          "p95Ms": 18.5005,
+          "underrunDelta": 0
+        },
+        {
+          "pattern": "wave",
+          "master": 100,
+          "fps": 60.01003187201328,
+          "p50Ms": 16.6468,
+          "p95Ms": 18.2401,
+          "underrunDelta": 0
+        }
+      ]
+    }
+  ],
+  "final": [
+    {
+      "pattern": "pendulum",
+      "selected": "AUTO",
+      "effective": 60,
+      "requestedFps": 59.99639046715851,
+      "glFps": 60.00111827084177,
+      "callbacks": 481,
+      "p50Ms": 16.6812,
+      "p95Ms": 18.44,
+      "p99Ms": 19.655,
+      "longGaps": 0,
+      "jitterP95AbsMs": 2.1953333333333305,
+      "audioRenderP95Ms": 4.0305,
+      "underrunDelta": 0
+    },
+    {
+      "pattern": "pendulum",
+      "selected": "FPS_30",
+      "effective": 30,
+      "requestedFps": 30.11600171513754,
+      "glFps": 29.98769187182357,
+      "callbacks": 240,
+      "p50Ms": 33.409,
+      "p95Ms": 36.1565,
+      "p99Ms": 38.1515,
+      "longGaps": 0,
+      "jitterP95AbsMs": 3.676633333333335,
+      "audioRenderP95Ms": 4.836,
+      "underrunDelta": 0
+    },
+    {
+      "pattern": "pendulum",
+      "selected": "FPS_60",
+      "effective": 60,
+      "requestedFps": 59.98762905119892,
+      "glFps": 59.98530472741432,
+      "callbacks": 480,
+      "p50Ms": 16.7081,
+      "p95Ms": 18.1388,
+      "p99Ms": 18.9874,
+      "longGaps": 0,
+      "jitterP95AbsMs": 2.045466666666668,
+      "audioRenderP95Ms": 3.4993,
+      "underrunDelta": 0
+    },
+    {
+      "pattern": "wave",
+      "selected": "AUTO",
+      "effective": 60,
+      "requestedFps": 59.992495688695534,
+      "glFps": 59.99524246494825,
+      "callbacks": 480,
+      "p50Ms": 16.716,
+      "p95Ms": 18.2257,
+      "p99Ms": 19.3524,
+      "longGaps": 0,
+      "jitterP95AbsMs": 1.9845666666666677,
+      "audioRenderP95Ms": 3.6054,
+      "underrunDelta": 0
+    },
+    {
+      "pattern": "wave",
+      "selected": "FPS_30",
+      "effective": 30,
+      "requestedFps": 29.992130439874206,
+      "glFps": 29.9996489162426,
+      "callbacks": 240,
+      "p50Ms": 33.3999,
+      "p95Ms": 36.2476,
+      "p99Ms": 38.8876,
+      "longGaps": 0,
+      "jitterP95AbsMs": 4.780933333333337,
+      "audioRenderP95Ms": 5.3721,
+      "underrunDelta": 0
+    },
+    {
+      "pattern": "wave",
+      "selected": "FPS_60",
+      "effective": 60,
+      "requestedFps": 59.99271913362414,
+      "glFps": 59.99171463071048,
+      "callbacks": 480,
+      "p50Ms": 16.6899,
+      "p95Ms": 18.6761,
+      "p99Ms": 19.9358,
+      "longGaps": 0,
+      "jitterP95AbsMs": 2.4511666666666674,
+      "audioRenderP95Ms": 3.5186,
+      "underrunDelta": 0
+    },
+    {
+      "pattern": "lissajous_loom",
+      "selected": "AUTO",
+      "effective": 60,
+      "requestedFps": 59.98724371262451,
+      "glFps": 60.00742889464186,
+      "callbacks": 480,
+      "p50Ms": 16.7228,
+      "p95Ms": 18.8645,
+      "p99Ms": 19.4087,
+      "longGaps": 0,
+      "jitterP95AbsMs": 2.456833333333332,
+      "audioRenderP95Ms": 3.9478,
+      "underrunDelta": 0
+    },
+    {
+      "pattern": "lissajous_loom",
+      "selected": "FPS_30",
+      "effective": 30,
+      "requestedFps": 29.995812584563193,
+      "glFps": 30.000357995903784,
+      "callbacks": 240,
+      "p50Ms": 33.4125,
+      "p95Ms": 35.841,
+      "p99Ms": 38.4816,
+      "longGaps": 0,
+      "jitterP95AbsMs": 4.227333333333334,
+      "audioRenderP95Ms": 5.1292,
+      "underrunDelta": 0
+    },
+    {
+      "pattern": "lissajous_loom",
+      "selected": "FPS_60",
+      "effective": 60,
+      "requestedFps": 59.992548175609734,
+      "glFps": 60.01783268890178,
+      "callbacks": 480,
+      "p50Ms": 16.6805,
+      "p95Ms": 18.7616,
+      "p99Ms": 20.4647,
+      "longGaps": 0,
+      "jitterP95AbsMs": 2.5528666666666684,
+      "audioRenderP95Ms": 4.0806,
+      "underrunDelta": 0
+    }
+  ],
+  "beforeAfterAttribution": "Current R2 and R3 sessions both sustain near60 GL callback FPS. Historical9FPS is not naturally reproduced; synthetic9FPS is labelled separately.",
+  "frameRateSemantics": "Target/request != GL callbacks != SF actualPresentTime != display Hz != photons",
+  "secondAvdStatus": "WAIVED_BY_OWNER"
+}

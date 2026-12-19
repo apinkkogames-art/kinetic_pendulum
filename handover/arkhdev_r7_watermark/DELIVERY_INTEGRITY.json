@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "apk": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r7_watermark\\Kinetic_ARKHDEV_R7_WATERMARK_DEMO_QA.apk",
+    "bytes": 148193887,
+    "sha256": "bedea27d38e0a74895516e82f5252296e61c13b8a195beafe6da0764d1cc660e"
+  },
+  "delta": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r7_watermark\\Kinetic_ARKHDEV_R7_WATERMARK_LEAN_DELTA.zip",
+    "bytes": 28956,
+    "sha256": "cc81c248d32e77a4474e23e3b6cbd02152cfd24e99aa092d4469376a3e696fee"
+  },
+  "counts": {
+    "ADD": 6,
+    "MODIFY": 3,
+    "DELETE": 0
+  },
+  "crc": true,
+  "duplicate_paths": false,
+  "unsafe_paths": false,
+  "membership_hashes": true,
+  "manifest_sha256": "509bd0a297256c93926d9da6642c1cc078019e64780545aeec0910225eb4153a",
+  "manifest_self_hash": "External integrity metadata avoids circular self-hashing",
+  "protected_baseline_files": 637,
+  "owner_uat": "PENDING"
+}

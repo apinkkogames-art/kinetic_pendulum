@@ -1,0 +1,119 @@
+{
+  "phase": "03B-R2",
+  "status": "PARTIAL",
+  "ownerUat": "PENDING",
+  "baseline": "baseline",
+  "post": "post_verified",
+  "baselineGlFps": [
+    9.173752827984503,
+    9.320105718714851
+  ],
+  "postGlFps": [
+    8.755718277125387,
+    9.610204053968479
+  ],
+  "postUnderrunDelta": 0,
+  "matchedConditions": "POCO_F5_PRO API36; 1440x3200/density480; 60Hz; media15/15; 2s warmup + 8s per case; 12 balls BPM180 delta4 glow100 SITAR master50/100",
+  "excludedBaselineCases": [
+    {
+      "indices": [
+        10,
+        11
+      ],
+      "reason": "Harness typo lissajous resolves to pendulum in R1; not a valid Lissajous comparison"
+    },
+    {
+      "indices": [
+        12
+      ],
+      "reason": "Trace overlapped this baseline muted case; its 9 underruns are confounded"
+    }
+  ],
+  "limitations": [
+    "GL callback intervals, not measured photon/presentation times",
+    "2s warmup is short; one run per configuration",
+    "Baseline actual-worker render/write timing NOT MEASURED; isolated synth timing is separate",
+    "No physical speaker/Windows endpoint recording or listening signoff",
+    "No measured 60fps improvement"
+  ],
+  "recipeBlockSha256": "efc4740190dc3d35ccfee86d43a8a86e8c9d70b6ecfd32e0075c7105ee7655ea",
+  "rejectedCandidates": [
+    {
+      "label": "post_final",
+      "activeFrames": 4360,
+      "underrunDelta": 78
+    },
+    {
+      "label": "post_release",
+      "activeFrames": 9600,
+      "underrunDelta": 7
+    }
+  ],
+  "finalWorkerP95StressRangeMs": [
+    3.1582,
+    3.5376
+  ],
+  "finalApk": {
+    "sha256": "cd7a076228756032ffc4628e31754097cb2df3e40cb0dfc70429007c44d7218d",
+    "bytes": 38074512,
+    "source": "BUILD_VERIFIED.log; 200ms initial / 250ms capacity; integer-floor lookup"
+  },
+  "r1AndFinalSmoke": {
+    "r1_verified": {
+      "label": "r1_verified",
+      "idleCallbacksIn2s": 19,
+      "sliderActionToGlCallbackMs": 71.9477,
+      "inputMeasurement": "Accessibility ACTION_SET_PROGRESS to completed GL callback; not photon latency",
+      "expandedPlayer": true,
+      "audioOnlyUnderrunDelta": 0,
+      "actualBackgroundPauseNoAutoResume": true,
+      "songPreviewEditorAndReturn": true,
+      "surfacePauseResume": true,
+      "savedNoRecords": true,
+      "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+    },
+    "post_verified": {
+      "label": "post_verified",
+      "idleCallbacksIn2s": 0,
+      "sliderActionToGlCallbackMs": 18.7522,
+      "inputMeasurement": "Accessibility ACTION_SET_PROGRESS to completed GL callback; not photon latency",
+      "expandedPlayer": true,
+      "audioOnlyUnderrunDelta": 0,
+      "audioOnlyWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 464,
+        "render": {
+          "samples": 464,
+          "p50Ms": 2.406,
+          "p95Ms": 4.9366,
+          "p99Ms": 6.3747,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 464,
+          "p50Ms": 0.0167,
+          "p95Ms": 81.2842,
+          "p99Ms": 85.8774,
+          "overBlockBudgetPct": 9.913793103448276
+        },
+        "renderCpuMs": 1282.569968,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9190624952316284,
+        "rms": 0.24131086534643909
+      },
+      "actualBackgroundPauseNoAutoResume": true,
+      "songPreviewEditorAndReturn": true,
+      "surfacePauseResume": true,
+      "savedNoRecords": true,
+      "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "PASS_DELIVERY_INTEGRITY",
+  "title_scope": "PASS",
+  "owner_gate": "PENDING",
+  "production_runtime_acceptance": "PENDING_EXISTING_R4_LIMITS",
+  "artifacts": {
+    "aab": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\title_music_r5\\Kinetic_Pendulum_Music_2.4.9_41_RELEASE.aab",
+      "bytes": 54617894,
+      "sha256": "3807047107f1aeeb49aa8b67e68db66c0ad458b2aa7216a9c4a1ed38ace4279c"
+    },
+    "apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\title_music_r5\\Kinetic_Pendulum_Music_2.4.9_41_RELEASE.apk",
+      "bytes": 92783021,
+      "sha256": "ff50032de69bd3bc76a74cc4f3e51b8729a93bc57bcdce8c6a870af6fc683540"
+    },
+    "qa_debug_apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\title_music_r5\\Kinetic_Pendulum_Music_2.4.9_41_QA.apk",
+      "bytes": 142869439,
+      "sha256": "35f91a7f0774fbbc325deb2d3f5a24bec28e42f71863c2656e1b51c7bb8483ed"
+    },
+    "store_9_png": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\title_music_r5\\Kinetic_Pendulum_Music_STORE_9_PNG.zip",
+      "bytes": 4932793,
+      "sha256": "3ed482fad834a93a4f343a6f80463df144e0bbc9d4cdb551ca3273babc85880a"
+    }
+  },
+  "delta": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\title_music_r5\\Kinetic_Pendulum_Music_2.4.9_41_LEAN_DELTA.zip",
+    "bytes": 87134,
+    "sha256": "23465ca965e6e7714c632cf84a4d224225e0812065f2bb8166230c8171499d57"
+  },
+  "manifest": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\docs\\reports\\title_music_r5\\DELTA_MANIFEST.csv",
+    "bytes": 5625,
+    "sha256": "88332a8284a4d8377eb117dcda9062071fe3a392abb6bc9a3e865a79c3281174"
+  },
+  "changes": {
+    "ADD": 24,
+    "MODIFY": 16,
+    "DELETE": 0
+  },
+  "zip_crc": "PASS",
+  "duplicate_and_path_traversal": "PASS",
+  "manifest_membership_and_hashes": "PASS",
+  "unchanged_baseline_files": 3222,
+  "previous_release_and_listing_unchanged": true,
+  "original_key_unchanged": true,
+  "store_non_title_pixels": "IDENTICAL",
+  "git": "NO_GIT_REPO",
+  "git_operations": "NONE",
+  "play_uploaded": false
+}

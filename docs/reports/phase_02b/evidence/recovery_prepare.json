@@ -1,0 +1,12 @@
+{
+  "mode": "recovery_prepare",
+  "renders": [],
+  "capabilities": {
+    "video": "c2.android.avc.encoder",
+    "audio": "c2.android.aac.encoder",
+    "bitrate": 3500000,
+    "mode": 1
+  },
+  "newOwnedPendingUri": "content:\/\/media\/external_primary\/video\/media\/144",
+  "status": "PREPARED_FOR_PROCESS_STOP"
+}

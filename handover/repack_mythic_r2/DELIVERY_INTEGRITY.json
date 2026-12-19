@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "delta": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\repack_mythic_r2\\Kinetic_Pendulum_Melody_REPACK_R2_LEAN_DELTA.zip",
+    "bytes": 71894,
+    "sha256": "ace70807d2aea7381f6abce432ac4697352685d560b0d513997b60ae2ac2fce5"
+  },
+  "artifacts": {
+    "aab": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\repack_mythic_r2\\Kinetic_Pendulum_Melody_2.4.7_39_RELEASE.aab",
+      "bytes": 54561131,
+      "sha256": "1b1cf8bfece031f77f21249ac9e6aa43b1e70f022878382f93dadb12ba13863a"
+    },
+    "apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\repack_mythic_r2\\Kinetic_Pendulum_Melody_2.4.7_39_RELEASE.apk",
+      "bytes": 92717501,
+      "sha256": "5832c754ef295a5dc2782d32d842da5a958908623407e680c03396a3ed34740a"
+    },
+    "qa_apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\repack_mythic_r2\\Kinetic_Pendulum_Melody_2.4.7_39_CONSENT_DEMO_QA.apk",
+      "bytes": 142820295,
+      "sha256": "f80251cfb77f624595deb45924e7b972407ac058e5ba1352dac17f59bd66b044"
+    }
+  },
+  "actions": {
+    "ADD": 15,
+    "MODIFY": 20
+  },
+  "DELETE": 0,
+  "crc_duplicate_path_membership_per_file_hashes": "PASS",
+  "manifest": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\docs\\reports\\repack_mythic_r2\\DELTA_MANIFEST.csv",
+    "bytes": 6157,
+    "sha256": "9645bbf42d3acbfb127991b865a6528b094e94140f60043baf537312f981da0f"
+  },
+  "members_sha256": {
+    "app/src/androidTest/java/com/kineticmusic/pendulum/RepackR2Verification.kt": "fac18552c05a41fd6a6810d8b993784134d8ff52175dedcfba91fdf096d0c77f",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/AppRating.kt": "c3cfbfd6e1d59de5f6aebf2952133d5bb1f45778d2f1a6020219d437542c09a9",
+    "docs/reports/repack_mythic_r2/00_SCOPED_AUTHORIZATION_ADR.md": "d175aa88937fb25b15377aa08ff76b08def0cd4a5c8d541a7883542b3c533393",
+    "docs/reports/repack_mythic_r2/01_IMPLEMENTATION_AND_RELEASE_REPORT.md": "6fba4e9743a11f1b56953b27744ac51af579c4174256f93ea63f6c5088d25aab",
+    "docs/reports/repack_mythic_r2/02_OWNER_UAT_CHECKLIST_ID.md": "468d5b2638ca74039e06485ce16d1dd73feb846a1b96872277c3df295a20f15d",
+    "docs/reports/repack_mythic_r2/EVIDENCE_INDEX.csv": "c6e9f459cd896d3b83e2ba5e8b89a98817f50ff290d966d3589dca6175912add",
+    "handover/repack_mythic_r2/AAB_VERIFICATION.json": "bf5652e0ab52a96a82a9dea2ba43e80a9e132bb9e7a2249d15d8e2e921b8e4de",
+    "handover/repack_mythic_r2/NATIVE_QA_VERIFICATION.json": "04ac637f48e678c2c4ff229ce483330b17cc1f5ed0825788329d9db6e72ade69",
+    "handover/repack_mythic_r2/TEST_SUMMARY.json": "4114081cb7d3fda43f827bbd59aa983637e2c1265834dac084037faffd180d9c",
+    "scripts/repack_mythic_r2/deliver.py": "904d6bfda2f79308789bb147ca9a0fb685b6ffa8a0e01a0cea0ed0493072657a",
+    "scripts/repack_mythic_r2/physical_qa.py": "910b58fd8e8eebb8206031b98f73044b21ec2dcf7db65976aeb48270dc1428f0",
+    "scripts/repack_mythic_r2/preflight.py": "fe49d3fd219b16540261c1be4e3efb8f065535e920f3f2a4b0ff8b5a5d22410d",
+    "scripts/repack_mythic_r2/runtime_inventory.init.gradle": "3239ab7ddd3676c5623c69e22b67c3f25a8f57571704bf2ccce737c77b3cc7fc",
+    "scripts/repack_mythic_r2/update_translations.py": "0d9c50beeb9ec8d157009de3aca983963addea3f14081057a7d0ba737c065b5f",
+    "scripts/repack_mythic_r2/verify_release.py": "92670ff7228b9efac12eb7a936eb7b6f8ef4e4ed897eea3e82eb253e0e0debe1",
+    "README.md": "04135b7595da8537acb0443d24b44f0f316765fda8524ec7bb16aca866d43a87",
+    "app/build.gradle.kts": "51f0e2f732305bf8e3b68511bfeab8f1b0343ffa8d0aff103e3ce383ddfe8586",
+    "app/src/androidTest/AndroidManifest.xml": "f5e613fa5b66b81d0ed5b0d3aa075ea04a421115e0af6e51d03777fcd28a4efe",
+    "app/src/androidTest/java/com/kineticmusic/pendulum/IdentityMigrationVerification.kt": "7870d907744d02c4871d144503f1a6bfabc871c048b7bb7830d1092b787bb7ad",
+    "app/src/androidTest/java/com/kineticmusic/pendulum/OptimizedUiVerification.java": "cb050219a8b7612dd2ef9a861e75d5ac201fd1fc02b56d8f5d8e9904873941f9",
+    "app/src/main/assets/information/privacy_status.txt": "cf6372633cbf1f8d0ab7d1c2d2dfc7b68e3702f76ac3ac799953ef4c02aed3d3",
+    "app/src/main/assets/information/terms_status.txt": "0184536102d44c77122efbfbe01a3395f5ca4110af0152a6e22474890a80b6a5",
+    "app/src/main/java/com/kineticmusic/pendulum/privacy/PrivacyFoundation.kt": "5e6093a9e2da949eab4eba788a988b571aebad8df9e3a194409900d042ecad25",
+    "app/src/main/java/com/kineticmusic/pendulum/privacy/UmpConsentDriver.kt": "5aac0ad4f1ce47a2114250c2a1d298b55b5339f52a9a4bd82b1457ab747649ca",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/SettingsScreen.kt": "d1bf5bef3b96175812a8b2878c189e9483030887d45828847ba6816b569ac17a",
+    "app/src/main/res/values-b+zh+Hant/strings_r3.xml": "cd482b827af91d955f5b7cf93b6b6fcef61f6102a799793eaff22721c23f13fe",
+    "app/src/main/res/values-de-rDE/strings_r3.xml": "340af13abb9f3d27d8a0f8473e80070e136a249cb0f2227120e3727dde3fd46b",
+    "app/src/main/res/values-es-rES/strings_r3.xml": "2d285c6bb456208095e494f93c00ccd0d6f05e432a1d7ed98cfd4173099cef43",
+    "app/src/main/res/values-fr-rFR/strings_r3.xml": "699c84dac78cb3f1285e993d55edc61e72a48094ff1cd158a045b9a90cf06480",
+    "app/src/main/res/values-ja-rJP/strings_r3.xml": "3d6bce6a36649cb8bb1333890ff53ba2648a8b84c99c72a432271dda196115ce",
+    "app/src/main/res/values-ko-rKR/strings_r3.xml": "f383f89acbfa12193f21f440a728a8ef381aa373ea4c59cec8c5c7274680324e",
+    "app/src/main/res/values-pt-rBR/strings_r3.xml": "c9aa0479b6dccc5122972ede0d5d3e2f75dbea0c96f676c729bf930651cd2e6a",
+    "app/src/main/res/values/strings_ads.xml": "d110b4ffba7a8df5a7bf8b82ecc55a5c7df3d3099a12a292a4c5b06e183b39b5",
+    "app/src/main/res/values/strings_r3.xml": "4ae584e2869f78ab2fd949408635693cb98cdd73a7246bf728d74f2b8b9ad57d",
+    "app/src/test/java/com/kineticmusic/pendulum/ads/AdPolicyTest.kt": "0bf89b7dcfae262974e4dd85ae45b92b3b59d30dc6e344fbb36fc785682463a3",
+    "docs/reports/repack_mythic_r2/DELTA_MANIFEST.csv": "9645bbf42d3acbfb127991b865a6528b094e94140f60043baf537312f981da0f"
+  },
+  "baseline_unchanged": 3150,
+  "external_mythic_inputs_unchanged": 6,
+  "prior_delivery_artifacts_unchanged": 4,
+  "git": "NO_GIT_REPO",
+  "owner_uat": "PENDING",
+  "play_uploaded": false
+}

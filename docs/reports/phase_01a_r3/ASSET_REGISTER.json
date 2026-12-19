@@ -1,0 +1,62 @@
+[
+  {
+    "path": "design/export/webp/phase_01a_r3/r3_home_hero_master.webp",
+    "bytes": 69334,
+    "sha256": "b576f539232b88a0b6595f8e3c5c9b8028b38a4889dc6bd60bdcbb9f281f3482",
+    "width": 1536,
+    "height": 1024,
+    "format": "WEBP",
+    "quality": 92,
+    "source_sha256": "8327a58477d02e1f8760104786850d47bc6d93204c087cc2f1927afa6185fea1"
+  },
+  {
+    "path": "app/src/main/res/drawable-nodpi/r3_home_hero.webp",
+    "bytes": 23368,
+    "sha256": "e5f89220e2fbf72ca4ce093ccbfa3927e818a5b357a2a93f57f9a726f01bc953",
+    "width": 960,
+    "height": 640,
+    "format": "WEBP",
+    "quality": 82,
+    "source_sha256": "8327a58477d02e1f8760104786850d47bc6d93204c087cc2f1927afa6185fea1"
+  },
+  {
+    "path": "design/export/webp/phase_01a_r3/r3_library_atmosphere_master.webp",
+    "bytes": 73568,
+    "sha256": "a7cc8743d0a01c0d7a075ea2001af8366ce9a072eb78d20f8a7c3b9d6bb5229b",
+    "width": 1536,
+    "height": 1024,
+    "format": "WEBP",
+    "quality": 92,
+    "source_sha256": "cf7b2dcff3c94ccf6b33545800a0f264f13fd6428dfc7bb5bfc4d3e01d9b614e"
+  },
+  {
+    "path": "app/src/main/res/drawable-nodpi/r3_library_atmosphere.webp",
+    "bytes": 11462,
+    "sha256": "62436ba9aa47cc1ecd7cba4d75e54d2a383dadd3260e42ee8528df49b043d174",
+    "width": 720,
+    "height": 480,
+    "format": "WEBP",
+    "quality": 82,
+    "source_sha256": "cf7b2dcff3c94ccf6b33545800a0f264f13fd6428dfc7bb5bfc4d3e01d9b614e"
+  },
+  {
+    "path": "design/export/webp/phase_01a_r3/r3_settings_atmosphere_master.webp",
+    "bytes": 37790,
+    "sha256": "ab307ba33e8a05fcb7dc598d56e54ff0828630f9ff24eaa64ddc63ffe23cdb3a",
+    "width": 1536,
+    "height": 1024,
+    "format": "WEBP",
+    "quality": 92,
+    "source_sha256": "b3034a152b845a7373f79caff53eb2b1a7899bf0789b21e7c65adab8a9204624"
+  },
+  {
+    "path": "app/src/main/res/drawable-nodpi/r3_settings_atmosphere.webp",
+    "bytes": 8428,
+    "sha256": "9b55d2302b77b6f128cff1af6274ba0e964d9f6af4b9202b51887cf02d043920",
+    "width": 720,
+    "height": 480,
+    "format": "WEBP",
+    "quality": 82,
+    "source_sha256": "b3034a152b845a7373f79caff53eb2b1a7899bf0789b21e7c65adab8a9204624"
+  }
+]

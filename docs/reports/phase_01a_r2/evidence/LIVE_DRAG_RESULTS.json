@@ -1,0 +1,67 @@
+[
+  {
+    "control": "balls",
+    "screenshot": "live_balls_finger_down_1_393.png",
+    "swipe_process_still_running": true,
+    "elapsedSeconds": 1.321
+  },
+  {
+    "control": "balls",
+    "screenshot": "live_balls_finger_down_2_393.png",
+    "swipe_process_still_running": true,
+    "elapsedSeconds": 2.644
+  },
+  {
+    "control": "bpm",
+    "screenshot": "live_bpm_finger_down_1_393.png",
+    "swipe_process_still_running": true,
+    "elapsedSeconds": 1.331
+  },
+  {
+    "control": "bpm",
+    "screenshot": "live_bpm_finger_down_2_393.png",
+    "swipe_process_still_running": true,
+    "elapsedSeconds": 2.653
+  },
+  {
+    "control": "delta",
+    "screenshot": "live_delta_finger_down_1_393.png",
+    "swipe_process_still_running": true,
+    "elapsedSeconds": 1.326
+  },
+  {
+    "control": "delta",
+    "screenshot": "live_delta_finger_down_2_393.png",
+    "swipe_process_still_running": true,
+    "elapsedSeconds": 2.689
+  },
+  {
+    "extraTrackStartsDuringDrag": 0,
+    "appliedSnapshots": 72,
+    "commits": 3,
+    "finalTexts": [
+      "Back",
+      "Untitled melody",
+      "Save",
+      "Settings",
+      "Balls: 11 \u00b7 161 BPM \u00b7 \u0394 1/8",
+      "Unsaved changes",
+      "Pause",
+      "Reset",
+      "Simple",
+      "Sound",
+      "Visual",
+      "Balls",
+      "11",
+      "Balls",
+      "BPM",
+      "161",
+      "BPM",
+      "Tempo delta (1/X)",
+      "1/8",
+      "Tempo delta (1/X)",
+      "Root key",
+      "\u2304"
+    ]
+  }
+]

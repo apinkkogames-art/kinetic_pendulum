@@ -1,0 +1,383 @@
+{
+  "label": "r3_before_cold",
+  "secondsPerCase": 6,
+  "refreshHz": 60.000004,
+  "mediaVolume": 15,
+  "mediaMaximum": 15,
+  "cases": [
+    {
+      "index": 0,
+      "pattern": "pendulum",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 50,
+      "song": false,
+      "frames": 356,
+      "underrunDelta": 0,
+      "fps": 59.33370290709071,
+      "frameIntervals": {
+        "n": 355,
+        "p50Ms": 16.6538,
+        "p95Ms": 20.2526,
+        "p99Ms": 26.7921,
+        "overBudgetPct": 25.35211267605634,
+        "over33_33MsPct": 0.5633802816901409
+      },
+      "drawCallbackCpuWall": {
+        "n": 356,
+        "p50Ms": 2.2552,
+        "p95Ms": 7.1618,
+        "p99Ms": 18.3794,
+        "overBudgetPct": 1.1235955056179776,
+        "over33_33MsPct": 0.2808988764044944
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 11141120,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 755,
+        "render": {
+          "samples": 755,
+          "p50Ms": 2.5852,
+          "p95Ms": 4.5567,
+          "p99Ms": 6.4082,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 755,
+          "p50Ms": 0.0193,
+          "p95Ms": 79.6863,
+          "p99Ms": 84.8439,
+          "overBlockBudgetPct": 9.801324503311259
+        },
+        "renderCpuMs": 1906.446434,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.8920341730117798,
+        "rms": 0.2214002983760119
+      }
+    },
+    {
+      "index": 1,
+      "pattern": "pendulum",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 100,
+      "song": false,
+      "frames": 359,
+      "underrunDelta": 0,
+      "fps": 60.00705367830416,
+      "frameIntervals": {
+        "n": 358,
+        "p50Ms": 16.6635,
+        "p95Ms": 18.1517,
+        "p99Ms": 19.2999,
+        "overBudgetPct": 21.787709497206706,
+        "over33_33MsPct": 0
+      },
+      "drawCallbackCpuWall": {
+        "n": 359,
+        "p50Ms": 2.18,
+        "p95Ms": 3.3168,
+        "p99Ms": 4.9813,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 11304960,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 750,
+        "render": {
+          "samples": 750,
+          "p50Ms": 2.4713,
+          "p95Ms": 3.3782,
+          "p99Ms": 4.8332,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 750,
+          "p50Ms": 0.0164,
+          "p95Ms": 76.627,
+          "p99Ms": 85.4614,
+          "overBlockBudgetPct": 10.533333333333333
+        },
+        "renderCpuMs": 1845.596927,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.42726486073819847
+      }
+    },
+    {
+      "index": 2,
+      "pattern": "flower",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 50,
+      "song": false,
+      "frames": 361,
+      "underrunDelta": 0,
+      "fps": 59.995891281378746,
+      "frameIntervals": {
+        "n": 360,
+        "p50Ms": 16.6748,
+        "p95Ms": 17.9872,
+        "p99Ms": 18.5584,
+        "overBudgetPct": 25.555555555555557,
+        "over33_33MsPct": 0
+      },
+      "drawCallbackCpuWall": {
+        "n": 361,
+        "p50Ms": 1.9292,
+        "p95Ms": 2.8951,
+        "p99Ms": 4.5149,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 1,
+      "art.gc.gc-time": 17,
+      "art.gc.bytes-allocated": 11403264,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 746,
+        "render": {
+          "samples": 746,
+          "p50Ms": 2.3786,
+          "p95Ms": 2.8581,
+          "p99Ms": 3.6242,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 746,
+          "p50Ms": 0.0165,
+          "p95Ms": 70.3284,
+          "p99Ms": 83.7291,
+          "overBlockBudgetPct": 11.528150134048257
+        },
+        "renderCpuMs": 1761.750671,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.8920341730117798,
+        "rms": 0.22149612534287852
+      }
+    },
+    {
+      "index": 3,
+      "pattern": "flower",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 100,
+      "song": false,
+      "frames": 360,
+      "underrunDelta": 0,
+      "fps": 59.99953404261585,
+      "frameIntervals": {
+        "n": 359,
+        "p50Ms": 16.6661,
+        "p95Ms": 18.0877,
+        "p99Ms": 18.7762,
+        "overBudgetPct": 24.79108635097493,
+        "over33_33MsPct": 0
+      },
+      "drawCallbackCpuWall": {
+        "n": 360,
+        "p50Ms": 1.9514,
+        "p95Ms": 3.0799,
+        "p99Ms": 4.7491,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 11272192,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 751,
+        "render": {
+          "samples": 751,
+          "p50Ms": 2.4402,
+          "p95Ms": 3.5644,
+          "p99Ms": 4.219,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 751,
+          "p50Ms": 0.0162,
+          "p95Ms": 80.4281,
+          "p99Ms": 85.5544,
+          "overBlockBudgetPct": 10.652463382157125
+        },
+        "renderCpuMs": 1819.510698,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.427257174591997
+      }
+    },
+    {
+      "index": 4,
+      "pattern": "wave",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 50,
+      "song": false,
+      "frames": 360,
+      "underrunDelta": 0,
+      "fps": 59.99433713618887,
+      "frameIntervals": {
+        "n": 359,
+        "p50Ms": 16.6701,
+        "p95Ms": 17.8348,
+        "p99Ms": 18.5794,
+        "overBudgetPct": 19.77715877437326,
+        "over33_33MsPct": 0
+      },
+      "drawCallbackCpuWall": {
+        "n": 360,
+        "p50Ms": 1.8821,
+        "p95Ms": 3.2036,
+        "p99Ms": 5.172,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 1,
+      "art.gc.gc-time": 15,
+      "art.gc.bytes-allocated": 11436032,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 747,
+        "render": {
+          "samples": 747,
+          "p50Ms": 2.3902,
+          "p95Ms": 3.1047,
+          "p99Ms": 4.5386,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 747,
+          "p50Ms": 0.0164,
+          "p95Ms": 70.8892,
+          "p99Ms": 85.3377,
+          "overBlockBudgetPct": 10.977242302543507
+        },
+        "renderCpuMs": 1768.562283,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.8920341730117798,
+        "rms": 0.22154830937230607
+      }
+    },
+    {
+      "index": 5,
+      "pattern": "wave",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 100,
+      "song": false,
+      "frames": 360,
+      "underrunDelta": 0,
+      "fps": 59.99770003245725,
+      "frameIntervals": {
+        "n": 359,
+        "p50Ms": 16.6636,
+        "p95Ms": 18.2685,
+        "p99Ms": 18.7611,
+        "overBudgetPct": 23.119777158774372,
+        "over33_33MsPct": 0
+      },
+      "drawCallbackCpuWall": {
+        "n": 360,
+        "p50Ms": 1.9016,
+        "p95Ms": 2.5285,
+        "p99Ms": 3.4233,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 1,
+      "art.gc.gc-time": 15,
+      "art.gc.bytes-allocated": 11436032,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 746,
+        "render": {
+          "samples": 746,
+          "p50Ms": 2.4416,
+          "p95Ms": 2.9627,
+          "p99Ms": 4.1231,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 746,
+          "p50Ms": 0.0162,
+          "p95Ms": 70.8654,
+          "p99Ms": 85.4775,
+          "overBlockBudgetPct": 10.99195710455764
+        },
+        "renderCpuMs": 1806.425428,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.42715273787233665
+      }
+    }
+  ],
+  "dsp": [],
+  "status": "EXECUTED_OWNER_UAT_PENDING"
+}

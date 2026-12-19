@@ -1,0 +1,579 @@
+{
+  "mode": "performance",
+  "label": "post",
+  "displayHz": 60.000004,
+  "applicationRefreshHz": 60.000004,
+  "supportedModes": [
+    60.000004
+  ],
+  "cases": [
+    {
+      "pattern": "pendulum",
+      "selected": "AUTO",
+      "effectiveTarget": 60,
+      "seconds": 8.0004813,
+      "requests": 480,
+      "requestsPerSecond": 59.99639046715851,
+      "glCallbacks": 481,
+      "glFps": 60.00111827084177,
+      "uiMeasuredGlFps": 59.964941496953806,
+      "glIntervals": {
+        "n": 480,
+        "p50Ms": 16.6812,
+        "p95Ms": 18.44,
+        "p99Ms": 19.655,
+        "maxMs": 20.6675,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 2.1953333333333305
+      },
+      "drawWork": {
+        "n": 481,
+        "p50Ms": 2.3261,
+        "p95Ms": 3.8044,
+        "p99Ms": 4.6848,
+        "maxMs": 5.8081,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 14.767666666666667
+      },
+      "clockNanos": 10290666666,
+      "underrunDelta": 0,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 959,
+        "render": {
+          "samples": 959,
+          "p50Ms": 2.615,
+          "p95Ms": 4.0305,
+          "p99Ms": 5.5332,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 959,
+          "p50Ms": 0.0162,
+          "p95Ms": 81.2928,
+          "p99Ms": 84.5086,
+          "overBlockBudgetPct": 9.906152241918665
+        },
+        "renderCpuMs": 2602.518838,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.4256599724950209
+      },
+      "presentedFps": null,
+      "presentationNote": "GL callback cadence; compositor evidence captured separately"
+    },
+    {
+      "pattern": "pendulum",
+      "selected": "FPS_30",
+      "effectiveTarget": 30,
+      "seconds": 8.0023903,
+      "requests": 241,
+      "requestsPerSecond": 30.11600171513754,
+      "glCallbacks": 240,
+      "glFps": 29.98769187182357,
+      "uiMeasuredGlFps": 29.978340648881186,
+      "glIntervals": {
+        "n": 239,
+        "p50Ms": 33.409,
+        "p95Ms": 36.1565,
+        "p99Ms": 38.1515,
+        "maxMs": 39.3972,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 3.676633333333335
+      },
+      "drawWork": {
+        "n": 240,
+        "p50Ms": 3.2079,
+        "p95Ms": 5.896,
+        "p99Ms": 7.1215,
+        "maxMs": 7.5344,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 31.411833333333334
+      },
+      "clockNanos": 10200000000,
+      "underrunDelta": 0,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 955,
+        "render": {
+          "samples": 955,
+          "p50Ms": 2.5097,
+          "p95Ms": 4.836,
+          "p99Ms": 7.0976,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 955,
+          "p50Ms": 0.0157,
+          "p95Ms": 80.4889,
+          "p99Ms": 85.1889,
+          "overBlockBudgetPct": 9.842931937172775
+        },
+        "renderCpuMs": 2677.642195,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.42563965175054136
+      },
+      "presentedFps": null,
+      "presentationNote": "GL callback cadence; compositor evidence captured separately"
+    },
+    {
+      "pattern": "pendulum",
+      "selected": "FPS_60",
+      "effectiveTarget": 60,
+      "seconds": 8.0016498,
+      "requests": 480,
+      "requestsPerSecond": 59.98762905119892,
+      "glCallbacks": 480,
+      "glFps": 59.98530472741432,
+      "uiMeasuredGlFps": 60.492450542172335,
+      "glIntervals": {
+        "n": 479,
+        "p50Ms": 16.7081,
+        "p95Ms": 18.1388,
+        "p99Ms": 18.9874,
+        "maxMs": 21.6382,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 2.045466666666668
+      },
+      "drawWork": {
+        "n": 480,
+        "p50Ms": 2.0735,
+        "p95Ms": 2.9494,
+        "p99Ms": 3.3663,
+        "maxMs": 4.1042,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 14.806666666666668
+      },
+      "clockNanos": 10200000000,
+      "underrunDelta": 0,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 950,
+        "render": {
+          "samples": 950,
+          "p50Ms": 2.5276,
+          "p95Ms": 3.4993,
+          "p99Ms": 4.7748,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 950,
+          "p50Ms": 0.0161,
+          "p95Ms": 81.5743,
+          "p99Ms": 85.4923,
+          "overBlockBudgetPct": 10.31578947368421
+        },
+        "renderCpuMs": 2431.401227,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.4255731411656382
+      },
+      "presentedFps": null,
+      "presentationNote": "GL callback cadence; compositor evidence captured separately"
+    },
+    {
+      "pattern": "wave",
+      "selected": "AUTO",
+      "effectiveTarget": 60,
+      "seconds": 8.0010007,
+      "requests": 480,
+      "requestsPerSecond": 59.992495688695534,
+      "glCallbacks": 480,
+      "glFps": 59.99524246494825,
+      "uiMeasuredGlFps": 59.94437461757363,
+      "glIntervals": {
+        "n": 479,
+        "p50Ms": 16.716,
+        "p95Ms": 18.2257,
+        "p99Ms": 19.3524,
+        "maxMs": 23.9236,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 1.9845666666666677
+      },
+      "drawWork": {
+        "n": 480,
+        "p50Ms": 1.9431,
+        "p95Ms": 2.7133,
+        "p99Ms": 3.1782,
+        "maxMs": 8.5446,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 15.031966666666667
+      },
+      "clockNanos": 10200000000,
+      "underrunDelta": 0,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 953,
+        "render": {
+          "samples": 953,
+          "p50Ms": 2.5388,
+          "p95Ms": 3.6054,
+          "p99Ms": 4.7087,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 953,
+          "p50Ms": 0.016,
+          "p95Ms": 82.204,
+          "p99Ms": 84.8471,
+          "overBlockBudgetPct": 10.178384050367262
+        },
+        "renderCpuMs": 2487.430172,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.42559168091678534
+      },
+      "presentedFps": null,
+      "presentationNote": "GL callback cadence; compositor evidence captured separately"
+    },
+    {
+      "pattern": "wave",
+      "selected": "FPS_30",
+      "effectiveTarget": 30,
+      "seconds": 8.0020991,
+      "requests": 240,
+      "requestsPerSecond": 29.992130439874206,
+      "glCallbacks": 240,
+      "glFps": 29.9996489162426,
+      "uiMeasuredGlFps": 29.96172389772066,
+      "glIntervals": {
+        "n": 239,
+        "p50Ms": 33.3999,
+        "p95Ms": 36.2476,
+        "p99Ms": 38.8876,
+        "maxMs": 39.8609,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 4.780933333333337
+      },
+      "drawWork": {
+        "n": 240,
+        "p50Ms": 3.4325,
+        "p95Ms": 6.2309,
+        "p99Ms": 7.1425,
+        "maxMs": 10.253,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 31.623933333333337
+      },
+      "clockNanos": 10200000000,
+      "underrunDelta": 0,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 953,
+        "render": {
+          "samples": 953,
+          "p50Ms": 2.5263,
+          "p95Ms": 5.3721,
+          "p99Ms": 7.7082,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 953,
+          "p50Ms": 0.0158,
+          "p95Ms": 80.5678,
+          "p99Ms": 84.2174,
+          "overBlockBudgetPct": 9.653725078698846
+        },
+        "renderCpuMs": 2784.785605,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.42559168091678534
+      },
+      "presentedFps": null,
+      "presentationNote": "GL callback cadence; compositor evidence captured separately"
+    },
+    {
+      "pattern": "wave",
+      "selected": "FPS_60",
+      "effectiveTarget": 60,
+      "seconds": 8.0009709,
+      "requests": 480,
+      "requestsPerSecond": 59.99271913362414,
+      "glCallbacks": 480,
+      "glFps": 59.99171463071048,
+      "uiMeasuredGlFps": 60.44073483745513,
+      "glIntervals": {
+        "n": 479,
+        "p50Ms": 16.6899,
+        "p95Ms": 18.6761,
+        "p99Ms": 19.9358,
+        "maxMs": 23.1022,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 2.4511666666666674
+      },
+      "drawWork": {
+        "n": 480,
+        "p50Ms": 2.0944,
+        "p95Ms": 3.4887,
+        "p99Ms": 3.9861,
+        "maxMs": 4.7122,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 14.992366666666667
+      },
+      "clockNanos": 10222666666,
+      "underrunDelta": 0,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 957,
+        "render": {
+          "samples": 957,
+          "p50Ms": 2.5349,
+          "p95Ms": 3.5186,
+          "p99Ms": 4.9942,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 957,
+          "p50Ms": 0.0162,
+          "p95Ms": 81.6969,
+          "p99Ms": 85.1637,
+          "overBlockBudgetPct": 10.135841170323928
+        },
+        "renderCpuMs": 2484.344736,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.42556991194729565
+      },
+      "presentedFps": null,
+      "presentationNote": "GL callback cadence; compositor evidence captured separately"
+    },
+    {
+      "pattern": "lissajous_loom",
+      "selected": "AUTO",
+      "effectiveTarget": 60,
+      "seconds": 8.0017012,
+      "requests": 480,
+      "requestsPerSecond": 59.98724371262451,
+      "glCallbacks": 480,
+      "glFps": 60.00742889464186,
+      "uiMeasuredGlFps": 59.97360561616832,
+      "glIntervals": {
+        "n": 479,
+        "p50Ms": 16.7228,
+        "p95Ms": 18.8645,
+        "p99Ms": 19.4087,
+        "maxMs": 20.9434,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 2.456833333333332
+      },
+      "drawWork": {
+        "n": 480,
+        "p50Ms": 2.265,
+        "p95Ms": 3.9963,
+        "p99Ms": 4.6272,
+        "maxMs": 5.4907,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 14.912466666666667
+      },
+      "clockNanos": 10200000000,
+      "underrunDelta": 0,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 955,
+        "render": {
+          "samples": 955,
+          "p50Ms": 2.5402,
+          "p95Ms": 3.9478,
+          "p99Ms": 5.5435,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 955,
+          "p50Ms": 0.0161,
+          "p95Ms": 81.1881,
+          "p99Ms": 85.1039,
+          "overBlockBudgetPct": 10.157068062827225
+        },
+        "renderCpuMs": 2535.352242,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.42563965175054136
+      },
+      "presentedFps": null,
+      "presentationNote": "GL callback cadence; compositor evidence captured separately"
+    },
+    {
+      "pattern": "lissajous_loom",
+      "selected": "FPS_30",
+      "effectiveTarget": 30,
+      "seconds": 8.0011168,
+      "requests": 240,
+      "requestsPerSecond": 29.995812584563193,
+      "glCallbacks": 240,
+      "glFps": 30.000357995903784,
+      "uiMeasuredGlFps": 29.988700257742885,
+      "glIntervals": {
+        "n": 239,
+        "p50Ms": 33.4125,
+        "p95Ms": 35.841,
+        "p99Ms": 38.4816,
+        "maxMs": 43.4931,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 4.227333333333334
+      },
+      "drawWork": {
+        "n": 240,
+        "p50Ms": 3.4123,
+        "p95Ms": 6.3381,
+        "p99Ms": 8.7096,
+        "maxMs": 9.3653,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 31.505133333333337
+      },
+      "clockNanos": 10222666666,
+      "underrunDelta": 0,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 953,
+        "render": {
+          "samples": 953,
+          "p50Ms": 2.5364,
+          "p95Ms": 5.1292,
+          "p99Ms": 8.1164,
+          "overBlockBudgetPct": 0.2098635886673662
+        },
+        "write": {
+          "samples": 953,
+          "p50Ms": 0.0159,
+          "p95Ms": 80.7882,
+          "p99Ms": 84.5992,
+          "overBlockBudgetPct": 9.758656873032528
+        },
+        "renderCpuMs": 2705.795647,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.42559168091678534
+      },
+      "presentedFps": null,
+      "presentationNote": "GL callback cadence; compositor evidence captured separately"
+    },
+    {
+      "pattern": "lissajous_loom",
+      "selected": "FPS_60",
+      "effectiveTarget": 60,
+      "seconds": 8.0009937,
+      "requests": 480,
+      "requestsPerSecond": 59.992548175609734,
+      "glCallbacks": 480,
+      "glFps": 60.01783268890178,
+      "uiMeasuredGlFps": 59.929938904923205,
+      "glIntervals": {
+        "n": 479,
+        "p50Ms": 16.6805,
+        "p95Ms": 18.7616,
+        "p99Ms": 20.4647,
+        "maxMs": 21.9235,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 2.5528666666666684
+      },
+      "drawWork": {
+        "n": 480,
+        "p50Ms": 2.3015,
+        "p95Ms": 4.2399,
+        "p99Ms": 5.3266,
+        "maxMs": 5.9252,
+        "longGapsOver1_5Periods": 0,
+        "jitterP95AbsMs": 14.858966666666667
+      },
+      "clockNanos": 10200000000,
+      "underrunDelta": 0,
+      "audioWorker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 954,
+        "render": {
+          "samples": 954,
+          "p50Ms": 2.5694,
+          "p95Ms": 4.0806,
+          "p99Ms": 5.0034,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 954,
+          "p50Ms": 0.0165,
+          "p95Ms": 81.9196,
+          "p99Ms": 85.1215,
+          "overBlockBudgetPct": 9.853249475890985
+        },
+        "renderCpuMs": 2529.66101,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9200000166893005,
+        "rms": 0.4256260362051033
+      },
+      "presentedFps": null,
+      "presentationNote": "GL callback cadence; compositor evidence captured separately"
+    }
+  ],
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

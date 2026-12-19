@@ -1,0 +1,49 @@
+from pathlib import Path
+import re,html
+R=Path.cwd();res=R/'app/src/main/res'
+en={
+'face_title':'Face Music Studio','face_tagline':'Your face. Your music.','face_expression_dj':'EXPRESSION DJ',
+'face_ready':'Choose your arrangement','face_guide_short':'Relax face = silent · Smile = play\nHead = harmony · Brows = lift · Mouth = energy\nClose both eyes deliberately = one fill',
+'face_howto':'Relax and look at the camera for calibration. A deliberate smile starts the complete arrangement. Keep smiling to sustain it. Turn your head left / center / right for musical harmony branches at the next bar. Raise your eyebrows for an upper harmony; open your mouth for richer energy and scored density. A normal blink does nothing. Close both eyes for about one second for one fill; reopen before another. Return to a relaxed neutral face to fade to silence. STOP pauses until you relax again. You can disable gestures in a custom preset; Fill is also available by touch.',
+'face_privacy':'Camera and face measurements stay on this device. No microphone, identity recognition, emotion prediction or upload. Only when you press Record does the saved video contain your face. Expression controls are not stored as a biometric profile.',
+'face_permission':'Face Music needs the camera only after you choose Start camera. Allow Camera, or open app settings if it was blocked. No microphone is needed.',
+'face_calibrate':'Look at the camera · Relax your face', 'face_silent':'NEUTRAL · SILENT · Smile to play',
+'face_start_pending':'Hold your deliberate smile…','face_playing':'PLAYING · Expression DJ','face_lost':'Face unavailable · Silent','face_stopped':'STOPPED · Relax face before smiling again',
+'face_model_failed':'Face model could not load. Return and retry.','face_no_music':'No musical performance recorded. The silent video was not saved.',
+'face_customize':'Customize preset','face_my_presets':'My presets','face_my_recordings':'My Face recordings','face_export_wav':'Export audio (WAV)',
+'face_custom_error':'Custom preset could not be read or saved. Existing data was retained.','face_custom_empty':'Save your first custom copy from Customize preset.',
+'face_wav_saved':'WAV saved','face_save_copy':'Save a copy','face_stop_music':'STOP music','face_fill':'Fill / transition',
+'face_name':'Custom preset name','face_tempo':'Tempo (BPM)','face_key':'Key offset (semitones)','face_low':'Low','face_normal':'Normal','face_high':'High',
+'face_melody':'Melody','face_harmony':'Harmony','face_bass':'Bass & rhythm','face_mute':'Mute','face_max_energy':'Maximum energy','face_variation':'Variation intensity',
+'face_easy':'Easy','face_standard':'Standard','face_precise':'Precise','face_head':'Head harmony','face_brows':'Brow lift','face_mouth':'Mouth energy','face_eyes':'Deliberate eye closure',
+'face_save_custom':'Save as custom preset','face_update_custom':'Update my copy','face_delete_custom':'Delete only this custom preset? Factory arrangements are retained.','face_delete_recording':'Delete only this selected Face recording? This cannot be undone.','face_select':'Select','face_edit':'Edit',
+'face_theme_0':'Floating arpeggios and warm responses','face_theme_1':'Four pulse dance groove and fill/drop','face_theme_2':'Bouncing hook and bright chorus','face_theme_3':'Falling piano phrases and space','face_theme_4':'Syncopated bass and offbeat riff','face_theme_5':'Rising ostinato and dramatic release','face_theme_6':'Soft offbeats and mellow fragments','face_theme_7':'Fast sixteenths and arcade stops','face_theme_8':'Three-beat sway and suspended answer','face_theme_9':'Quiet chimes and a spacious orbit'
+}
+# Draft localizations: all Face keys present; native proofreading remains an explicit owner gate.
+translations={
+'values-es':{'face_title':'Estudio Face Music','face_tagline':'Tu rostro. Tu música.','face_ready':'Elige tu arreglo','face_customize':'Personalizar preset','face_my_presets':'Mis presets','face_my_recordings':'Mis grabaciones de rostro','face_export_wav':'Exportar audio (WAV)','face_stop_music':'DETENER música','face_fill':'Relleno / transición','face_calibrate':'Mira a la cámara · Relaja el rostro','face_silent':'NEUTRO · SILENCIO · Sonríe para tocar','face_playing':'REPRODUCIENDO · Expression DJ','face_name':'Nombre del preset','face_save_custom':'Guardar como preset propio','face_select':'Seleccionar','face_edit':'Editar','face_melody':'Melodía','face_harmony':'Armonía','face_bass':'Bajo y ritmo','face_mute':'Silenciar'},
+'values-de':{'face_title':'Face Music Studio','face_tagline':'Dein Gesicht. Deine Musik.','face_ready':'Arrangement wählen','face_customize':'Preset anpassen','face_my_presets':'Meine Presets','face_my_recordings':'Meine Face-Aufnahmen','face_export_wav':'Audio exportieren (WAV)','face_stop_music':'Musik STOPPEN','face_fill':'Fill / Übergang','face_calibrate':'In die Kamera schauen · Gesicht entspannen','face_silent':'NEUTRAL · STILL · Zum Spielen lächeln','face_playing':'SPIELT · Expression DJ','face_name':'Preset-Name','face_save_custom':'Als eigenes Preset speichern','face_select':'Auswählen','face_edit':'Bearbeiten','face_melody':'Melodie','face_harmony':'Harmonie','face_bass':'Bass und Rhythmus','face_mute':'Stumm'},
+'values-fr':{'face_title':'Studio Face Music','face_tagline':'Votre visage. Votre musique.','face_ready':'Choisissez votre arrangement','face_customize':'Personnaliser le preset','face_my_presets':'Mes presets','face_my_recordings':'Mes vidéos Face Music','face_export_wav':'Exporter le son (WAV)','face_stop_music':'ARRÊTER la musique','face_fill':'Fill / transition','face_calibrate':'Regardez la caméra · Détendez le visage','face_silent':'NEUTRE · SILENCE · Souriez pour jouer','face_playing':'LECTURE · Expression DJ','face_name':'Nom du preset','face_save_custom':'Enregistrer une copie personnelle','face_select':'Choisir','face_edit':'Modifier','face_melody':'Mélodie','face_harmony':'Harmonie','face_bass':'Basse et rythme','face_mute':'Couper'},
+'values-pt-rBR':{'face_title':'Estúdio Face Music','face_tagline':'Seu rosto. Sua música.','face_ready':'Escolha seu arranjo','face_customize':'Personalizar preset','face_my_presets':'Meus presets','face_my_recordings':'Minhas gravações Face Music','face_export_wav':'Exportar áudio (WAV)','face_stop_music':'PARAR música','face_fill':'Virada / transição','face_calibrate':'Olhe para a câmera · Relaxe o rosto','face_silent':'NEUTRO · SILÊNCIO · Sorria para tocar','face_playing':'TOCANDO · Expression DJ','face_name':'Nome do preset','face_save_custom':'Salvar como preset pessoal','face_select':'Selecionar','face_edit':'Editar','face_melody':'Melodia','face_harmony':'Harmonia','face_bass':'Baixo e ritmo','face_mute':'Silenciar'},
+'values-ja':{'face_title':'Face Music スタジオ','face_tagline':'表情で、あなたの音楽を。','face_ready':'アレンジを選択','face_customize':'プリセットをカスタマイズ','face_my_presets':'マイプリセット','face_my_recordings':'Face Music の録画','face_export_wav':'音声を書き出す（WAV）','face_stop_music':'音楽を停止','face_fill':'フィル / 切り替え','face_calibrate':'カメラを見て · 表情をリラックス','face_silent':'ニュートラル · 無音 · 笑顔で再生','face_playing':'再生中 · Expression DJ','face_name':'プリセット名','face_save_custom':'カスタムプリセットとして保存','face_select':'選択','face_edit':'編集','face_melody':'メロディー','face_harmony':'ハーモニー','face_bass':'ベースとリズム','face_mute':'ミュート'},
+'values-ko':{'face_title':'Face Music 스튜디오','face_tagline':'표정으로 만드는 나만의 음악.','face_ready':'편곡 선택','face_customize':'프리셋 맞춤 설정','face_my_presets':'내 프리셋','face_my_recordings':'내 Face Music 녹화','face_export_wav':'오디오 내보내기 (WAV)','face_stop_music':'음악 정지','face_fill':'필 / 전환','face_calibrate':'카메라를 보고 · 편안한 표정 유지','face_silent':'중립 · 무음 · 미소로 재생','face_playing':'재생 중 · Expression DJ','face_name':'프리셋 이름','face_save_custom':'맞춤 프리셋으로 저장','face_select':'선택','face_edit':'편집','face_melody':'멜로디','face_harmony':'하모니','face_bass':'베이스와 리듬','face_mute':'음소거'},
+'values-b+zh+Hant':{'face_title':'Face Music 工作室','face_tagline':'你的表情，你的音樂。','face_ready':'選擇編曲','face_customize':'自訂預設','face_my_presets':'我的預設','face_my_recordings':'我的 Face Music 錄影','face_export_wav':'匯出音訊（WAV）','face_stop_music':'停止音樂','face_fill':'加花 / 過門','face_calibrate':'看向相機 · 放鬆表情','face_silent':'自然表情 · 靜音 · 微笑開始','face_playing':'播放中 · Expression DJ','face_name':'預設名稱','face_save_custom':'另存自訂預設','face_select':'選擇','face_edit':'編輯','face_melody':'旋律','face_harmony':'和聲','face_bass':'低音與節奏','face_mute':'靜音'}
+}
+for locale,overrides in [('values',{})]+list(translations.items()):
+ text='<?xml version="1.0" encoding="utf-8"?>\n<resources>\n'
+ if locale!='values': text+='    <!-- UNVERIFIED_TRANSLATION: translated core labels; remaining explanatory text is English pending native proofreading. -->\n'
+ for key,value in (en|overrides).items():
+  value=html.escape(value,quote=False).replace("'",r"\'")
+  text+=f'    <string name="{key}">{value}</string>\n'
+ text+='</resources>\n';(res/locale/'strings_face.xml').write_text(text,encoding='utf-8')
+# Resolve exact existing generic resource names instead of inventing APIs.
+p=R/'app/src/main/java/com/kineticmusic/pendulum/ui/FaceMusicScreen.kt';s=p.read_text()
+replacements={'R.string.delete)':'R.string.delete_action)','R.string.share)':'R.string.hand_share)','R.string.hand_delete_recording_body':'R.string.face_delete_recording','R.string.hand_save_folder':'R.string.hand_choose_location'}
+for a,b in replacements.items(): s=s.replace(a,b)
+s=s.replace('stringResource(R.string.face_theme_0+FacePresetScoreCatalog.entries.indexOf(p))','stringResource(listOf('+','.join('R.string.face_theme_'+str(i) for i in range(10))+')[FacePresetScoreCatalog.entries.indexOf(p)])')
+p.write_text(s,encoding='utf-8')
+known=set()
+for f in (res/'values').glob('*.xml'): known.update(re.findall(r'name="([^"]+)"',f.read_text(encoding='utf-8-sig')))
+for f in (R/'app/src/main/java/com/kineticmusic/pendulum').rglob('Face*.kt'):
+ unknown=set(re.findall(r'R.string.(\w+)',f.read_text(encoding='utf-8')))-known
+ if unknown: print(f.name,sorted(unknown))

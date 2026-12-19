@@ -1,0 +1,33 @@
+# POCO audio root cause and audibility
+
+**Identified endpoint-side cause: Android MEDIA at 5/15**, unmuted speaker. Baseline genuine R3 output: approximately −45.08dBFS RMS / −34.85dBFS peak (`baseline_R3_piano.wav`), despite the earlier isolated-AVD R2 captures around −13…−9dBFS. These were different endpoint-volume conditions; that historical difference is not evidence of a DSP gain bug.
+
+Windows read-only Core Audio inspection found default multimedia **FxSound Speakers / FxSound Audio Enhancer**, endpoint scalar1.0/unmuted, both emulator sessions scalar1.0/unmuted. Windows was not the muted mixer bottleneck in this observation. FxSound's downstream physical-device configuration is outside what those scalar readings prove. Agent did not change Android media or Windows volume or route.
+
+During the run Android media changed externally to **12/15**, then later **15/15**; the runtime logs preserve both conditions. All20 selected-program native captures run under the later15/15 condition. Logs also confirm routedDevice type2 (speaker), PCM_FLOAT mono48kHz, MUSIC/USAGE_MEDIA, buffer9600frames, explicit track volume1. The owner answered **“Sudah terdengar nyaman”** when asked about listening at12/15. This supports comfortable audibility for the running material; it is not full20-program or phase UAT. The agent did not independently listen through the physical endpoint. Do not attribute the historical5→12→15 output-level changes to DSP gain; the fixed-volume A/B below isolates the level comparison.
+
+## Fixed-volume A/B
+
+Preserved first-party R3 APK was temporarily installed with `install -r` for default-Piano A/B, with final R3R1 restored in a finally block. No new-format composition was saved through R3, no data clearing/uninstall/owner record write, and final row hashes are rechecked. Capture excerpts are not phase aligned; compare coarse levels, not acoustic equivalence.
+
+`{"R3": {"mediaVolume": 15, "maxMediaVolume": 15, "capture": {"avd": "POCO_F5_PRO", "seconds": 8.008395833333333, "sampleRate": 48000, "channels": 2, "peakDbfs": -2.6668559828138427, "rmsDbfs": -12.438321681576237, "clippingCount": 0, "sha256": "09f4a7d8ff6597e4d536bbfc6b526e68373cd28ac58e13a923dc28bcd6d419c3", "source": "Actual POCO emulator output, not physical endpoint listening or app media export"}}, "R3R1": {"mediaVolume": 15, "maxMediaVolume": 15, "capture": {"avd": "POCO_F5_PRO", "seconds": 8.0055625, "sampleRate": 48000, "channels": 2, "peakDbfs": -2.6524545044670544, "rmsDbfs": -12.582378491467388, "clippingCount": 0, "sha256": "c21bbf3d3275f31707fb7f805fc0bbae7c66df2c2e760f1ed628ead17e118d52", "source": "Actual POCO emulator output, not physical endpoint listening or app media export"}}, "sameMediaVolume": true, "interpretation": "Original default configuration in both builds. Phase excerpts differ; RMS is a coarse level comparison, not a phase-aligned acoustic/music-quality judgment.", "ownerRecords": {"oldCount": 1, "currentCount": 3, "allOriginalRowsByteIdentical": true}}`
+
+At fixed15/15 the observed default-Piano RMS is approximately **−12.44dBFS (R3)** versus **−12.58dBFS (R3R1)**, with0 full-scale samples in both. There is no large app-level gain deficit in that comparison. The earlier−45dBFS baseline occurred at5/15. This supports Android stream attenuation as the identified quiet-output cause; it does not prove every physical downstream route is correct.
+
+## Local calibration through the same output
+
+First-party QA calibration WAV: 440Hz, mono48kHz, ~−12dBFS RMS, short edge ramps. Separate Android test runner plays it through MUSIC at track gain1 without changing media volume. gRPC records actual emulator output, never microphone/host audio. QA WAV/test assets are absent from the product APK.
+
+`{"nativeOutput": {"avd": "POCO_F5_PRO", "seconds": 6.0038125, "sampleRate": 48000, "channels": 2, "peakDbfs": -8.99217801279998, "rmsDbfs": -12.020045033852355, "clippingCount": 0, "sha256": "3521199b1f893ff7247089c17f0cf2a4b208c5f9e2696e9f9db39fdc622890f9", "source": "Actual POCO emulator output, not physical endpoint listening or app media export"}, "referenceRmsDbfs": -12.006051441722846, "referenceSha256": "e967b0aea742bb60eafcbc4acd0940bc7cdf516c1553ca8f71e0bbcad86b8263", "endpointAttenuationDb": -0.013993592129509125, "systemVolumeModifiedByAgent": false, "instrumentation": "EXECUTED, 19 Android codec round trips + legacy/future ID assertions + calibration playback", "physicalListening": "Owner reports comfortable at 12/15 for running material; not per-program acceptance"}`
+
+Observed reference−12.006dBFS versus native−12.020dBFS at15/15: **−0.014dB** measured difference, zero full-scale samples. Endpoint transfer at the later full-media setting is effectively unity in this calibration. General owner comfort at12/15 is the separate listening observation.
+
+## App-side work and limits
+
+Gain is not blindly raised. Existing master0–100 behavior and ±0.92 soft headroom remain; track gain is made explicit and routing/volume logged. Music now has 20 independent first-party patch recipes, original program demonstrations, varied preset motifs/registers, transient/body/tail differentiation and program-specific synthesis. Android media level plus actionable output advice are visible in Sound. All20 JVM programs produce finite nonzero PCM with zero full-scale samples; actual POCO selected-program outputs: **20/20**. Output capture and the owner's general audibility confirmation are separate from per-family perceived distinctness and acoustic realism.
+
+If quiet again: open Android volume panel and expand the **Media** slider; check the emulator process in Windows Volume Mixer and FxSound's selected speaker/headphone. Set comfortable levels yourself. No “speaker optimizer”, fabricated volume fix or automatic forced system-volume modification is shipped.
+
+Remaining: all20 individual owner listening, hardware latency/thermals/underruns, real headphone/Bluetooth focus/unplug routes, broader API/device matrix and patch quality. Known realism candidates for further tuning: Piano, Guitar/Koto/Sitar, Flute and Tabla. The family names describe original models, not sampled acoustic fidelity. No competitor audio was extracted or heard in this phase.
+
+Zero-volume detail: app DSP is bit-exact zero after its bounded ramp. The first native endpoint capture at master0 contained1199 tiny nonzero16-bit values (peak2LSB, ~−84.29dBFS; RMS−110.32dBFS); its precise pipeline source was not isolated. Subsequent settled native captures are all-zero. Initial evidence and failed overly-early assertion are retained rather than overwritten; final result is explicitly settled silence.

@@ -1,0 +1,297 @@
+{
+  "programs": [
+    {
+      "program": "CELESTA",
+      "spectralCentroidHz": 327.4766783974111,
+      "bandEnergyFractions": [
+        0.3137824962122134,
+        0.6766600376674385,
+        0.009557451025377446,
+        1.5094970680860466e-08
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "ELECTRIC_PIANO",
+      "spectralCentroidHz": 1737.9658469756705,
+      "bandEnergyFractions": [
+        0.12017556245175645,
+        0.3431952681661182,
+        0.4444805496625138,
+        0.09214861971961145
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "FLUTE",
+      "spectralCentroidHz": 319.941701662717,
+      "bandEnergyFractions": [
+        0.4018255295431318,
+        0.5916692261928043,
+        0.005282763590764437,
+        0.0012224806732994149
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "GLOCKENSPIEL",
+      "spectralCentroidHz": 409.1473176029286,
+      "bandEnergyFractions": [
+        0.29739450878109164,
+        0.6343915238248229,
+        0.06821001579083362,
+        3.95160325181519e-06
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "GUITAR",
+      "spectralCentroidHz": 571.3150162196503,
+      "bandEnergyFractions": [
+        0.20817044606535973,
+        0.6547115817446564,
+        0.1367596299620085,
+        0.0003583422279754851
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "HARP",
+      "spectralCentroidHz": 370.8609115282131,
+      "bandEnergyFractions": [
+        0.31427736617706314,
+        0.6522720151182173,
+        0.033449433921285986,
+        1.1847834335652454e-06
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "JAL_TARANG",
+      "spectralCentroidHz": 335.8378310262185,
+      "bandEnergyFractions": [
+        0.32075054353485644,
+        0.6645469490798301,
+        0.014702427017680562,
+        8.036763277719921e-08
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "KALIMBA",
+      "spectralCentroidHz": 362.6148652895969,
+      "bandEnergyFractions": [
+        0.29561417304803955,
+        0.6771453478272653,
+        0.027233764868870906,
+        6.714255824217436e-06
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "KOTO",
+      "spectralCentroidHz": 430.46399580917915,
+      "bandEnergyFractions": [
+        0.26102767341896466,
+        0.6731092313339896,
+        0.06582508412333182,
+        3.801112371392045e-05
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "MARIMBA",
+      "spectralCentroidHz": 322.2297142890126,
+      "bandEnergyFractions": [
+        0.32065209924758453,
+        0.6647647888963735,
+        0.014477921412296004,
+        0.00010519044374609308
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "MUSIC_BOX",
+      "spectralCentroidHz": 340.24630550000313,
+      "bandEnergyFractions": [
+        0.3120463596493333,
+        0.6684882257658245,
+        0.01946530042359006,
+        1.1416125221988999e-07
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "PIANO",
+      "spectralCentroidHz": 341.68693793800014,
+      "bandEnergyFractions": [
+        0.31258103848112057,
+        0.673805627523826,
+        0.013606698159024296,
+        6.635836029104061e-06
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "PIZZICATO_STRINGS",
+      "spectralCentroidHz": 411.00744858008454,
+      "bandEnergyFractions": [
+        0.26666972752373225,
+        0.6895465046995174,
+        0.043766456181835854,
+        1.7311594914484792e-05
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "SITAR",
+      "spectralCentroidHz": 556.674057844702,
+      "bandEnergyFractions": [
+        0.26858527415198336,
+        0.5966244088054297,
+        0.12971780445761436,
+        0.005072512584972653
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "STEEL_DRUM",
+      "spectralCentroidHz": 376.2875864579235,
+      "bandEnergyFractions": [
+        0.2922854810073513,
+        0.6828229604983381,
+        0.024891527183851937,
+        3.1310458686966796e-08
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "SYNTH",
+      "spectralCentroidHz": 468.81334460664954,
+      "bandEnergyFractions": [
+        0.3118632982566648,
+        0.6010463135385408,
+        0.0824413101565742,
+        0.0046490780482203115
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "TABLA",
+      "spectralCentroidHz": 182.43403322161936,
+      "bandEnergyFractions": [
+        0.9322190916900428,
+        0.06405989618957565,
+        0.0016348194434873775,
+        0.0020861926768942158
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "TUBULAR_BELLS",
+      "spectralCentroidHz": 364.8388211353592,
+      "bandEnergyFractions": [
+        0.31281688768993754,
+        0.6587968149421055,
+        0.02838207700012079,
+        4.220367836199051e-06
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "WARM_GLASS",
+      "spectralCentroidHz": 354.0949062761127,
+      "bandEnergyFractions": [
+        0.34253713206119063,
+        0.6300994896190515,
+        0.027362690086208407,
+        6.882335495741779e-07
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    },
+    {
+      "program": "XYLOPHONE",
+      "spectralCentroidHz": 399.2014323278359,
+      "bandEnergyFractions": [
+        0.2926541909817157,
+        0.6413507246924092,
+        0.06423104369725177,
+        0.0017640406286234833
+      ],
+      "source": "six-second original JVM model, 16kHz QA only",
+      "subjectiveQuality": "OWNER_PENDING"
+    }
+  ],
+  "mostSimilarPairs": [
+    {
+      "a": "model_PIANO",
+      "b": "model_KALIMBA",
+      "normalizedWaveformCorrelation": 0.959582255848258
+    },
+    {
+      "a": "model_PIANO",
+      "b": "model_CELESTA",
+      "normalizedWaveformCorrelation": 0.9562751890048073
+    },
+    {
+      "a": "model_WARM_GLASS",
+      "b": "model_HARP",
+      "normalizedWaveformCorrelation": 0.9452404243710036
+    },
+    {
+      "a": "model_MUSIC_BOX",
+      "b": "model_JAL_TARANG",
+      "normalizedWaveformCorrelation": 0.9427344636874567
+    },
+    {
+      "a": "model_JAL_TARANG",
+      "b": "model_HARP",
+      "normalizedWaveformCorrelation": 0.9399220072250625
+    },
+    {
+      "a": "model_MARIMBA",
+      "b": "model_CELESTA",
+      "normalizedWaveformCorrelation": 0.939004015960571
+    },
+    {
+      "a": "model_MARIMBA",
+      "b": "model_KALIMBA",
+      "normalizedWaveformCorrelation": 0.93437940741601
+    },
+    {
+      "a": "model_MUSIC_BOX",
+      "b": "model_HARP",
+      "normalizedWaveformCorrelation": 0.9329823840767137
+    },
+    {
+      "a": "model_WARM_GLASS",
+      "b": "model_FLUTE",
+      "normalizedWaveformCorrelation": 0.932377622012836
+    },
+    {
+      "a": "model_TUBULAR_BELLS",
+      "b": "model_HARP",
+      "normalizedWaveformCorrelation": 0.9314205445617555
+    }
+  ],
+  "limitation": "Signal fingerprints and spectra cannot certify 20 perceptually distinct or acoustically authentic instruments."
+}

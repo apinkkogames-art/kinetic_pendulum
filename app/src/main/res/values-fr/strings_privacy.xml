@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_data">Confidentialité et données</string>
+    <string name="privacy_local">Les images de la caméra sont traitées sur votre appareil. Projets et enregistrements sont stockés localement ; le partage envoie uniquement les fichiers choisis. La musique fonctionne hors ligne.</string>
+    <string name="privacy_google">Google UMP gère vos choix de confidentialité publicitaire. Selon vos choix et les paramètres applicables, Google AdMob peut utiliser les données de l’appareil, du réseau et le stockage local pour diffuser des annonces et prévenir le trafic incorrect.</string>
+    <string name="privacy_manage">Gérer la confidentialité publicitaire</string>
+    <string name="privacy_ump_availability">Google détermine si des options sont requises. Aucun formulaire officiel disponible ici actuellement.</string>
+    <string name="privacy_consent_error">Échec de la mise à jour. La musique reste disponible.</string>
+    <string name="privacy_retry">Réessayer la mise à jour</string>
+    <string name="privacy_policy_pending">Ouvrir la politique de confidentialité</string>
+</resources>

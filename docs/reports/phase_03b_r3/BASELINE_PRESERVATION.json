@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checkedUnmodifiedFiles": 809,
+  "unexpectedChanges": [],
+  "ownerUpdatedContract": {
+    "path": "AGENTS.md",
+    "sha256": "fae97af44c2b3b4bbe0c1578f3d6db01391ffc9939721531b11e7703f32b2231",
+    "packaged": false,
+    "note": "Owner replaced operating contract during this task; Codex did not modify it."
+  },
+  "protectedHistoricalAuthorityAndAssets": true
+}

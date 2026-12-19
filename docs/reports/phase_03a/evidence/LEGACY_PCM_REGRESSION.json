@@ -1,0 +1,106 @@
+{
+  "historical02aPrograms": 20,
+  "allTwentyWavFilesByteIdenticalToAcceptedRenderer": true,
+  "programs": [
+    {
+      "instrument": "PIANO",
+      "sha256": "724431eb690a5cf629cc3ba78b2915dbedf2a1fbb7f2e5e0047f8fd157afd390",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "ELECTRIC_PIANO",
+      "sha256": "485fc8edf555424ebda1ebe0f2ef19c9e8c88890b009dcfda98e0a99ba0b06eb",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "MUSIC_BOX",
+      "sha256": "c1d5293f6ee21afc9c0e4b3a85578ce697feb3fbed09427a09e65703770d77b5",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "CELESTA",
+      "sha256": "a270d3d94a5fd5770c0baed9cc0800554c17e8354c791e868b05949ce73395b0",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "JAL_TARANG",
+      "sha256": "93ef1946e1b64ab1b5ebe6e032d2c479174818b6dcb95345b29f6caeef456c0d",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "KALIMBA",
+      "sha256": "a5a641eb8ac85f6e841427df8435c5b5cd52af471360d7c229e2dffebe128872",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "MARIMBA",
+      "sha256": "5cca8ccf5676f397caa2cd0b56452f046c858f73f4e2b7813031bd51a510a6b0",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "XYLOPHONE",
+      "sha256": "39f87b540275fd1389c62cb9659019eeb58eb68cc355562d8a918af15b5d157d",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "GLOCKENSPIEL",
+      "sha256": "922f55c5cc28823ed809fff922e839e24159e1cf5c2b131e6ae2f2818a6d6e83",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "TUBULAR_BELLS",
+      "sha256": "c9edcfd1fc35174180831355b5e2566b809e7dfa09ef015ff4909ed1e216cb0f",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "STEEL_DRUM",
+      "sha256": "d7b80080531b4835b4dbfd2bd1fdeba8592bec4c0091fd40598457eeca2eed30",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "HARP",
+      "sha256": "c1fd357a71e2a80fdcefb651dbd66d2c673f9f7e75dcc6f782ec8bcdaad52d45",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "GUITAR",
+      "sha256": "8a71497c352ddf522129a027870e1fcc5c0fbe85f063e71d9a560eda2d3eec6b",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "KOTO",
+      "sha256": "78f636ef1c0adac3f3acf3dcd685122f980bb2ef343838e253f302f071a78816",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "SITAR",
+      "sha256": "5c5d9df585c4de9a156d90c8ba2f954ce8038de51da961febed7548fcb1b6640",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "PIZZICATO_STRINGS",
+      "sha256": "33fbba97be6460fd1bf2f832e69484799bb9ff9881b2c39ac0ce5360f1114f33",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "FLUTE",
+      "sha256": "10eeac03df4c23fb3ff62363e758526543fae38fe3e6fb75ad49d0c082cf4c66",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "TABLA",
+      "sha256": "a0feb79e49a1b8390f9c19e1832595b904d8075471a794fd1e7c90777d53eb12",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "SYNTH",
+      "sha256": "cdbc323eccc42add4435f9cf3b034248c42e09ad6a36b49eb081ea30f59b2b25",
+      "matchesHistorical": true
+    },
+    {
+      "instrument": "WARM_GLASS",
+      "sha256": "6fbed5fe57c9895cd5b96432898e4850f59840ad1e44dcb7f8bd2c7bbb759fb9",
+      "matchesHistorical": true
+    }
+  ]
+}

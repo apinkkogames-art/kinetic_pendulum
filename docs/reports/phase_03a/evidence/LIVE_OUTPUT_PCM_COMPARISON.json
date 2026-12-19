@@ -1,0 +1,44 @@
+[
+  {
+    "songId": "electric_bloom",
+    "points": [
+      {
+        "referenceSeconds": 3,
+        "bestLagFrames": -2367,
+        "correlation": 0.9820208181238356
+      },
+      {
+        "referenceSeconds": 9,
+        "bestLagFrames": 543,
+        "correlation": 0.9993526954066261
+      },
+      {
+        "referenceSeconds": 15,
+        "bestLagFrames": 4964,
+        "correlation": 0.9996043783021292
+      }
+    ],
+    "note": "Actual output includes unchanged low system media volume. Normalization removes gain, not note/timing content."
+  },
+  {
+    "songId": "solar_waltz",
+    "points": [
+      {
+        "referenceSeconds": 3,
+        "bestLagFrames": 11919,
+        "correlation": 0.9869679156040003
+      },
+      {
+        "referenceSeconds": 9,
+        "bestLagFrames": 1048,
+        "correlation": 0.9998142640849944
+      },
+      {
+        "referenceSeconds": 15,
+        "bestLagFrames": 2686,
+        "correlation": 0.9999123649431334
+      }
+    ],
+    "note": "Actual output includes unchanged low system media volume. Normalization removes gain, not note/timing content."
+  }
+]

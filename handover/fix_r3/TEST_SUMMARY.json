@@ -1,0 +1,235 @@
+{
+  "debug_jvm": {
+    "tests": 102,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "debug_lint": {
+    "Warning": 119
+  },
+  "release_jvm": {
+    "tests": 102,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "release_lint": {
+    "Warning": 120
+  },
+  "optimized_camera_final.txt": {
+    "mode": "camera",
+    "run_label": "camera_1795150864886",
+    "cases": [
+      {
+        "case": "hand_camera",
+        "start_epoch_ms": 1795150880035,
+        "end_epoch_ms": 1795150882604,
+        "inference_status_observed": true,
+        "camera_frames_saved": false
+      },
+      {
+        "case": "face_camera",
+        "start_epoch_ms": 1795150895597,
+        "end_epoch_ms": 1795150905636,
+        "inference_status_observed": true,
+        "camera_frames_saved": false
+      }
+    ],
+    "installed_apk_sha256": "11311703f4e3a3dee8fc96b0684242f81e807cbcb28841a0d293e7401c34cfa9",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "optimized_camera_compact_final.txt": {
+    "mode": "camera",
+    "run_label": "camera_1795151253603",
+    "cases": [
+      {
+        "case": "hand_camera",
+        "start_epoch_ms": 1795151270107,
+        "end_epoch_ms": 1795151274377,
+        "inference_status_observed": true,
+        "camera_frames_saved": false
+      },
+      {
+        "case": "face_camera",
+        "start_epoch_ms": 1795151288297,
+        "end_epoch_ms": 1795151297203,
+        "inference_status_observed": true,
+        "camera_frames_saved": false
+      }
+    ],
+    "installed_apk_sha256": "11311703f4e3a3dee8fc96b0684242f81e807cbcb28841a0d293e7401c34cfa9",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "optimized_core_final.txt": {
+    "mode": "core",
+    "run_label": "core_1795151308395",
+    "cases": [
+      {
+        "case": "save_reopen",
+        "title": "08C_QA_1795151332915",
+        "status": "PASS"
+      },
+      {
+        "case": "WAV30",
+        "status": "UI_SUCCESS"
+      },
+      {
+        "case": "MP415",
+        "status": "UI_SUCCESS"
+      }
+    ],
+    "installed_apk_sha256": "11311703f4e3a3dee8fc96b0684242f81e807cbcb28841a0d293e7401c34cfa9",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "owner_debug_camera_final.txt": {
+    "mode": "camera",
+    "run_label": "camera_1795151531385",
+    "cases": [
+      {
+        "case": "hand_camera",
+        "start_epoch_ms": 1795151548280,
+        "end_epoch_ms": 1795151552135,
+        "inference_status_observed": true,
+        "camera_frames_saved": false
+      },
+      {
+        "case": "face_camera",
+        "start_epoch_ms": 1795151564793,
+        "end_epoch_ms": 1795151569585,
+        "inference_status_observed": true,
+        "camera_frames_saved": false
+      }
+    ],
+    "installed_apk_sha256": "fdf066b6e27aaee73ba0dcb611a57bae72f9de724df2961e72c49360b7cdacaf",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "compact_320_1.0.txt": {
+    "mode": "fix_compact",
+    "run_label": "fix_compact_1795150916529",
+    "cases": [
+      {
+        "case": "compact_songs_composer",
+        "width": 320,
+        "font": 1
+      }
+    ],
+    "installed_apk_sha256": "11311703f4e3a3dee8fc96b0684242f81e807cbcb28841a0d293e7401c34cfa9",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "compact_320_1.3.txt": {
+    "mode": "fix_compact",
+    "run_label": "fix_compact_1795150941507",
+    "cases": [
+      {
+        "case": "compact_songs_composer",
+        "width": 320,
+        "font": 1.2999999523162842
+      }
+    ],
+    "installed_apk_sha256": "11311703f4e3a3dee8fc96b0684242f81e807cbcb28841a0d293e7401c34cfa9",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "compact_360_1.0_retry.txt": {
+    "mode": "fix_compact",
+    "run_label": "fix_compact_1795151228379",
+    "cases": [
+      {
+        "case": "compact_songs_composer",
+        "width": 360,
+        "font": 1
+      }
+    ],
+    "installed_apk_sha256": "11311703f4e3a3dee8fc96b0684242f81e807cbcb28841a0d293e7401c34cfa9",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "compact_360_1.3.txt": {
+    "mode": "fix_compact",
+    "run_label": "fix_compact_1795150979516",
+    "cases": [
+      {
+        "case": "compact_songs_composer",
+        "width": 360,
+        "font": 1.2999999523162842
+      }
+    ],
+    "installed_apk_sha256": "11311703f4e3a3dee8fc96b0684242f81e807cbcb28841a0d293e7401c34cfa9",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "compact_393_1.0.txt": {
+    "mode": "fix_compact",
+    "run_label": "fix_compact_1795151004819",
+    "cases": [
+      {
+        "case": "compact_songs_composer",
+        "width": 393,
+        "font": 1
+      }
+    ],
+    "installed_apk_sha256": "11311703f4e3a3dee8fc96b0684242f81e807cbcb28841a0d293e7401c34cfa9",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "compact_393_1.3.txt": {
+    "mode": "fix_compact",
+    "run_label": "fix_compact_1795151030521",
+    "cases": [
+      {
+        "case": "compact_songs_composer",
+        "width": 393,
+        "font": 1.2999999523162842
+      }
+    ],
+    "installed_apk_sha256": "11311703f4e3a3dee8fc96b0684242f81e807cbcb28841a0d293e7401c34cfa9",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "ump": {
+    "mode": "ump",
+    "official_debug_geography": "EEA",
+    "official_test_device_registered": true,
+    "form_visible_labels": [],
+    "qa_refusal_clicked": true,
+    "privacy_options_reopened_from_settings": true,
+    "official_form_observed": true,
+    "form_show_calls": 2,
+    "stage": "RESOLVED_CAN_REQUEST_ADS",
+    "can_request_ads": true,
+    "privacy_options_required": true,
+    "update_error_code": null,
+    "update_error_message": null,
+    "driver_timeout": false,
+    "ad_requests": 6,
+    "status": "PASS_OFFICIAL_UMP_FORM",
+    "package": "com.akrh.mlb_guide.consentqa",
+    "model": "sdk_gphone64_x86_64",
+    "api": 36
+  },
+  "ads": {
+    "ump": {
+      "stage": "RESOLVED_CAN_REQUEST_ADS",
+      "sdk_can_request_ads": true
+    },
+    "status": "PARTIAL_NATIVE_NOT_SERVED",
+    "mode": "ads",
+    "cases": [
+      {
+        "case": "native_intro_1",
+        "sdk_view_bound": false
+      },
+      {
+        "case": "native_intro_2",
+        "sdk_view_bound": false
+      },
+      {
+        "case": "native_intro_3",
+        "sdk_view_bound": false
+      },
+      {
+        "case": "navigation_third_back_and_90s_skip",
+        "count_before": 0,
+        "count_after": 6,
+        "official_impression_epoch": 1795151457944
+      }
+    ],
+    "evidence": "/storage/emulated/0/Android/data/com.akrh.mlb_guide.fixr3qa/files/fix_r3/ads-1795151417052"
+  }
+}

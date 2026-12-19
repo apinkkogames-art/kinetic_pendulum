@@ -1,0 +1,20 @@
+# R5 signing/bundle interpretation
+
+Use `handover/arkhdev_r5/AAB_VERIFICATION.json` for final measured exit codes, counts, certificate and artifact hashes. Raw commands/output are in `handover/arkhdev_r5/evidence_optional/`; do not substitute the R3 archive for the new R5 build.
+
+The official `bundletool-all-1.18.3.jar` already present locally was copied read-only into R5 optional evidence. Its SHA-256 `a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29` matches the asset digest returned by [Google's official bundletool release API](https://api.github.com/repos/google/bundletool/releases/tags/1.18.3). The source repository is [google/bundletool](https://github.com/google/bundletool/releases/tag/1.18.3). No substitute validator or rebuilt vendor JAR is used.
+
+These are separate checks:
+
+1. `bundletool validate`, `dump manifest` and `dump config` inspect the actual bundle/modules/compiled resources and final release identity. They do not by themselves establish the owner signing identity or Play acceptance.
+2. `jarsigner -verify -verbose -certs` checks the random-access signed JAR representation. `jarsigner -verify -strict -verbose -certs` additionally reports certificate trust and compatibility concerns. Exit 4 cannot be described as a clean strict exit 0.
+3. `keytool -printcert -jarfile` extracts the public certificate from the actual AAB. The independent `VerifyBundle.java` reads every payload fully with verification enabled, requires exactly one signer per payload, checks certificate validity/self-signature and pins its SHA-256 to the owner's exact fingerprint. Signature metadata alone is excluded; duplicate/unsafe paths and unsigned application payloads fail.
+4. The same Java tool also opens the archive with `JarInputStream`. R3 has its `META-INF/MANIFEST.MF` at zero-based entry index 640 of 641 entries. A streaming reader cannot discover that manifest before reading the preceding data, so it reports zero streaming-verified payloads even though all 638 R3 payloads verify with `JarFile`. This is a real archive-order/reader limitation, separate from certificate trust. R5's independently measured indices/counts are reported in the JSON. Do not label this warning as merely self-signed.
+
+An owner upload certificate is self-signed rather than anchored in the JDK's public CA store. `jarsigner -strict` can therefore report an untrusted/self-signed chain (code 4). An absent trusted timestamp is also disclosed; no external timestamp service or certificate change is introduced. A valid RSA/SHA digest check pinned to the known owner certificate is a different property from public-CA trust.
+
+The release bundle is produced by the pinned official Gradle/Android Gradle Plugin `bundleRelease` task. The archive is never rezipped, byte-edited or reordered after signing. A successful official bundle validation plus complete owner-pinned `JarFile` verification supports a **signed technical release candidate**, while the streaming-reader limitation remains explicitly documented. It does not prove the Google Play server has accepted an upload, account eligibility, or AdMob serving. Any actual final digest mismatch, unsigned payload, invalid certificate/signature, malformed ZIP/module/resource or bundletool failure blocks technical PASS.
+
+The release APK is independently checked with Android `apksigner` and `zipalign -c -P 16 -v 4`. ELF PT_LOAD offsets/alignment are checked for every bundled `.so` and ABI. The bundle config must specify `PAGE_ALIGNMENT_16K`. These static results do not prove runtime 16 KB: the actual POCO reports page size 4096.
+
+The official adaptive-icon [design specification](https://developer.android.com/develop/ui/compose/system/icon_design_adaptive) uses a 108dp layer with a guaranteed central safe zone. R5's exported core is measured inside radius 33dp. API33 themed-icon geometry is provided in separate resource variants; legacy monochrome lint notices for the API26 files are reported without suppressing them or changing minSdk29 compatibility.

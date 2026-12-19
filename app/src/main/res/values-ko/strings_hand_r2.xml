@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_right_only">오른손 감지 — 코드를 연주하려면 왼손을 보여 주세요</string>
+    <string name="hand_switching">카메라 전환 중…</string>
+    <string name="hand_choose_destination">영상이 준비되었습니다. 저장 위치를 선택하세요.</string>
+    <string name="hand_destination_body">갤러리 또는 다른 위치를 선택하세요. 파일은 하나만 저장됩니다.</string>
+    <string name="hand_save_gallery">갤러리에 저장</string>
+    <string name="hand_choose_location">위치 선택</string>
+    <string name="hand_saving">영상 저장 중…</string>
+    <string name="hand_save_failed">저장하지 못했습니다. 검증된 영상으로 다시 시도할 수 있습니다.</string>
+    <string name="hand_rendering_audio">신시사이저 오디오 생성 중…</string>
+    <string name="hand_muxing">카메라 영상과 오디오 결합 중…</string>
+    <string name="hand_verifying">영상 및 오디오 검증 중…</string>
+    <string name="hand_live_roles">한 손: 어느 손이든 코드 연주. 두 손: 왼손은 코드, 오른손은 음량과 밝기.</string>
+    <string name="hand_chord_legend">손가락 수 → 도수 / 코드. 뱅크 B는 VI와 VII를 추가합니다.</string>
+    <string name="hand_guide_r2">한 손: 엄지를 포함한 손가락 1~5개로 코드를 유지합니다. 손을 접거나 화면에서 빼면 멈춥니다. 어느 손이든 가능합니다. 두 손: 왼손은 코드, 오른손 높이는 음량, 가로 위치는 밝기를 조절합니다. 오른손만 보이면 왼손을 보여 주세요. 뱅크 A: I~V. B: VI, VII, I, IV, V. 카메라를 닫지 않고 소리와 모드를 바꿀 수 있습니다. 녹화에는 실제 카메라, 골격, 신시사이저 음성이 포함되며 마이크는 쓰지 않습니다. 전면 녹화는 미리보기와 같은 거울 화면입니다.</string>
+    <string name="hand_no_music">들을 수 있는 코드가 녹음되지 않았습니다. 음량을 높여 코드를 연주한 뒤 다시 녹화하세요. 무음 영상은 저장하지 않았습니다.</string>
+</resources>

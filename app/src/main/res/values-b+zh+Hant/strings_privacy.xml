@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_data">隱私與資料</string>
+    <string name="privacy_local">相機輸入在裝置上處理。專案與錄影儲存於本機，分享時只會傳送您選擇的檔案。音樂功能可離線使用。</string>
+    <string name="privacy_google">Google UMP 管理廣告隱私選項。Google AdMob 可能依您的選擇及適用設定，使用裝置、網路資料與本機儲存空間來放送廣告及防範無效流量。</string>
+    <string name="privacy_manage">管理廣告隱私選項</string>
+    <string name="privacy_ump_availability">Google 決定是否需要隱私選項。目前此處沒有可用的官方表單。</string>
+    <string name="privacy_consent_error">無法更新廣告隱私。音樂仍可使用。</string>
+    <string name="privacy_retry">重試隱私更新</string>
+    <string name="privacy_policy_pending">開啟隱私權政策</string>
+</resources>

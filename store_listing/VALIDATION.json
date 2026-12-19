@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "owner_review": "PENDING",
+  "assets": [
+    {
+      "path": "store_listing/assets/app_icon_512.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "bytes": 70510,
+      "sha256": "39748f9dd4f9e8c28cf190c162fdcfc7e676d66bc2c8aa1966d0ab055c56bfb1",
+      "result": "PASS"
+    },
+    {
+      "path": "store_listing/assets/feature_graphic_1024x500.png",
+      "width": 1024,
+      "height": 500,
+      "mode": "RGB",
+      "bytes": 185309,
+      "sha256": "a15a66e69ea2dbfd9e8ff826457c47cb33dc07584c5448cdec21e4947acd1ff2",
+      "result": "PASS"
+    },
+    {
+      "path": "store_listing/assets/screenshots/01_make_motion_musical.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 411429,
+      "sha256": "246c5cf82198fbdd893a6c847421c9017b80a0696e8320fdcb23661533bced98",
+      "result": "PASS"
+    },
+    {
+      "path": "store_listing/assets/screenshots/02_explore_motion_styles.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 422464,
+      "sha256": "6cee77056899b29b73d0290dec2af745326344fd292423a9a909cb4091de3620",
+      "result": "PASS"
+    },
+    {
+      "path": "store_listing/assets/screenshots/03_shape_your_own_sound.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 387010,
+      "sha256": "7dd3d2a5822301ada485ba2d4c4ab42303fa7886bcbf37ed0787fc9989c8df33",
+      "result": "PASS"
+    },
+    {
+      "path": "store_listing/assets/screenshots/04_mix_three_musical_layers.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 481695,
+      "sha256": "c74e72c039e08208b63f7a233c4daa0978132d65df13a7333e1a8b7273a39737",
+      "result": "PASS"
+    },
+    {
+      "path": "store_listing/assets/screenshots/05_play_with_hand_gestures.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1099954,
+      "sha256": "b9ee3b797579a37499548cc559dbceb2469229fd36e402642fc3d69e66dc95eb",
+      "result": "PASS"
+    },
+    {
+      "path": "store_listing/assets/screenshots/06_turn_expressions_into_music.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1216532,
+      "sha256": "bd28a2b3c9c3b4632b3ea69da6f4a490998b55a89eecca561cfffdfc901a3bf6",
+      "result": "PASS"
+    },
+    {
+      "path": "store_listing/assets/screenshots/07_record_export_your_creations.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 499317,
+      "sha256": "a338552f38bc1d2f625b21ef755579c4ada913232b6d42b9039a3a504ecbf5fb",
+      "result": "PASS"
+    },
+    {
+      "path": "store_listing/assets/screenshots/08_save_replay_create_again.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 531748,
+      "sha256": "1f538da2252d475fdeb4a693970b7627139611fc0dc962e4cf40a40abfcc4005",
+      "result": "PASS"
+    }
+  ],
+  "metadata_character_counts": {
+    "app_title.txt": 23,
+    "short_description.txt": 73,
+    "full_description.txt": 1998
+  },
+  "icon_identity": "Exact original RGB pixels; alpha channel added for 32-bit PNG",
+  "verified_source_counts": {
+    "motion_styles": 19,
+    "instrument_programs": 20,
+    "mixer_layers": 3
+  },
+  "protected_baseline_files": 378,
+  "protected_files_changed": [],
+  "demo_qa_preexisting_rows": "Exact logical-row digest match after sample cleanup",
+  "fullscreen_ui_preservation": {
+    "result": "PASS",
+    "cases": [
+      {
+        "feature": "hand",
+        "regions_compared": 4,
+        "result": "EXACT MATCH TO COLOR-MANAGED ORIGINAL UI",
+        "covers": "HUD text, fullscreen controls, recording controls, Kinetic Music signature"
+      },
+      {
+        "feature": "face",
+        "regions_compared": 6,
+        "result": "EXACT MATCH TO COLOR-MANAGED ORIGINAL UI",
+        "covers": "HUD text, fullscreen controls, recording controls, Kinetic Music signature"
+      }
+    ],
+    "illustrated_area": "Camera subject/backdrop and tracking visualization only; not a live optical performance capture"
+  },
+  "production_app": "Not installed or launched for this task",
+  "visual_review": "All eight final images and feature graphic inspected. No visible advertisements, consent forms, personal photographs, QA overlays or debug labels. Hand/Face use actual fullscreen controls, HUD and Kinetic signature over owner-requested generated camera subjects and premium studio backgrounds. Tracking is illustrative and not optical QA evidence.",
+  "build_tests": "Not run: asset/metadata-only task; no app source or dependency changes",
+  "png_crc": "Pillow verify passed for every upload image",
+  "rules_sources": [
+    "https://support.google.com/googleplay/android-developer/answer/9866151?hl=en",
+    "https://support.google.com/googleplay/android-developer/answer/9859152?hl=en"
+  ]
+}

@@ -1,0 +1,9 @@
+PHASE 06-R2 additional runtime component:
+androidx.camera:camera-effects:1.6.2
+Copyright The Android Open Source Project.
+Apache License, Version 2.0 (full text already bundled in MediaPipe-Apache-2.0.txt).
+
+Official artifact: https://dl.google.com/dl/android/maven2/androidx/camera/camera-effects/1.6.2/
+API: https://developer.android.com/reference/androidx/camera/effects/OverlayEffect
+Unmodified AndroidX library. First-party hand overlay drawing and musical logic
+are authored in this project; no AndroidX example assets or competitor assets copied.

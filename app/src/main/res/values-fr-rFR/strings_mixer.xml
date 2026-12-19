@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mixer_mode">Mode instrumental</string>
+    <string name="mixer_single">Unique</string>
+    <string name="mixer_layered">Couches</string>
+    <string name="mixer_single_hint">Un instrument joue toutes les notes, y compris les accords.</string>
+    <string name="mixer_melody">Mélodie</string>
+    <string name="mixer_harmony">Harmonie</string>
+    <string name="mixer_atmosphere">Atmosphère</string>
+    <string name="mixer_layer_name">%1$d · %2$s</string>
+    <string name="mixer_program_description">Instrument : %1$s</string>
+    <string name="mixer_layer_volume">Volume de couche</string>
+    <string name="mixer_volume_description">Volume : %1$s</string>
+    <string name="mixer_mute">Muet</string>
+    <string name="mixer_solo">Solo</string>
+    <string name="mixer_mute_description">Couper %1$s</string>
+    <string name="mixer_solo_description">Solo %1$s</string>
+    <string name="mixer_silent">Toutes les couches sont silencieuses. Vérifiez Muet, Solo et les niveaux.</string>
+    <string name="mixer_solo_hint">Seules les couches Solo jouent. Muet reste prioritaire.</string>
+    <string name="mixer_procedural_hint">Billes : (1, 4, 7, 10), (2, 5, 8, 11), (3, 6, 9, 12).</string>
+    <string name="mixer_score_hint">Les couches 1–3 utilisent leurs instruments du mixeur.</string>
+    <string name="mixer_editor_layer">Couche %1$d · %2$s · %3$s</string>
+</resources>

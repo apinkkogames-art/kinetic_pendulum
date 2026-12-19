@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mixer_mode">악기 모드</string>
+    <string name="mixer_single">단일</string>
+    <string name="mixer_layered">레이어</string>
+    <string name="mixer_single_hint">하나의 악기로 모든 음표와 화음을 연주합니다.</string>
+    <string name="mixer_melody">멜로디</string>
+    <string name="mixer_harmony">하모니</string>
+    <string name="mixer_atmosphere">분위기</string>
+    <string name="mixer_layer_name">%1$d · %2$s</string>
+    <string name="mixer_program_description">%1$s 악기</string>
+    <string name="mixer_layer_volume">레이어 음량</string>
+    <string name="mixer_volume_description">%1$s 음량</string>
+    <string name="mixer_mute">음소거</string>
+    <string name="mixer_solo">솔로</string>
+    <string name="mixer_mute_description">%1$s 음소거</string>
+    <string name="mixer_solo_description">%1$s 솔로</string>
+    <string name="mixer_silent">모든 레이어가 무음입니다. 음소거, 솔로, 음량을 확인하세요.</string>
+    <string name="mixer_solo_hint">솔로 레이어만 연주합니다. 음소거가 우선합니다.</string>
+    <string name="mixer_procedural_hint">공 배정: (1, 4, 7, 10), (2, 5, 8, 11), (3, 6, 9, 12).</string>
+    <string name="mixer_score_hint">악보 레이어 1–3은 해당 믹서 악기를 사용합니다.</string>
+    <string name="mixer_editor_layer">레이어 %1$d · %2$s · %3$s</string>
+</resources>

@@ -1,0 +1,18 @@
+{
+  "rowCount": 3,
+  "rows": [
+    {
+      "id": "08792d4b-c719-4dcb-850d-33a2e25ff565",
+      "sha256": "d985f10d63588272618dcb5fe23bef38d8dfc9600152f6a44affc5f51cfd7142"
+    },
+    {
+      "id": "caa3c06f-7fe6-4b37-b22a-e20e7f0945a2",
+      "sha256": "6c6348063daec4f0e6b7a72087e93fc64cae0fddb16800bebc0504fcf372dbf5"
+    },
+    {
+      "id": "f751caa1-14ca-44e0-801b-398ad96e21b2",
+      "sha256": "231e3540c343a70af96bde6bf135cbcaf04ab5c95760a467ffa7d6b4175dbb23"
+    }
+  ],
+  "userVersion": 1
+}

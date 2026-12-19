@@ -1,0 +1,14 @@
+{
+  "bytes": 1536448,
+  "packets": 744,
+  "sampleRate": 48000,
+  "channels": 2,
+  "seconds": 8.002333333333333,
+  "peak": 25766,
+  "rms": 8419.785360998016,
+  "source": "Isolated emulator gRPC output; no host/microphone capture; not an app export",
+  "rmsDbfs": -11.802978288969303,
+  "peakDbfs": -2.0880586500724925,
+  "clippingCount": 0,
+  "sha256": "dff67670d52983673e6555d817eb435e54cd917fd5d9a253907d2b3c0d870fbd"
+}

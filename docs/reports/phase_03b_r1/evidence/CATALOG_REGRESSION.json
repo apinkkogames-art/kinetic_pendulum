@@ -1,0 +1,18 @@
+{
+  "geometry.csv": {
+    "byteIdentical": true
+  },
+  "geometry_min_pair_distance.txt": {
+    "byteIdentical": true
+  },
+  "templates.csv": {
+    "byteIdentical": true
+  },
+  "palettes.csv": {
+    "byteIdentical": true
+  },
+  "program_measurements.csv": {
+    "byteIdentical": true
+  },
+  "all20ProgramPcmUnchanged": true
+}

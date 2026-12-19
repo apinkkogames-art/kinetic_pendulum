@@ -1,0 +1,116 @@
+{
+  "mode": "layout",
+  "label": "post",
+  "displayHz": 60.000004,
+  "applicationRefreshHz": 60.000004,
+  "supportedModes": [
+    60.000004
+  ],
+  "cases": [
+    {
+      "widthDp": 360,
+      "fontScale": 1,
+      "options": [
+        {
+          "description": "Auto (Recommended)",
+          "bounds": "[104,2472][498,2664]",
+          "selected": true,
+          "touch48dp": true
+        },
+        {
+          "description": "30 FPS (Smooth\/Battery)",
+          "bounds": "[522,2472][917,2664]",
+          "selected": true,
+          "touch48dp": true
+        },
+        {
+          "description": "60 FPS (High)",
+          "bounds": "[941,2472][1336,2664]",
+          "selected": true,
+          "touch48dp": true
+        }
+      ],
+      "glowReachable": true,
+      "method": "Native Compose LocalDensity\/LocalConfiguration in test only; no OS wm or settings changes"
+    },
+    {
+      "widthDp": 360,
+      "fontScale": 1.3,
+      "options": [
+        {
+          "description": "Auto (Recommended)",
+          "bounds": "[104,2496][498,2688]",
+          "selected": true,
+          "touch48dp": true
+        },
+        {
+          "description": "30 FPS (Smooth\/Battery)",
+          "bounds": "[522,2496][917,2688]",
+          "selected": true,
+          "touch48dp": true
+        },
+        {
+          "description": "60 FPS (High)",
+          "bounds": "[941,2496][1336,2688]",
+          "selected": true,
+          "touch48dp": true
+        }
+      ],
+      "glowReachable": true,
+      "method": "Native Compose LocalDensity\/LocalConfiguration in test only; no OS wm or settings changes"
+    },
+    {
+      "widthDp": 393,
+      "fontScale": 1,
+      "options": [
+        {
+          "description": "Auto (Recommended)",
+          "bounds": "[95,2529][497,2705]",
+          "selected": true,
+          "touch48dp": true
+        },
+        {
+          "description": "30 FPS (Smooth\/Battery)",
+          "bounds": "[519,2529][921,2705]",
+          "selected": true,
+          "touch48dp": true
+        },
+        {
+          "description": "60 FPS (High)",
+          "bounds": "[943,2529][1345,2705]",
+          "selected": true,
+          "touch48dp": true
+        }
+      ],
+      "glowReachable": true,
+      "method": "Native Compose LocalDensity\/LocalConfiguration in test only; no OS wm or settings changes"
+    },
+    {
+      "widthDp": 393,
+      "fontScale": 1.3,
+      "options": [
+        {
+          "description": "Auto (Recommended)",
+          "bounds": "[95,2551][497,2727]",
+          "selected": true,
+          "touch48dp": true
+        },
+        {
+          "description": "30 FPS (Smooth\/Battery)",
+          "bounds": "[519,2551][921,2727]",
+          "selected": true,
+          "touch48dp": true
+        },
+        {
+          "description": "60 FPS (High)",
+          "bounds": "[943,2551][1345,2727]",
+          "selected": true,
+          "touch48dp": true
+        }
+      ],
+      "glowReachable": true,
+      "method": "Native Compose LocalDensity\/LocalConfiguration in test only; no OS wm or settings changes"
+    }
+  ],
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

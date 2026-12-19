@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kineticmusic.pendulum.music.SongArrangementTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-13T02:16:37.898Z" hostname="APINKKO" time="11.835">
+  <properties/>
+  <testcase name="pcmExportMatchesLiveSynthWithOnlyFinalExportFade" classname="com.kineticmusic.pendulum.music.SongArrangementTest" time="0.114"/>
+  <testcase name="pcmBlocksSeekResumeAndRestartAreBitIdentical" classname="com.kineticmusic.pendulum.music.SongArrangementTest" time="3.468"/>
+  <testcase name="completeSnapshotsRoundTripAndRejectUnknownSchema" classname="com.kineticmusic.pendulum.music.SongArrangementTest" time="0.008"/>
+  <testcase name="authoredSectionsHaveDistinctRhythmsAndTranspositionIndependentFingerprints" classname="com.kineticmusic.pendulum.music.SongArrangementTest" time="0.016"/>
+  <testcase name="halfOpenEdgesSimultaneousOrderingAndLoopHaveNoDuplicates" classname="com.kineticmusic.pendulum.music.SongArrangementTest" time="0.086"/>
+  <testcase name="twelveCompleteScoresAndFullPcmEvidence" classname="com.kineticmusic.pendulum.music.SongArrangementTest" time="7.236"/>
+  <testcase name="tempoTransitionsPreserveTickOriginAndPitchEditsAffectRealNotes" classname="com.kineticmusic.pendulum.music.SongArrangementTest" time="0.001"/>
+  <testcase name="seekAcrossEverySectionAndDenseLiveEditsRemainBounded" classname="com.kineticmusic.pendulum.music.SongArrangementTest" time="0.905"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

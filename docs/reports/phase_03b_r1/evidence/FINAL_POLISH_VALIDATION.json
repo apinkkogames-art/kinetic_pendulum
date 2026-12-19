@@ -1,0 +1,20 @@
+{
+  "status": "PASS_EXECUTED_NATIVE_POLISH_CHECKS",
+  "widthDp": 360,
+  "fontScale": 1.0,
+  "countBounds": [
+    474,
+    858,
+    1026,
+    918
+  ],
+  "favoritesBounds": [
+    175,
+    866,
+    317,
+    911
+  ],
+  "countSingleLineAndVisible": true,
+  "heroAlpha": "See HERO_ALPHA_VALIDATION.json and actual Home frame",
+  "backgroundAndOtherDesignPreserved": true
+}

@@ -1,0 +1,2243 @@
+{
+  "mode": "full",
+  "renders": [
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/development_3s.mp4",
+      "bytes": 1297335,
+      "sha256": "2db76f94af214ad51ef6cc93dd1d2498e629bcb160ce7a9f9f95e3481e2aa12d",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=29426, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "development_3s",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "pendulum",
+        "palette": "hyper_magenta",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 2290,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "development_3s_0.png",
+          "coloredSamples": 1226,
+          "rgbSum": [
+            98752,
+            96583,
+            133192
+          ],
+          "cornerRgb": 0,
+          "sha256": "6593336644b32323c30ddbd37b75ed6da2a7b2f9f539d83473d9887467d2f2f1"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "development_3s_1500000.png",
+          "coloredSamples": 2067,
+          "rgbSum": [
+            127733,
+            117959,
+            178242
+          ],
+          "cornerRgb": 0,
+          "sha256": "128db6e2ae2cf9379d329793302d17d68bf7d9bad6c9eb5ba466f305d4ec6e1c"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "development_3s_2966666.png",
+          "coloredSamples": 2007,
+          "rgbSum": [
+            171187,
+            162924,
+            221240
+          ],
+          "cornerRgb": 131586,
+          "sha256": "86f6680d6637671ec7175667e64e0a49b815ff5d781ff3013f8506c28f3819e6"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "content:\/\/media\/external_primary\/video\/media\/118",
+      "bytes": 6816866,
+      "sha256": "1ea905ba015e574bbd088b52afb5ebb44ad1fd0ab8dfe5cd387ec061785479d0",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 15,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=15021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=697, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 704,
+          "firstPtsUs": 0,
+          "lastPtsUs": 15000000,
+          "durationUs": 15021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=450, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=15000000, display-height=1280, width=720, color-range=2, max-input-size=31999, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 450,
+          "firstPtsUs": 0,
+          "lastPtsUs": 14966666,
+          "durationUs": 15000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "bitrate": 3500000,
+      "bitrateMode": 1,
+      "skippedPrimingPackets": 2,
+      "primingCompensationFrames": 2048,
+      "pcmPeak": 0.74395751953125,
+      "pcmRms": 0.22696968012353258,
+      "label": "production_pendulum_15s",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "12",
+        "bpm": "107",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "63",
+        "pattern": "pendulum",
+        "palette": "hyper_magenta",
+        "register": "0",
+        "motif": "4"
+      },
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "production_pendulum_15s_0.png",
+          "coloredSamples": 1424,
+          "rgbSum": [
+            130766,
+            122526,
+            161978
+          ],
+          "cornerRgb": 0,
+          "sha256": "9e54844a11835bce3de8f91b104950bc28f5dbbcf9d81682625f4622af3a9cce"
+        },
+        {
+          "requestedUs": 7500000,
+          "file": "production_pendulum_15s_7500000.png",
+          "coloredSamples": 3113,
+          "rgbSum": [
+            232585,
+            217804,
+            315232
+          ],
+          "cornerRgb": 131586,
+          "sha256": "9f14e93025ddc338b6d19db10fd7e52af8ec14c8620c9749271484baa028a15c"
+        },
+        {
+          "requestedUs": 14966666,
+          "file": "production_pendulum_15s_14966666.png",
+          "coloredSamples": 3092,
+          "rgbSum": [
+            233641,
+            216322,
+            311825
+          ],
+          "cornerRgb": 131586,
+          "sha256": "7c273eeebc9f025c7c2e96515650de83e21af675e1e6a38f787b0ffd2e0be90a"
+        }
+      ],
+      "sharedGateRejectedWav": true,
+      "resourceReleaseReturned": true,
+      "nativePlayerStartMs": 101,
+      "sync": {
+        "method": "Android AAC decoder; PCM cross-correlation +\/-2048 samples, deterministic PhaseSnapshot crossings and actual video orb pixels",
+        "decodedFrames": 720896,
+        "firstDecodedAudioPtsUs": 0,
+        "toleranceUs": 33334,
+        "measuredLagRangeDriftUs": 0,
+        "points": [
+          {
+            "targetSeconds": 1,
+            "eventNanos": 1019541206,
+            "ball": 6,
+            "nearestVideoFrame": 31,
+            "visualRoundingUs": 13792.127,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9993166294147461,
+            "expectedOrbPixel": [
+              387,
+              791
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 13792.127
+          },
+          {
+            "targetSeconds": 7.5,
+            "eventNanos": 7476635514,
+            "ball": 5,
+            "nearestVideoFrame": 224,
+            "visualRoundingUs": -9968.848,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9993076425505922,
+            "expectedOrbPixel": [
+              377,
+              772
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 9968.848
+          },
+          {
+            "targetSeconds": 14,
+            "eventNanos": 13985706432,
+            "ball": 1,
+            "nearestVideoFrame": 420,
+            "visualRoundingUs": 14293.568,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9992882323579878,
+            "expectedOrbPixel": [
+              376,
+              693
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 14293.568
+          }
+        ]
+      }
+    },
+    {
+      "uri": "content:\/\/media\/external_primary\/video\/media\/119",
+      "bytes": 9343243,
+      "sha256": "c721a44c2bb4a518a0e9c7e8d86166159e014919536ab196ee26b8183264d3d2",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 30,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=30021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=532, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 1407,
+          "firstPtsUs": 0,
+          "lastPtsUs": 30000000,
+          "durationUs": 30021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=900, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=30000000, display-height=1280, width=720, color-range=2, max-input-size=29210, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 900,
+          "firstPtsUs": 0,
+          "lastPtsUs": 29966666,
+          "durationUs": 30000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "bitrate": 3500000,
+      "bitrateMode": 1,
+      "skippedPrimingPackets": 2,
+      "primingCompensationFrames": 2048,
+      "pcmPeak": 0.689361572265625,
+      "pcmRms": 0.21933576242389025,
+      "label": "production_flower_30s",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "2",
+        "bpm": "107",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "MUSIC_BOX",
+        "intensity": "70",
+        "masterVolume": "63",
+        "pattern": "flower",
+        "palette": "laser_cyan",
+        "register": "0",
+        "motif": "4"
+      },
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "production_flower_30s_0.png",
+          "coloredSamples": 358,
+          "rgbSum": [
+            15753,
+            27178,
+            26238
+          ],
+          "cornerRgb": 0,
+          "sha256": "04d1f8b497ea748512514f52ae0b489025e5dde6a17bcc7f7ba3a87bd80a66b0"
+        },
+        {
+          "requestedUs": 15000000,
+          "file": "production_flower_30s_15000000.png",
+          "coloredSamples": 640,
+          "rgbSum": [
+            18911,
+            45266,
+            44545
+          ],
+          "cornerRgb": 0,
+          "sha256": "e98ac14d9a19959c2c3960a0583693777fe66e773aeecf62bd85ed5c174b9d15"
+        },
+        {
+          "requestedUs": 29966666,
+          "file": "production_flower_30s_29966666.png",
+          "coloredSamples": 626,
+          "rgbSum": [
+            18876,
+            44768,
+            44024
+          ],
+          "cornerRgb": 0,
+          "sha256": "6bee89610963ee9a32b58c6adbc5f2a123f7fe3d83f1e3472b0b08fe9bed001a"
+        }
+      ],
+      "sharedGateRejectedWav": true,
+      "resourceReleaseReturned": true,
+      "nativePlayerStartMs": 107,
+      "sync": {
+        "method": "Android AAC decoder; PCM cross-correlation +\/-2048 samples, deterministic PhaseSnapshot crossings and actual video orb pixels",
+        "decodedFrames": 1440768,
+        "firstDecodedAudioPtsUs": 0,
+        "toleranceUs": 33334,
+        "measuredLagRangeDriftUs": 0,
+        "points": [
+          {
+            "targetSeconds": 1,
+            "eventNanos": 841121495,
+            "ball": 0,
+            "nearestVideoFrame": 25,
+            "visualRoundingUs": -7788.162,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9999732751357,
+            "expectedOrbPixel": [
+              200,
+              472
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 7788.162
+          },
+          {
+            "targetSeconds": 15,
+            "eventNanos": 15041231446,
+            "ball": 1,
+            "nearestVideoFrame": 451,
+            "visualRoundingUs": -7898.113,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9999804140850949,
+            "expectedOrbPixel": [
+              439,
+              565
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 7898.113
+          },
+          {
+            "targetSeconds": 29,
+            "eventNanos": 28878504673,
+            "ball": 0,
+            "nearestVideoFrame": 866,
+            "visualRoundingUs": -11838.007,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9999777038742829,
+            "expectedOrbPixel": [
+              447,
+              733
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 11838.007
+          }
+        ]
+      }
+    },
+    {
+      "uri": "content:\/\/media\/external_primary\/video\/media\/120",
+      "bytes": 6850720,
+      "sha256": "34c7b98ab6cdeb6c4093bdf28c2366a603717ac709bbbbc475e6d4005f9d439a",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 15,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=15021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=679, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 704,
+          "firstPtsUs": 0,
+          "lastPtsUs": 15000000,
+          "durationUs": 15021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=450, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=15000000, display-height=1280, width=720, color-range=2, max-input-size=32484, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 450,
+          "firstPtsUs": 0,
+          "lastPtsUs": 14966666,
+          "durationUs": 15000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "bitrate": 3500000,
+      "bitrateMode": 1,
+      "skippedPrimingPackets": 2,
+      "primingCompensationFrames": 2048,
+      "pcmPeak": 0.727325439453125,
+      "pcmRms": 0.199834156610063,
+      "label": "production_wave_15s",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "12",
+        "bpm": "107",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "KALIMBA",
+        "intensity": "70",
+        "masterVolume": "63",
+        "pattern": "wave",
+        "palette": "ultraviolet",
+        "register": "0",
+        "motif": "4"
+      },
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "production_wave_15s_0.png",
+          "coloredSamples": 2465,
+          "rgbSum": [
+            189928,
+            106527,
+            215184
+          ],
+          "cornerRgb": 0,
+          "sha256": "d6380a5514a339d3365031ab4f3dcd87ea3de982379756e947ad78b1f8ad4947"
+        },
+        {
+          "requestedUs": 7500000,
+          "file": "production_wave_15s_7500000.png",
+          "coloredSamples": 2752,
+          "rgbSum": [
+            214047,
+            116406,
+            245240
+          ],
+          "cornerRgb": 0,
+          "sha256": "67960fa36923330e3685aed148bbb1380917e49ce675f7db216246aa164fd1d5"
+        },
+        {
+          "requestedUs": 14966666,
+          "file": "production_wave_15s_14966666.png",
+          "coloredSamples": 2793,
+          "rgbSum": [
+            210784,
+            113736,
+            239616
+          ],
+          "cornerRgb": 0,
+          "sha256": "9b339f37d4e2a908d27776db11c4309fe39c49684d395a05d07c8f0a22c51210"
+        }
+      ],
+      "sharedGateRejectedWav": true,
+      "resourceReleaseReturned": true,
+      "nativePlayerStartMs": 131,
+      "sync": {
+        "method": "Android AAC decoder; PCM cross-correlation +\/-2048 samples, deterministic PhaseSnapshot crossings and actual video orb pixels",
+        "decodedFrames": 720896,
+        "firstDecodedAudioPtsUs": 0,
+        "toleranceUs": 33334,
+        "measuredLagRangeDriftUs": 0,
+        "points": [
+          {
+            "targetSeconds": 1,
+            "eventNanos": 1019541206,
+            "ball": 6,
+            "nearestVideoFrame": 31,
+            "visualRoundingUs": 13792.127,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9991860609247645,
+            "expectedOrbPixel": [
+              385,
+              831
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 13792.127
+          },
+          {
+            "targetSeconds": 7.5,
+            "eventNanos": 7476635514,
+            "ball": 5,
+            "nearestVideoFrame": 224,
+            "visualRoundingUs": -9968.848,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9994510317760101,
+            "expectedOrbPixel": [
+              335,
+              450
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 9968.848
+          },
+          {
+            "targetSeconds": 14,
+            "eventNanos": 13985706432,
+            "ball": 1,
+            "nearestVideoFrame": 420,
+            "visualRoundingUs": 14293.568,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.999534248932617,
+            "expectedOrbPixel": [
+              135,
+              468
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 14293.568
+          }
+        ]
+      }
+    },
+    {
+      "uri": "content:\/\/media\/external_primary\/video\/media\/121",
+      "bytes": 3989921,
+      "sha256": "c5130ce8d9b8028d43993ed6fbfb29f213f153da72c015931e97ecb9d07e159f",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 15,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=15021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=532, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 704,
+          "firstPtsUs": 0,
+          "lastPtsUs": 15000000,
+          "durationUs": 15021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=450, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=15000000, display-height=1280, width=720, color-range=2, max-input-size=25581, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 450,
+          "firstPtsUs": 0,
+          "lastPtsUs": 14966666,
+          "durationUs": 15000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "bitrate": 3500000,
+      "bitrateMode": 1,
+      "skippedPrimingPackets": 2,
+      "primingCompensationFrames": 2048,
+      "pcmPeak": 0.758392333984375,
+      "pcmRms": 0.2466571939636174,
+      "label": "production_orbit_15s",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "2",
+        "bpm": "107",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "WARM_GLASS",
+        "intensity": "70",
+        "masterVolume": "63",
+        "pattern": "orbit",
+        "palette": "gold_pulse",
+        "register": "0",
+        "motif": "4"
+      },
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "production_orbit_15s_0.png",
+          "coloredSamples": 519,
+          "rgbSum": [
+            37384,
+            35950,
+            24060
+          ],
+          "cornerRgb": 0,
+          "sha256": "19f7074f23ca25304eca27d7b8ffd6587079a64a615a34272272c79427d5e863"
+        },
+        {
+          "requestedUs": 7500000,
+          "file": "production_orbit_15s_7500000.png",
+          "coloredSamples": 592,
+          "rgbSum": [
+            43325,
+            40566,
+            24497
+          ],
+          "cornerRgb": 0,
+          "sha256": "2cf8d49015c9e4dc8a85226284f17acb41231ced6fa6f65b3e33b4f27b60d2a6"
+        },
+        {
+          "requestedUs": 14966666,
+          "file": "production_orbit_15s_14966666.png",
+          "coloredSamples": 591,
+          "rgbSum": [
+            43304,
+            40558,
+            24895
+          ],
+          "cornerRgb": 0,
+          "sha256": "780affdf27657aa2364be73a0d248833f6485b0d29dae88673ef2d55b020b93f"
+        }
+      ],
+      "sharedGateRejectedWav": true,
+      "resourceReleaseReturned": true,
+      "nativePlayerStartMs": 118,
+      "sync": {
+        "method": "Android AAC decoder; PCM cross-correlation +\/-2048 samples, deterministic PhaseSnapshot crossings and actual video orb pixels",
+        "decodedFrames": 720896,
+        "firstDecodedAudioPtsUs": 0,
+        "toleranceUs": 33334,
+        "measuredLagRangeDriftUs": 0,
+        "points": [
+          {
+            "targetSeconds": 1,
+            "eventNanos": 841121495,
+            "ball": 0,
+            "nearestVideoFrame": 25,
+            "visualRoundingUs": -7788.162,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9999696078210567,
+            "expectedOrbPixel": [
+              419,
+              797
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 7788.162
+          },
+          {
+            "targetSeconds": 7.5,
+            "eventNanos": 7570093458,
+            "ball": 0,
+            "nearestVideoFrame": 227,
+            "visualRoundingUs": -3426.792,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9999702050506049,
+            "expectedOrbPixel": [
+              421,
+              797
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 3426.792
+          },
+          {
+            "targetSeconds": 14,
+            "eventNanos": 13985706432,
+            "ball": 1,
+            "nearestVideoFrame": 420,
+            "visualRoundingUs": 14293.568,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.999975424576642,
+            "expectedOrbPixel": [
+              407,
+              567
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 14293.568
+          }
+        ]
+      }
+    },
+    {
+      "uri": "content:\/\/media\/external_primary\/video\/media\/122",
+      "bytes": 6766891,
+      "sha256": "541ecf0a228cd72abdfaab6bf27babaf707ed872ae473e6d1c455e3a35dc9b30",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 15,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=15021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=735, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 704,
+          "firstPtsUs": 0,
+          "lastPtsUs": 15000000,
+          "durationUs": 15021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=450, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=15000000, display-height=1280, width=720, color-range=2, max-input-size=28452, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 450,
+          "firstPtsUs": 0,
+          "lastPtsUs": 14966666,
+          "durationUs": 15000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "bitrate": 3500000,
+      "bitrateMode": 1,
+      "skippedPrimingPackets": 2,
+      "primingCompensationFrames": 2048,
+      "pcmPeak": 0.715728759765625,
+      "pcmRms": 0.18380319532673092,
+      "label": "production_helix_bloom_15s",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "12",
+        "bpm": "107",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "GUITAR",
+        "intensity": "70",
+        "masterVolume": "63",
+        "pattern": "helix_bloom",
+        "palette": "aurora_gradient",
+        "register": "0",
+        "motif": "4"
+      },
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "production_helix_bloom_15s_0.png",
+          "coloredSamples": 2053,
+          "rgbSum": [
+            132564,
+            120573,
+            188247
+          ],
+          "cornerRgb": 0,
+          "sha256": "e158896fee9fba5b2146ae21f076610e3fbc8a912f9dbfb651c56511c3934f17"
+        },
+        {
+          "requestedUs": 7500000,
+          "file": "production_helix_bloom_15s_7500000.png",
+          "coloredSamples": 2494,
+          "rgbSum": [
+            151407,
+            135751,
+            223078
+          ],
+          "cornerRgb": 65793,
+          "sha256": "18fa4fe87e7301d0ec144b6e5060ad6e661755266599fe36df7448da43e4640e"
+        },
+        {
+          "requestedUs": 14966666,
+          "file": "production_helix_bloom_15s_14966666.png",
+          "coloredSamples": 2378,
+          "rgbSum": [
+            156336,
+            137584,
+            225680
+          ],
+          "cornerRgb": 65793,
+          "sha256": "fdef284c84b7370f6d0c893f1f778c87fa4b60789e554200de0801fa1d3be1e6"
+        }
+      ],
+      "sharedGateRejectedWav": true,
+      "resourceReleaseReturned": true,
+      "nativePlayerStartMs": 116,
+      "sync": {
+        "method": "Android AAC decoder; PCM cross-correlation +\/-2048 samples, deterministic PhaseSnapshot crossings and actual video orb pixels",
+        "decodedFrames": 720896,
+        "firstDecodedAudioPtsUs": 0,
+        "toleranceUs": 33334,
+        "measuredLagRangeDriftUs": 0,
+        "points": [
+          {
+            "targetSeconds": 1,
+            "eventNanos": 1019541206,
+            "ball": 6,
+            "nearestVideoFrame": 31,
+            "visualRoundingUs": 13792.127,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9993573164170446,
+            "expectedOrbPixel": [
+              512,
+              795
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 13792.127
+          },
+          {
+            "targetSeconds": 7.5,
+            "eventNanos": 7476635514,
+            "ball": 5,
+            "nearestVideoFrame": 224,
+            "visualRoundingUs": -9968.848,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.9991942687224638,
+            "expectedOrbPixel": [
+              272,
+              666
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 9968.848
+          },
+          {
+            "targetSeconds": 14,
+            "eventNanos": 13985706432,
+            "ball": 1,
+            "nearestVideoFrame": 420,
+            "visualRoundingUs": 14293.568,
+            "audioLagSamples": 0,
+            "audioLagUs": 0,
+            "correlation": 0.999378929919494,
+            "expectedOrbPixel": [
+              215,
+              753
+            ],
+            "orbNeighborhoodMaxBrightness": 765,
+            "combinedAvErrorUs": 14293.568
+          }
+        ]
+      }
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_half_disc.mp4",
+      "bytes": 1287706,
+      "sha256": "7ad5dd59727a4045720efb66ab2b80b8a35f9b7c2b5058a065a24e09d466b0cb",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=24161, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_half_disc",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "half_disc",
+        "palette": "laser_cyan",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1594,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_half_disc_0.png",
+          "coloredSamples": 1835,
+          "rgbSum": [
+            64853,
+            136267,
+            151018
+          ],
+          "cornerRgb": 0,
+          "sha256": "87fdd5bee39d261152ea535fb09d5211aace4ac21bd5161e5eb07110c24bcc5b"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_half_disc_1500000.png",
+          "coloredSamples": 2063,
+          "rgbSum": [
+            73546,
+            156168,
+            178322
+          ],
+          "cornerRgb": 0,
+          "sha256": "7e4aff718af4067b571f433ab819ebd8394b3a7c3e9a87115846a3ed02d0df58"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_half_disc_2966666.png",
+          "coloredSamples": 2057,
+          "rgbSum": [
+            72962,
+            158388,
+            182486
+          ],
+          "cornerRgb": 0,
+          "sha256": "244f491f571c3693dd03612f86b9a36f59dde4528eae51abe8bf17f138f9d097"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_disc.mp4",
+      "bytes": 1269941,
+      "sha256": "5d582f45c57e108e8d65af34386eb86d44279869c4090528d0e6e567b775f244",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=21734, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_disc",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "disc",
+        "palette": "ultraviolet",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1592,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_disc_0.png",
+          "coloredSamples": 1505,
+          "rgbSum": [
+            129775,
+            72639,
+            148161
+          ],
+          "cornerRgb": 0,
+          "sha256": "79cabef3c233f66e932cb98a24782beaadd7e9d9fdfe83daffb9dc6c69fed4a4"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_disc_1500000.png",
+          "coloredSamples": 1597,
+          "rgbSum": [
+            148558,
+            82705,
+            167779
+          ],
+          "cornerRgb": 65793,
+          "sha256": "a77265cb25025fefeee3f4b15289a9a3642837f8bdb4733e606f7fa4836e7479"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_disc_2966666.png",
+          "coloredSamples": 1410,
+          "rgbSum": [
+            146951,
+            80401,
+            162861
+          ],
+          "cornerRgb": 0,
+          "sha256": "3f40a4b4963897fcd585878e5746e3f5395d904be8eeb01ecaa50a86b9e06ad8"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_bounding.mp4",
+      "bytes": 1304592,
+      "sha256": "9b581dc1e75fda31afd8b07fc38bf0b3b47dc2511b47d91d3a91e68a809b8f28",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=34802, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_bounding",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "bounding",
+        "palette": "gold_pulse",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1578,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_bounding_0.png",
+          "coloredSamples": 1863,
+          "rgbSum": [
+            156002,
+            135565,
+            89420
+          ],
+          "cornerRgb": 0,
+          "sha256": "07b0809d443db3adb2ae949c79e5fdb92bbe721673a9e9abb6e8d442fefca8de"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_bounding_1500000.png",
+          "coloredSamples": 2287,
+          "rgbSum": [
+            184283,
+            156732,
+            103003
+          ],
+          "cornerRgb": 0,
+          "sha256": "741251d3eb93af8f06caae8df83d639c1d68b36d9b8ad949fe370ddf5b964b85"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_bounding_2966666.png",
+          "coloredSamples": 2212,
+          "rgbSum": [
+            177992,
+            152917,
+            100350
+          ],
+          "cornerRgb": 0,
+          "sha256": "25dfc01867dba7a8a1f65dea436139b0d649dfdfcd3a0d1f0836613441ae9e19"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_spiral.mp4",
+      "bytes": 1282154,
+      "sha256": "33c4c01c7c820e8c67c637d652329a7c3a98c5dca03b35383cff1a96e55edb14",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=31120, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_spiral",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "spiral",
+        "palette": "rainbow_spectrum",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1612,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_spiral_0.png",
+          "coloredSamples": 1747,
+          "rgbSum": [
+            125175,
+            120742,
+            118035
+          ],
+          "cornerRgb": 0,
+          "sha256": "f55167c379143ce658a8a908701aa3bd57662b3149300899ce884e40ebc65a4f"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_spiral_1500000.png",
+          "coloredSamples": 2058,
+          "rgbSum": [
+            132312,
+            130475,
+            132104
+          ],
+          "cornerRgb": 0,
+          "sha256": "f14d7b9fa4fee6fdbda34bac02436ca1e146fef3a5e51fdf485d2f8e388eac8d"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_spiral_2966666.png",
+          "coloredSamples": 2123,
+          "rgbSum": [
+            137882,
+            134527,
+            130572
+          ],
+          "cornerRgb": 65793,
+          "sha256": "286d8e4a1aafdf86abbf430386fb2a743aa64151faae86d5b0274c376d52492e"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_roundabout.mp4",
+      "bytes": 1262883,
+      "sha256": "8246fb8ba69369615ab0756357cb02e36860aaf3d14b59d258d2d314318b559a",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=26653, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_roundabout",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "roundabout",
+        "palette": "pastel_dream",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1589,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_roundabout_0.png",
+          "coloredSamples": 2025,
+          "rgbSum": [
+            141929,
+            144448,
+            143659
+          ],
+          "cornerRgb": 0,
+          "sha256": "244db97600eda59cfab57c5d9c92aacfb7ba0c386440346630c953d1377573c0"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_roundabout_1500000.png",
+          "coloredSamples": 2169,
+          "rgbSum": [
+            158232,
+            158216,
+            161049
+          ],
+          "cornerRgb": 0,
+          "sha256": "eb261e8aa576c2bbe0847ed0f67017fdb518eab2addae97d729ec26d4b136a22"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_roundabout_2966666.png",
+          "coloredSamples": 1994,
+          "rgbSum": [
+            148486,
+            149504,
+            152656
+          ],
+          "cornerRgb": 0,
+          "sha256": "747be1bf68a3ea2c6b2927e35e484087871cd3df9e8635440e2257968c6eab8b"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_tunnel.mp4",
+      "bytes": 1434882,
+      "sha256": "f29f4b93411d62b7956b8fbba5696b7de4a19379a7f214159243dcb41ad71a54",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=37364, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_tunnel",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "tunnel",
+        "palette": "monochrome_glow",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1584,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_tunnel_0.png",
+          "coloredSamples": 1684,
+          "rgbSum": [
+            121989,
+            126928,
+            128838
+          ],
+          "cornerRgb": 0,
+          "sha256": "cff765c4e7708afc8bd7e40e1bb19200a70586f3325b62437492e8a361c0ecdb"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_tunnel_1500000.png",
+          "coloredSamples": 1755,
+          "rgbSum": [
+            130311,
+            135958,
+            138119
+          ],
+          "cornerRgb": 0,
+          "sha256": "de0b14a2810f03ebfdfd8e80d96b652148fcb1a334d943767e41e1f4afd9d3c7"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_tunnel_2966666.png",
+          "coloredSamples": 2062,
+          "rgbSum": [
+            137411,
+            143254,
+            145208
+          ],
+          "cornerRgb": 0,
+          "sha256": "a8f8be11535bee3ad3347a90758cff207f5293439ad5aa3df306c1d3e3b30c8d"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_star.mp4",
+      "bytes": 1237177,
+      "sha256": "29cc0dd2b36ff737c5b575fb33486e84d1e646efcfb72c3340c132761639f778",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=24155, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_star",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "star",
+        "palette": "ultraviolet",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1563,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_star_0.png",
+          "coloredSamples": 1485,
+          "rgbSum": [
+            117245,
+            67235,
+            132811
+          ],
+          "cornerRgb": 0,
+          "sha256": "38062a712995d4e0afa17d7a4c7a9bb726e9e8d8412244a095d4cd99d901e663"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_star_1500000.png",
+          "coloredSamples": 1661,
+          "rgbSum": [
+            136983,
+            74910,
+            156021
+          ],
+          "cornerRgb": 0,
+          "sha256": "5fbffa4fcaf7054a77ff456e9f85fb65f8991745d93a431806d4f4a9504bfb9a"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_star_2966666.png",
+          "coloredSamples": 1407,
+          "rgbSum": [
+            120471,
+            69230,
+            135339
+          ],
+          "cornerRgb": 0,
+          "sha256": "927351bb7dff341d5a5f98ac9e40aeb139c496cba44296adc9e0bb2169ffd73d"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_heart.mp4",
+      "bytes": 1281296,
+      "sha256": "396493ee53ff6b2da26fb6626e33b56b47a629b2c4492397f77e8a6659a136b5",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=25127, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_heart",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "heart",
+        "palette": "gold_pulse",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1545,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_heart_0.png",
+          "coloredSamples": 1504,
+          "rgbSum": [
+            135085,
+            114377,
+            75768
+          ],
+          "cornerRgb": 0,
+          "sha256": "ecf0fa2595f5756b687f08375b8a71b8a69567ccae05b1e9d7dfac5374b5c274"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_heart_1500000.png",
+          "coloredSamples": 1846,
+          "rgbSum": [
+            159799,
+            132726,
+            83513
+          ],
+          "cornerRgb": 0,
+          "sha256": "6b7d37989c861c6d4f5de4b021e63837c6942ce609848acfd546247ec7683ad0"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_heart_2966666.png",
+          "coloredSamples": 1655,
+          "rgbSum": [
+            156462,
+            132620,
+            84195
+          ],
+          "cornerRgb": 0,
+          "sha256": "ee8643ace08803c25675d588b28a49a3c27d3cb9c31e5898bb12cec12e80035b"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_infinity.mp4",
+      "bytes": 1289353,
+      "sha256": "c8c841e746b7d2fc7490f72ae949f156536832e6a27366a7161f4469949f62c4",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=21915, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_infinity",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "infinity",
+        "palette": "aurora_gradient",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1581,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_infinity_0.png",
+          "coloredSamples": 1385,
+          "rgbSum": [
+            91973,
+            83817,
+            131711
+          ],
+          "cornerRgb": 0,
+          "sha256": "cc4b32b108da23557ff5a491352281256e2b227ff3b6b13b80c80d66c6ee36f1"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_infinity_1500000.png",
+          "coloredSamples": 1580,
+          "rgbSum": [
+            104366,
+            94740,
+            154747
+          ],
+          "cornerRgb": 0,
+          "sha256": "cb906938d5460a79e73e57fc82056db028ec6079a132d9795155e665c0d17322"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_infinity_2966666.png",
+          "coloredSamples": 1558,
+          "rgbSum": [
+            104126,
+            94732,
+            154144
+          ],
+          "cornerRgb": 0,
+          "sha256": "a89d123c9aa64de3a620ae69e52a232edef98439ffc856a4c1452c45eaacc178"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_spoke.mp4",
+      "bytes": 1221181,
+      "sha256": "ecdbea6b768d5039e4a562a6d074d32262afd3bfaca09c533760ffe80e07ac3c",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=32529, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_spoke",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "spoke",
+        "palette": "rainbow_spectrum",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1615,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_spoke_0.png",
+          "coloredSamples": 1569,
+          "rgbSum": [
+            117686,
+            119169,
+            117106
+          ],
+          "cornerRgb": 0,
+          "sha256": "4f6b1c6648dc048e7c4a24c6583a9c5ffc3aa294093b5788fc93cc279480b97a"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_spoke_1500000.png",
+          "coloredSamples": 1768,
+          "rgbSum": [
+            135421,
+            131389,
+            130787
+          ],
+          "cornerRgb": 0,
+          "sha256": "6f500e77ffae42894aa1bc0388d88104514691a77a703dd10e5e2928c9736152"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_spoke_2966666.png",
+          "coloredSamples": 1739,
+          "rgbSum": [
+            133097,
+            126319,
+            125619
+          ],
+          "cornerRgb": 0,
+          "sha256": "1330b0c5567952a6c2cb582fd8816c5f48b8eb74dd0983902ba682bb963257f3"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_fan.mp4",
+      "bytes": 1310589,
+      "sha256": "29ecea3850d7c8a5888db65503352dc33d0d933a49ca328b851f239fb81c5456",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=19999, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_fan",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "fan",
+        "palette": "pastel_dream",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1632,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_fan_0.png",
+          "coloredSamples": 1627,
+          "rgbSum": [
+            145420,
+            146964,
+            146883
+          ],
+          "cornerRgb": 0,
+          "sha256": "5859aac66514a38af78405b546ee66540a7bba7fc3ad9a0ec222c755f2f62b05"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_fan_1500000.png",
+          "coloredSamples": 1860,
+          "rgbSum": [
+            153217,
+            153135,
+            154420
+          ],
+          "cornerRgb": 65793,
+          "sha256": "ea65f1433caf1a45d5386cd8ff8e125b5f12aa2a2b589c2b15760a2d533560fa"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_fan_2966666.png",
+          "coloredSamples": 1890,
+          "rgbSum": [
+            153434,
+            155735,
+            154222
+          ],
+          "cornerRgb": 65793,
+          "sha256": "d9df2d60e79bfea9c964c788f0110a25e237c8dcc3ca1c08517f2068ed3cb665"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_aurora_ribbon.mp4",
+      "bytes": 1262687,
+      "sha256": "c5a1ad723fe4257276f43513fab3e68626269160430c72b5a9f82e3b551985fb",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=28864, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_aurora_ribbon",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "aurora_ribbon",
+        "palette": "monochrome_glow",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1590,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_aurora_ribbon_0.png",
+          "coloredSamples": 1976,
+          "rgbSum": [
+            138918,
+            143884,
+            145015
+          ],
+          "cornerRgb": 0,
+          "sha256": "660fc41e6d401fc69ffe44ea58a96dbcb102a97db482d74113d3042fc6a9072f"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_aurora_ribbon_1500000.png",
+          "coloredSamples": 2251,
+          "rgbSum": [
+            148663,
+            152948,
+            155748
+          ],
+          "cornerRgb": 0,
+          "sha256": "7274c542c70d1c9370daab247ded61a5591a5ae8406b11d0401ef6c9976f63dc"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_aurora_ribbon_2966666.png",
+          "coloredSamples": 2289,
+          "rgbSum": [
+            148846,
+            153469,
+            155527
+          ],
+          "cornerRgb": 0,
+          "sha256": "63ffffd93aae062b72c205e9fc5304e67c887b286ef75695f44f1bd0c58b4520"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_lissajous_loom.mp4",
+      "bytes": 1268308,
+      "sha256": "38494862754f15d1928d6eec9751ee530876c3fe48d134bb56e24960c6aa6519",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=31599, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_lissajous_loom",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "lissajous_loom",
+        "palette": "hyper_magenta",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1625,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_lissajous_loom_0.png",
+          "coloredSamples": 1422,
+          "rgbSum": [
+            93221,
+            91559,
+            128442
+          ],
+          "cornerRgb": 0,
+          "sha256": "d20a38bee0e7f6eba3d0a6467f4aa468336eb83e659e8b8a50a2fb6a4708bf17"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_lissajous_loom_1500000.png",
+          "coloredSamples": 1972,
+          "rgbSum": [
+            112238,
+            107032,
+            160324
+          ],
+          "cornerRgb": 65793,
+          "sha256": "fd5d3b781066f8b067a555e17e7864f5e2ca9debc7632d8998aa198b34ebec3d"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_lissajous_loom_2966666.png",
+          "coloredSamples": 1804,
+          "rgbSum": [
+            109355,
+            102786,
+            151744
+          ],
+          "cornerRgb": 65793,
+          "sha256": "0a686b1f2924057f0f028150861f2d668c2ee9351a5091149a77e96c41d52ce8"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/catalog_tidal_interference.mp4",
+      "bytes": 1271452,
+      "sha256": "41261b1781731df64be40688d8db08011426cf5f1593522c266cba8f5d444a78",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=669, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=29689, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "catalog_tidal_interference",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "80",
+        "pattern": "tidal_interference",
+        "palette": "laser_cyan",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1592,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0.22553112848180676,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "catalog_tidal_interference_0.png",
+          "coloredSamples": 1532,
+          "rgbSum": [
+            61138,
+            122257,
+            138114
+          ],
+          "cornerRgb": 0,
+          "sha256": "3712c37965d78d5dc1374e5d28cb7e17719f7609d694f5fab5cea95092470060"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "catalog_tidal_interference_1500000.png",
+          "coloredSamples": 2031,
+          "rgbSum": [
+            68221,
+            150665,
+            171356
+          ],
+          "cornerRgb": 65793,
+          "sha256": "785f51bf342e0a212bc6b2c001c6f5c02a21db49317c7be1fb39054e89593960"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "catalog_tidal_interference_2966666.png",
+          "coloredSamples": 1958,
+          "rgbSum": [
+            68926,
+            149077,
+            167294
+          ],
+          "cornerRgb": 65793,
+          "sha256": "9400c217c7f0658faddf393810e7931a4d7aac6a1e544d56e7ac6fd2399d97ea"
+        }
+      ],
+      "resourceReleaseReturned": true
+    },
+    {
+      "uri": "file:\/\/\/data\/user\/0\/com.kineticmusic.pendulum.debug\/files\/02b_qa\/master_zero.mp4",
+      "bytes": 1297334,
+      "sha256": "fdad385f945ce83982be58b86c304baa2019d2a5d1d11b374e126ffa2246a1c9",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "trackCount": 2,
+      "selectedSeconds": 3,
+      "durationToleranceUs": 80000,
+      "tracks": [
+        {
+          "mime": "audio\/mp4a-latm",
+          "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=3021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=532, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+          "samples": 141,
+          "firstPtsUs": 0,
+          "lastPtsUs": 3000000,
+          "durationUs": 3021300,
+          "maxVideoCadenceErrorUs": null
+        },
+        {
+          "mime": "video\/avc",
+          "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=90, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=3000000, display-height=1280, width=720, color-range=2, max-input-size=29426, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+          "samples": 90,
+          "firstPtsUs": 0,
+          "lastPtsUs": 2966666,
+          "durationUs": 3000000,
+          "maxVideoCadenceErrorUs": 0
+        }
+      ],
+      "label": "master_zero",
+      "composition": {
+        "schemaVersion": "1",
+        "balls": "8",
+        "bpm": "84",
+        "delta": "16",
+        "root": "9",
+        "scale": "MINOR_PENTATONIC",
+        "timbre": "PIANO",
+        "intensity": "70",
+        "masterVolume": "0",
+        "pattern": "pendulum",
+        "palette": "hyper_magenta",
+        "register": "0",
+        "motif": "0"
+      },
+      "renderElapsedMs": 1585,
+      "videoEncoder": "c2.android.avc.encoder",
+      "audioEncoder": "c2.android.aac.encoder",
+      "pcmRms": 0,
+      "skippedPrimingPackets": 2,
+      "frames": [
+        {
+          "requestedUs": 0,
+          "file": "master_zero_0.png",
+          "coloredSamples": 1226,
+          "rgbSum": [
+            98752,
+            96583,
+            133192
+          ],
+          "cornerRgb": 0,
+          "sha256": "6593336644b32323c30ddbd37b75ed6da2a7b2f9f539d83473d9887467d2f2f1"
+        },
+        {
+          "requestedUs": 1500000,
+          "file": "master_zero_1500000.png",
+          "coloredSamples": 2067,
+          "rgbSum": [
+            127733,
+            117959,
+            178242
+          ],
+          "cornerRgb": 0,
+          "sha256": "128db6e2ae2cf9379d329793302d17d68bf7d9bad6c9eb5ba466f305d4ec6e1c"
+        },
+        {
+          "requestedUs": 2966666,
+          "file": "master_zero_2966666.png",
+          "coloredSamples": 2007,
+          "rgbSum": [
+            171187,
+            162924,
+            221240
+          ],
+          "cornerRgb": 131586,
+          "sha256": "86f6680d6637671ec7175667e64e0a49b815ff5d781ff3013f8506c28f3819e6"
+        }
+      ],
+      "resourceReleaseReturned": true
+    }
+  ],
+  "capabilities": {
+    "video": "c2.android.avc.encoder",
+    "audio": "c2.android.aac.encoder",
+    "bitrate": 3500000,
+    "mode": 1
+  },
+  "masterZeroHasBothTracks": true,
+  "wav15sProductionShaMatchesOriginalRenderer": "dfb993ed63d14ff1e9d914841fd277c6cb4bafa95041d7e2e90bcaf483a2e869",
+  "cancelAndRetryPreservesSettingsNoPending": true,
+  "catalogCounts": {
+    "patterns": 19,
+    "templates": 19,
+    "programs": 20,
+    "palettes": 8
+  },
+  "mediaVolumeUnchanged": 5,
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

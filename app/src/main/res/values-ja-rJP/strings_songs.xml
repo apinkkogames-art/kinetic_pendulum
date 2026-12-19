@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="songs">ソング</string>
+    <string name="songs_subtitle">4つのセクションからなるオリジナル曲</string>
+    <string name="song_ambient">アンビエント</string>
+    <string name="song_search">曲を検索</string>
+    <string name="song_clear">クリア</string>
+    <string name="song_favorites">お気に入り</string>
+    <string name="song_favorite">%1$sをお気に入りに追加</string>
+    <string name="song_unfavorite">%1$sをお気に入りから削除</string>
+    <string name="song_preview">試聴</string>
+    <string name="song_open">開く</string>
+    <string name="song_stop">停止</string>
+    <string name="song_use">この曲を使う</string>
+    <string name="song_empty_favorites">お気に入りの曲がここに表示されます。</string>
+    <string name="song_no_results">曲が見つかりません。検索やカテゴリを変更してください。</string>
+    <string name="song_art">%1$sのアート</string>
+    <string name="song_meta">%1$d BPM · %2$s · %3$s</string>
+    <string name="song_form">曲の構成</string>
+    <string name="song_intro">イントロ · 導入</string>
+    <string name="song_main">メインA · 主題</string>
+    <string name="song_variation">変奏B · 対照的な応答</string>
+    <string name="song_outro">アウトロ · 終止</string>
+    <string name="song_section_time">%1$s  %2$s–%3$s</string>
+    <string name="song_progress">%1$s / %2$s</string>
+    <string name="song_loop_policy">試聴は1回再生です。作曲画面は末尾の休符を含む全曲を繰り返します。WAVとMP4も同じ楽譜を最初から繰り返し、指定時間内の最後の200ミリ秒でフェードします。</string>
+    <string name="song_edit_boundary">主音で移調し、球数とデルタで動きを変えます。楽譜の音階は固定です。音符やフレーズの編集は後の段階で追加します。</string>
+    <string name="song_restore_error">下書きを復元できませんでした。元データは保持されています。保存済みの作品を開くか、新しいコピーを作成してください。</string>
+    <string name="song_neon_nocturne">Neon Nocturne</string>
+    <string name="song_glass_horizon">Glass Horizon</string>
+    <string name="song_electric_bloom">Electric Bloom</string>
+    <string name="song_moonlit_clock">Moonlit Clock</string>
+    <string name="song_solar_waltz">Solar Waltz</string>
+    <string name="song_rain_ribbon">Rain Ribbon</string>
+    <string name="song_violet_drift">Violet Drift</string>
+    <string name="song_golden_tide">Golden Tide</string>
+    <string name="song_orbit_runner">Orbit Runner</string>
+    <string name="song_midnight_arcade">Midnight Arcade</string>
+    <string name="song_lumen_garden">Lumen Garden</string>
+    <string name="song_paper_comet">Paper Comet</string>
+    <string name="song_desc_neon_nocturne">ゆったりしたガラス音から高く伸びる応答へ。</string>
+    <string name="song_desc_glass_horizon">穏やかな上昇をオルゴールの変化あるリズムが返します。</string>
+    <string name="song_desc_electric_bloom">シンコペーションのシンセ旋律と変化する低音。</string>
+    <string name="song_desc_moonlit_clock">夜時計の拍を横切るベルの呼びかけ。</string>
+    <string name="song_desc_solar_waltz">3拍子のピアノワルツから上昇する応答へ。</string>
+    <string name="song_desc_rain_ribbon">下降するカリンバ音と少し遅れる応答。</string>
+    <string name="song_desc_violet_drift">長い静けさを漂う呼吸のようなフルート。</string>
+    <string name="song_desc_golden_tide">和音の根音の移り変わりに沿うハープの分散和音。</string>
+    <string name="song_desc_orbit_runner">短いマリンバ動機が対照的な反復を進めます。</string>
+    <string name="song_desc_midnight_arcade">エレクトリックピアノの旋律が明るい高音域へ跳躍。</string>
+    <string name="song_desc_lumen_garden">まばらなチェレスタの呼びかけに遠く響く応答。</string>
+    <string name="song_desc_paper_comet">短く弾む弦のフレーズと明確なリズムの終止。</string>
+    <plurals name="song_count">
+        <item quantity="other">%1$d 曲</item>
+    </plurals>
+</resources>

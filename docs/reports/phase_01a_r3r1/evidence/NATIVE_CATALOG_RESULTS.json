@@ -1,0 +1,174 @@
+[
+  {
+    "index": 1,
+    "title": "Magenta Current",
+    "expectedPattern": "Pendulum",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_01.png",
+    "motion": "motion_01.mp4",
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 2,
+    "title": "Glass Garden",
+    "expectedPattern": "Flower",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_02.png",
+    "motion": "motion_02.mp4",
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 3,
+    "title": "Violet Cascade",
+    "expectedPattern": "Wave",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_03.png",
+    "motion": "motion_03.mp4",
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 4,
+    "title": "Cyan Constellation",
+    "expectedPattern": "Orbit",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_04.png",
+    "motion": "motion_04.mp4",
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 5,
+    "title": "Amber Horizon",
+    "expectedPattern": "Half Disc",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_05.png",
+    "motion": null,
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 6,
+    "title": "Silver Dial",
+    "expectedPattern": "Disc",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_06.png",
+    "motion": "motion_06.mp4",
+    "audibleByOwner": "PENDING",
+    "recaptureNote": "Final APK: uniform phase spacing, distinct initial markers at 2/8/12 balls."
+  },
+  {
+    "index": 7,
+    "title": "Bouncing Copper",
+    "expectedPattern": "Bounding",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_07.png",
+    "motion": null,
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 8,
+    "title": "Porcelain Spiral",
+    "expectedPattern": "Spiral",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_08.png",
+    "motion": null,
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 9,
+    "title": "Carousel Keys",
+    "expectedPattern": "Roundabout",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_09.png",
+    "motion": null,
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 10,
+    "title": "Velvet Passage",
+    "expectedPattern": "Tunnel",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_10.png",
+    "motion": null,
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 11,
+    "title": "Stellar Chimes",
+    "expectedPattern": "Star",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_11.png",
+    "motion": null,
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 12,
+    "title": "Carmine Strings",
+    "expectedPattern": "Heart",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_12.png",
+    "motion": null,
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 13,
+    "title": "Endless Breath",
+    "expectedPattern": "Infinity",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_13.png",
+    "motion": null,
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 14,
+    "title": "Radial Resonance",
+    "expectedPattern": "Spoke",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_14.png",
+    "motion": null,
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 15,
+    "title": "Double Sun",
+    "expectedPattern": "Fan",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_15.png",
+    "motion": null,
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 16,
+    "title": "Aurora Plucks",
+    "expectedPattern": "Aurora Ribbon",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_16.png",
+    "motion": "motion_16.mp4",
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 17,
+    "title": "Woven Silk",
+    "expectedPattern": "Lissajous Loom",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_17.png",
+    "motion": "motion_17.mp4",
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 18,
+    "title": "Tidal Raga",
+    "expectedPattern": "Tidal Interference",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_18.png",
+    "motion": "motion_18.mp4",
+    "audibleByOwner": "PENDING"
+  },
+  {
+    "index": 19,
+    "title": "Helix Pizzicato",
+    "expectedPattern": "Helix Bloom",
+    "actualSelectionVerified": true,
+    "nativeFrame": "mode_19.png",
+    "motion": "motion_19.mp4",
+    "audibleByOwner": "PENDING"
+  }
+]

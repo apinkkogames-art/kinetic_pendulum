@@ -1,0 +1,7 @@
+{
+  "changedApkEntries": [
+    "assets/information/open_source_notices.txt"
+  ],
+  "dexAndResourceBytesIdentical": true,
+  "reason": "Clarify official metadata attribution in notice introduction only; no UI/audio code or resource change after matrix/audio smoke"
+}

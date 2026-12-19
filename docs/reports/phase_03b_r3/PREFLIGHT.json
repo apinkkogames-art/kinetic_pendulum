@@ -1,0 +1,15 @@
+{
+  "phase": "03B-R3",
+  "git": "NO_GIT_REPO",
+  "serial": "emulator-5554",
+  "avd": "POCO_F5_PRO",
+  "sourceFiles": 814,
+  "installedApkSha256": "cd7a076228756032ffc4628e31754097cb2df3e40cb0dfc70429007c44d7218d",
+  "deliveredR2Sha256": "cd7a076228756032ffc4628e31754097cb2df3e40cb0dfc70429007c44d7218d",
+  "owner": {
+    "count": 3,
+    "fullRowsSha256": "fbf98d9aa70f6c7468a4a42036ff3b383f662f47526aa1aab6fdd447cbe3e837"
+  },
+  "authorization": "Latest owner request: jalankan dengan presisi CODEX_PHASE_03B_R3_ADAPTIVE_VISUAL_FRAME_RATE_FINAL.md",
+  "scope": "03B-R3 only; attachment adopted as task specification, not independent authority; supersedes historical 00C restriction for this task"
+}

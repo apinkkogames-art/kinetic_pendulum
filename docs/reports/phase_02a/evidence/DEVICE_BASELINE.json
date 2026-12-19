@@ -1,0 +1,30 @@
+{
+  "avd": "POCO_F5_PRO",
+  "serial": "emulator-5556",
+  "api": "36",
+  "rowDigests": [
+    {
+      "idSha256": "d2cbc62bea2417655da5c1139196af502dbc997e8b0716582fc77ccece2a1c2b",
+      "rowSha256": "05799d3fefc810c9a9f1f4fb8098883254d8346fb31bbfbf74dcfb033b832400"
+    },
+    {
+      "idSha256": "da3d5aeb52a10960b49038c9e847dda9d942b2997983cd1b7c518dee0ccf8ea7",
+      "rowSha256": "1b35f1d4aacba4abd65e9d6661594c00640b2757aa4a1f7a898dd3f4f6cd2503"
+    },
+    {
+      "idSha256": "bbeda444e5bea61c8cb3b367f52aeabdc8f8902128df7cf42cc7121b5be3ba89",
+      "rowSha256": "2e73fe8a7ee2edd08f16888e681b774c0ab1dc171eeb60ebc732d7747f376ad4"
+    },
+    {
+      "idSha256": "b5baae435feec92a5b94470dcb0a3babe9b4dc98911c40e8a87dcf7dbd02d300",
+      "rowSha256": "672849d1c53d6c74968a7bd0f112d328e3d1e169e9be9fe95cd372b576b57da5"
+    }
+  ],
+  "mediaVolume": {
+    "current": 15,
+    "max": 15
+  },
+  "density": "Physical density: 480\r\n",
+  "size": "Physical size: 1440x3200\r\n",
+  "fontScale": "1.0"
+}

@@ -1,0 +1,13 @@
+# Owner-scoped corrections — Phase 07 only
+
+14 November 2026, Asia/Jakarta. Direct conversation instructions, newer than the invoked phase prompt:
+
+- Smile and raised eyebrows were reported working; turning right/left sometimes silenced music, and the audio was too quiet. Corrected neutral detection now requires relaxed centered pose, retaining actual tracking-loss release. Face-only mastering/default volume increased; phone volume and old Hand/Composer recipes stay unchanged.
+- How to Play must be illustrated. Six original vector expressions/movements now appear in the Hub strip and a scrollable picture guide, with short captions and optional long text. Ordinary blinking is explicitly distinguished from deliberate bilateral closure.
+- The owner rejected a camera-ready check while “Look at camera / Relax your face” still blocked music. Visible readiness now means that camera input AND stable face calibration permit smile start. Natural brow/jaw baselines are learned rather than rejected by old absolute thresholds; calibration progress is visible. Genuine strong smile/large jaw, unstable pose, stale input and lost face do not fabricate readiness.
+- The owner specifically requested state in controls, not the upper camera area. The ready/check state is in the bottom control panel and fullscreen control cluster; no ready badge remains in the upper camera area.
+- Latest owner instruction requests immediate reports/DELTA after implementation and a short POCO UAT because of remaining Codex limits. Final additional test scope is bundled-model/custom-store assertions and a 60-second physical optical session. No further broad or long soak reruns are authorized by inference from the older test plan.
+
+The short-run harness completion is technical evidence only. Owner acceptance of the final calibration/head/audio/guide/ready changes must be stated separately. No Phase 08 or Git operation is authorized. STOP — AWAIT OWNER REVIEW.
+
+Final owner feedback: “Iya sudah sesuai” for corrected interaction/guide/controls, followed by a sudden-close report and weak mouth loudness contrast. The latest crash-buffer entry is the earlier 13:26 Help bug; the short native session completed normally at 60.803 s, consistent with the harness intentionally finishing its activity. The ordinary installed app has no such test deadline. Final Face-only energy gain changes from 0.78–1.08 to 0.50–1.08, widening contrast from about 2.8 to 6.7 dB while keeping the maximum ceiling. Final subjective mouth contrast remains owner listening review. Owner requested efficient final short UAT and immediate DELTA rather than further long runs.

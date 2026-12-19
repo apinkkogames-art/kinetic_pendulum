@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\PROJECT\KINETIC_PENDULUM\docs\reports\phase_03b_r1\capture_ui.py", line 29, in <module>
+    if __name__=='__main__': capture(sys.argv[1])
+                             ~~~~~~~^^^^^^^^^^^^^
+  File "D:\PROJECT\KINETIC_PENDULUM\docs\reports\phase_03b_r1\capture_ui.py", line 21, in capture
+    u.click('Edit arrangement');shot(prefix+'_editor')
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\PROJECT\KINETIC_PENDULUM\docs\reports\phase_03a\native_ui.py", line 27, in click
+    raise AssertionError((text,texts()))
+AssertionError: ('Edit arrangement', ['Back', 'Rain Ribbon', 'Export', 'Save', 'Settings', 'Composer', 'Balls: 8 · 76 BPM · Δ 1/16', 'Unsaved changes', 'Expand canvas'])

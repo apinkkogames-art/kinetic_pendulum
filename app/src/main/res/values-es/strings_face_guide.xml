@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_guide_title_0">Rostro relajado</string>
+    <string name="face_guide_title_1">Sonrisa</string>
+    <string name="face_guide_title_2">Cabeza izquierda / derecha</string>
+    <string name="face_guide_title_3">Levantar cejas</string>
+    <string name="face_guide_title_4">Abrir la boca</string>
+    <string name="face_guide_title_5">Cerrar ambos ojos</string>
+    <string name="face_guide_caption_0">Silencio. Mira a la cámara para calibrar.</string>
+    <string name="face_guide_caption_1">Mantén la sonrisa para iniciar y seguir tocando.</string>
+    <string name="face_guide_caption_2">Sigue sonriendo. La armonía cambia al próximo compás.</string>
+    <string name="face_guide_caption_3">Añade una armonía aguda mientras suena la música.</string>
+    <string name="face_guide_caption_4">Aumenta la energía y la densidad de notas.</string>
+    <string name="face_guide_caption_5">Mantén un segundo para un relleno y reabre.</string>
+    <string name="face_blink_note">Un parpadeo normal no hace nada. Tres parpadeos son solo una prueba, no un gesto musical.</string>
+    <string name="face_detailed_guide">Guía detallada</string>
+</resources>

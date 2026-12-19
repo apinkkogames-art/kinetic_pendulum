@@ -1,0 +1,4 @@
+{"command": ["adb", "-s", "emulator-5554", "install", "-r", "D:\\PROJECT\\KINETIC_PENDULUM\\app\\build\\outputs\\apk\\debug\\app-debug.apk"], "exitCode": 0, "elapsedSeconds": 0.53}
+{"command": ["adb", "-s", "emulator-5554", "install", "-r", "-t", "D:\\PROJECT\\KINETIC_PENDULUM\\app\\build\\outputs\\apk\\androidTest\\debug\\app-debug-androidTest.apk"], "exitCode": 0, "elapsedSeconds": 0.7}
+{"command": ["adb", "-s", "emulator-5554", "shell", "am", "instrument", "-w", "com.kineticmusic.pendulum.debug.test/com.kineticmusic.pendulum.EditorVerification"], "exitCode": 0, "elapsedSeconds": 37.71}
+PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING 

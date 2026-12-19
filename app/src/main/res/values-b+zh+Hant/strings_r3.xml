@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- R3: draft translations; native-speaker review pending. -->
+<resources>
+    <string name="audio_preferences">音訊偏好設定</string>
+    <string name="privacy_policy">隱私權政策</string>
+    <string name="terms_service">服務條款</string>
+    <string name="open_source_licenses">開放原始碼授權</string>
+    <string name="about_app">關於應用程式</string>
+    <string name="make_it_yours">打造專屬風格。</string>
+    <string name="settings_intro">為你調整的音樂空間。</string>
+    <string name="personalize">個人化</string>
+    <string name="preferences_section">偏好設定</string>
+    <string name="audio_section">音訊</string>
+    <string name="audio_preferences_summary">旋律的音色與音量</string>
+    <string name="support_community">支援與社群</string>
+    <string name="share_friends">與朋友分享</string>
+    <string name="share_app_text">我正在使用離線擺錘音樂應用程式 Kinetic: Pendulum Music，將動作化為音樂。</string>
+    <string name="rate_app">為我們評分</string>
+    <string name="store_unavailable">於 Google Play 上架後開放</string>
+    <string name="legal_information">法律與資訊</string>
+    <string name="share_unavailable">此裝置沒有可分享的應用程式。</string>
+    <string name="current_melody">目前的旋律</string>
+    <string name="audio_open_melody">開啟旋律後，前往設定調整音量。音色、根音及音階可在作曲畫面中調整。</string>
+    <string name="app_version">版本 %1$s</string>
+    <string name="alpha_info">使用 20 種建模樂器、19 種動態、可編輯樂譜及 WAV 或 MP4 匯出創作音樂。Hand Music 與 Face Music 在裝置上處理相機影像。</string>
+    <string name="expanded_player">擴展播放器</string>
+    <string name="show_controls">顯示控制項</string>
+    <string name="expand_canvas">展開畫布</string>
+    <string name="home_hero_note">找到節奏，跟隨光芒。</string>
+    <string name="start_something">尋找你的起點</string>
+    <string name="your_collection">你的收藏</string>
+    <string name="rate_unavailable">沒有可開啟商店頁面的應用程式。</string>
+</resources>

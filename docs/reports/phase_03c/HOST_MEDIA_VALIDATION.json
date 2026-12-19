@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "method": "Independent host FFmpeg complete AVC/AAC decode; stdlib WAV parse and stereo PCM cross-correlation to native frozen WAV",
+  "decoderVersion": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "wav": {
+    "channels": 2,
+    "rate": 48000,
+    "bits": 16,
+    "frames": 1440000,
+    "seconds": 30.0
+  },
+  "decodedAac": {
+    "channels": 2,
+    "rate": 48000,
+    "bits": 16,
+    "frames": 720896,
+    "seconds": 15.018666666666666
+  },
+  "points": [
+    {
+      "seconds": 1,
+      "lagSamples": 0,
+      "correlation": 0.9991155776193889
+    },
+    {
+      "seconds": 7.5,
+      "lagSamples": 0,
+      "correlation": 0.9993637330181557
+    },
+    {
+      "seconds": 14,
+      "lagSamples": 0,
+      "correlation": 0.9995391139659074
+    }
+  ],
+  "wavSha256": "e38f9d0f13dadb020cbad71b15fcc0496062c5b9a268fcea10d4c41f40aa5098",
+  "mp4Sha256": "dd85f3464bc9377aed3a22b2ca325d2bcb4ae695e6ea48bf561df60cf7f18ea9"
+}

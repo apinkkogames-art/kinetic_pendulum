@@ -1,0 +1,113 @@
+{
+  "status": "TECHNICAL_RELEASE_CANDIDATE_PASS",
+  "OWNER_UAT": "PENDING",
+  "package": "com.arkhdev.kineticpendulum",
+  "namespace": "com.kineticmusic.pendulum",
+  "version_code": "2",
+  "version_name": "0.1.0",
+  "min_sdk": "29",
+  "target_sdk": "36",
+  "admob_app_id": "ca-app-pub-2977279147214946~7758690533",
+  "production_units": [
+    "ca-app-pub-2977279147214946/4288338489",
+    "ca-app-pub-2977279147214946/9477085987",
+    "ca-app-pub-2977279147214946/2201231191"
+  ],
+  "firebase_generated_match": true,
+  "firebase_project_id": "arkh-128d0",
+  "firebase_google_app_id": "1:249852664412:android:0edde96c97446374232499",
+  "release_demo_units_found": false,
+  "old_active_identity_found": false,
+  "placeholder_assets_fixed": true,
+  "compiled_resources": {
+    "release": {
+      "privacy_policy_url": "() \"https://sites.google.com/view/privacypolicykineticmusicpendu\"",
+      "developer_name": "() \"Arkh Dev\"",
+      "developer_email": "() \"akrh.dev08@gmail.com\"",
+      "app_name": "() \"Kinetic Music: Pendulum\"",
+      "alpha_info": "() \"Create music with 20 modeled instruments, 19 motion patterns, editable scores, and WAV or MP4 export. Hand Music and Face Music use on-device camera processing.\"\n      (b+zh+Hant) \"\u4f7f\u7528 20 \u7a2e\u5efa\u6a21\u6a02\u5668\u300119 \u7a2e\u52d5\u614b\u3001\u53ef\u7de8\u8f2f\u6a02\u8b5c\u53ca WAV \u6216 MP4 \u532f\u51fa\u5275\u4f5c\u97f3\u6a02\u3002Hand Music \u8207 Face Music \u5728\u88dd\u7f6e\u4e0a\u8655\u7406\u76f8\u6a5f\u5f71\u50cf\u3002\"\n      (de-rDE) \"Musik mit 20 modellierten Instrumenten, 19 Bewegungsmustern, bearbeitbaren Partituren und WAV- oder MP4-Export. Hand Music und Face Music verarbeiten Kamerabilder auf dem Ger\u00e4t.\"\n      (ja-rJP) \"20\u7a2e\u985e\u306e\u30e2\u30c7\u30eb\u97f3\u6e90\u300119\u7a2e\u985e\u306e\u52d5\u304d\u3001\u7de8\u96c6\u53ef\u80fd\u306a\u697d\u8b5c\u3001WAV\u30fbMP4\u66f8\u304d\u51fa\u3057\u3067\u97f3\u697d\u3092\u4f5c\u308c\u307e\u3059\u3002Hand Music\u3068Face Music\u306e\u30ab\u30e1\u30e9\u51e6\u7406\u306f\u7aef\u672b\u5185\u3067\u884c\u3044\u307e\u3059\u3002\"\n      (pt-rBR) \"Crie com 20 instrumentos modelados, 19 padr\u00f5es, partituras edit\u00e1veis e exporta\u00e7\u00e3o WAV ou MP4. Hand Music e Face Music processam a c\u00e2mera no dispositivo.\"\n      (fr-rFR) \"Cr\u00e9ez avec 20 instruments mod\u00e9lis\u00e9s, 19 mouvements, des partitions modifiables et l\u2019export WAV ou MP4. Hand Music et Face Music traitent les images sur l\u2019appareil.\"\n      (ko-rKR) \"20\uac00\uc9c0 \ubaa8\ub378 \uc545\uae30, 19\uac00\uc9c0 \uc6c0\uc9c1\uc784, \uc545\ubcf4 \ud3b8\uc9d1\uacfc WAV\u00b7MP4 \ub0b4\ubcf4\ub0b4\uae30\ub85c \uc74c\uc545\uc744 \ub9cc\ub4dc\uc138\uc694. Hand Music\uacfc Face Music\uc758 \uce74\uba54\ub77c \ucc98\ub9ac\ub294 \uae30\uae30\uc5d0\uc11c \uc774\ub8e8\uc5b4\uc9d1\ub2c8\ub2e4.\"\n      (es-rES) \"Crea con 20 instrumentos modelados, 19 patrones, partituras editables y exportaci\u00f3n WAV o MP4. Hand Music y Face Music procesan la c\u00e1mara en el dispositivo.\""
+    },
+    "debug": {
+      "privacy_policy_url": "() \"https://sites.google.com/view/privacypolicykineticmusicpendu\"",
+      "developer_name": "() \"Arkh Dev\"",
+      "developer_email": "() \"akrh.dev08@gmail.com\"",
+      "app_name": "() \"Kinetic Music: Pendulum\"",
+      "alpha_info": "() \"Create music with 20 modeled instruments, 19 motion patterns, editable scores, and WAV or MP4 export. Hand Music and Face Music use on-device camera processing.\"\n      (b+zh+Hant) \"\u4f7f\u7528 20 \u7a2e\u5efa\u6a21\u6a02\u5668\u300119 \u7a2e\u52d5\u614b\u3001\u53ef\u7de8\u8f2f\u6a02\u8b5c\u53ca WAV \u6216 MP4 \u532f\u51fa\u5275\u4f5c\u97f3\u6a02\u3002Hand Music \u8207 Face Music \u5728\u88dd\u7f6e\u4e0a\u8655\u7406\u76f8\u6a5f\u5f71\u50cf\u3002\"\n      (de-rDE) \"Musik mit 20 modellierten Instrumenten, 19 Bewegungsmustern, bearbeitbaren Partituren und WAV- oder MP4-Export. Hand Music und Face Music verarbeiten Kamerabilder auf dem Ger\u00e4t.\"\n      (ja-rJP) \"20\u7a2e\u985e\u306e\u30e2\u30c7\u30eb\u97f3\u6e90\u300119\u7a2e\u985e\u306e\u52d5\u304d\u3001\u7de8\u96c6\u53ef\u80fd\u306a\u697d\u8b5c\u3001WAV\u30fbMP4\u66f8\u304d\u51fa\u3057\u3067\u97f3\u697d\u3092\u4f5c\u308c\u307e\u3059\u3002Hand Music\u3068Face Music\u306e\u30ab\u30e1\u30e9\u51e6\u7406\u306f\u7aef\u672b\u5185\u3067\u884c\u3044\u307e\u3059\u3002\"\n      (pt-rBR) \"Crie com 20 instrumentos modelados, 19 padr\u00f5es, partituras edit\u00e1veis e exporta\u00e7\u00e3o WAV ou MP4. Hand Music e Face Music processam a c\u00e2mera no dispositivo.\"\n      (fr-rFR) \"Cr\u00e9ez avec 20 instruments mod\u00e9lis\u00e9s, 19 mouvements, des partitions modifiables et l\u2019export WAV ou MP4. Hand Music et Face Music traitent les images sur l\u2019appareil.\"\n      (ko-rKR) \"20\uac00\uc9c0 \ubaa8\ub378 \uc545\uae30, 19\uac00\uc9c0 \uc6c0\uc9c1\uc784, \uc545\ubcf4 \ud3b8\uc9d1\uacfc WAV\u00b7MP4 \ub0b4\ubcf4\ub0b4\uae30\ub85c \uc74c\uc545\uc744 \ub9cc\ub4dc\uc138\uc694. Hand Music\uacfc Face Music\uc758 \uce74\uba54\ub77c \ucc98\ub9ac\ub294 \uae30\uae30\uc5d0\uc11c \uc774\ub8e8\uc5b4\uc9d1\ub2c8\ub2e4.\"\n      (es-rES) \"Crea con 20 instrumentos modelados, 19 patrones, partituras editables y exportaci\u00f3n WAV o MP4. Hand Music y Face Music procesan la c\u00e1mara en el dispositivo.\""
+    }
+  },
+  "R8_mapping_present": true,
+  "resource_shrinking": true,
+  "native_libraries": 20,
+  "ABIs": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
+  "elf_16k_all_pass": true,
+  "bundle_page_alignment_16k": true,
+  "apk_zip_alignment_16k": true,
+  "runtime_16k": "NOT_TESTED_PHYSICAL_PAGE_SIZE_4096",
+  "signing_fingerprint": "03:29:A5:C2:3B:A8:28:FB:EB:92:1F:54:64:FC:74:03:91:CB:EF:52:AE:00:56:5F:2F:AB:FA:3B:43:EE:91:F9",
+  "R3_signature_investigation": {
+    "official_bundletool_validate_exit": 0,
+    "jarsigner_verify_exit": 0,
+    "jarsigner_strict_exit": 4,
+    "strict_self_signed_warning": true,
+    "strict_chain_warning": true,
+    "strict_timestamp_warning": true,
+    "strict_streaming_warning": true,
+    "independent_verifier": {
+      "jarfile_all_payload_signed": true,
+      "signed_payload_entries": 638,
+      "certificate_sha256": "0329A5C23BA828FBEB921F5464FC740391CBEF52AE00565F2FABFA3B43EE91F9",
+      "manifest_entry_index": 640,
+      "total_entries": 641,
+      "jarinputstream_manifest_available": false,
+      "stream_signed_payload": 0,
+      "stream_unverified_payload": 638,
+      "duplicate_path_check": true
+    }
+  },
+  "R5_signature_investigation": {
+    "official_bundletool_validate_exit": 0,
+    "jarsigner_verify_exit": 0,
+    "jarsigner_strict_exit": 4,
+    "strict_self_signed_warning": true,
+    "strict_chain_warning": true,
+    "strict_timestamp_warning": true,
+    "strict_streaming_warning": true,
+    "independent_verifier": {
+      "jarfile_all_payload_signed": true,
+      "signed_payload_entries": 655,
+      "certificate_sha256": "0329A5C23BA828FBEB921F5464FC740391CBEF52AE00565F2FABFA3B43EE91F9",
+      "manifest_entry_index": 657,
+      "total_entries": 658,
+      "jarinputstream_manifest_available": false,
+      "stream_signed_payload": 0,
+      "stream_unverified_payload": 655,
+      "duplicate_path_check": true
+    }
+  },
+  "artifacts": {
+    "aab": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r5\\Kinetic_ARKHDEV_R5_SIGNED_RELEASE_OWNER_REVIEW.aab",
+      "bytes": 56372403,
+      "sha256": "610b51efd7932d295a5c262705a6fc009a3c621c6b1d46d75301f530159c4b32"
+    },
+    "release_apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r5\\evidence_optional\\Kinetic_ARKHDEV_R5_RELEASE_STATIC_ONLY.apk",
+      "bytes": 94284029,
+      "sha256": "c65f4ca0a9ed7ea8625a5470942df01f906ded703287a1c41a4d8d30a6da687e"
+    },
+    "qa_apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r5\\Kinetic_ARKHDEV_R5_DEMO_QA.apk",
+      "bytes": 147600319,
+      "sha256": "df53fcfd9dba9748712c37b93f1659bc84394568b92483799313c0df0f3e1e64"
+    }
+  },
+  "PLAY_UPLOAD_AUTHORIZED": false,
+  "PLAY_ACCOUNT_ELIGIBILITY": "UNRESOLVED",
+  "ADMOB_STORE_ASSOCIATION": "UNVERIFIED",
+  "KEYSTORE_BACKUP": "OWNER_ACTION_PENDING"
+}

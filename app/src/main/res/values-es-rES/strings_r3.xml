@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- R3: draft translations; native-speaker review pending. -->
+<resources>
+    <string name="audio_preferences">Preferencias de audio</string>
+    <string name="privacy_policy">Política de privacidad</string>
+    <string name="terms_service">Términos del servicio</string>
+    <string name="open_source_licenses">Licencias de código abierto</string>
+    <string name="about_app">Acerca de la aplicación</string>
+    <string name="make_it_yours">A tu manera.</string>
+    <string name="settings_intro">Un espacio a tu ritmo.</string>
+    <string name="personalize">PERSONALIZAR</string>
+    <string name="preferences_section">Preferencias</string>
+    <string name="audio_section">Audio</string>
+    <string name="audio_preferences_summary">Sonido y volumen de tu melodía</string>
+    <string name="support_community">Ayuda y comunidad</string>
+    <string name="share_friends">Compartir con amigos</string>
+    <string name="share_app_text">Estoy creando música a partir del movimiento con Kinetic: Pendulum Music, una aplicación musical de péndulos sin conexión.</string>
+    <string name="rate_app">Valóranos</string>
+    <string name="store_unavailable">Disponible cuando se publique en Google Play</string>
+    <string name="legal_information">Información legal</string>
+    <string name="share_unavailable">No hay ninguna aplicación para compartir en este dispositivo.</string>
+    <string name="current_melody">Melodía actual</string>
+    <string name="audio_open_melody">Abre una melodía y visita Ajustes para cambiar su volumen. El sonido, la nota raíz y la escala están en el compositor.</string>
+    <string name="app_version">Versión %1$s</string>
+    <string name="alpha_info">Crea con 20 instrumentos modelados, 19 patrones, partituras editables y exportación WAV o MP4. Hand Music y Face Music procesan la cámara en el dispositivo.</string>
+    <string name="expanded_player">REPRODUCTOR AMPLIADO</string>
+    <string name="show_controls">Mostrar controles</string>
+    <string name="expand_canvas">Ampliar lienzo</string>
+    <string name="home_hero_note">Encuentra el ritmo. Sigue la luz.</string>
+    <string name="start_something">ENCUENTRA TU INICIO</string>
+    <string name="your_collection">TU COLECCIÓN</string>
+    <string name="rate_unavailable">No hay ninguna aplicación disponible para abrir la página de la tienda.</string>
+</resources>

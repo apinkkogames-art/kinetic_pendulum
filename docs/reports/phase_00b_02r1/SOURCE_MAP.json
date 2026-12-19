@@ -1,0 +1,30 @@
+[
+  {
+    "name": "home_background_atmosphere",
+    "source": "design/source/backgrounds/phase_00b_02r1/home_background_atmosphere_master.svg",
+    "width": 1440,
+    "height": 1800,
+    "export": "design/export/webp/backgrounds/phase_00b_02r1/home_background_atmosphere_full.webp"
+  },
+  {
+    "name": "onboarding_hear_motion_background",
+    "source": "design/source/backgrounds/phase_00b_02r1/onboarding_hear_motion_background_master.svg",
+    "width": 1440,
+    "height": 1800,
+    "export": "design/export/webp/backgrounds/phase_00b_02r1/onboarding_hear_motion_background_full.webp"
+  },
+  {
+    "name": "onboarding_shape_sound_background",
+    "source": "design/source/backgrounds/phase_00b_02r1/onboarding_shape_sound_background_master.svg",
+    "width": 1440,
+    "height": 1800,
+    "export": "design/export/webp/backgrounds/phase_00b_02r1/onboarding_shape_sound_background_full.webp"
+  },
+  {
+    "name": "onboarding_share_creation_background",
+    "source": "design/source/backgrounds/phase_00b_02r1/onboarding_share_creation_background_master.svg",
+    "width": 1440,
+    "height": 1800,
+    "export": "design/export/webp/backgrounds/phase_00b_02r1/onboarding_share_creation_background_full.webp"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "native_default_PIANO_84_A_MINOR_PENTATONIC_8.wav",
+    "longestAllZeroFrameRunMs": 0.020833333333333332,
+    "note": "Zero-run proxy only; not a perceptual dropout/listening certificate."
+  },
+  {
+    "file": "native_KALIMBA_112_D_NATURAL_MINOR_10.wav",
+    "longestAllZeroFrameRunMs": 0.020833333333333332,
+    "note": "Zero-run proxy only; not a perceptual dropout/listening certificate."
+  },
+  {
+    "file": "native_MUSIC_BOX_64_C_MAJOR_6.wav",
+    "longestAllZeroFrameRunMs": 0.041666666666666664,
+    "note": "Zero-run proxy only; not a perceptual dropout/listening certificate."
+  },
+  {
+    "file": "native_WARM_GLASS_96_G_MINOR_PENTATONIC_12.wav",
+    "longestAllZeroFrameRunMs": 0.020833333333333332,
+    "note": "Zero-run proxy only; not a perceptual dropout/listening certificate."
+  }
+]

@@ -1,0 +1,15 @@
+# Scoped authorization and decisions — 15 November 2026, Asia/Jakarta
+
+Owner explicitly requested “jalankan dengan presisi” referencing CODEX_PHASE_08B_R2_APP_OPEN_UMP_POCO_FOCUSED_OWNER_DIRECTIVE.md. Scope: 08B-R2 implementation, focused real POCO UMP/App Open verification and lean handover only. Root evergreen contract/current directive supersede obsolete README/archived 00C execution locks. Protected historical authority/evidence remains untouched.
+
+This directive specifically authorizes app-only dummy-data reset and temporary Wi-Fi/mobile-data toggles with restoration; it does not authorize unrelated deletion or OS security changes. Before reset, read-only data count/favorites and private setup backup were captured. App data was reset twice for controlled first-use and QA-interruption recovery; no synthetic engagement/history/time restored to claim an impression. Genuine engagement came from actual song playback and completed natural boundary. Test instrumentation registers official UMP device/debug parameters only, main APK defaults unchanged NONE.
+
+First-use third-entry AND real engagement now applies consistently to all new entry types. The 3-second stopped-Home debounce rejects transient bouncing. The later owner follow-up in ADR 07 removes App Open-to-App Open cooldown completely; cross-format safety remains. Eligibility may still skip for first use, consent, cache miss/age, unsafe surface, ongoing fullscreen, cross-format/shared gap or clock recovery. There is no guaranteed ad/fill/revenue promise.
+
+Owner's subsequent native instructions authorize NA-08 on the passive Hand hub and repeating Templates/Songs opportunities every FOUR visible organic items. The selected medium height is approximately 160dp. Latest correction requires a separate Hand ad card below the Harmonic feature panel, with no shared toggle/card click target. ADR 09 supersedes previous square/every-three/112dp candidates. The official native-validator popup is disabled only for DEBUG + FLAG_TEST_ONLY delivery, after enabled-validator evidence; no production behavior or SDK ad attribution/AdChoices is disabled.
+
+Initial required-form SDK loading/showing remains split for current-host revalidation, rather than adopting the convenience helper literally; audit 03 records this unresolved directive deviation explicitly for owner review. Official UI/body/signals are untouched. Official EEA UI re-open differences are reported, never “fixed” by writing IAB values. US radio persistence uses fully rendered screenshots.
+
+QA-only harness corrections: AGP substitutes the first instrumentation manifest declaration with its configured runner, so the new runner declaration was moved after the existing first entry. Early missing registration and premature App Open runner completion remain in the attempted-scenario ledger. An exclusive Windows runner lock and longer dismissal observation prevent competing runs/incomplete callback PASS. Only verified official Continue to app/close controls were tapped; no advertiser CTA.
+
+No sub-agents, Git mutations, dependency upgrades, production ads, banner, new phase or release operation. STOP at owner review.

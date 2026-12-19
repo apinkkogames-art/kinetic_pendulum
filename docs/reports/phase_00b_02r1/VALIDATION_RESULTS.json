@@ -1,0 +1,132 @@
+{
+  "phase": "00B-02R1",
+  "automated_asset_status": "PASS",
+  "phase_status": "PARTIAL",
+  "owner_visual_acceptance": "PENDING",
+  "git": "NO_GIT_REPO",
+  "protected_files": 197,
+  "all_baseline_files": "UNCHANGED",
+  "masters": 4,
+  "webps": 9,
+  "webp_bytes": 4712244,
+  "browser_captures": 25,
+  "asset_renders": 4,
+  "primary_matrix": 16,
+  "text_ranges": 129,
+  "minimum_local_contrast": 4.739,
+  "controls_checked": 32,
+  "utf8_files": 25,
+  "local_markdown_links": 29,
+  "owner_prompt_sha256": "bdf5971a156cf8e32a88acb67efe60733b000d79502ea0489240bb63e691d467",
+  "on_off_differences": [
+    {
+      "scene": "home",
+      "changed_pixel_bbox": [
+        21,
+        126,
+        378,
+        441
+      ]
+    },
+    {
+      "scene": "hear",
+      "changed_pixel_bbox": [
+        4,
+        183,
+        378,
+        506
+      ]
+    },
+    {
+      "scene": "shape",
+      "changed_pixel_bbox": [
+        10,
+        169,
+        381,
+        486
+      ]
+    },
+    {
+      "scene": "share",
+      "changed_pixel_bbox": [
+        10,
+        175,
+        374,
+        517
+      ]
+    }
+  ],
+  "visual_region_brightness": [
+    {
+      "scene": "home",
+      "roi": [
+        0,
+        110,
+        393,
+        350
+      ],
+      "before_mean_rgb": 46.741,
+      "revised_mean_rgb": 52.995,
+      "note": "Descriptive pixel statistic, not a polish/quality score"
+    },
+    {
+      "scene": "hear",
+      "roi": [
+        0,
+        160,
+        393,
+        520
+      ],
+      "before_mean_rgb": 8.718,
+      "revised_mean_rgb": 23.059,
+      "note": "Descriptive pixel statistic, not a polish/quality score"
+    },
+    {
+      "scene": "shape",
+      "roi": [
+        0,
+        160,
+        393,
+        520
+      ],
+      "before_mean_rgb": 9.046,
+      "revised_mean_rgb": 22.532,
+      "note": "Descriptive pixel statistic, not a polish/quality score"
+    },
+    {
+      "scene": "share",
+      "roi": [
+        0,
+        160,
+        393,
+        520
+      ],
+      "before_mean_rgb": 7.773,
+      "revised_mean_rgb": 19.25,
+      "note": "Descriptive pixel statistic, not a polish/quality score"
+    }
+  ],
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Edg/157.0.4341.46",
+    "revision": "@a0c6bd61d7884b3c402a34c67d05100107a9e5e4",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+    "jsVersion": "15.7.11.4"
+  },
+  "offline_policy": "HTTP and HTTPS blocked; file review and embedded images only",
+  "tools": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "pillow": "12.3.0",
+    "webp": "1.6.0"
+  },
+  "not_run": [
+    "Android build",
+    "Kotlin compilation",
+    "Gradle",
+    "emulator/device UAT",
+    "native accessibility/performance",
+    "audio/GL/export runtime",
+    "owner aesthetic acceptance"
+  ],
+  "package_validation": "Run --package followed by --verify; closed-archive digest is returned to terminal and final handover, not recursively embedded"
+}

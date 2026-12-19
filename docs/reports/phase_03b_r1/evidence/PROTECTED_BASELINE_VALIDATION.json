@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "baselineFiles": 2061,
+  "modified": [
+    "app/build.gradle.kts",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/AudioExportFlow.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/ExportFormatChoice.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/ExportMotionHero.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/ExportPremiumComponents.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/KineticConfiguration.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumViewModel.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/PremiumComponents.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/SettingsScreen.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/SongsScreen.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/VideoExportFlow.kt"
+  ],
+  "deleted": [],
+  "unchangedFiles": 2049
+}

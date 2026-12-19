@@ -1,0 +1,25 @@
+{
+  "geometry.csv": {
+    "unchanged": true,
+    "sha256": "c1b7d98cf9d26e385bc89432a87147bff7526555ad55940b3f0ec4afffdbd221"
+  },
+  "templates.csv": {
+    "unchanged": true,
+    "sha256": "ede23f620e9674c46385eed1638f91c9fca16a2876a0ab54c71ac5fdc5df08f0"
+  },
+  "palettes.csv": {
+    "unchanged": true,
+    "sha256": "c6a0c176d6bdb0710a1d4da4c16c3271a322b93f48f93b816d6cb41378757733"
+  },
+  "programsMeasured": 20,
+  "patterns": 19,
+  "templates": 19,
+  "palettes": 8,
+  "songs": 12,
+  "commonOutputStageIntentionallyChanged": true,
+  "legacyPcmHashEqualityNotExpected": true,
+  "scoreAndEditorSourcesUnchanged": true,
+  "roomSchemaAndCodecUnchanged": true,
+  "all20PatchRecipesUnchangedFromDelivered03A": true,
+  "integerLookupAll20ProgramPcmIdenticalToPreOptimizationR2": true
+}

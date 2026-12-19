@@ -1,0 +1,46 @@
+{
+  "method": "Built-in image_gen.imagegen",
+  "date": "2026-11-19",
+  "subjects": "Entirely synthetic adult model and hand; no owner photograph",
+  "prompts": [
+    {
+      "key": "hand",
+      "prompt": "Use case: photorealistic-natural. Asset type: new fictional camera subject for a premium Android music app store screenshot. Generate one vertical 9:16 portrait studio photograph, 1536x2730 or closest native portrait size. A single anatomically correct adult RIGHT hand and forearm with deep warm brown skin, palm facing the camera, ALL FIVE FINGERS fully extended and naturally spread in a clear open-palm stop gesture. Thumb on the viewer's LEFT. Exactly five fingers, natural knuckles and palm lines, realistic short clean nails, no jewelry, no face. Wrist enters from bottom center. Entire hand silhouette and all fingertips fully within frame with generous margins; hand centered horizontally, fingertips around 25 percent from top, palm center around 54 percent from top, wrist around 80 percent; a long forearm continues to bottom edge. Sophisticated dark charcoal studio with a subtle out-of-focus deep violet to indigo gradient, black at top and lower corners. Beautiful violet/purple rim light on the left and restrained cyan rim light on the right, soft neutral main light preserving natural skin color, crisp realistic texture. Mood is elegant music technology photography, commercially polished, not fantasy. No magenta or pink lighting, no text, no letters, no numbers, no phone, no interface, no logos, no watermarks, no tracking dots or lines. This is a completely new hand model, not a recreation of any reference or real owner."
+    },
+    {
+      "key": "face",
+      "prompt": "Use case: photorealistic-natural. Asset type: new fictional camera portrait for a premium music app store screenshot. One vertical 9:16 premium studio portrait, 1536x2730 or closest native portrait size. A completely fictional adult East Asian man aged around 29 with a distinct oval face, short gently wavy black hair styled naturally, clean shaven, warm light-medium skin, dark eyes looking directly into camera. Relaxed neutral calibration expression, mouth closed with a very slight friendly softness, eyebrows neutral, head upright and front-facing. Black minimal crew-neck shirt. Entire hairstyle, head, neck and shoulders within frame. Head centered horizontally; hair begins around 25 percent from top, eyes around 43 percent from top, chin around 62 percent, shoulders around 76 percent. Leave generous dark negative space above and around subject for existing app HUD. Refined studio dark charcoal and indigo background with subtle violet illumination. Violet/purple edge light on viewer's left and restrained cyan edge light on viewer's right, neutral soft face light, realistic skin pores and believable proportions. Elegant premium music technology campaign, crisp photographic quality. No magenta or pink lighting. No celebrities or real-person reference, no owner's face. No words, no text, no numbers, no phones, no interfaces, no logos, no watermark, no landmarks or tracking marks. Newly generated subject entirely different from a short-haired curly woman."
+    },
+    {
+      "key": "banner"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "source_art/face_studio_violet.png",
+      "bytes": 1811067,
+      "sha256": "9fed07b98ea5aa6831c1cf15686967ff38c5c7191d509fe9efabaef9abebef72"
+    },
+    {
+      "file": "source_art/feature_background_violet.png",
+      "bytes": 852589,
+      "sha256": "19d229050a219acbdab6026fe23410248f0151612d3e8938b8e5c5b174f49022"
+    },
+    {
+      "file": "source_art/hand_studio_violet.png",
+      "bytes": 1960874,
+      "sha256": "f336e13610aedbb97188ce8ab36594fe1f2c2616d0373ac52fff66860cedc77a"
+    }
+  ],
+  "tracking": {
+    "method": "Same bundled Android MediaPipe models; CPU IMAGE mode on generated stills",
+    "hand_points": 21,
+    "face_points": 478,
+    "hand_chains": 6,
+    "face_contours": 6,
+    "hand_style": "RIGHT cyan #19F1FF; white joints; width0.004; radius0.005 of image width",
+    "face_style": "Lilac #B779FF; six sparse native contours; width0.0025 of image width",
+    "live_optical_owner_test": false,
+    "generated_photos_modified": false
+  }
+}

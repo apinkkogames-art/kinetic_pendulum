@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="640" viewBox="0 0 1024 640" fill="none">
+  <title>Kinetic Music: Pendulum — Templates editorial sample</title>
+  <desc>Original suspended orbital rhythm. Native UI supplies the localized card label. Codex-authored geometry, phase 00B-01.</desc>
+  <defs>
+    <linearGradient id="swing-light" x1="290" y1="399" x2="714" y2="293" gradientUnits="userSpaceOnUse"><stop stop-color="#8854FF"/><stop offset=".38" stop-color="#FF2BB5"/><stop offset=".78" stop-color="#FF2BB5"/><stop offset="1" stop-color="#19F1FF"/></linearGradient>
+    <linearGradient id="tension-light" x1="480" y1="156" x2="540" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#8854FF" stop-opacity=".2"/><stop offset="1" stop-color="#FF2BB5" stop-opacity=".8"/></linearGradient>
+    <radialGradient id="weight-light" cx=".32" cy=".22" r=".9"><stop stop-color="#FCFAFF"/><stop offset=".18" stop-color="#FF2BB5"/><stop offset="1" stop-color="#8854FF"/></radialGradient>
+    <filter id="focused-light" x="-80%" y="-80%" width="260%" height="260%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="18" result="broad"/><feComponentTransfer in="broad" result="dim"><feFuncA type="linear" slope=".28"/></feComponentTransfer><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="halo"/><feMerge><feMergeNode in="dim"/><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect id="black-underlay" width="1024" height="640" fill="#000000"/>
+  <g id="orbital-depth" stroke="#8854FF" stroke-width="2">
+    <ellipse cx="512" cy="319" rx="252" ry="112" transform="rotate(-23 512 319)" opacity=".42"/>
+    <ellipse cx="512" cy="319" rx="191" ry="153" transform="rotate(37 512 319)" opacity=".22"/>
+    <path d="M 325 423 Q 504 514 703 352" opacity=".28"/>
+  </g>
+  <g id="suspension" stroke="url(#tension-light)" stroke-width="2.5">
+    <path d="M 480 156 L 344 350 M 480 156 L 411 405 M 480 156 L 504 429 M 480 156 L 601 399 M 480 156 L 671 340"/>
+  </g>
+  <g id="luminous-orbits" filter="url(#focused-light)" stroke-linecap="round">
+    <path d="M 286 363 C 240 249 420 168 606 190 C 701 202 765 245 749 306" stroke="url(#swing-light)" stroke-width="5"/>
+    <path d="M 298 373 C 355 470 583 490 717 337" stroke="url(#swing-light)" stroke-width="7"/>
+    <path d="M 394 302 C 452 233 591 239 652 292" stroke="#19F1FF" stroke-width="3" opacity=".8"/>
+    <path d="M 344 350 Q 454 491 671 340" stroke="url(#swing-light)" stroke-width="3"/>
+  </g>
+  <g id="rhythm-weights" filter="url(#focused-light)">
+    <circle cx="480" cy="156" r="5" fill="#FCFAFF"/>
+    <circle cx="344" cy="350" r="11" fill="#8854FF"/>
+    <circle cx="411" cy="405" r="15" fill="#FF2BB5"/>
+    <circle cx="504" cy="429" r="19" fill="#FF2BB5"/>
+    <circle cx="601" cy="399" r="29" fill="url(#weight-light)"/>
+    <circle cx="671" cy="340" r="14" fill="#19F1FF"/>
+    <circle cx="594" cy="391" r="6" fill="#FCFAFF"/>
+    <circle cx="668" cy="336" r="3" fill="#FCFAFF"/>
+  </g>
+</svg>

@@ -1,0 +1,449 @@
+{
+  "inventory": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3040,
+      "sha256": "61a6ddea7093d76419e25d58136e9f519596307c47806d016559378e259238d5"
+    },
+    {
+      "path": "BOOTSTRAP_FILE_MANIFEST.json",
+      "bytes": 6076,
+      "sha256": "95314db7f2f68786c20e28e54bbc31589c52aaec20e5f7d1857d3c54b93ebcd2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2667,
+      "sha256": "11038273153d2be30eb890420334e20b7217371997f53fb0340ea39771e8c479"
+    },
+    {
+      "path": "codex/prompts/PHASE_00C_00_DOCS_BOOTSTRAP.md",
+      "bytes": 11188,
+      "sha256": "0af389805ae963664df0b7421cebba9052a7d37306d46e2ce7612c562a22457b"
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00A_R4_SYSTEM_DESIGN.md",
+      "bytes": 26089,
+      "sha256": "b66b1a925537eb4c2927eb3b745540822ccc1b969a13a16d9493ec10922c8c81"
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00A_R4_True_Black_Prototype.html",
+      "bytes": 92289,
+      "sha256": "377b534ead5178fc457837c079f0359e0383742bb39335b37614814cc06eacdc"
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00B_ASSET_PRODUCTION_SPEC.md",
+      "bytes": 14739,
+      "sha256": "df27abda2ca8d7d8da9631d52433d918bcf250bc1e43aac5d158f947ea6f965c"
+    },
+    {
+      "path": "design/reference/R4_Composer_393.png",
+      "bytes": 190632,
+      "sha256": "0991812e17d2fb8da98e2f432d383589b03b5ecd96f4d6c4903606a0aef1faf5"
+    },
+    {
+      "path": "design/reference/R4_Home_393.png",
+      "bytes": 253519,
+      "sha256": "6f29420a6feb6c533246518b9802705b556c564234d3aefe35cb39d910a084a1"
+    },
+    {
+      "path": "docs/authority/00_PROJECT_CHARTER.md",
+      "bytes": 1615,
+      "sha256": "d776eb5a4a9ee33ea434201d5bfa40e3e63680ac2ea0e5f7ad6381d07b11804a"
+    },
+    {
+      "path": "docs/authority/01_OWNER_DECISIONS.md",
+      "bytes": 2181,
+      "sha256": "51c22084f52606e3b5cf007fcd0c3a18eb759be020d22fce217ed9f0699b75b7"
+    },
+    {
+      "path": "docs/authority/02_DOCUMENT_AUTHORITY.md",
+      "bytes": 2576,
+      "sha256": "7ef89ef46c66611f48c260188575109169c48562ef052851994d257f700ad75d"
+    },
+    {
+      "path": "docs/authority/03_DELTA_REPORT_UAT_PROTOCOL.md",
+      "bytes": 3031,
+      "sha256": "de6ef6bdecfe775e0ea08c1956b79607a5fb6967d6759d4422734935403ff94a"
+    },
+    {
+      "path": "docs/authority/04_PHASE_GATES.md",
+      "bytes": 2416,
+      "sha256": "328ab364d85c429515901e388bb1a88e5b164284ed081a40f8eb6594bcbe3925"
+    },
+    {
+      "path": "docs/authority/05_PENDING_DECISIONS.md",
+      "bytes": 2336,
+      "sha256": "a65545417f7c44e4eefd9cee31a989bffabb45f75a288c12c847bed8161dee90"
+    },
+    {
+      "path": "docs/reference/PHASE_00_APK_ASSET_UIUX_14_DAY_PLAN.md",
+      "bytes": 17038,
+      "sha256": "957f2b3d982823793662334ce45f38f9f1a1fe70bf69d328279063238d798f02"
+    },
+    {
+      "path": "docs/reference/README.md",
+      "bytes": 380,
+      "sha256": "942833853246ea4b75d4b4fc76628844a8dbba03ca31cf99981ab2a5b4c08d94"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/PACK_SHA256.md",
+      "bytes": 1998,
+      "sha256": "e433dcd7f7636da4fb00ca4886c5d4fed0c76cc15621e24643cb51e0d7584c7f"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/README.md",
+      "bytes": 5319,
+      "sha256": "f15861dc570f658d11836695bb3b21ffff248fa72f2c2b4a7c46c7bd0242f592"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/codex/AGENTS.md",
+      "bytes": 2646,
+      "sha256": "bc3ba083b20701cd2901a309fe0bf307b298c732fd68e6b9853ed11073cf0fa8"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/00_SOURCE_OF_TRUTH_AND_DECISIONS.md",
+      "bytes": 5866,
+      "sha256": "1a266a11fdd39c9facdf6a507b0c371d0bb6aa65a24fc595b9ff707926e4acca"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/01_COMPETITOR_APK_AUDIT.md",
+      "bytes": 8286,
+      "sha256": "338f447eb80eb7f0c6782c94244b690e84b7d1b2be522bdbdc22ea1df3148d72"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/02_FEATURE_PARITY_AND_DIFFERENTIATION.md",
+      "bytes": 5484,
+      "sha256": "54b0cdb0a9533a0c2f1199c1b97213dcef6f95616ee1114c3ae446786e0ece11"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/03_SRD_PRODUCT_REQUIREMENTS.md",
+      "bytes": 12202,
+      "sha256": "0ac24b2a52b7ad69f3ea4bbdb5b985cbf38507ab39fd0f7ba869be6baae69140"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/04_SYSTEM_ARCHITECTURE.md",
+      "bytes": 6320,
+      "sha256": "5a44c4a47a1ff2f0265721bbc122f18a6cc65f626f112a546ef1911eb108eb8b"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/05_AUDIO_ANIMATION_EXPORT_DESIGN.md",
+      "bytes": 7415,
+      "sha256": "b0bd589bdb44229ea8a1ad0e255c26458bc218ff5f512edeff3db8acb5608e7e"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/06_UI_UX_DESIGN_SYSTEM_AND_SCREENS.md",
+      "bytes": 10017,
+      "sha256": "a8d2305c60d78078556fce1ca42a9fc8c3a9e44cd28b40559c4bb16706530054"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/07_DATA_STORAGE_PERMISSIONS_PRIVACY.md",
+      "bytes": 5411,
+      "sha256": "1e19a63580dbc22750623c7930a28f45f8de329013e401a5330ef817c9806605"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/08_MONETIZATION_AND_ANALYTICS.md",
+      "bytes": 5174,
+      "sha256": "caca0de9d239ead224140c1c663fd86887a0f6f9ca15ceaf15cbcab855d899a6"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/09_QA_UAT_ACCEPTANCE.md",
+      "bytes": 5308,
+      "sha256": "6fdb51f7559e49ff6a6a74f157e8af778443711520be37f76a36e9d91b0da2e4"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/10_ROADMAP_EFFORT_RISK_AND_GATES.md",
+      "bytes": 6202,
+      "sha256": "a872a36b72cce0ba036b8f4862d13f9335b8c6d385f01c3fd3a0362e75bf2928"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/11_RUNTIME_COMPETITOR_WALKTHROUGH.md",
+      "bytes": 3862,
+      "sha256": "02935135cf9b0f4c0c42e2d8196c3d7be3f2f0ab3555eb1ee335017097cec6d4"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/12_TIER1_KEYWORD_EVIDENCE.md",
+      "bytes": 3042,
+      "sha256": "8b3b69c0789a16978a3421e172e9840ec8ee9c68b0a3ff7e52e7b59783bb7bd7"
+    }
+  ],
+  "directories": [
+    "codex",
+    "design",
+    "docs",
+    "codex/prompts",
+    "design/authority",
+    "design/reference",
+    "docs/authority",
+    "docs/reference",
+    "docs/reference/design_pack_v1",
+    "docs/reference/design_pack_v1/codex",
+    "docs/reference/design_pack_v1/docs"
+  ],
+  "manifest_count": 32,
+  "integrity": [
+    {
+      "path": "AGENTS.md",
+      "expected_bytes": 3040,
+      "actual_bytes": 3040,
+      "expected_sha256": "61a6ddea7093d76419e25d58136e9f519596307c47806d016559378e259238d5",
+      "actual_sha256": "61a6ddea7093d76419e25d58136e9f519596307c47806d016559378e259238d5",
+      "result": "PASS"
+    },
+    {
+      "path": "README.md",
+      "expected_bytes": 2667,
+      "actual_bytes": 2667,
+      "expected_sha256": "11038273153d2be30eb890420334e20b7217371997f53fb0340ea39771e8c479",
+      "actual_sha256": "11038273153d2be30eb890420334e20b7217371997f53fb0340ea39771e8c479",
+      "result": "PASS"
+    },
+    {
+      "path": "codex/prompts/PHASE_00C_00_DOCS_BOOTSTRAP.md",
+      "expected_bytes": 11188,
+      "actual_bytes": 11188,
+      "expected_sha256": "0af389805ae963664df0b7421cebba9052a7d37306d46e2ce7612c562a22457b",
+      "actual_sha256": "0af389805ae963664df0b7421cebba9052a7d37306d46e2ce7612c562a22457b",
+      "result": "PASS"
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00A_R4_SYSTEM_DESIGN.md",
+      "expected_bytes": 26089,
+      "actual_bytes": 26089,
+      "expected_sha256": "b66b1a925537eb4c2927eb3b745540822ccc1b969a13a16d9493ec10922c8c81",
+      "actual_sha256": "b66b1a925537eb4c2927eb3b745540822ccc1b969a13a16d9493ec10922c8c81",
+      "result": "PASS"
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00A_R4_True_Black_Prototype.html",
+      "expected_bytes": 92289,
+      "actual_bytes": 92289,
+      "expected_sha256": "377b534ead5178fc457837c079f0359e0383742bb39335b37614814cc06eacdc",
+      "actual_sha256": "377b534ead5178fc457837c079f0359e0383742bb39335b37614814cc06eacdc",
+      "result": "PASS"
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00B_ASSET_PRODUCTION_SPEC.md",
+      "expected_bytes": 14739,
+      "actual_bytes": 14739,
+      "expected_sha256": "df27abda2ca8d7d8da9631d52433d918bcf250bc1e43aac5d158f947ea6f965c",
+      "actual_sha256": "df27abda2ca8d7d8da9631d52433d918bcf250bc1e43aac5d158f947ea6f965c",
+      "result": "PASS"
+    },
+    {
+      "path": "design/reference/R4_Composer_393.png",
+      "expected_bytes": 190632,
+      "actual_bytes": 190632,
+      "expected_sha256": "0991812e17d2fb8da98e2f432d383589b03b5ecd96f4d6c4903606a0aef1faf5",
+      "actual_sha256": "0991812e17d2fb8da98e2f432d383589b03b5ecd96f4d6c4903606a0aef1faf5",
+      "result": "PASS"
+    },
+    {
+      "path": "design/reference/R4_Home_393.png",
+      "expected_bytes": 253519,
+      "actual_bytes": 253519,
+      "expected_sha256": "6f29420a6feb6c533246518b9802705b556c564234d3aefe35cb39d910a084a1",
+      "actual_sha256": "6f29420a6feb6c533246518b9802705b556c564234d3aefe35cb39d910a084a1",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/authority/00_PROJECT_CHARTER.md",
+      "expected_bytes": 1615,
+      "actual_bytes": 1615,
+      "expected_sha256": "d776eb5a4a9ee33ea434201d5bfa40e3e63680ac2ea0e5f7ad6381d07b11804a",
+      "actual_sha256": "d776eb5a4a9ee33ea434201d5bfa40e3e63680ac2ea0e5f7ad6381d07b11804a",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/authority/01_OWNER_DECISIONS.md",
+      "expected_bytes": 2181,
+      "actual_bytes": 2181,
+      "expected_sha256": "51c22084f52606e3b5cf007fcd0c3a18eb759be020d22fce217ed9f0699b75b7",
+      "actual_sha256": "51c22084f52606e3b5cf007fcd0c3a18eb759be020d22fce217ed9f0699b75b7",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/authority/02_DOCUMENT_AUTHORITY.md",
+      "expected_bytes": 2576,
+      "actual_bytes": 2576,
+      "expected_sha256": "7ef89ef46c66611f48c260188575109169c48562ef052851994d257f700ad75d",
+      "actual_sha256": "7ef89ef46c66611f48c260188575109169c48562ef052851994d257f700ad75d",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/authority/03_DELTA_REPORT_UAT_PROTOCOL.md",
+      "expected_bytes": 3031,
+      "actual_bytes": 3031,
+      "expected_sha256": "de6ef6bdecfe775e0ea08c1956b79607a5fb6967d6759d4422734935403ff94a",
+      "actual_sha256": "de6ef6bdecfe775e0ea08c1956b79607a5fb6967d6759d4422734935403ff94a",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/authority/04_PHASE_GATES.md",
+      "expected_bytes": 2416,
+      "actual_bytes": 2416,
+      "expected_sha256": "328ab364d85c429515901e388bb1a88e5b164284ed081a40f8eb6594bcbe3925",
+      "actual_sha256": "328ab364d85c429515901e388bb1a88e5b164284ed081a40f8eb6594bcbe3925",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/authority/05_PENDING_DECISIONS.md",
+      "expected_bytes": 2336,
+      "actual_bytes": 2336,
+      "expected_sha256": "a65545417f7c44e4eefd9cee31a989bffabb45f75a288c12c847bed8161dee90",
+      "actual_sha256": "a65545417f7c44e4eefd9cee31a989bffabb45f75a288c12c847bed8161dee90",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/PHASE_00_APK_ASSET_UIUX_14_DAY_PLAN.md",
+      "expected_bytes": 17038,
+      "actual_bytes": 17038,
+      "expected_sha256": "957f2b3d982823793662334ce45f38f9f1a1fe70bf69d328279063238d798f02",
+      "actual_sha256": "957f2b3d982823793662334ce45f38f9f1a1fe70bf69d328279063238d798f02",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/README.md",
+      "expected_bytes": 380,
+      "actual_bytes": 380,
+      "expected_sha256": "942833853246ea4b75d4b4fc76628844a8dbba03ca31cf99981ab2a5b4c08d94",
+      "actual_sha256": "942833853246ea4b75d4b4fc76628844a8dbba03ca31cf99981ab2a5b4c08d94",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/PACK_SHA256.md",
+      "expected_bytes": 1998,
+      "actual_bytes": 1998,
+      "expected_sha256": "e433dcd7f7636da4fb00ca4886c5d4fed0c76cc15621e24643cb51e0d7584c7f",
+      "actual_sha256": "e433dcd7f7636da4fb00ca4886c5d4fed0c76cc15621e24643cb51e0d7584c7f",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/README.md",
+      "expected_bytes": 5319,
+      "actual_bytes": 5319,
+      "expected_sha256": "f15861dc570f658d11836695bb3b21ffff248fa72f2c2b4a7c46c7bd0242f592",
+      "actual_sha256": "f15861dc570f658d11836695bb3b21ffff248fa72f2c2b4a7c46c7bd0242f592",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/codex/AGENTS.md",
+      "expected_bytes": 2646,
+      "actual_bytes": 2646,
+      "expected_sha256": "bc3ba083b20701cd2901a309fe0bf307b298c732fd68e6b9853ed11073cf0fa8",
+      "actual_sha256": "bc3ba083b20701cd2901a309fe0bf307b298c732fd68e6b9853ed11073cf0fa8",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/00_SOURCE_OF_TRUTH_AND_DECISIONS.md",
+      "expected_bytes": 5866,
+      "actual_bytes": 5866,
+      "expected_sha256": "1a266a11fdd39c9facdf6a507b0c371d0bb6aa65a24fc595b9ff707926e4acca",
+      "actual_sha256": "1a266a11fdd39c9facdf6a507b0c371d0bb6aa65a24fc595b9ff707926e4acca",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/01_COMPETITOR_APK_AUDIT.md",
+      "expected_bytes": 8286,
+      "actual_bytes": 8286,
+      "expected_sha256": "338f447eb80eb7f0c6782c94244b690e84b7d1b2be522bdbdc22ea1df3148d72",
+      "actual_sha256": "338f447eb80eb7f0c6782c94244b690e84b7d1b2be522bdbdc22ea1df3148d72",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/02_FEATURE_PARITY_AND_DIFFERENTIATION.md",
+      "expected_bytes": 5484,
+      "actual_bytes": 5484,
+      "expected_sha256": "54b0cdb0a9533a0c2f1199c1b97213dcef6f95616ee1114c3ae446786e0ece11",
+      "actual_sha256": "54b0cdb0a9533a0c2f1199c1b97213dcef6f95616ee1114c3ae446786e0ece11",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/03_SRD_PRODUCT_REQUIREMENTS.md",
+      "expected_bytes": 12202,
+      "actual_bytes": 12202,
+      "expected_sha256": "0ac24b2a52b7ad69f3ea4bbdb5b985cbf38507ab39fd0f7ba869be6baae69140",
+      "actual_sha256": "0ac24b2a52b7ad69f3ea4bbdb5b985cbf38507ab39fd0f7ba869be6baae69140",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/04_SYSTEM_ARCHITECTURE.md",
+      "expected_bytes": 6320,
+      "actual_bytes": 6320,
+      "expected_sha256": "5a44c4a47a1ff2f0265721bbc122f18a6cc65f626f112a546ef1911eb108eb8b",
+      "actual_sha256": "5a44c4a47a1ff2f0265721bbc122f18a6cc65f626f112a546ef1911eb108eb8b",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/05_AUDIO_ANIMATION_EXPORT_DESIGN.md",
+      "expected_bytes": 7415,
+      "actual_bytes": 7415,
+      "expected_sha256": "b0bd589bdb44229ea8a1ad0e255c26458bc218ff5f512edeff3db8acb5608e7e",
+      "actual_sha256": "b0bd589bdb44229ea8a1ad0e255c26458bc218ff5f512edeff3db8acb5608e7e",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/06_UI_UX_DESIGN_SYSTEM_AND_SCREENS.md",
+      "expected_bytes": 10017,
+      "actual_bytes": 10017,
+      "expected_sha256": "a8d2305c60d78078556fce1ca42a9fc8c3a9e44cd28b40559c4bb16706530054",
+      "actual_sha256": "a8d2305c60d78078556fce1ca42a9fc8c3a9e44cd28b40559c4bb16706530054",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/07_DATA_STORAGE_PERMISSIONS_PRIVACY.md",
+      "expected_bytes": 5411,
+      "actual_bytes": 5411,
+      "expected_sha256": "1e19a63580dbc22750623c7930a28f45f8de329013e401a5330ef817c9806605",
+      "actual_sha256": "1e19a63580dbc22750623c7930a28f45f8de329013e401a5330ef817c9806605",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/08_MONETIZATION_AND_ANALYTICS.md",
+      "expected_bytes": 5174,
+      "actual_bytes": 5174,
+      "expected_sha256": "caca0de9d239ead224140c1c663fd86887a0f6f9ca15ceaf15cbcab855d899a6",
+      "actual_sha256": "caca0de9d239ead224140c1c663fd86887a0f6f9ca15ceaf15cbcab855d899a6",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/09_QA_UAT_ACCEPTANCE.md",
+      "expected_bytes": 5308,
+      "actual_bytes": 5308,
+      "expected_sha256": "6fdb51f7559e49ff6a6a74f157e8af778443711520be37f76a36e9d91b0da2e4",
+      "actual_sha256": "6fdb51f7559e49ff6a6a74f157e8af778443711520be37f76a36e9d91b0da2e4",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/10_ROADMAP_EFFORT_RISK_AND_GATES.md",
+      "expected_bytes": 6202,
+      "actual_bytes": 6202,
+      "expected_sha256": "a872a36b72cce0ba036b8f4862d13f9335b8c6d385f01c3fd3a0362e75bf2928",
+      "actual_sha256": "a872a36b72cce0ba036b8f4862d13f9335b8c6d385f01c3fd3a0362e75bf2928",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/11_RUNTIME_COMPETITOR_WALKTHROUGH.md",
+      "expected_bytes": 3862,
+      "actual_bytes": 3862,
+      "expected_sha256": "02935135cf9b0f4c0c42e2d8196c3d7be3f2f0ab3555eb1ee335017097cec6d4",
+      "actual_sha256": "02935135cf9b0f4c0c42e2d8196c3d7be3f2f0ab3555eb1ee335017097cec6d4",
+      "result": "PASS"
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/12_TIER1_KEYWORD_EVIDENCE.md",
+      "expected_bytes": 3042,
+      "actual_bytes": 3042,
+      "expected_sha256": "8b3b69c0789a16978a3421e172e9840ec8ee9c68b0a3ff7e52e7b59783bb7bd7",
+      "actual_sha256": "8b3b69c0789a16978a3421e172e9840ec8ee9c68b0a3ff7e52e7b59783bb7bd7",
+      "result": "PASS"
+    }
+  ],
+  "phase": "00C-00",
+  "root": "D:\\PROJECT\\KINETIC_PENDULUM",
+  "date": "2026-11-12 (Asia/Jakarta)",
+  "git": "NO_GIT_REPO",
+  "authorized_prompt": {
+    "path": "D:\\KINETIC MUSIC PENDULUM PROMPT\\PHASE 00C-00 — DOCUMENTATION BOOTSTRAP & AUTHORITY AUDIT.txt",
+    "sha256": "bda7e57e450851dffff7e0197a892efcd3cfb9c8c704189d1c1c90d027573bfb"
+  }
+}

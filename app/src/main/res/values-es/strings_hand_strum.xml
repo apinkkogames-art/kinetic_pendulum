@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_ready_quiet">LISTO · cambia el gesto</string>
+    <string name="hand_strum_attack">SONANDO</string>
+    <string name="hand_released">LIBERADO</string>
+    <string name="hand_play_chord">Tocar acorde</string>
+    <string name="hand_release_chord">Soltar</string>
+    <string name="hand_one_role_r3">Cualquier mano · acordes automáticos</string>
+    <string name="hand_two_roles_r3">IZQUIERDA · acordes / DERECHA · expresión</string>
+    <string name="hand_motion_hint">1–4 dedos: tocar / cambiar acorde\nPUÑO: acorde 5 · CINCO ABIERTOS: PARAR\nSin botón ni movimiento hacia abajo</string>
+    <string name="hand_guide_r3">Mantén 1–4 dedos para tocar automáticamente. Conserva el gesto para sostener el acorde; cambia los dedos para pasar suavemente a otro. No necesitas Play Chord ni bajar la mano.\n\nCinco dedos abiertos detienen el sonido. Abre la palma y cierra el puño para el acorde 5. Un puño cerrado al entrar permanece en silencio hasta una nueva apertura y cierre.\n\n1 mano acepta cualquiera. Con 2 manos, la IZQUIERDA toca y la DERECHA controla volumen y brillo. La izquierda funciona sola; la derecha sola no toca acordes.\n\nPlay Chord es opcional. Release detiene hasta cambiar el gesto. La grabación usa cámara, esqueleto y síntesis, sin micrófono.</string>
+    <string name="hand_open_stop">PALMA ABIERTA · PARAR</string>
+    <string name="hand_fist_five">Puño · 5</string>
+    <string name="hand_touch_hint">Los gestos tocan automáticamente. Play Chord es opcional. Release detiene hasta cambiar el gesto.</string>
+    <string name="hand_chord_row">%1$s → %2$s · %3$s</string>
+    <string name="hand_full_stage">Pantalla completa</string>
+    <string name="hand_show_controls">Mostrar controles</string>
+    <string name="hand_backing_title">Acompañamiento armónico</string>
+    <string name="hand_backing_hint">Opcional, empieza con el próximo acorde tocado. Misma tonalidad y armonía; palma abierta o Soltar detiene ambos. Volumen relativo al gesto. La vista previa reproduce la mezcla.</string>
+    <string name="hand_backing_pad">Pad</string>
+    <string name="hand_backing_pulse">Pulso</string>
+    <string name="hand_backing_arp">Arpegio</string>
+    <string name="hand_backing_level">Acompañamiento · %1$d%% del gesto</string>
+    <string name="hand_backing_volume">Volumen del acompañamiento</string>
+    <string name="hand_backing_bpm">Tempo · %1$d BPM</string>
+    <string name="hand_backing_tempo">Tempo del acompañamiento</string>
+    <string name="hand_backing_register">Registro</string>
+    <string name="hand_backing_low">Grave −2</string>
+    <string name="hand_backing_warm">Cálido −1</string>
+    <string name="hand_backing_same">Igual</string>
+    <string name="hand_backing_brightness">Brillo del acompañamiento</string>
+    <string name="hand_backing_instrument">Instrumento de acompañamiento</string>
+    <string name="hand_gallery_open">Mis grabaciones</string>
+    <string name="hand_gallery_actions">Opciones de grabación</string>
+    <string name="hand_delete_title">¿Eliminar grabación?</string>
+    <string name="hand_delete_body">¿Eliminar %1$s de este dispositivo? No se puede deshacer.</string>
+    <string name="hand_delete_failed">No se pudo eliminar. La ubicación seleccionada puede impedirlo.</string>
+</resources>

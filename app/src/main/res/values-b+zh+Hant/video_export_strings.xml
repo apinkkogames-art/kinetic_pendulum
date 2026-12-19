@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="video_choice">影片 (MP4)</string>
+    <string name="audio_choice">音訊 (WAV)</string>
+    <string name="video_badge">離線影片與音訊</string>
+    <string name="video_success">MP4 已儲存</string>
+    <string name="video_intro">將動態轉成影片</string>
+    <string name="video_extension">.mp4</string>
+    <string name="video_profile">直向 • 9:16 • 720×1280 • 30 fps • AVC / MP4</string>
+    <string name="video_audio">AAC-LC • 48 kHz • 2 聲道 • 含音訊</string>
+    <string name="video_location">Movies/Kinetic Music/</string>
+    <string name="video_start">匯出 MP4</string>
+    <string name="video_estimate">預估大小：%1$s MB</string>
+    <string name="video_rendering">正在繪製影片與編碼音訊</string>
+    <string name="video_finalizing">正在完成 MP4</string>
+    <string name="video_progress">%1$d%% • 影片 %2$d / %3$d 畫格 • 音訊 %4$d 取樣框</string>
+    <string name="video_write_error">影片匯出失敗。請檢查空間與 AVC/AAC 支援，再重試。</string>
+    <string name="video_actual_size">實際大小：%1$s MB</string>
+    <string name="video_rate">AVC 目標位元率：%1$d kb/s</string>
+    <string name="video_actual_duration">測量長度：%1$s 秒</string>
+</resources>

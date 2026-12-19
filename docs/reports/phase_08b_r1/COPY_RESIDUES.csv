@@ -1,0 +1,5 @@
+locale,key,text,runtime
+en,home_planned,PLANNED,UNUSED_RESOURCE_REVIEW
+en,home_planned_description,"%1$s. Planned feature, not available in this version.",UNUSED_RESOURCE_REVIEW
+en,draft_review,DRAFT · OWNER REVIEW,UNUSED_RESOURCE_REVIEW
+en,legal_draft_notice,The final legal document is not published yet. The following English status notes are for this alpha build and await owner review.,UNUSED_RESOURCE_REVIEW

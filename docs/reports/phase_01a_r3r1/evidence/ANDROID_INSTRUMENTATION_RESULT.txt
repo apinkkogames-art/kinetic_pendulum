@@ -1,0 +1,1 @@
+PASS: 19 Android JSON round trips, legacy alias/defaults, unknown raw ID preservation; actual calibration WAV playback. Media 15/15 unchanged. Endpoint listening remains OWNER_PENDING.

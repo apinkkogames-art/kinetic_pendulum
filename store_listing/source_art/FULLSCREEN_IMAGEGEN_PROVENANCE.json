@@ -1,0 +1,28 @@
+{
+  "method": "Built-in image_gen.imagegen edits with actual fullscreen captures and synthetic references",
+  "created_date": "2026-11-15",
+  "owner_correction": "Generated hands/face belong inside real fullscreen camera mode; replace test background with an elegant studio; preserve Kinetic signature and controls.",
+  "assets": [
+    {
+      "file": "hand_fullscreen_camera_illustration.png",
+      "prompt": "Use case: compositing. Edit target Image 1 is a REAL 1220 x 2712 physical POCO F6 screenshot of Kinetic Music Hand Music FULLSCREEN camera mode. Image 2 is a synthetic hand lighting reference only. Create a premium marketing illustration by replacing ONLY the camera photograph/backdrop in Image 1, retaining the exact UI layout. The owner explicitly wants the generated hand INSIDE the camera view, not outside a phone. Replace the empty camera background with a refined charcoal-black photography studio with restrained magenta light from left and cyan light from right, softly out of focus, clean elegant realistic background, not the test room. Add one anatomically accurate fictional adult LEFT hand and forearm centered in the camera view, palm facing camera, all FIVE fingers open naturally and fully visible; the open palm matches the app's current silent stop state. Hand spans about x=300..1000, fingertips begin around y=550, wrist extends toward y=2070 in the original screenshot. Make all five fingers accurate. Subtle native-style hand tracking illustration: 21 small white joint dots connected by thin magenta anatomical chains accurately aligned to the hand. No floating circles or invented controls. Keep hand and guides clear of the top HUD, bottom-left buttons and bottom-right KINETIC MUSIC signature. INVARIANTS: Preserve all original status bar pixels, top HUD 'No chord \u00c2\u00b7 silence' and 'C \u00c2\u00b7 Major \u00c2\u00b7 A \u00c2\u00b7 Piano', the bottom-left 'Show controls' and 'Record' buttons, bottom-right original KINETIC MUSIC mark, and Android bottom navigation EXACTLY at their original locations. No added pendulums, musical note widgets, equalizers, graphs, scores, fake playback controls, fabricated text, extra logos, or watermarks. No outer phone frame and no headline; this is the camera-screen insert only. Match Image 1's original full tall portrait canvas and geometry. It is an illustrative camera model, not proof of live optical detection.",
+      "references": [
+        "D:\\PROJECT\\KINETIC_PENDULUM\\handover\\store_listing\\evidence_optional\\05f_hand_fullscreen_actual.png",
+        "D:\\PROJECT\\KINETIC_PENDULUM\\store_listing\\source_art\\synthetic_hand.png"
+      ],
+      "role": "Illustrative camera subject, backdrop, and tracking; original app controls/HUD/signature preserved separately in final code-native composition. Not optical performance evidence.",
+      "final_selected_file": "hand_fullscreen_clean_camera.png",
+      "intermediate_path": "handover/store_listing/evidence_optional/generation_references/hand_fullscreen_camera_illustration.png"
+    },
+    {
+      "file": "face_fullscreen_camera_illustration.png",
+      "prompt": "Use case: compositing. Edit target Image 1 is a REAL 1220 x 2712 physical POCO F6 screenshot of Kinetic Music Face Music FULLSCREEN camera mode. Image 2 is the fictional generated woman's identity and lighting reference. Replace ONLY the empty camera photograph/backdrop with the same fictional woman's front-facing head and shoulders in a premium clean charcoal-black studio. She has a relaxed neutral closed-mouth expression with eyes open, ready to calibrate; match the app's NEUTRAL SILENT state. Preserve the image 2 synthetic identity, natural skin texture, short dark curly hair and black crew-neck top. The owner explicitly wants the generated FACE INSIDE the camera view, not a person beside the phone. Keep her complete head/hair comfortably within the camera view around x=200..1060 and y=560..1700, with shoulders toward y=2100. Premium realistic neutral facial lighting with magenta left rim and cyan right rim; restrained soft dark studio lighting background, no test room. Add a subtle sparse violet face tracking illustration precisely following the facial oval, eyebrows, eyes and lips; thin lines only like the app's native sparse contours, no dense holographic mesh, no dots all over the skin. Preserve her natural facial clarity and exact anatomical alignment. INVARIANTS: keep the real screenshot's status bar, top HUD 'Violet Dreams' and 'NEUTRAL \u00c2\u00b7 SILENT', all original lower-left 'Show controls', calibration prompt, 'Record', 'STOP music' controls, bottom-right KINETIC MUSIC signature, and Android navigation EXACTLY in the same position, proportions and text. Face/contours must not obscure HUD, controls or brand. No added pendulum graphics, music notes, scores, equalizers, sci-fi interface, performance meters, smile badges or other invented UI. No outer device frame or headline. Preserve original tall portrait geometry; this is a camera-screen illustration insert only, not optical QA evidence.",
+      "references": [
+        "D:\\PROJECT\\KINETIC_PENDULUM\\handover\\store_listing\\evidence_optional\\06c_face_fullscreen_actual.png",
+        "D:\\PROJECT\\KINETIC_PENDULUM\\store_listing\\source_art\\synthetic_face.png"
+      ],
+      "role": "Illustrative camera subject, backdrop, and tracking; original app controls/HUD/signature preserved separately in final code-native composition. Not optical performance evidence.",
+      "final_selected_file": "face_fullscreen_camera_illustration.png"
+    }
+  ]
+}

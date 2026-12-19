@@ -1,0 +1,18 @@
+{
+  "git": "NO_GIT_REPO",
+  "sourceFiles": 874,
+  "serial": "emulator-5554",
+  "avd": "POCO_F5_PRO",
+  "api": "36",
+  "installedSha256": "310697c2e3a1c3e17c4c34d7bf10cd10ef41bc976aee37d0a1eccaacf522b45e",
+  "deliveredR3Sha256": "310697c2e3a1c3e17c4c34d7bf10cd10ef41bc976aee37d0a1eccaacf522b45e",
+  "owner": {
+    "count": 3,
+    "sha256": "fbf98d9aa70f6c7468a4a42036ff3b383f662f47526aa1aab6fdd447cbe3e837",
+    "rowHashes": {
+      "08792d4b-c719-4dcb-850d-33a2e25ff565": "61c1f4bc74dc82e482bb6e4c7926f3bb1996e7a282eb09c43643c0e1c8bb9ed2",
+      "caa3c06f-7fe6-4b37-b22a-e20e7f0945a2": "9565b14ea4b2148b1e0d922ee4c6410f1a5de652ee4a22ffc6debb80179ccf56",
+      "f751caa1-14ca-44e0-801b-398ad96e21b2": "e99c2f8e7aa2dfe167430630ee00d2a692e9e24c8215f4c03e3122aefacd9d28"
+    }
+  }
+}

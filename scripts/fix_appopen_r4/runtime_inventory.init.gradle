@@ -1,0 +1,13 @@
+gradle.projectsEvaluated {
+    def appProject = gradle.rootProject.project(':app')
+    appProject.tasks.register('repackRuntimeInventory') {
+        doLast {
+            def rows = appProject.configurations.releaseRuntimeClasspath.resolvedConfiguration.resolvedArtifacts.collect {
+                [group: it.moduleVersion.id.group, name: it.name, version: it.moduleVersion.id.version]
+            }.sort { it.group + ':' + it.name }
+            def out = gradle.rootProject.file('handover/fix_appopen_r4/evidence_optional/runtime_dependencies.json')
+            out.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(rows))
+            println 'Repack runtime dependency inventory written (no credentials).'
+        }
+    }
+}

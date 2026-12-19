@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_ready_quiet">準備完了 · 指の形を変更</string>
+    <string name="hand_strum_attack">演奏中</string>
+    <string name="hand_released">リリース</string>
+    <string name="hand_play_chord">コード再生</string>
+    <string name="hand_release_chord">音を止める</string>
+    <string name="hand_one_role_r3">どちらの手でも自動コード演奏</string>
+    <string name="hand_two_roles_r3">左手 · コード / 右手 · 表現</string>
+    <string name="hand_motion_hint">1～4本の指：演奏・コード変更\n握り拳：コード5 · 5本開く：停止\nボタンや下振りは不要</string>
+    <string name="hand_guide_r3">1～4本の指を少し保持すると自動演奏します。同じ形で音を持続し、指の本数を変えると滑らかにコードが変わります。Play Chordや下振りは不要です。\n\n5本の指を開くと停止します。開いた手を握るとコード5を演奏します。最初から握った手は一度開いて握るまで無音です。\n\n片手モードは左右どちらでも使用できます。両手モードでは左手がコード、右手が音量と明るさを操作します。左手のみでも演奏でき、右手のみでは演奏しません。\n\nPlay Chordは補助ボタンです。Release後は別の指の形で再開します。録画はカメラ、骨格、合成音を使用し、マイクは使用しません。</string>
+    <string name="hand_open_stop">開いた手・停止</string>
+    <string name="hand_fist_five">握る・5</string>
+    <string name="hand_touch_hint">ジェスチャーで自動演奏します。Play Chordは補助です。Release後は指の形を変えて再開します。</string>
+    <string name="hand_chord_row">%1$s → %2$s · %3$s</string>
+    <string name="hand_full_stage">全画面</string>
+    <string name="hand_show_controls">コントロール表示</string>
+    <string name="hand_backing_title">ハーモニー伴奏</string>
+    <string name="hand_backing_hint">任意の機能で、次に演奏するコードから始まります。同じ調と和音に追従し、手を開くか停止すると両方止まります。音量はジェスチャー音に対する比率です。プレビューではミックスを試聴します。</string>
+    <string name="hand_backing_pad">パッド</string>
+    <string name="hand_backing_pulse">パルス</string>
+    <string name="hand_backing_arp">アルペジオ</string>
+    <string name="hand_backing_level">伴奏・ジェスチャーの %1$d%%</string>
+    <string name="hand_backing_volume">伴奏音量</string>
+    <string name="hand_backing_bpm">テンポ・%1$d BPM</string>
+    <string name="hand_backing_tempo">伴奏テンポ</string>
+    <string name="hand_backing_register">音域</string>
+    <string name="hand_backing_low">低音 −2</string>
+    <string name="hand_backing_warm">暖かい −1</string>
+    <string name="hand_backing_same">同じ</string>
+    <string name="hand_backing_brightness">伴奏の明るさ</string>
+    <string name="hand_backing_instrument">伴奏の楽器</string>
+    <string name="hand_gallery_open">自分の録画</string>
+    <string name="hand_gallery_actions">録画オプション</string>
+    <string name="hand_delete_title">録画を削除しますか？</string>
+    <string name="hand_delete_body">この端末から %1$s を削除しますか？元に戻せません。</string>
+    <string name="hand_delete_failed">録画を削除できませんでした。保存先で削除が許可されていない可能性があります。</string>
+</resources>

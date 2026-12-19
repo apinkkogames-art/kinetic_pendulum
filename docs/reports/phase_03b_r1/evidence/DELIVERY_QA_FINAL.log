@@ -1,0 +1,7 @@
+{"stage": "layout_qa_DELIVERY_FINAL", "exitCode": 0, "seconds": 737.02}
+{"stage": "export_ui_DELIVERY_FINAL", "exitCode": 0, "seconds": 217.12}
+{"stage": "talkback_qa_DELIVERY_FINAL", "exitCode": 0, "seconds": 51.05}
+{"stage": "BUILD_LEGACY_DELIVERY_FINAL", "exitCode": 0, "seconds": 1.8}
+{"stage": "INSTALL_LEGACY_TEST", "exitCode": 0, "seconds": 0.22}
+{"stage": "NATIVE_LEGACY_DELIVERY_FINAL", "exitCode": 0, "seconds": 137.7}
+COMPLETE_EXECUTED_QA_OWNER_UAT_PENDING

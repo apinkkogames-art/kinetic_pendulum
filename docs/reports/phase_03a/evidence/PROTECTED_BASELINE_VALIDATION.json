@@ -1,0 +1,17 @@
+{
+  "baselineFiles": 1845,
+  "missing": [],
+  "changedExisting": [
+    "app/src/main/java/com/kineticmusic/pendulum/audio/AudioEngine.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/data/Storage.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/gl/KineticGlScene.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/gl/PendulumSurface.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumViewModel.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/video/NativeMp4Renderer.kt",
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/InstrumentPrograms.kt",
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/Music.kt"
+  ],
+  "allOtherBaselineFilesUnchanged": true,
+  "git": "NO_GIT_REPO"
+}

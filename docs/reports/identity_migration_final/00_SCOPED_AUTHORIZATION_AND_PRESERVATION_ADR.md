@@ -1,0 +1,15 @@
+# FINAL R3 — scoped owner authorization and credential-control update
+
+17–18 November 2026, Asia/Jakarta. Task type: implementation, identity migration, local QA and delivery. Invoked owner task: `C:\Users\apinkkoo\Downloads\CODEX_FINAL_R3_KINETIC_ARKHDEV_PACKAGE_FIREBASE_ADMOB_PRIVACY_POLICY.md`; SHA-256 `55a6c7b1499e84e5d91af8755d2dd1f9b9bfb5568239df228e15f4e4b5ebdea5`. The owner explicitly requested execution, then physical POCO only, confirmed Native/Interstitial/App Open only, and added OWNER KEYSTORE CREDENTIAL CONTROL. The owner also explicitly rejected a custom16-character password minimum; it has been removed from the interactive script. No new product phase, redesign, dependency upgrade or Play operation is authorized.
+
+The latest owner task supersedes obsolete 00C-only gates and previous old-AdMob/old-developer decisions for this isolated copy only. Authority/history remains unchanged. Source input `D:\PROJECT\KINETIC_PENDULUM` remains read-only. Work copy `D:\PROJECT\KINETIC_PENDULUM_ARKHDEV_NEW_APP` was absent before copy; no newer work was overwritten. No Git repository was present and no Git command was executed.
+
+The source already contains Hand/Face, three-layer mixer, monetization and Firebase, beyond the root historical roadmap. Preserve the actual latest baseline and the cold-process-only 4-second maximum App Open startup rule in monetization_final/09; do not restore 08C warm-return behavior. Ad policy, audio/renderer, storage/schema, assets and export source are unchanged.
+
+Physical-only steering supersedes the initial emulator requirement. One AVD was started before that steering, then stopped without running QA or saving a snapshot. All reported native tests are on physical POCO 24069PC21G / API36 / 4096-byte pages. No device-wide network/display/volume/security settings were changed. Standard per-install USB approval was accepted for the new app/test package only.
+
+Credential control: an automatic RSA4096 key had already been created before the later owner instruction. Its password is DPAPI-encrypted for this Windows user, not known/confirmed to the owner. It is not the final key. Earlier evaluation artifacts signed with it are quarantined, not renamed as final. Final signing now requires exactly `D:\PROJECT\KEYSTORES\kinetic_arkhdev_upload.jks`, alias `kinetic_arkhdev_upload`, CN/O Arkh Dev. The prepared PowerShell script requests typed approval, hidden owner passwords and never overwrites an existing key. No new final key is created without that interaction.
+
+Owner UAT PENDING. PLAY_UPLOAD_AUTHORIZED=false. No external Console, policy website, listing, account or app-ads.txt modification.
+
+Latest final-key disposition: PASS owner-controlled key created interactively and signed local artifacts independently validated. Owner receipt confirms hidden manual credentials and successful build; SHA-256 03:29:A5:C2:3B:A8:28:FB:EB:92:1F:54:64:FC:74:03:91:CB:EF:52:AE:00:56:5F:2F:AB:FA:3B:43:EE:91:F9. Encrypted backup remains an owner action.

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_data">プライバシーとデータ</string>
+    <string name="privacy_local">カメラ入力は端末内で処理されます。プロジェクトと録画は端末に保存され、共有時は選んだファイルだけが送信されます。音楽機能はオフラインで使えます。</string>
+    <string name="privacy_google">Google UMPで広告のプライバシー設定を管理します。Google AdMobは、選択内容と適用される設定に応じて、広告配信や無効なトラフィックの防止に端末・ネットワーク情報とローカルストレージを使用する場合があります。</string>
+    <string name="privacy_manage">広告プライバシーを管理</string>
+    <string name="privacy_ump_availability">設定が必要かは Google が判断します。現在ここで利用できる公式フォームはありません。</string>
+    <string name="privacy_consent_error">広告プライバシーを更新できませんでした。音楽は利用できます。</string>
+    <string name="privacy_retry">更新を再試行</string>
+    <string name="privacy_policy_pending">プライバシーポリシーを開く</string>
+</resources>

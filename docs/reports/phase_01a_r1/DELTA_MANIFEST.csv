@@ -1,0 +1,194 @@
+path,action,sha256,bytes,reason
+.gitignore,ADD,df9bfc353eed3a8b6d03c94ba9aa05c4150545190f562ae2c8a95a974396aa71,69,Native alpha source/build configuration
+app/build.gradle.kts,ADD,d8da66b15ee0058609040630c31fea778e4a991d60c47db26df1cbe5f3cd876a,1609,Native alpha source/build configuration
+app/schemas/com.kineticmusic.pendulum.data.CreationDatabase/1.json,ADD,471f028866522761bb80d1adeabb801cd1dfe11bc3be527bdb45996db490fbcd,1824,Native alpha source/build configuration
+app/src/main/AndroidManifest.xml,ADD,bcd33bf47628c8c8d9f08e29f3f6932a27d74279e9b9cd8f13ab949a4dca5abe,831,Native alpha source/build configuration
+app/src/main/java/com/kineticmusic/pendulum/audio/AudioEngine.kt,ADD,def73e0ac65851a2aacee13e29d4812291be80c96078c452bbca1468993b5b2b,6717,Native alpha source/build configuration
+app/src/main/java/com/kineticmusic/pendulum/data/Storage.kt,ADD,09608ca878f2d59127aaa9b264eeef03513efc88a76a46679ede503874cc2969,3630,Native alpha source/build configuration
+app/src/main/java/com/kineticmusic/pendulum/gl/PendulumSurface.kt,ADD,4d7b8616f4cc9786b2bfbef023d091ac2518a55f96f79ff3ec5edb320723a2d3,4747,Native alpha source/build configuration
+app/src/main/java/com/kineticmusic/pendulum/MainActivity.kt,ADD,a193fe21d8f0bc0016347c1e581dba59c3161f3bdc9a04f89d4139954ae974b1,2628,Native alpha source/build configuration
+app/src/main/java/com/kineticmusic/pendulum/PendulumApplication.kt,ADD,c881b7ae3a07a8e79d00659f05bbbc25df2dea30af61fa8ce7841bebc3743a13,505,Native alpha source/build configuration
+app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt,ADD,e55747dc3c86e9140aecc0b0a01e52a248fbc2e57eacb2dd0059fa7261305bce,27369,Native alpha source/build configuration
+app/src/main/java/com/kineticmusic/pendulum/ui/PendulumViewModel.kt,ADD,0aa077d03874467da497018d147747b120a02c0e72c360e055f024342e115e34,5797,Native alpha source/build configuration
+app/src/main/res/drawable-nodpi/bg_hear_motion.webp,ADD,6110647f1c4cf10f14f624aec5fccc20692ab46af0b968068fe9d96fa87b98ad,284528,Exact copy of approved original project export; source map recorded
+app/src/main/res/drawable-nodpi/bg_shape_sound.webp,ADD,d575e303cbac296122d43f0f82143091fc1f844cf71435117a8bc95bab204b62,273154,Exact copy of approved original project export; source map recorded
+app/src/main/res/drawable-nodpi/bg_share_creation.webp,ADD,4ed572a4e9ccac6e66b59654f769ba63fcb482974eb75c6aad4b19bd9a7bed8b,265456,Exact copy of approved original project export; source map recorded
+app/src/main/res/drawable-nodpi/brand_mark.png,ADD,dd16e6b75cd512e9e69827bce74355b021f85c783f0eeecdb3c00f463c7d4e2e,68798,Exact copy of approved original project export; source map recorded
+app/src/main/res/drawable-nodpi/home_atmosphere.webp,ADD,5c84fce4ce3cbd6bb43305c674d9fdeff6e463cf0a76f200844570b0c88c563f,125212,Exact copy of approved original project export; source map recorded
+app/src/main/res/drawable-nodpi/home_creations.webp,ADD,97eb13563ef212dfcf7d5e2a6776931a303080a2aea5d671916a1c523d73a155,57006,Exact copy of approved original project export; source map recorded
+app/src/main/res/drawable-nodpi/home_hero.webp,ADD,200c62463b8fc90bbcf47becf98407183b64ee68af29aba6c6af7a16c7bc2b1d,85218,Exact copy of approved original project export; source map recorded
+app/src/main/res/drawable-nodpi/home_templates.webp,ADD,a6560acfd42355e7a59b455cfacfd30eeebf95e0281414bbab05e1f3dfc645c6,31264,Exact copy of approved original project export; source map recorded
+app/src/main/res/drawable-nodpi/onboard_hear.webp,ADD,d26b0e106ba7e768f8bfe60a21513bdeb6c86d265c833325e6f91bd37e650e36,186930,Exact copy of approved original project export; source map recorded
+app/src/main/res/drawable-nodpi/onboard_shape.webp,ADD,6276376bfd35a18ea8d41ce2a815b708ec85d3d5bcc1eac3f41c28c765f1057a,201658,Exact copy of approved original project export; source map recorded
+app/src/main/res/drawable-nodpi/onboard_share.webp,ADD,d048343f07fe8b2d3d63a705f8ed11583e8a69adceead482642cb9ec0fc07a71,172842,Exact copy of approved original project export; source map recorded
+app/src/main/res/values/strings.xml,ADD,f293a392cbb6023c1e258beeac311dba79f9d8e21d523503c63277ce7fbffe87,7727,Native alpha source/build configuration
+app/src/main/res/values/styles.xml,ADD,1747615cff5c74723db8d8b9684cadcd55c6c01d2c3864ae0739c8de47c7606e,478,Native alpha source/build configuration
+app/src/main/res/values-b+zh+Hant/strings.xml,ADD,816fdc93fcd24acf6a0e5731b22cd6ced62106f33be7e344f82440b955710e45,5609,Native alpha source/build configuration
+app/src/main/res/values-de-rDE/strings.xml,ADD,bcb8df22d2832625fb3515a75705a12c1819ee965bf117aca5ad03f12e163772,6179,Native alpha source/build configuration
+app/src/main/res/values-es-rES/strings.xml,ADD,77efb6c603dd9db4dd0bbdf00d7b55ff2ff4dfc856b3f718132dd5ffc03929fb,6116,Native alpha source/build configuration
+app/src/main/res/values-fr-rFR/strings.xml,ADD,a9dee9546dab60776ced939bfef38f7656af61c01a1d0fcdc60ffddda9215336,6307,Native alpha source/build configuration
+app/src/main/res/values-ja-rJP/strings.xml,ADD,ac5978cd2d248c14279f7b24b6bf8d2b3b342a3939e3c465093f33f44f953157,6541,Native alpha source/build configuration
+app/src/main/res/values-ko-rKR/strings.xml,ADD,67087077ba08a73746a624df9da70873ef08151b01dfa01fe27ce6d6ac8b0109,6235,Native alpha source/build configuration
+app/src/main/res/values-pt-rBR/strings.xml,ADD,f61ab13c17c60306d5dcd691fc1b197016482f5aee8e71f06eb4dac5d62cfd1c,6147,Native alpha source/build configuration
+app/src/main/res/xml/locales_config.xml,ADD,215d2b05feb14fd914e88abdcc467aeff963275791257ecd234809768b9cd942,418,Native alpha source/build configuration
+build.gradle.kts,ADD,ad2c5857c680bbc3e1ea7536678a044e4c677779ae4e3ff7e65b0255a2bef9da,311,Native alpha source/build configuration
+docs/drafts/v1_1/ADR_01A_R1_OWNER_AUTHORIZATION.md,ADD,3066890fc0108995577b933b12d39532aff5db3d392d0799668804c702ba2c1f,1669,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/01_PHASE_01A_R1_IMPLEMENTATION_REPORT.md,ADD,01ce4986ed86f1bb77f798d2cd0ba8e333cfad1f94fe08bc118acf5446b42ec4,9872,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/02_ARCHITECTURE_AND_TIMELINE_ADR.md,ADD,72ac15057b083f85438905df377a31e79fe3771515455686257027653e564286,10447,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/03_BUILD_AND_SMOKE_RESULTS.md,ADD,5129c34ffab66ee7d9ff12c5faab6cf3798456d79f0473ce2f86a28a631564d7,8775,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/04_OWNER_EMULATOR_UAT_CHECKLIST.md,ADD,e04b6a9904e372d5c7945e5d8ae5c7319fbf7d22332c7e34267d743993657029,4864,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/05_NEXT_PHASE_SCOPE.md,ADD,3a8b1a0e8a5b528dbdc8b690ec12a04fa7557a142bf1d40d0856618dd9264a94,1885,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/author_translation_candidates.py,ADD,0c72afc4ae1d93ca3c37566a9c99b12ab64599c847367beef9d5b585c9ce2565,20984,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/BASELINE_INVENTORY.json,ADD,f75c01ac6b501e088acc398df2127e855e930b09616812ca6b869248c38d46b3,51771,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/BUILD_DELIVERY.log,ADD,3e80fec81638992db0c37c4b110e50d0f6835af85caab09f6a1e9d70f6343ee6,4530,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/BUILD_FINAL.log,ADD,84796234a5abc11d54cd939574db2e6b639ce0d8a78f38e6c29409360b3aef59,4549,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/BUILD_FINAL_SAMPLE_POSITION.log,ADD,8b5314c5755b780e5a7dc9685b265b6eeb601c9fdb5d2b91ff4cdbb601d0601d,4530,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/BUILD_HANDOVER.log,ADD,b455cc0ad208f40598715fe89e222e412f237611ac4b5325d9ceb7fded923b0e,4530,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/BUILD_INITIAL.log,ADD,b4fa11c2be3abb7fb30a2dd083e6d5ed7900e549854dbb96cd52c4963aa17792,5764,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/BUILD_LINT.log,ADD,6429a97acd17e759417108e180fd23a8a11aa05945804603557e9b9cdadcb2c5,7644,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/BUILD_RELEASE_CANDIDATE.log,ADD,ec19c6d2b6cd2d4d0051f2b6ed601f089f5b035ca51b64b9da2a2c3edb4f7791,4626,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/BUILD_SECOND.log,ADD,27dc305215a74f1c5329efccf7a312bae5f6c0caab95b10a9ccd3a49f7204879,4032,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/BUILD_VERIFIED.log,ADD,591ce1b44769c23a55ad3599db75a4fe61d56a08f5f6515898601267d921c21b,4700,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/capture_emulator_audio.py,ADD,19640f1dd2df1de661dd60a89c11799d6ce37b86470023271ada51ea5dd288d0,2852,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/APK_SIGNATURE.txt,ADD,6ce2aaa6fbdeb1e704b8d90800035981a00c0d0d5a35e97dbead165862f1d31d,329,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/APP_LOGCAT.txt,ADD,3ae0b181cac9cbc764e75d8bfb1b7b53f9094846408afffafaefaa93903451ab,1423,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/AUDIO_CAPTURE_RESULTS.json,ADD,037603221a114d6428b998e05ca2959a7510f2eee3b57741c5ca74521ec42272,256,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/AUDIOFLINGER.txt,ADD,abf4a097bd290186f1a5570c1a05c01237b6dcaef4803983b50871a1826c6106,19745,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_controls_edited_360.png,ADD,70ca4a061a52161a40758b388e5dcce265f5c5317bae9dd4fd2845d13a864d4d,105144,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_controls_edited_360.xml,ADD,d8af382dcc153b29000d027a8bb339c172e76fd0af94f94f8ae446b38de9bade,17035,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_dirty_german_360.png,ADD,bfe21003ea5109f05741c0e496382edb69266b09219bc5888b0d842bfa9938dc,97708,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_dirty_german_360.xml,ADD,d15930988b9dcb2f7b1be8d1faeabe03f0e845109e2a70769be9e4e9fb9f3443,15267,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_dirty_visual_360.png,ADD,a2790fe4528fc7765e21f5187bf398b1a0311755af0f54f57725a8218838f557,95031,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_dirty_visual_360.xml,ADD,f5de7f8c7ab7fb554b66c3411b55afbfcbf59790b227a9a9bf521d0aefaec962,15203,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_final_pause_a_360.png,ADD,f29b129ade25986ec442aaf99a30b43f2992a79d911ee1eb5b5c79fd693fb5a3,118085,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_final_pause_a_360.xml,ADD,6d5e2732526b61eb352ebe4271d96019f6c9009f5a9c16a15980bbb68a95c2a9,16646,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_final_pause_b_360.png,ADD,13340add69f7547789b57eab30d79b01d710844f8883e3ee2150b539f25edda4,114554,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_final_pause_b_360.xml,ADD,6d5e2732526b61eb352ebe4271d96019f6c9009f5a9c16a15980bbb68a95c2a9,16646,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_final_play_a_360.png,ADD,c88b5f1360a0d00681203c73d4e3d1188e4f5d89533a70b169414c38f03f4deb,112255,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_final_play_a_360.xml,ADD,213128bd927fe0ca255f919102b32104bbf95226f7f844707b6aa12fa0c66014,16645,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_final_play_b_360.png,ADD,7110760dd93e1dc3875231b0a95dadd5610c05ab0c1e508e12f1230b9068d93b,113107,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_final_play_b_360.xml,ADD,213128bd927fe0ca255f919102b32104bbf95226f7f844707b6aa12fa0c66014,16645,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_idle_360.png,ADD,5e3c92afd7e7c3daf9e5ee40eecbd2809cc31c62cc1bb2e04f5b6272dc41dfec,91727,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_idle_360.xml,ADD,3d297a6ca0c7b8809bda6d7a982dc1a7bd516c18673ab8e8b7468e2dd50e7379,18067,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_key_scale_delta_360.png,ADD,c0004f729b78ec51fdbffb22ab8aecc90a45ce6d7b80c99468e0240ad9ec3340,104698,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_key_scale_delta_360.xml,ADD,928108c8bcc23a306cdb6049f5cb27d4740a5ef5b0e20a54353f3ec8aba34565,17024,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_pause_a_360.png,ADD,9e8b09e415ff0339bbb01fd74b1acf6d25b6be3729832f1a428e8235756a14c3,110216,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_pause_a_360.xml,ADD,d197a93bc9dfc41a1c38b6b397e0c5f6d3a3313b3908fe8eb81dda2cec139605,18483,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_pause_b_360.png,ADD,627e5ce8d9b4e6403f1b04d74c6791eb91441b867a7cd1791e37e46ba2d37771,107128,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_pause_b_360.xml,ADD,d197a93bc9dfc41a1c38b6b397e0c5f6d3a3313b3908fe8eb81dda2cec139605,18483,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_play_a_360.png,ADD,21f414372324f431ef7b8d06095b4dccb3166870225a667fcdaaf53a584b9623,98148,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_play_a_360.xml,ADD,a8c1c4ab91598d17df7b063a601d3930e605f16ea68d707c5e12618260621991,18068,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_play_b_360.png,ADD,613912d62603772742b26befb34866d473ae4437e422420359f55bf47a9c1e4e,97528,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_play_b_360.xml,ADD,15dd9714c1c8744581ec3e7b76113c84b05088990502d6a18f0c10fd1765f6bb,18480,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_reopened_360.png,ADD,11b04c23dd38185bca96b5bd3aeec8f16ce4ef3252ce830bb184ba4f64f0ccda,100159,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_reopened_360.xml,ADD,73805e95bb587def2d8e1eede5014806f33ac840c57965e4e40176f852386263,18104,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_saved_360.png,ADD,d4deb0593f0122032b5485bcbf90ab67fc8b9fedcb7e1c55c58c255ad7059a5a,103937,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/composer_saved_360.xml,ADD,51a5f802f96e110e804876405779fadbaa381659d1cc2ca75a9bdd9fdb4fff1e,16644,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/creations_saved_360.png,ADD,dd0d939bee29ab92b0edb754bcf5b00490940931142daeff1256a600984263bf,49972,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/creations_saved_360.xml,ADD,399ef3c3c87cdffd5b89ab4dd8bd5e0d960c3e5cb6d8a83ce37c5946218291c1,16110,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_background_paused_360.png,ADD,27052162cba5f417f470616c6986b1b312ddf68ed64ef6b176d5b2f7fd156230,103776,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_background_paused_360.xml,ADD,d0b19d4f458f9ab141f935a470db5230175d4fb9bf26438d662914ac7ccc9a12,17694,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_creations_after_delete_360.png,ADD,0a55091c770a27a212d296991e490f5acc95402375b267e35562ca6358e80519,49350,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_creations_after_delete_360.xml,ADD,58ba2daa5d6f824e2f0822db73b6ba3f36d36fbeb78719025c2d3102d9fca1eb,16110,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_creations_two_360.png,ADD,b763a37561cad40c6c024441c1fb87b49bd2bb536d8e94982ff081760e7536fd,65154,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_creations_two_360.xml,ADD,42961c4d48b4e44bf2099544f837b517c998d5e05ee3b24dfa7808360dd6dbf0,20484,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_default_eight_ball_393.png,ADD,ae63ac1816f5df7c73e6b615cb876d2e79cdc4260a11e54cd1f617d72868a4ad,114468,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_default_eight_ball_393.xml,ADD,af97c73d9ec396ddb6aef9f2798914cae06139c2aa91926e08dcc4c4f1e6e3cb,18080,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_delete_confirmation_360.png,ADD,2210d2a50957e98a70e3cfb370f708d407378ca7d90fd64c950ae6b9012e75b1,72550,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_delete_confirmation_360.xml,ADD,ef3ef63c1c29018e04574a7fda26f20add211d25f478fc41e4ad1312aeb458bb,5960,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_dirty_after_locale.png,ADD,3fafa3003fe00786263da2f3374e8cf8aa8005c490b8631bdf05cb0c1aaa3352,102472,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_dirty_after_locale.xml,ADD,a5221698a5760ea9ce00f88e1244db3d7a3751382de25c625a4a00aa3d30179d,14791,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_dirty_before_locale.png,ADD,dfea3d5e26fa60da8683bf080dee385845e21bd1db95f1f35e52757b5da34c99,87816,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_dirty_before_locale.xml,ADD,968274a7d12f9f38f46ed3c9875a25b2579233841cd41347126e3da1bdc8a0c5,14791,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_dirty_german_font13.png,ADD,204e57e3d3ac6c66399793c742700e68069b12cb4efbbd376610f5b42f7c8a3d,102401,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_dirty_german_font13.xml,ADD,9eea56f444c8f15a194e153bad758fbcb01d7ec9d6ff8ea4a6e7c10bd4fa6d18,14839,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_home_393.png,ADD,dc83cffbb188ab65cf4b8f5b50c1688eae2425009840ce173ec37ef4fa406904,336905,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_home_393.xml,ADD,6d4c462258ec2c2d75096b589bece9aea0929a50224ebdc437c771ff2911e271,20595,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_home_393_font13.png,ADD,8371528a963787406c7128da79d2436f25a645e5dcac0b5d1bf9a4bc98bc5fb3,336922,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_home_393_font13.xml,ADD,20f2785eb4439300f27f37278f728a669b0901200bc9f3b8f5a0ce86f837c32d,20198,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_home_final_393.png,ADD,47158afa602116f9873b49e90be0a7ead7b8e29b6bf74a6cca227384a63c9b2e,329349,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_home_final_393.xml,ADD,6d4c462258ec2c2d75096b589bece9aea0929a50224ebdc437c771ff2911e271,20595,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_offline_template_reset_393.png,ADD,83c3e3b0391ea546ea968ed0df8df90bae2c5a07b2975f180c785f2a32b1e5ee,106059,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_offline_template_reset_393.xml,ADD,72716fad25674ddac7ddf1fa5e4e6339d406215eafe8ffb9fe1f307c3dc02937,18079,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_onboarding_hear_393_font13.png,ADD,f9b49393e3934e86b8c5386bf841a26c2a6d581046c578a90b6cfb31a9fb1e95,328331,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_onboarding_hear_393_font13.xml,ADD,7c1ab46c6d456a6be684e0d8bb512717958e96e2967e51af6595b3e83659794a,8869,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_onboarding_shape_393_font13.png,ADD,3b873cf07ef2d6c02652fb63255044eb5b95093010653d2625eeafd851c12bb8,324348,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_onboarding_shape_393_font13.xml,ADD,4df0ee51986c1cd2e0b22082e74a5fb31c6a140cc96524a445364156d5572907,8869,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_onboarding_share_393_font13.png,ADD,bc53c5b3bcfd07125e8123b6938e29c69ee897ecd0242b2ae8e3dabb9b8cec3a,331285,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_onboarding_share_393_font13.xml,ADD,382faabba7ea46cb0b7dfbe3e4f713c481a96a4a0d0be588c813112b7d9956b9,8908,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_pause_a_360.png,ADD,fb0bbd22787fb311393c308ed78fee11f7daeceb7f6e4f6ccba6c88c3ef111fc,108873,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_pause_a_360.xml,ADD,d0b19d4f458f9ab141f935a470db5230175d4fb9bf26438d662914ac7ccc9a12,17694,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_pause_b_360.png,ADD,0c8f8101f745d5b560b55e966da15de80bd36da9b1fee3098f5d143dd1c43337,104952,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_pause_b_360.xml,ADD,d0b19d4f458f9ab141f935a470db5230175d4fb9bf26438d662914ac7ccc9a12,17694,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_play_a_360.png,ADD,702ae3b757d3813cfd38722133511751e225769365ffcdccca57805eccc4f1b9,102850,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_play_a_360.xml,ADD,83766824a3495074cae723e78446c62e774195621312632cb1f98741b7bea7c6,17693,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_play_b_360.png,ADD,8d08a9a736a68eff4133ea57ae851840705a65ccc42e979ddccbcf0cdd848e8c,103571,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_play_b_360.xml,ADD,83766824a3495074cae723e78446c62e774195621312632cb1f98741b7bea7c6,17693,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_room_reopened_after_restart_393.png,ADD,4e65d5488b1f5ebc577832e1dfe2082a2d523d398ee9fb9b14c29e10ec0bb608,106664,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_room_reopened_after_restart_393.xml,ADD,2acc4b57cb05ef0ef4e497277547662e3255c748b1a1bd548c8cd5c3fca1f1f9,17703,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_system_locale_german_393.png,ADD,464a9307a65572de74cf4b7e85d6883b4ea084a1daa56db48c42964a64513833,101010,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/delivery_system_locale_german_393.xml,ADD,6001b5f0565d14aaa67d08331747e7b84f079e8b046947f1b945a0e6653b3bfb,16371,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/emulator_output.wav,ADD,8addb2b6ae7ba830273d8b7357407fe9092b7034c1e24776cd18749f287caf4b,963880,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/final_exact_frame_paused.png,ADD,9c204959dc76a142fb343830db707ac8f153428073006b8504a65739a859c888,119160,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/final_exact_frame_paused.xml,ADD,1a3ce0c07469cbab9e8c5046b19fcf36142f79027abc2d90f67a9bc2881954f6,17705,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/final_exact_frame_playing.png,ADD,79b78ed3eebe14c086f194bd205886b24ae93a470f28aa5ea5673114fa6b8234,119364,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/final_exact_frame_playing.xml,ADD,15cc987b35e57064a2a7f56458ea8410958b5ff83ce01a3d2a618154c47b4a35,17704,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/final_offline_room_save.png,ADD,06167ba8711419b6e25989d51f79bb609632fa2c0f520f65cad9497292efc75d,118221,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/final_offline_room_save.xml,ADD,1a3ce0c07469cbab9e8c5046b19fcf36142f79027abc2d90f67a9bc2881954f6,17705,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/home_360.png,ADD,13ebc787a5e55d73c027f88c371defc60d52d0024c480d0b013c5cf28059c57b,295140,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/home_360.xml,ADD,4f05d78189236ec8029e06f4879cbf5d8b5740b37bb2fd7675e9540d36ed2efe,20196,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/initial_emulator_system_anr.png,ADD,94b202ec205a4200821986eed841dab2569d103a1e3adefcc4c6815203a9081b,349586,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/initial_system_ui_anr.xml,ADD,ed4c0064b3769d660ed3b2936a4ab698e7712dc88a17e04dc1b4740c4d20cdea,4437,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/JVM_RESULTS.xml,ADD,eb3df69feaadbba4006d272b7e639b2aec6001d52d31011acb2ee162926d29ef,688,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_de_DE_360_font13.png,ADD,af47e8c639c15c5ca13a9f9c33576efc5bb17c5daa99574e4997e5a8263a9ec3,101358,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_de_DE_360_font13.xml,ADD,2bf98e073720e0b1cc82f0f447aedc6fcc1af4b2686b7cba7f6797a535bee911,15941,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_es_ES_360_font13.png,ADD,13587a921883f03228dcddd31dc75aae7583e8bdd8152103fd94c9ac90a5231e,97213,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_es_ES_360_font13.xml,ADD,6a894485773477cc2ac06230fce88e8bef15f3efe733c95afe71e9d791851908,15944,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_fr_FR_360_font13.png,ADD,fc3810d2d8fec4f296eb4f0a972d06e7e8ab25b1a1d0c3efb09cafa6b7d86ee5,101338,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_fr_FR_360_font13.xml,ADD,08c86569f00d9240168135c79612954fce017bab28c4fbb4a803243f9d4279a4,15959,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_ja_JP_360_font13.png,ADD,5a3e002cd0d8e09d4470976fb60bc7d97494e59d836390bbfb5e94101bd876e8,108245,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_ja_JP_360_font13.xml,ADD,1b53fd0807ec46dc16bf793ecd7879b3128183bad7454ca4aa7307d61b945942,15956,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_ko_KR_360_font13.png,ADD,a0bb61ffb3b83012caf8ba9dfa35a1a6780fb5171a0ef9a9b010d75e6377ab50,89344,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_ko_KR_360_font13.xml,ADD,0e819bcfb2a7459d7a80f12dc17fc1a850493b74af3ad366ea838c1ae1b9de64,15921,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_pt_BR_360_font13.png,ADD,8a57ed5b9cf1f88af5eea46037b7ea19c23eca725bf0ae63783622b4d70ccd64,100670,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_pt_BR_360_font13.xml,ADD,e522643f7bfe101ae122272c718ee7c33e255f1a8f0c9f9fd29ea1f8c2ecce05,15937,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_zh_Hant_360_font13.png,ADD,1ed1b2867bced5c2b24ddc949ccc95683769e02d2bd21c110fabad1cfde4dfa1,105512,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/language_zh_Hant_360_font13.xml,ADD,30150c6861fd7d9236283f0e1d11fea8e52f0b94d2b9bc17c79e5e004f346474,15895,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/LINT_RESULTS.txt,ADD,4cab01c9285523199c0a61e9f8db3daf4ed25c58c074a5c67c043d1683e63415,10830,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/LOCALE_RESULTS.json,ADD,50ecab71acc7ae4993fddd793a72572c06be1ba5474543bc1e1ea879d0193c33,803,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/offline_saved_reopen_play.png,ADD,7db2b51e28af64cdb21ee671c6b7f986ef285aa85d696d1f1d8b244d78ba8662,104584,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/offline_saved_reopen_play.xml,ADD,83766824a3495074cae723e78446c62e774195621312632cb1f98741b7bea7c6,17693,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/onboarding_hear_360.png,ADD,6e4e5ab4b79e9b4a9bec3ed336184c34a8cb0b22b6b80989b8c24a402d7e7d57,303449,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/onboarding_hear_360.xml,ADD,4f551e8f5975b35aacfdfc18a6c5aeae513b57ad50400046dfc8dc44605c683b,8866,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/onboarding_shape_360.png,ADD,5f654b3a04fafd9b73002aec6f5ca3cfce4211d83744742dc6145b9c3f4d7e57,300716,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/onboarding_shape_360.xml,ADD,2bbd05e41b46015e013c5ec86e3a290adb47f6d88b35bd4cbab5ddb4e6921d8a,8867,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/onboarding_share_360.png,ADD,093edf8adbe3811fdc5ff3427afa096898a9133f55b95d95aeeb157777950d64,307075,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/onboarding_share_360.xml,ADD,9d0be0af633a6763975da81cbacfe84e7c67c1164f1a202e0fe9a73b3abad09b,8905,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/ROOM_PERSISTENCE_RESULTS.json,ADD,c5eafcf611f23ae31eaf18e9e3cc7af3609667315f208f465f8df41057cb6427,550,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/SCENE_AND_TRANSPORT_RESULTS.json,ADD,d9701cfbc610981368498d48b3961d21022d6aeca063be42f8055678b89d1cf3,1098,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/settings_german_360.png,ADD,e7993bc5ab02ed8187314182760df7bad6d25482e7160f4bd7a9b32d3890a8ef,90179,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/settings_german_360.xml,ADD,516ea7dcc1b9c5bf6fb7f275523da967fc9a1b5a0d25b38ae48bd51c7681f483,15940,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/template_cyan_constellation.png,ADD,92b73d6d3174e2790805cb9caefe7df54075d0249a70c230fa970760b36e3573,109147,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/template_cyan_constellation.xml,ADD,861077b39f23bc9442b5bcc47e62d2f24d5a91e2032f31235ba5aeb63d8b89f6,18071,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/template_glass_garden.png,ADD,31bbf82625ec3b63d927ebedd0e4c54ba915beca3ad8bc4b8049598d49c95472,91778,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/template_glass_garden.xml,ADD,df6c284adf68ef50792a816fc4abf384c45dddafbea8e83ed629a47ec644de5e,18066,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/template_magenta_current.png,ADD,52a6d29d350d7f2995c6fb04233feddead6bbba4a6e514bbb094655a4f27354f,97914,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/template_magenta_current.xml,ADD,4c129e4c1bb353e8f21a04a73846524b330bc3021bf4346b94cde3432f7d9da6,18069,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/TEMPLATE_RESULTS.json,ADD,e471836c1ba935a6fa31700b5aa733657a1a75906343c36032e3ac83461ad138,384,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/template_violet_cascade.png,ADD,d2e65d145652602badc9d2f1647dbf492f8c5401a8c5d085a2071a0cf0d8f8d0,104507,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/evidence/template_violet_cascade.xml,ADD,ce742f88ed2461ba7f6045d2ef9eeb4e3f7c7ddbcd96bdd33789f5711663f6b8,18072,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/native_smoke.py,ADD,b3ff962f0147d43cebac89e2bb7e038c91a0685491c50b86e78cb1bc482d8fce,2132,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/OWNER_PHASE_PROMPT.md,ADD,5ce57130a8b480934a6128fe6c6bc85989b6c75f1c5fc06d20ec62c9aee4931d,20878,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/package_delta.py,ADD,e53e6229b1bcf459b17f95bbd8e98e48438cdec260378b483512765a3b1b704c,6926,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/PROTECTED_HASH_COMPARISON.csv,ADD,1c944a207049406757c43572db26dde9d356a167a02dcc0bc1db78daeb9a0890,50693,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/RUNTIME_ASSET_MAP.json,ADD,5b66915d6133b4a3e487c11bc98dc1e97f958475cbb1f0f8655e88d7e8c2af9c,1054,"Phase authorization, report, validation or native evidence"
+docs/reports/phase_01a_r1/SMOKE_RESULTS.json,ADD,e8461bb1d0609b76376590592881fd6a4978cd7f152d0c0fff7bf0855a8abb7e,1522,"Phase authorization, report, validation or native evidence"
+gradle/wrapper/gradle-wrapper.jar,ADD,7d3a4ac4de1c32b59bc6a4eb8ecb8e612ccd0cf1ae1e99f66902da64df296172,43764,Native alpha source/build configuration
+gradle/wrapper/gradle-wrapper.properties,ADD,6d60ea7be11e3126648fa4c91dbbea132594db77a36b7e3720751f7ee74db08d,341,Native alpha source/build configuration
+gradle.properties,ADD,ace829ab535237ab59b420bd318229757cb666dd68182912e950c438ccfbe500,128,Native alpha source/build configuration
+gradlew,ADD,b187b4c52e749f5760afdd6fadc31b2a98ad35fb249bf0dff03b72650f320409,8733,Native alpha source/build configuration
+gradlew.bat,ADD,1d297e00bd21de3ace22b4d7f2de1f9dfa858883d66bbf7c1ccbecccec8f4f3b,2937,Native alpha source/build configuration
+music/build.gradle.kts,ADD,9b76d20392ffb23bce7e3a72eae25da1c6bd2a5bad8dcffccf36b2e86d68d7a3,112,Native alpha source/build configuration
+music/src/main/kotlin/com/kineticmusic/pendulum/music/Music.kt,ADD,a52383866a2fa4445a0fac474340ccd3909502f34a0f8022cb8cc24aa7d6fd90,5766,Native alpha source/build configuration
+music/src/test/kotlin/com/kineticmusic/pendulum/music/TimelineTest.kt,ADD,11502f1dc5a1ef7f0c4a7c3b560929e5debd531835dfaedd68532a6d0c743f48,2135,Native alpha source/build configuration
+settings.gradle.kts,ADD,5f9dabba8c2a23c9da97e000ca662ddc49615e13e4464f24b3197c73fe6507f3,299,Native alpha source/build configuration

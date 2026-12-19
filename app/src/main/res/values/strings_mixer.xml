@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mixer_mode">Instrument mode</string>
+    <string name="mixer_single">Single</string>
+    <string name="mixer_layered">Layered</string>
+    <string name="mixer_single_hint">One instrument plays every note, including chords.</string>
+    <string name="mixer_melody">Melody</string>
+    <string name="mixer_harmony">Harmony</string>
+    <string name="mixer_atmosphere">Atmosphere</string>
+    <string name="mixer_layer_name">%1$d · %2$s</string>
+    <string name="mixer_program_description">%1$s instrument</string>
+    <string name="mixer_layer_volume">Layer volume</string>
+    <string name="mixer_volume_description">%1$s volume</string>
+    <string name="mixer_mute">Mute</string>
+    <string name="mixer_solo">Solo</string>
+    <string name="mixer_mute_description">Mute %1$s</string>
+    <string name="mixer_solo_description">Solo %1$s</string>
+    <string name="mixer_silent">All layers are silent. Check Mute, Solo and levels.</string>
+    <string name="mixer_solo_hint">Solo plays only soloed layers. Mute always silences a layer.</string>
+    <string name="mixer_procedural_hint">Balls route in groups of three: (1, 4, 7, 10), (2, 5, 8, 11), (3, 6, 9, 12).</string>
+    <string name="mixer_score_hint">Score layers 1–3 use their corresponding mixer instruments.</string>
+    <string name="mixer_editor_layer">Layer %1$d · %2$s · %3$s</string>
+</resources>

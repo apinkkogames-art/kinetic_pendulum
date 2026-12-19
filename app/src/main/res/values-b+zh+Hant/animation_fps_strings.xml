@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Draft translation; native-language owner review pending. -->
+    <string name="animation_fps_title">動畫影格率 (FPS)</string>
+    <string name="animation_fps_auto">自動</string>
+    <string name="animation_fps_30">30 FPS</string>
+    <string name="animation_fps_60">60 FPS</string>
+    <string name="animation_fps_auto_description">自動（建議）</string>
+    <string name="animation_fps_30_description">30 FPS（流暢／省電）</string>
+    <string name="animation_fps_60_description">60 FPS（高）</string>
+    <string name="animation_fps_hint">流暢播放會依裝置調整。影片匯出仍為30 FPS。</string>
+    <string name="animation_fps_target">目標 ~%1$.0f FPS</string>
+    <string name="animation_fps_auto_target">自動（建議）· 目標 ~%1$.0f FPS</string>
+    <string name="animation_fps_measured">螢幕 %1$.0f Hz · GL繪製 ~%2$.0f FPS</string>
+    <string name="animation_fps_measuring_display">螢幕 %1$.0f Hz · 測量中…</string>
+    <string name="animation_fps_measuring">測量中…</string>
+    <string name="animation_fps_reduced">無法維持60 FPS，正在調整為 ~%1$.0f FPS。</string>
+    <string name="animation_fps_limited">此裝置的影格輸出受限。</string>
+</resources>

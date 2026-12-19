@@ -1,0 +1,279 @@
+{
+  "app_testDebugUnitTest": {
+    "tests": 103,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "app_testReleaseUnitTest": {
+    "tests": 103,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "music_test": {
+    "tests": 137,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "lint_debug": {
+    "Warning": 119
+  },
+  "lint_release": {
+    "Warning": 120
+  },
+  "music_execution": "UP-TO-DATE: unchanged sources; 137 existing results, not a fresh run",
+  "watermark_native_result.json": {
+    "badge": {
+      "violet": 11489,
+      "cyan": 8790,
+      "magenta": 0
+    },
+    "canvas_profiles": [
+      {
+        "violet": 670,
+        "cyan": 570,
+        "magenta": 0,
+        "width": 720,
+        "height": 1280,
+        "opposite_corner": false,
+        "white_background": false
+      },
+      {
+        "violet": 723,
+        "cyan": 582,
+        "magenta": 0,
+        "width": 720,
+        "height": 1280,
+        "opposite_corner": false,
+        "white_background": true
+      },
+      {
+        "violet": 665,
+        "cyan": 569,
+        "magenta": 0,
+        "width": 720,
+        "height": 1280,
+        "opposite_corner": true,
+        "white_background": false
+      },
+      {
+        "violet": 717,
+        "cyan": 588,
+        "magenta": 0,
+        "width": 720,
+        "height": 1280,
+        "opposite_corner": true,
+        "white_background": true
+      },
+      {
+        "violet": 1515,
+        "cyan": 1171,
+        "magenta": 0,
+        "width": 1080,
+        "height": 1920,
+        "opposite_corner": false,
+        "white_background": false
+      },
+      {
+        "violet": 1583,
+        "cyan": 1256,
+        "magenta": 0,
+        "width": 1080,
+        "height": 1920,
+        "opposite_corner": false,
+        "white_background": true
+      },
+      {
+        "violet": 1505,
+        "cyan": 1182,
+        "magenta": 0,
+        "width": 1080,
+        "height": 1920,
+        "opposite_corner": true,
+        "white_background": false
+      },
+      {
+        "violet": 1572,
+        "cyan": 1265,
+        "magenta": 0,
+        "width": 1080,
+        "height": 1920,
+        "opposite_corner": true,
+        "white_background": true
+      },
+      {
+        "violet": 2174,
+        "cyan": 1658,
+        "magenta": 0,
+        "width": 1280,
+        "height": 720,
+        "opposite_corner": false,
+        "white_background": false
+      },
+      {
+        "violet": 2218,
+        "cyan": 1701,
+        "magenta": 0,
+        "width": 1280,
+        "height": 720,
+        "opposite_corner": false,
+        "white_background": true
+      },
+      {
+        "violet": 2177,
+        "cyan": 1653,
+        "magenta": 0,
+        "width": 1280,
+        "height": 720,
+        "opposite_corner": true,
+        "white_background": false
+      },
+      {
+        "violet": 2236,
+        "cyan": 1693,
+        "magenta": 0,
+        "width": 1280,
+        "height": 720,
+        "opposite_corner": true,
+        "white_background": true
+      },
+      {
+        "violet": 1554,
+        "cyan": 1198,
+        "magenta": 0,
+        "width": 1080,
+        "height": 1080,
+        "opposite_corner": false,
+        "white_background": false
+      },
+      {
+        "violet": 1626,
+        "cyan": 1284,
+        "magenta": 0,
+        "width": 1080,
+        "height": 1080,
+        "opposite_corner": false,
+        "white_background": true
+      },
+      {
+        "violet": 1553,
+        "cyan": 1203,
+        "magenta": 0,
+        "width": 1080,
+        "height": 1080,
+        "opposite_corner": true,
+        "white_background": false
+      },
+      {
+        "violet": 1624,
+        "cyan": 1287,
+        "magenta": 0,
+        "width": 1080,
+        "height": 1080,
+        "opposite_corner": true,
+        "white_background": true
+      }
+    ],
+    "outside_watermark_pixels_unchanged": true,
+    "encoder": "c2.android.avc.encoder",
+    "video_samples": 90,
+    "audio_packets": 141,
+    "duration_us": 3021000,
+    "encoded_frames": [
+      {
+        "violet": 604,
+        "cyan": 405,
+        "magenta": 0,
+        "time_us": 0
+      },
+      {
+        "violet": 592,
+        "cyan": 409,
+        "magenta": 0,
+        "time_us": 1510500
+      },
+      {
+        "violet": 586,
+        "cyan": 399,
+        "magenta": 0,
+        "time_us": 2921000
+      }
+    ],
+    "status": "PASS_NATIVE_CANVAS_AND_ENCODED_MP4_OWNER_UAT_PENDING",
+    "hand_face": "Shared ExportSignature callsites inspected; camera recording not rerun",
+    "owner_data_read_or_written": false
+  },
+  "layouts_native_result.json": {
+    "mode": "layouts",
+    "run_label": "layouts_1795180983046",
+    "cases": [
+      {
+        "requested_width_dp": 360,
+        "width_dp": 360,
+        "font_scale": 1
+      },
+      {
+        "requested_width_dp": 360,
+        "width_dp": 360,
+        "font_scale": 1.2999999523162842
+      },
+      {
+        "requested_width_dp": 393,
+        "width_dp": 393,
+        "font_scale": 1
+      },
+      {
+        "requested_width_dp": 393,
+        "width_dp": 393,
+        "font_scale": 1.2999999523162842
+      }
+    ],
+    "installed_apk_sha256": "35f91a7f0774fbbc325deb2d3f5a24bec28e42f71863c2656e1b51c7bb8483ed",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "title_about_native_result.json": {
+    "status": "PASS_NATIVE_ABOUT_FOUR_CONFIGURATIONS",
+    "package": "com.akrh.mlb_guide.fixr3qa",
+    "cases": [
+      {
+        "evidence": "handover/title_music_r5/evidence_optional/native_layouts/layouts_1795180983046/layout_360_1.0.json",
+        "title_bounds": "[88,560][1049,776]",
+        "title_fully_present_in_native_tree": true
+      },
+      {
+        "evidence": "handover/title_music_r5/evidence_optional/native_layouts/layouts_1795180983046/layout_360_1.3.json",
+        "title_bounds": "[88,584][1049,826]",
+        "title_fully_present_in_native_tree": true
+      },
+      {
+        "evidence": "handover/title_music_r5/evidence_optional/native_layouts/layouts_1795180983046/layout_393_1.0.json",
+        "title_bounds": "[81,520][1020,619]",
+        "title_fully_present_in_native_tree": true
+      },
+      {
+        "evidence": "handover/title_music_r5/evidence_optional/native_layouts/layouts_1795180983046/layout_393_1.3.json",
+        "title_bounds": "[81,542][1052,764]",
+        "title_fully_present_in_native_tree": true
+      }
+    ],
+    "share_copy_locales": [
+      "values",
+      "values-de-rDE",
+      "values-fr-rFR",
+      "values-es-rES",
+      "values-ja-rJP",
+      "values-ko-rKR",
+      "values-pt-rBR",
+      "values-b+zh+Hant"
+    ],
+    "production_data_touched": false,
+    "global_settings_changed": false
+  },
+  "initial_native_attempts": {
+    "layouts_native.log": "FAIL: old 3.5s timing raced four-second startup/demo ad",
+    "layouts_r7_native.log": "PARTIAL: old visual runner waited for demo dismissal; final corrected title layout workflow PASS"
+  },
+  "prior_R4_limits": "Legacy Hand readiness and API30 Pause remain owner/device UAT pending; no fixes in title scope."
+}

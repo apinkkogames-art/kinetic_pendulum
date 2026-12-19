@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_right_only">Main droite détectée — montrez la GAUCHE pour les accords</string>
+    <string name="hand_switching">Changement de caméra…</string>
+    <string name="hand_choose_destination">Votre vidéo est prête. Choisissez où l’enregistrer.</string>
+    <string name="hand_destination_body">Choisissez la galerie ou un autre emplacement. Un seul fichier est enregistré.</string>
+    <string name="hand_save_gallery">Enregistrer dans la galerie</string>
+    <string name="hand_choose_location">Choisir un emplacement</string>
+    <string name="hand_saving">Enregistrement de la vidéo…</string>
+    <string name="hand_save_failed">Échec. La vidéo vérifiée reste disponible pour réessayer.</string>
+    <string name="hand_rendering_audio">Création de l’audio synthétisé…</string>
+    <string name="hand_muxing">Assemblage de la caméra et du son…</string>
+    <string name="hand_verifying">Vérification de la vidéo et du son…</string>
+    <string name="hand_live_roles">1 main : chaque main joue les accords. 2 mains : GAUCHE accords, DROITE volume et brillance.</string>
+    <string name="hand_chord_legend">Doigts → degré / accord. La banque B ajoute VI et VII.</string>
+    <string name="hand_guide_r2">Une main : 1–5 doigts, pouce compris, maintiennent un accord. Fermez la main ou quittez le cadre pour arrêter. Chaque main fonctionne. Deux mains : GAUCHE accords, DROITE volume par la hauteur et brillance horizontalement. Droite seule : montrez la gauche. Banque A : I–V. Banque B : VI, VII, I, IV, V. Réglez son et mode sans fermer la caméra. Vidéo avec caméra, squelette et synthèse, sans microphone. Le selfie est en miroir.</string>
+    <string name="hand_no_music">Aucun accord audible enregistré. Jouez avec un volume supérieur à zéro puis recommencez. Aucune vidéo muette enregistrée.</string>
+</resources>

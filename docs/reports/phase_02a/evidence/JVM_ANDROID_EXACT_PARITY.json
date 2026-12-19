@@ -1,0 +1,14 @@
+[
+  {
+    "template": "magenta_current",
+    "hostSha256": "d00a4dc9853cf07d4892e9ca4f88a087f89b83bc807c0ceec3d3bab01af632f0",
+    "nativeSha256": "d00a4dc9853cf07d4892e9ca4f88a087f89b83bc807c0ceec3d3bab01af632f0",
+    "identical": true
+  },
+  {
+    "template": "glass_garden",
+    "hostSha256": "8bbbba45e94becb4c551d9c370588ed99e4cc786d6e96f97fcd2891f0c37b91d",
+    "nativeSha256": "8bbbba45e94becb4c551d9c370588ed99e4cc786d6e96f97fcd2891f0c37b91d",
+    "identical": true
+  }
+]

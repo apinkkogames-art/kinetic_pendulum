@@ -1,0 +1,61 @@
+path,action,bytes,sha256,reason
+README.md,MODIFY,4862,26e35e854b027fe3cfdf8fc6397a2261c985ece0a4c4300756c4a94427f38423,R5 authorized source/icon/report/tooling
+app/src/androidTest/java/com/kineticmusic/pendulum/OptimizedUiVerification.java,MODIFY,25188,5ed5aad16574845e9e775b83823d4bffd592e6d76c105f9a05eba2188b18aef0,R5 authorized source/icon/report/tooling
+app/src/main/AndroidManifest.xml,MODIFY,3115,a1a594d41a948131d4eb71863337d5f1f255ca60642655fbe97165e3135fdeb8,R5 authorized source/icon/report/tooling
+app/src/main/assets/information/privacy_status.txt,MODIFY,2192,4d0bb5c8e037aef4ea5a8cb57068dda0d3e2a214f4471ce7750bca52ebcd589d,R5 authorized source/icon/report/tooling
+app/src/main/assets/information/terms_status.txt,MODIFY,894,13cd3f8c869a643cfc27710daa5e8c670a96dd653a2de6416d33d372be523165,R5 authorized source/icon/report/tooling
+app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt,MODIFY,43875,ad4dd7307c8b4c032eccb588928e91abbeedc2d6288870663b1d325a3b38b0b5,R5 authorized source/icon/report/tooling
+app/src/main/res/drawable-nodpi/brand_mark.png,MODIFY,94379,67c368751fa0bbd5a1e880b753f2520f2881738638ac7bb42fb0af4e25fc4d26,R5 authorized source/icon/report/tooling
+app/src/main/res/drawable-nodpi/brand_mark_foreground.png,ADD,127851,9544801d3035439798fbbdbac23bcfe3ffa2388518df95b0c57246d20604ccde,R5 authorized source/icon/report/tooling
+app/src/main/res/drawable-nodpi/ic_launcher_foreground.png,ADD,66949,6feb258c17467c3b5579ffb379978559c57fb52d0dc18607fe5ca85e30f4c764,R5 authorized source/icon/report/tooling
+app/src/main/res/drawable/ic_launcher_monochrome.xml,ADD,1243,61835dd2be93b7be094974fc113226effe8d6a86d563b518f7c1ae329317c8e1,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml,ADD,267,d0b7050d918713b6bd1598265d44b6553aecc667db9be269c11c75b61521ca75,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml,ADD,267,d0b7050d918713b6bd1598265d44b6553aecc667db9be269c11c75b61521ca75,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml,ADD,338,a9476ffa50e6412caac2a41c3dbc2df366c90e27dccdc9ce9b6346dd90be998c,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-anydpi-v33/ic_launcher_round.xml,ADD,338,a9476ffa50e6412caac2a41c3dbc2df366c90e27dccdc9ce9b6346dd90be998c,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-hdpi/ic_launcher.png,ADD,5973,681a096bb1ed5a89a68fabd948bf946c542cb91805fe66402fa5ad30b0c1426b,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-hdpi/ic_launcher_round.png,ADD,6292,853051e6afa3c136f345cc718e58b27ab8bc3c170b4ec796d0c871c6dc040725,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-mdpi/ic_launcher.png,ADD,3424,bb7f7daebe70ad2bcc36363d3ace5f556d6003b335c30c2e3d8e7a266b095c4c,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-mdpi/ic_launcher_round.png,ADD,3628,35cfdb722464049914afb3d91a06a744aac3dfba8a0c2a7f563be851dd8b29dc,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-xhdpi/ic_launcher.png,ADD,9138,fcb48251ea0418ab19a8bdb3116d4ef8130127f9b7be444924944b896cbd9a19,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-xhdpi/ic_launcher_round.png,ADD,9878,b7b1d4f37ea58beb40a8056a6d13e2b2bdd05c4d6255fb02478a2da014cc6af2,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-xxhdpi/ic_launcher.png,ADD,16601,4b589c867f480e87ce63bc1ca5c18daa1515a706f2a11245fffaf67aa86d8a9e,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png,ADD,17778,7285a7458139755767eb513ed95eea300b53015afe7cddf871bf50655abcc14a,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,ADD,25001,fdc355423d205a470c2c1336f14db106da31f7c1503f177f8b6ef827e8f063bd,R5 authorized source/icon/report/tooling
+app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png,ADD,26700,a0088e693b298e5813a8024fbaf16fe6ecbd4f9bdcc519539dd5d5ab58950e47,R5 authorized source/icon/report/tooling
+app/src/main/res/values-b+zh+Hant/strings_r3.xml,MODIFY,2207,4ef6458897000a5ac9879c8ac22339be62222ea4f72a54454490029e27bbd10a,R5 authorized source/icon/report/tooling
+app/src/main/res/values-de-rDE/strings_r3.xml,MODIFY,2350,532481f7373413a5fb9afa800db3d7449d10b8dd4af713034b1abb505aa5116b,R5 authorized source/icon/report/tooling
+app/src/main/res/values-es-rES/strings_r3.xml,MODIFY,2352,65f6ef46f58b4ccfb32d5458b34efd4327ba3b8b24f402640d143ea53141845c,R5 authorized source/icon/report/tooling
+app/src/main/res/values-fr-rFR/strings_r3.xml,MODIFY,2405,44dbca806d08fdf339bd45c23f5633258ce37bf3a093973ab8ae3ecf32b647b1,R5 authorized source/icon/report/tooling
+app/src/main/res/values-ja-rJP/strings_r3.xml,MODIFY,2512,f367577d15f3e644046d063ae3a4536e7efc92c5e2fb90e3f569f3c24e1779ef,R5 authorized source/icon/report/tooling
+app/src/main/res/values-ko-rKR/strings_r3.xml,MODIFY,2336,fef89948a9d624d6422392cab0570ba9a891547ea7f30a44f1e109e6f9e1d84e,R5 authorized source/icon/report/tooling
+app/src/main/res/values-pt-rBR/strings_r3.xml,MODIFY,2344,2f918caa8c50fcfa35852ee8a4426494823042591d312f14646d30818bfca025,R5 authorized source/icon/report/tooling
+app/src/main/res/values/launcher_colors.xml,ADD,118,29ec3b59e040c403a593d65ed0ea50ef87732ecc96387353219f42824c611130,R5 authorized source/icon/report/tooling
+app/src/main/res/values/strings_r3.xml,MODIFY,2241,53ff06366d7bb2cd81d6ac4ef212b0d01a026fcc820dc231d3d2ad2ee892e06b,R5 authorized source/icon/report/tooling
+design/export/previews/kinetic_music_mark_24.png,MODIFY,1399,f165a8f900e949050e8f29c1288d68ef97a09461d1028f18987c5eba81b2e19f,R5 authorized source/icon/report/tooling
+design/export/previews/kinetic_music_mark_48.png,MODIFY,2798,60cc91c1add57e783dc5c0d7963c1337212d522fa610d21ef9567d195b491825,R5 authorized source/icon/report/tooling
+design/export/previews/kinetic_music_mark_512.png,MODIFY,94379,67c368751fa0bbd5a1e880b753f2520f2881738638ac7bb42fb0af4e25fc4d26,R5 authorized source/icon/report/tooling
+design/source/brand/kinetic_music_mark.svg,MODIFY,3060,b97c2a3710e69c0fb7ca30875def8152f650cc8e38159fb0c781128a4abdcb6f,R5 authorized source/icon/report/tooling
+docs/reports/arkhdev_r5/00_SCOPED_AUTHORIZATION_ADR.md,ADD,4078,b4bfc699ce5d3ced9025845bad61b72a0c7653e9013b7a63fac2f2c874a5f1be,R5 authorized source/icon/report/tooling
+docs/reports/arkhdev_r5/02_SIGNING_INVESTIGATION.md,ADD,4036,7f5315283d809a127cdf0b1941f5aaf44a13136da293d02d757eef3a011ea0ca,R5 authorized source/icon/report/tooling
+docs/reports/arkhdev_r5/04_ADS_QA_MATRIX.csv,ADD,132,aec49a36de726f2a7657add8842e06299db563b02c6232e205380c896f1ae73d,R5 authorized source/icon/report/tooling
+docs/reports/arkhdev_r5/07_OWNER_UAT_CHECKLIST_ID.md,ADD,4270,74c9882e841270b883e309efe674a1d82fee5b2ae64b00a4531c3dbc9cab23b1,R5 authorized source/icon/report/tooling
+docs/reports/arkhdev_r5/EVIDENCE_INDEX.csv,ADD,15048,0d8db4178790b469ddc918d9229744259042b99e43ab5a163fed6aba2175f361,R5 authorized source/icon/report/tooling
+docs/reports/arkhdev_r5/R5_FINAL_OWNER_HANDOVER.md,ADD,12031,7eb4641252676643d876e389baf1f11e66a92bd4eb880c68ad128ef44b5c4089,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/Owner-Sign-R5.ps1,ADD,4842,7cef21a1c0a472d11256db4814d3828dcf20f837df63d982037e6177ddea4d5b,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/VerifyBundle.java,ADD,2995,7bcefa92fa254c4488c707c55dd81d051677e0605fea4f7a04507790a9f95a2a,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/audit_release.py,ADD,11693,e03906fa1599948203132580dbb4673a0904988168977fe80da27d0e90e1c8de,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/export_icon.py,ADD,6143,fcb7ca2d5c8ba860ff88d99eb1e1201c1cd671360f0224eab0ea2e7aad020707,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/finalize.py,ADD,22957,e3509fc1d8e45d1eb93a6f47d77acee3b754e676a19e2b290602912037e75580,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/physical_qa.py,ADD,3406,41f6e086ef44b6ef3b8b38585fa475798f2a1affeb17f49d97e405517efc9173,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/preferences_integrity.py,ADD,3333,d7eef54d6e2eca6502abd6a7b6cf7ded43be26576ff9287dda5b69c34a646acd,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/preflight.py,ADD,1099,23f562c3d0e7b6a0ac57efca1605fe0841dac9f0cd59a121a4ea3c6f03c6cbeb,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/refresh_text.py,ADD,3817,d7870efd904c649364130a95b2cd4fe0012dd001fc31bf9e285b1e1d87168504,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/source_audit.py,ADD,2611,44f437551855d87e8c60acf768c2f0a7806eda87346bd80ddcd062e2db98adad,R5 authorized source/icon/report/tooling
+scripts/arkhdev_r5/ui_smoke.py,ADD,6285,1f44b5585280fac3072c619d906d7c2f61836e340c3a6b0df8812cc5171b9ee8,R5 authorized source/icon/report/tooling
+store_listing/assets/app_icon_512.png,MODIFY,94379,67c368751fa0bbd5a1e880b753f2520f2881738638ac7bb42fb0af4e25fc4d26,R5 authorized source/icon/report/tooling
+handover/arkhdev_r5/AAB_VERIFICATION.json,ADD,8332,356856adaee80674e859edf75ab5c23405a26e49c3815a5f5ab8f45c8c9ec621,Required concise R5 handover / production icon
+handover/arkhdev_r5/R5_FINAL_OWNER_HANDOVER.md,ADD,12031,7eb4641252676643d876e389baf1f11e66a92bd4eb880c68ad128ef44b5c4089,Required concise R5 handover / production icon
+handover/arkhdev_r5/icon/Kinetic_ARKHDEV_PLAY_ICON_512.png,ADD,94379,67c368751fa0bbd5a1e880b753f2520f2881738638ac7bb42fb0af4e25fc4d26,Required concise R5 handover / production icon
+handover/arkhdev_r5/icon/kinetic_music_mark_master.svg,ADD,3060,b97c2a3710e69c0fb7ca30875def8152f650cc8e38159fb0c781128a4abdcb6f,Required concise R5 handover / production icon
+docs/reports/arkhdev_r5/ALL_CHANGES.csv,ADD,9707,c8c888f0742ca7144d7e7ecb30d5137a04dae5b3d61dc0e3b225f5e041ecc017,Scoped source diff index

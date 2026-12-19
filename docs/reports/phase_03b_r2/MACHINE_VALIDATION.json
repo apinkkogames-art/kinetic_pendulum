@@ -1,0 +1,87 @@
+{
+  "totalTests": 42,
+  "tests": [
+    {
+      "name": "com.kineticmusic.pendulum.music.FullCatalogTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": "2026-11-13T07:21:20.851Z"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.OfflineWavTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": "2026-11-13T07:21:24.410Z"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.RealtimeAudioTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": "2026-11-13T07:22:47.084Z"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.RemediationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": "2026-11-13T07:22:47.454Z"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.ScoreEditorTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": "2026-11-13T07:22:52.816Z"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.SongArrangementTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": "2026-11-13T07:22:53.117Z"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.TimelineTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": "2026-11-13T07:22:56.577Z"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.VideoTimelineTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": "2026-11-13T07:22:57.248Z"
+    }
+  ],
+  "lintErrors": 0,
+  "lintWarnings": 69,
+  "lintCategories": {
+    "UnusedAttribute": 1,
+    "AndroidGradlePluginVersion": 1,
+    "GradleDependency": 6,
+    "ConfigurationScreenWidthHeight": 6,
+    "ModifierParameter": 3,
+    "PluralsCandidate": 2,
+    "DataExtractionRules": 1,
+    "UnusedResources": 39,
+    "IconLauncherShape": 1,
+    "ViewConstructor": 1,
+    "UseKtx": 8
+  },
+  "buildLog": "handover/phase_03b_r2/evidence_optional/BUILD_VERIFIED.log",
+  "buildStatus": "BUILD SUCCESSFUL; :music:test executed on final music source; native-harness-only rebuild afterward",
+  "ownerUat": "PENDING"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "file": "qa_row_112.wav",
+    "bytes": 2880044,
+    "sha256": "c9a6ced51865c5d1967860ec666c2992e8378f178add161ec9034af9b60e896e",
+    "durationSeconds": 15.0,
+    "frames": 720000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.83587646484375,
+    "rms": 0.24383175807499305,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.20131184354364634
+      },
+      "middle": {
+        "frame": 360000,
+        "rms": 0.24916676495582576
+      },
+      "end": {
+        "frame": 672000,
+        "rms": 0.22828617623413897
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "mediaStore": {
+      "_id": "112",
+      "_display_name": "Magenta Current_714a9437.wav",
+      "relative_path": "Music/Kinetic Music/",
+      "is_pending": "0",
+      "_size": "2880044",
+      "mime_type": "audio/x-wav"
+    },
+    "uri": "content://media/external_primary/audio/media/112",
+    "provenance": "Only original bundled templates / new explicitly named 02A QA creations; baseline had no audio exports."
+  }
+]

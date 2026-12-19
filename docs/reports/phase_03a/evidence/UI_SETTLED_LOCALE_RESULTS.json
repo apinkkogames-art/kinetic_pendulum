@@ -1,0 +1,14 @@
+[
+  {
+    "locale": "de-DE",
+    "widthDp": 360,
+    "fontScale": "1.3",
+    "libraryAndUseReachable": true
+  },
+  {
+    "locale": "ja-JP",
+    "widthDp": 360,
+    "fontScale": "1.3",
+    "libraryAndUseReachable": true
+  }
+]

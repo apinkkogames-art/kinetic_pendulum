@@ -1,0 +1,45 @@
+{
+  "phase": "08B-R2",
+  "status": "PARTIAL_WITH_EXPLICIT_BLOCKERS",
+  "owner_gate": "PENDING",
+  "apk": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM\\handover\\phase_08b_r2\\Kinetic_Music_Pendulum_08B_R2_testOnly.apk",
+    "bytes": 147956397,
+    "sha256": "dc9119b9a3bafd9ebe5aacc7f8dc3b7be40ac6004fc93a184830b92032276ff5"
+  },
+  "zip": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM\\handover\\phase_08b_r2\\PHASE_08B_R2_LEAN_DELTA.zip",
+    "bytes": 126206,
+    "sha256": "1d13aeeebe3c497752aca507c386367babaf70f2c5dd5878b88514f1fb99df6c"
+  },
+  "manifest": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM\\docs\\reports\\phase_08b_r2\\DELTA_MANIFEST.csv",
+    "bytes": 6621,
+    "sha256": "656a21aa179f88205ebafcb609644e859f0e6f75dcc7a455977c268b211f37b4"
+  },
+  "evidence_index": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM\\handover\\phase_08b_r2\\EVIDENCE_INDEX.csv",
+    "bytes": 301520,
+    "sha256": "cc07fce8d42affaab58b36c1bec066ead28a6a5f4ee0c65c5519b89efe5791fb"
+  },
+  "actions": {
+    "MODIFY": 17,
+    "ADD": 28
+  },
+  "deletions": [],
+  "zip_crc32": "c3dcd657",
+  "all_member_crcs": "PASS",
+  "casefold_duplicates": false,
+  "path_traversal": false,
+  "manifest_membership": "PASS",
+  "per_file_hashes_and_sizes": "PASS",
+  "independent_apk_sha256": "PASS_POWERSHELL_DOTNET",
+  "baseline_files": 366,
+  "unchanged_baseline_files_verified": 349,
+  "baseline_missing": 0,
+  "protected_authority_R1_music_assets_schemas_resources": "PASS",
+  "private_test_registration_and_owner_app_config_in_delta": false,
+  "manifest_self_hash": "Manifest itself independently hashed here; excluded self-row to avoid recursion",
+  "integrity_json": "External to ZIP to avoid recursive ZIP hash; identical copy under docs/reports/phase_08b_r2",
+  "git": "NO_GIT_REPO; no init/commit/push/reset/clean"
+}

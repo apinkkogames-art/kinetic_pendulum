@@ -1,0 +1,32 @@
+[
+  {
+    "section": "Navigation",
+    "normalizedSourceIdentical": true,
+    "sha256": "edfb581dbbca8d331e572bb6edc9f290f4b279740316d645955a8f35950b2c44"
+  },
+  {
+    "section": "Home/cards",
+    "normalizedSourceIdentical": true,
+    "sha256": "5fe261bfdd22a62eb6f6de0f5c17181222a2308397daf6f2f9e57179494b58e8"
+  },
+  {
+    "section": "Onboarding",
+    "normalizedSourceIdentical": true,
+    "sha256": "21ae85219333e9d8b1b9f40f28b7c47ebee9e9b169bba289844d7661be189d0e"
+  },
+  {
+    "section": "Name dialog",
+    "normalizedSourceIdentical": true,
+    "sha256": "8a0110f16c438c84c401792caff6f8b6331a71d886666b24fd30572dfa78e43b"
+  },
+  {
+    "section": "Creations presentation",
+    "normalizedSourceIdentical": true,
+    "sha256": "c6686ad5b06708e4ed39e2a4a85faed54ea9177df308fae1ee35ff7a7483dfe4"
+  },
+  {
+    "section": "Premium dialogs",
+    "normalizedSourceIdentical": true,
+    "sha256": "86dd9496ba67c7eca24bdc16aa9bd7f75575878ae3f301c73f41f074b29230bf"
+  }
+]

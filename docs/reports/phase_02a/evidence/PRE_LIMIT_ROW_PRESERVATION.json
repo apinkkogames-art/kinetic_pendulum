@@ -1,0 +1,14 @@
+{
+  "baselineCount": 4,
+  "currentCount": 5,
+  "allOriginalRowsUnchanged": true,
+  "sameRows": false,
+  "mediaVolumeBefore": {
+    "current": 15,
+    "max": 15
+  },
+  "mediaVolumeNow": {
+    "current": 15,
+    "max": 15
+  }
+}

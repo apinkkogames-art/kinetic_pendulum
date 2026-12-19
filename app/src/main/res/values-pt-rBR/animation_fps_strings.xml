@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Draft translation; native-language owner review pending. -->
+    <string name="animation_fps_title">Taxa de animação (FPS)</string>
+    <string name="animation_fps_auto">Auto</string>
+    <string name="animation_fps_30">30 FPS</string>
+    <string name="animation_fps_60">60 FPS</string>
+    <string name="animation_fps_auto_description">Auto (recomendado)</string>
+    <string name="animation_fps_30_description">30 FPS (Fluidez/Bateria)</string>
+    <string name="animation_fps_60_description">60 FPS (Alta)</string>
+    <string name="animation_fps_hint">A fluidez se adapta ao dispositivo. A exportação de vídeo continua em 30 FPS.</string>
+    <string name="animation_fps_target">Meta ~%1$.0f FPS</string>
+    <string name="animation_fps_auto_target">Auto (recomendado) · Meta ~%1$.0f FPS</string>
+    <string name="animation_fps_measured">Tela %1$.0f Hz · Renderização GL ~%2$.0f FPS</string>
+    <string name="animation_fps_measuring_display">Tela %1$.0f Hz · Medindo…</string>
+    <string name="animation_fps_measuring">Medindo…</string>
+    <string name="animation_fps_reduced">60 FPS não são mantidos; adaptando para ~%1$.0f FPS.</string>
+    <string name="animation_fps_limited">A entrega de quadros é limitada neste dispositivo.</string>
+</resources>

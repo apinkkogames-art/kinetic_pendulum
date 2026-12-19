@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <title>Kinetic Music: Pendulum - Pendulum Gate, R7</title>
+  <desc>Original first-party R7 mark. A violet kinetic arch holds an angled cyan pendulum, with two restrained swing traces. New silhouette; recognizable suspended pivot, rod and weighted bob. Editable SVG, no third-party or generated artwork.</desc>
+  <defs>
+    <linearGradient id="frame" x1="160" y1="356" x2="344" y2="150" gradientUnits="userSpaceOnUse"><stop stop-color="#6035BF"/><stop offset=".46" stop-color="#8854FF"/><stop offset=".72" stop-color="#B779FF"/><stop offset="1" stop-color="#8854FF"/></linearGradient>
+    <linearGradient id="arm" x1="256" y1="164" x2="310" y2="292" gradientUnits="userSpaceOnUse"><stop stop-color="#FCFAFF"/><stop offset=".6" stop-color="#B4F9FF"/><stop offset="1" stop-color="#19F1FF"/></linearGradient>
+    <radialGradient id="bob" cx=".32" cy=".23" r=".82"><stop stop-color="#E4FFFF"/><stop offset=".24" stop-color="#6FF5FF"/><stop offset=".6" stop-color="#19D7F1"/><stop offset="1" stop-color="#16519C"/></radialGradient>
+    <linearGradient id="swing" x1="174" y1="306" x2="325" y2="356" gradientUnits="userSpaceOnUse"><stop stop-color="#8854FF" stop-opacity=".2"/><stop offset=".55" stop-color="#B779FF"/><stop offset="1" stop-color="#19F1FF"/></linearGradient>
+    <filter id="focused-light" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="halo"/><feComponentTransfer in="halo" result="soft"><feFuncA type="linear" slope=".36"/></feComponentTransfer><feMerge><feMergeNode in="soft"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect id="black-underlay" width="512" height="512" fill="#000000"/>
+  <g id="kinetic-arch" filter="url(#focused-light)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M136 368 L212 148 Q224 114 256 114 Q288 114 300 148 L376 368" stroke="url(#frame)" stroke-width="28"/>
+    <path d="M164 390 H348" stroke="#8854FF" stroke-width="10"/>
+    <path d="M182 309 Q224 373 305 350" stroke="url(#swing)" stroke-width="8"/>
+    <path d="M169 337 Q220 403 313 373" stroke="url(#swing)" stroke-width="4" opacity=".65"/>
+  </g>
+  <g id="suspended-pendulum" filter="url(#focused-light)">
+    <path d="M256 166 L310 292" stroke="url(#arm)" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="256" cy="166" r="16" fill="#FCFAFF"/>
+    <circle cx="256" cy="166" r="6" fill="#8854FF"/>
+    <circle cx="310" cy="292" r="38" fill="url(#bob)" stroke="#B4F9FF" stroke-width="2"/>
+    <path d="M286 281 Q292 265 308 266" stroke="#E4FFFF" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

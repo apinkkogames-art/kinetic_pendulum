@@ -1,0 +1,663 @@
+[
+  {
+    "file": "EVIDENCE_UI_custom_saved_15s.wav",
+    "bytes": 2880044,
+    "sha256": "7d2f4b381d0a497bf655f4718e4b974b75bb2daec17fe8cf7d909904892f08a0",
+    "durationSeconds": 15.0,
+    "frames": 720000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.5343017578125,
+    "rms": 0.12275808626167885,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.10703017322978718
+      },
+      "middle": {
+        "frame": 360000,
+        "rms": 0.13144102447449577
+      },
+      "end": {
+        "frame": 672000,
+        "rms": 0.10445452647413882
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "nativeEvidence": {
+      "file": "EVIDENCE_UI_custom_saved_15s.wav",
+      "bytes": 2880044,
+      "sha256": "7d2f4b381d0a497bf655f4718e4b974b75bb2daec17fe8cf7d909904892f08a0",
+      "durationSeconds": 15.0,
+      "frames": 720000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.5343017578125,
+      "rms": 0.12275808626167885,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.10703017322978718
+        },
+        "middle": {
+          "frame": 360000,
+          "rms": 0.13144102447449577
+        },
+        "end": {
+          "frame": 672000,
+          "rms": 0.10445452647413882
+        }
+      },
+      "decoder": "Python wave + struct + array",
+      "mediaStore": {
+        "_id": "139",
+        "_display_name": "02A_QA_CUSTOM_9b5b2af0.wav",
+        "relative_path": "Music/Kinetic Music/",
+        "is_pending": "0",
+        "_size": "2880044",
+        "mime_type": "audio/x-wav"
+      },
+      "uri": "content://media/external_primary/audio/media/139",
+      "source": "Actual native Composer Export WAV UI; first-party template/test creation",
+      "uiResultVerified": true,
+      "metadataSource": "NATIVE_CUSTOM_RESULTS.json"
+    }
+  },
+  {
+    "file": "EVIDENCE_UI_custom_unsaved_15s.wav",
+    "bytes": 2880044,
+    "sha256": "7d2f4b381d0a497bf655f4718e4b974b75bb2daec17fe8cf7d909904892f08a0",
+    "durationSeconds": 15.0,
+    "frames": 720000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.5343017578125,
+    "rms": 0.12275808626167885,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.10703017322978718
+      },
+      "middle": {
+        "frame": 360000,
+        "rms": 0.13144102447449577
+      },
+      "end": {
+        "frame": 672000,
+        "rms": 0.10445452647413882
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "nativeEvidence": {
+      "file": "EVIDENCE_UI_custom_unsaved_15s.wav",
+      "bytes": 2880044,
+      "sha256": "7d2f4b381d0a497bf655f4718e4b974b75bb2daec17fe8cf7d909904892f08a0",
+      "durationSeconds": 15.0,
+      "frames": 720000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.5343017578125,
+      "rms": 0.12275808626167885,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.10703017322978718
+        },
+        "middle": {
+          "frame": 360000,
+          "rms": 0.13144102447449577
+        },
+        "end": {
+          "frame": 672000,
+          "rms": 0.10445452647413882
+        }
+      },
+      "decoder": "Python wave + struct + array",
+      "mediaStore": {
+        "_id": "138",
+        "_display_name": "Untitled melody_fb2a1b73.wav",
+        "relative_path": "Music/Kinetic Music/",
+        "is_pending": "0",
+        "_size": "NULL",
+        "mime_type": "audio/x-wav"
+      },
+      "uri": "content://media/external_primary/audio/media/138",
+      "source": "Actual native Composer Export WAV UI; first-party template/test creation",
+      "uiResultVerified": true,
+      "metadataSource": "NATIVE_CUSTOM_RESULTS.json"
+    }
+  },
+  {
+    "file": "EVIDENCE_UI_glass_final_30s.wav",
+    "bytes": 5760044,
+    "sha256": "8bbbba45e94becb4c551d9c370588ed99e4cc786d6e96f97fcd2891f0c37b91d",
+    "durationSeconds": 30.0,
+    "frames": 1440000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.73333740234375,
+    "rms": 0.21499879198674468,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.17774876450020352
+      },
+      "middle": {
+        "frame": 720000,
+        "rms": 0.21769202084217182
+      },
+      "end": {
+        "frame": 1392000,
+        "rms": 0.18295923215740123
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "nativeEvidence": {
+      "file": "EVIDENCE_UI_glass_final_30s.wav",
+      "bytes": 5760044,
+      "sha256": "8bbbba45e94becb4c551d9c370588ed99e4cc786d6e96f97fcd2891f0c37b91d",
+      "durationSeconds": 30.0,
+      "frames": 1440000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.73333740234375,
+      "rms": 0.21499879198674468,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.17774876450020352
+        },
+        "middle": {
+          "frame": 720000,
+          "rms": 0.21769202084217182
+        },
+        "end": {
+          "frame": 1392000,
+          "rms": 0.18295923215740123
+        }
+      },
+      "decoder": "Python wave + struct + array",
+      "mediaStore": {
+        "_id": "128",
+        "_display_name": "Glass Garden_3bea5704.wav",
+        "relative_path": "Music/Kinetic Music/",
+        "is_pending": "0",
+        "_size": "5760044",
+        "mime_type": "audio/x-wav"
+      },
+      "uri": "content://media/external_primary/audio/media/128",
+      "source": "Actual native Composer Export WAV UI; first-party template/test creation",
+      "uiResultVerified": true,
+      "shareChooser": [
+        "Sharing 1 file",
+        "Glass Garden_3bea5704.wav",
+        "No recommended people to share with",
+        "Quick Share",
+        "Drive",
+        "Messages",
+        "Bluetooth",
+        "Gmail"
+      ],
+      "externalPlayer": [
+        "Glass Garden_3bea5704.wav",
+        "0:30",
+        "Pause video",
+        "0:01",
+        "Open YouTube Music"
+      ],
+      "metadataSource": "NATIVE_EXPORTS.json"
+    }
+  },
+  {
+    "file": "EVIDENCE_UI_magenta_candidate_30s.wav",
+    "bytes": 5760044,
+    "sha256": "d00a4dc9853cf07d4892e9ca4f88a087f89b83bc807c0ceec3d3bab01af632f0",
+    "durationSeconds": 30.0,
+    "frames": 1440000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.83587646484375,
+    "rms": 0.2420413759358703,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.20131184354364634
+      },
+      "middle": {
+        "frame": 720000,
+        "rms": 0.22812658122766782
+      },
+      "end": {
+        "frame": 1392000,
+        "rms": 0.2535848485754272
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "nativeEvidence": {
+      "classification": "Historical first-party candidate UI export; detailed URI not retained in this evidence record. Not used as final acceptance evidence."
+    }
+  },
+  {
+    "file": "EVIDENCE_UI_magenta_final_30s.wav",
+    "bytes": 5760044,
+    "sha256": "d00a4dc9853cf07d4892e9ca4f88a087f89b83bc807c0ceec3d3bab01af632f0",
+    "durationSeconds": 30.0,
+    "frames": 1440000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.83587646484375,
+    "rms": 0.2420413759358703,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.20131184354364634
+      },
+      "middle": {
+        "frame": 720000,
+        "rms": 0.22812658122766782
+      },
+      "end": {
+        "frame": 1392000,
+        "rms": 0.2535848485754272
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "nativeEvidence": {
+      "file": "EVIDENCE_UI_magenta_final_30s.wav",
+      "bytes": 5760044,
+      "sha256": "d00a4dc9853cf07d4892e9ca4f88a087f89b83bc807c0ceec3d3bab01af632f0",
+      "durationSeconds": 30.0,
+      "frames": 1440000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.83587646484375,
+      "rms": 0.2420413759358703,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.20131184354364634
+        },
+        "middle": {
+          "frame": 720000,
+          "rms": 0.22812658122766782
+        },
+        "end": {
+          "frame": 1392000,
+          "rms": 0.2535848485754272
+        }
+      },
+      "decoder": "Python wave + struct + array",
+      "mediaStore": {
+        "_id": "127",
+        "_display_name": "Magenta Current_f734045e.wav",
+        "relative_path": "Music/Kinetic Music/",
+        "is_pending": "0",
+        "_size": "5760044",
+        "mime_type": "audio/x-wav"
+      },
+      "uri": "content://media/external_primary/audio/media/127",
+      "source": "Actual native Composer Export WAV UI; first-party template/test creation",
+      "uiResultVerified": true,
+      "transparentPausePolicy": true,
+      "metadataSource": "NATIVE_EXPORTS.json"
+    }
+  },
+  {
+    "file": "EVIDENCE_UI_premium_magenta_15s.wav",
+    "bytes": 2880044,
+    "sha256": "c9a6ced51865c5d1967860ec666c2992e8378f178add161ec9034af9b60e896e",
+    "durationSeconds": 15.0,
+    "frames": 720000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.83587646484375,
+    "rms": 0.24383175807499305,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.20131184354364634
+      },
+      "middle": {
+        "frame": 360000,
+        "rms": 0.24916676495582576
+      },
+      "end": {
+        "frame": 672000,
+        "rms": 0.22828617623413897
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "nativeEvidence": {
+      "file": "EVIDENCE_UI_premium_magenta_15s.wav",
+      "bytes": 2880044,
+      "sha256": "c9a6ced51865c5d1967860ec666c2992e8378f178add161ec9034af9b60e896e",
+      "durationSeconds": 15.0,
+      "frames": 720000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.83587646484375,
+      "rms": 0.24383175807499305,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.20131184354364634
+        },
+        "middle": {
+          "frame": 360000,
+          "rms": 0.24916676495582576
+        },
+        "end": {
+          "frame": 672000,
+          "rms": 0.22828617623413897
+        }
+      },
+      "decoder": "Python wave + struct + array",
+      "mediaStore": {
+        "_id": "112",
+        "_display_name": "Magenta Current_714a9437.wav",
+        "relative_path": "Music/Kinetic Music/",
+        "is_pending": "0",
+        "_size": "2880044",
+        "mime_type": "audio/x-wav"
+      },
+      "uri": "content://media/external_primary/audio/media/112",
+      "source": "Actual native Composer Export WAV UI; first-party template/test creation",
+      "uiResultVerified": true,
+      "metadataSource": "PREMIUM_UI_RESULTS.json"
+    }
+  },
+  {
+    "file": "EVIDENCE_UI_premium_magenta_30s.wav",
+    "bytes": 5760044,
+    "sha256": "d00a4dc9853cf07d4892e9ca4f88a087f89b83bc807c0ceec3d3bab01af632f0",
+    "durationSeconds": 30.0,
+    "frames": 1440000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.83587646484375,
+    "rms": 0.2420413759358703,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.20131184354364634
+      },
+      "middle": {
+        "frame": 720000,
+        "rms": 0.22812658122766782
+      },
+      "end": {
+        "frame": 1392000,
+        "rms": 0.2535848485754272
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "nativeEvidence": {
+      "classification": "Historical first-party candidate UI export; detailed URI not retained in this evidence record. Not used as final acceptance evidence."
+    }
+  },
+  {
+    "file": "EVIDENCE_UI_retry_after_cancel_15s.wav",
+    "bytes": 2880044,
+    "sha256": "92848e5edd07cd29e1f6314a9c34a8ee2e150b86b4296c52a8b5111d35de9439",
+    "durationSeconds": 15.0,
+    "frames": 720000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.73333740234375,
+    "rms": 0.2206212280205853,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.17774876450020352
+      },
+      "middle": {
+        "frame": 360000,
+        "rms": 0.20341164406157475
+      },
+      "end": {
+        "frame": 672000,
+        "rms": 0.19342534739843775
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "nativeEvidence": {
+      "file": "EVIDENCE_UI_retry_after_cancel_15s.wav",
+      "bytes": 2880044,
+      "sha256": "92848e5edd07cd29e1f6314a9c34a8ee2e150b86b4296c52a8b5111d35de9439",
+      "durationSeconds": 15.0,
+      "frames": 720000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.73333740234375,
+      "rms": 0.2206212280205853,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.17774876450020352
+        },
+        "middle": {
+          "frame": 360000,
+          "rms": 0.20341164406157475
+        },
+        "end": {
+          "frame": 672000,
+          "rms": 0.19342534739843775
+        }
+      },
+      "decoder": "Python wave + struct + array",
+      "mediaStore": {
+        "_id": "133",
+        "_display_name": "Glass Garden_a1fc55a7.wav",
+        "relative_path": "Music/Kinetic Music/",
+        "is_pending": "0",
+        "_size": "2880044",
+        "mime_type": "audio/x-wav"
+      },
+      "uri": "content://media/external_primary/audio/media/133",
+      "source": "Actual native Composer Export WAV UI; first-party template/test creation",
+      "uiResultVerified": true,
+      "metadataSource": "NATIVE_LIFECYCLE_RESULTS.json"
+    }
+  },
+  {
+    "file": "EVIDENCE_UI_saf_15s.wav",
+    "bytes": 2880044,
+    "sha256": "c9a6ced51865c5d1967860ec666c2992e8378f178add161ec9034af9b60e896e",
+    "durationSeconds": 15.0,
+    "frames": 720000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.83587646484375,
+    "rms": 0.24383175807499305,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.20131184354364634
+      },
+      "middle": {
+        "frame": 360000,
+        "rms": 0.24916676495582576
+      },
+      "end": {
+        "frame": 672000,
+        "rms": 0.22828617623413897
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "nativeEvidence": {
+      "file": "EVIDENCE_UI_saf_15s.wav",
+      "bytes": 2880044,
+      "sha256": "c9a6ced51865c5d1967860ec666c2992e8378f178add161ec9034af9b60e896e",
+      "durationSeconds": 15.0,
+      "frames": 720000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.83587646484375,
+      "rms": 0.24383175807499305,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.20131184354364634
+        },
+        "middle": {
+          "frame": 360000,
+          "rms": 0.24916676495582576
+        },
+        "end": {
+          "frame": 672000,
+          "rms": 0.22828617623413897
+        }
+      },
+      "decoder": "Python wave + struct + array",
+      "actualFilename": "02A_QA_saf_7f99e8ff.wav",
+      "actualLocation": "Download/ (selected by system DocumentsUI)",
+      "equivalentDocumentUriInferredFromSelectedPath": "content://com.android.externalstorage.documents/document/primary%3ADownload%2F02A_QA_saf_7f99e8ff.wav",
+      "callbackUriCaptured": false,
+      "metadataSource": "NATIVE_SAF_LAYOUT_RESULTS.json"
+    }
+  }
+]

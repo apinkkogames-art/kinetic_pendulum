@@ -1,0 +1,203 @@
+{
+  "pauseSceneCrop": [
+    0,
+    320,
+    786,
+    820
+  ],
+  "pausedScenePixelsIdentical": true,
+  "nativeMatrix": [
+    {
+      "file": "matrix_composer_360_font100.png",
+      "px": [
+        720,
+        1560
+      ],
+      "expected": [
+        720,
+        1560
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_sound_selector_360_font100.png",
+      "px": [
+        720,
+        1560
+      ],
+      "expected": [
+        720,
+        1560
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_root_selector_360_font100.png",
+      "px": [
+        720,
+        1560
+      ],
+      "expected": [
+        720,
+        1560
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_scale_selector_360_font100.png",
+      "px": [
+        720,
+        1560
+      ],
+      "expected": [
+        720,
+        1560
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_composer_360_font130.png",
+      "px": [
+        720,
+        1560
+      ],
+      "expected": [
+        720,
+        1560
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_sound_selector_360_font130.png",
+      "px": [
+        720,
+        1560
+      ],
+      "expected": [
+        720,
+        1560
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_root_selector_360_font130.png",
+      "px": [
+        720,
+        1560
+      ],
+      "expected": [
+        720,
+        1560
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_scale_selector_360_font130.png",
+      "px": [
+        720,
+        1560
+      ],
+      "expected": [
+        720,
+        1560
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_composer_393_font100.png",
+      "px": [
+        786,
+        1704
+      ],
+      "expected": [
+        786,
+        1704
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_sound_selector_393_font100.png",
+      "px": [
+        786,
+        1704
+      ],
+      "expected": [
+        786,
+        1704
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_root_selector_393_font100.png",
+      "px": [
+        786,
+        1704
+      ],
+      "expected": [
+        786,
+        1704
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_scale_selector_393_font100.png",
+      "px": [
+        786,
+        1704
+      ],
+      "expected": [
+        786,
+        1704
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_composer_393_font130.png",
+      "px": [
+        786,
+        1704
+      ],
+      "expected": [
+        786,
+        1704
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_sound_selector_393_font130.png",
+      "px": [
+        786,
+        1704
+      ],
+      "expected": [
+        786,
+        1704
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_root_selector_393_font130.png",
+      "px": [
+        786,
+        1704
+      ],
+      "expected": [
+        786,
+        1704
+      ],
+      "correctSize": true
+    },
+    {
+      "file": "matrix_scale_selector_393_font130.png",
+      "px": [
+        786,
+        1704
+      ],
+      "expected": [
+        786,
+        1704
+      ],
+      "correctSize": true
+    }
+  ]
+}

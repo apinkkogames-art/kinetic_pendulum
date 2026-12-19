@@ -1,0 +1,9 @@
+# Compatibility / open gates — no successor execution
+
+**PARTIAL · OWNER UAT PENDING.** Final optical retest: `OWNER_CONFIRMS_CONTROLS_CALIBRATION_HEAD_GUIDE_READY_APPROPRIATE; FINAL_MOUTH_LOUDNESS_CONTRAST_PENDING_LISTENING`. Initial owner feedback confirms smile/brows, but rejects intermittent silence during head turns and low sound level; final source addresses those and adds requested illustrated instructions/readiness feedback. Read scoped timing ADR and latest feedback before further fixes.
+
+Open acceptance items: final head/mirror semantics, neutral release and mouth/fill optical reliability; all ten musical aesthetics; revised loudness/distortion on actual output route; face contour placement in encoded frames; conservative optical A/V origin/drift; <250 ms recognition-to-PCM objective under long active-face load (initial p95 260.485 ms); true thermal/120 s soak; full SAF/provider/storage/error/lifecycle matrix; final broad legacy native export/editor/mixer/Hand regression; lower API/ABI and 16 KB runtime; native translation/TalkBack/landscape proofing. No claims that historical 60/120 s Composer exports or the three absent physical Room records were accepted.
+
+New preset 11 remains an additive catalog operation using frozen revision 1 references, not another gesture mapper/schema. Factory notes remain immutable; old custom versions must never be silently discarded. Composition Room schema and old synth recipes must remain protected. Existing Hand 06-R3 continuous rule stays authoritative; do not restore mandatory downstroke/accompaniment.
+
+Phase 08, AdMob, Play publication, camera expansion, broad refactors and Git operations remain OUT OF SCOPE. This document is a compatibility handoff only, not authorization. Separate debug APK and changed/new-only DELTA are verified by external DELIVERY_INTEGRITY.json. STOP — AWAIT OWNER REVIEW.

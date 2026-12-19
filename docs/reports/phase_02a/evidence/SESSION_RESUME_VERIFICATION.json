@@ -1,0 +1,29 @@
+{
+  "resumedClientDate": "2026-11-13",
+  "avd": "POCO_F5_PRO",
+  "serial": "emulator-5554",
+  "earlierSerial": "emulator-5556",
+  "installedApkSha256": "b6edb8e11b502d34ccb6c915c5e7723b334139ed54a3a6a2038106608963fa7b",
+  "sameFinalBuild": true,
+  "preservation": {
+    "baselineCount": 4,
+    "currentCount": 1,
+    "allOriginalRowsUnchanged": false,
+    "sameRows": false,
+    "mediaVolumeBefore": {
+      "current": 15,
+      "max": 15
+    },
+    "mediaVolumeNow": {
+      "current": 5,
+      "max": 15
+    },
+    "resumedSnapshotBaselineCount": 1,
+    "allActiveSessionRowsUnchanged": true,
+    "snapshotDiffersFromEarlierSession": true,
+    "activeSessionVolumeBefore": {
+      "current": 5,
+      "max": 15
+    }
+  }
+}

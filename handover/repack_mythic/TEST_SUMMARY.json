@@ -1,0 +1,26 @@
+{
+  "release_app": {
+    "tests": 98,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "debug_app": {
+    "tests": 98,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "music": {
+    "tests": 131,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "release_lint": {
+    "Warning": 118
+  },
+  "debug_lint": {
+    "Warning": 118
+  }
+}

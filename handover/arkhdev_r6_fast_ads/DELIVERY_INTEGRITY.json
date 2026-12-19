@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "zip_crc": "PASS",
+  "duplicate_path_traversal": "PASS",
+  "manifest_membership": "PASS",
+  "per_payload_hashes": "PASS",
+  "manifest_self_hash_separate": "c4170d1817a3de80a1c7def35c2747fcc2d039317e7ff1cf05020045bc8539fe",
+  "zip": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r6_fast_ads\\Kinetic_ARKHDEV_R6_LEAN_DELTA.zip",
+    "bytes": 51083,
+    "sha256": "926c13020c65f4fefabc05eeebf27369ffc5b714b61e26611184530df4f5a675"
+  },
+  "add": 12,
+  "modify": 4,
+  "delete": 0,
+  "preservation": {
+    "protected_original_files": 3086,
+    "protected_original_sizes_and_sha256": "PASS",
+    "owner_creation_count": 1,
+    "owner_creations_digest_unchanged": true,
+    "preferences_raw_hash_unchanged": true,
+    "existing_old_app_three_creations": "NOT_INSPECTED_OR_TOUCHED",
+    "owner_snapshot_before": {
+      "count": 1,
+      "creations_digest": "c1eca8e224524542d11b3edfb3f863107bc55dda90e634c9ca0310361b5f4e09",
+      "preferences_sha256": "96839816d9067397b0288ef04c1216ff71fd07a0369fe38102cdaa780a644758"
+    },
+    "owner_snapshot_after": {
+      "count": 1,
+      "creations_digest": "c1eca8e224524542d11b3edfb3f863107bc55dda90e634c9ca0310361b5f4e09",
+      "preferences_sha256": "96839816d9067397b0288ef04c1216ff71fd07a0369fe38102cdaa780a644758"
+    },
+    "git": "NO_GIT_REPO",
+    "git_operations": [],
+    "data_clear_or_uninstall": false,
+    "history_or_consent_reset": false
+  },
+  "technical_status": "TECHNICAL_AAB_PASS",
+  "ads_status": "ADS_DEMO_PASS",
+  "owner_uat": "PENDING"
+}

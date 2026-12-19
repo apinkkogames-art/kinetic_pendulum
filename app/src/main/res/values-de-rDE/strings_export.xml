@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_action">Exportieren</string>
+    <string name="export_title">Audio exportieren</string>
+    <string name="export_audio_badge">DEINE MUSIK ZUM MITNEHMEN</string>
+    <string name="export_intro">Deine Melodie als Datei.</string>
+    <string name="export_filename">Dateiname</string>
+    <string name="export_extension">.wav</string>
+    <string name="export_name_hint">Name ohne / \\ : * ? \" &lt; &gt; | verwenden (bis zu 64 Zeichen).</string>
+    <string name="export_duration">Wiedergabedauer</string>
+    <string name="export_seconds">%1$d s</string>
+    <string name="export_format">WAV • PCM 16-bit • 48 kHz</string>
+    <string name="export_dual_mono">Dual-Mono-Stereo • identischer linker und rechter Kanal</string>
+    <string name="export_size">Geschätzte Größe: %1$s MB</string>
+    <string name="export_location">Music/Kinetic Music/</string>
+    <string name="export_foreground_policy">App beim Export geöffnet lassen. Beim Verlassen wird der Export sicher abgebrochen.</string>
+    <string name="export_snapshot_note">Exportiert aktuelle Änderungen von Anfang an. Eine WAV-Datei speichert oder ändert die Komposition nicht.</string>
+    <string name="export_start">WAV exportieren</string>
+    <string name="export_choose_location">Speicherort auswählen</string>
+    <string name="export_rendering">Musik wird gerendert</string>
+    <string name="export_saving">Prüfen und speichern</string>
+    <string name="export_percent">%1$d%%</string>
+    <string name="export_time_progress">%1$d s gerendert / %2$d s gesamt</string>
+    <string name="export_success">Deine Musik ist bereit.</string>
+    <string name="export_play">Abspielen / Öffnen</string>
+    <string name="export_share">Teilen</string>
+    <string name="export_another">Weitere Datei exportieren</string>
+    <string name="export_done">Fertig</string>
+    <string name="export_chosen_location">Gewählter Dokumentspeicherort</string>
+    <string name="export_saved_note">Als Audiodatei gespeichert. Die bearbeitbare Komposition bleibt unverändert.</string>
+    <string name="export_cancelled">Export abgebrochen</string>
+    <string name="export_cancelled_body">Keine fertige WAV-Datei veröffentlicht. Deine Komposition ist sicher.</string>
+    <string name="export_background_cancelled">Export abgebrochen, da die App verlassen wurde. App geöffnet lassen und erneut versuchen.</string>
+    <string name="export_error">Audioexport fehlgeschlagen</string>
+    <string name="export_retry">Erneut versuchen</string>
+    <string name="export_write_error">Freien Speicher und Zugriff auf den Speicherort prüfen, dann erneut versuchen.</string>
+    <string name="export_cleanup_error">Die unvollständige Datei konnte nicht entfernt werden. Diese Exportdatei am Speicherort vor einem neuen Versuch entfernen.</string>
+    <string name="export_picker_error">Keine Dateiauswahl verfügbar. Mit WAV exportieren stattdessen unter Music speichern.</string>
+    <string name="export_no_player">Kein Audioplayer verfügbar. WAV-Datei über Teilen in einer anderen App öffnen.</string>
+    <string name="export_open_error">Datei konnte nicht geöffnet werden. Sie wurde möglicherweise verschoben oder gelöscht.</string>
+    <string name="export_summary">%1$d Kugeln • %2$d BPM • %3$s</string>
+    <string name="export_playback_policy">Die Wiedergabe pausiert beim Exportstart. Die Position bleibt erhalten. Danach im Composer mit Abspielen fortsetzen.</string>
+    <string name="export_loading_headline">Dein Klang nimmt Form an.</string>
+    <string name="export_result_badge">WAV GESPEICHERT</string>
+</resources>

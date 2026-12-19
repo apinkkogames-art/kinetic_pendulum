@@ -1,0 +1,1580 @@
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell getprop ro.build.version.sdk
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 shell wm density
+adb -s emulator-5556 shell wm size
+adb -s emulator-5556 shell settings get system font_scale
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 install -r D:\PROJECT\KINETIC_PENDULUM\app\build\outputs\apk\debug\app-debug.apk
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 220 2014
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 347 1314
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 install -r D:\PROJECT\KINETIC_PENDULUM\app\build\outputs\apk\debug\app-debug.apk
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 280 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 220 2014
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 347 1314
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 586 2012
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 exec-out cat /sdcard/Music/Kinetic Music/Magenta Current_e88d9213.wav
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 install -r D:\PROJECT\KINETIC_PENDULUM\app\build\outputs\apk\debug\app-debug.apk
+adb -s emulator-5556 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 280 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 220 2014
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 347 1314
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 586 2012
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out cat /sdcard/Music/Kinetic Music/Magenta Current_f734045e.wav
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell logcat -d -t 15 -s PendulumAudio PendulumLive
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 exec-out cat /sdcard/Music/Kinetic Music/Magenta Current_f734045e.wav
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 586 2012
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 586 2012
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 1841
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 286 298
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 300 2271
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out cat /sdcard/Music/Kinetic Music/Glass Garden_3bea5704.wav
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 1476
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 1272
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell dumpsys media_session
+adb -s emulator-5556 shell pm path com.kineticmusic.pendulum.debug
+adb -s emulator-5556 shell sha256sum /data/app/~~Qw26CcdOxHL5pGrkuH01xg==/com.kineticmusic.pendulum.debug-sApVq9lO62d3Q0pu0zCWLA==/base.apk
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 install -r D:\PROJECT\KINETIC_PENDULUM\app\build\outputs\apk\debug\app-debug.apk
+adb -s emulator-5556 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 220 2014
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 300 2271
+adb -s emulator-5556 shell pm path com.kineticmusic.pendulum.debug
+adb -s emulator-5556 shell sha256sum /data/app/~~nvOFXxgewZ_lhNIMdR0ATQ==/com.kineticmusic.pendulum.debug-SYFwDkv1NRkK6ENfUCU4dA==/base.apk
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 993
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text 02A_QA_cancel
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1164 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media/129
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 792
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 149 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out cat /sdcard/Music/Kinetic Music/Glass Garden_20bffe8c.wav
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 993
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text 02A_QA_background
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1164 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell input keyevent 3
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input keyevent 3
+adb -s emulator-5556 shell dumpsys activity activities
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 993
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text 02A_QA_cancel
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1164 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media/132
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 792
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 149 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out cat /sdcard/Music/Kinetic Music/Glass Garden_a1fc55a7.wav
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 993
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text 02A_QA_background
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1164 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell input keyevent 3
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media/134
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 792
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 993
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text 02A_QA_rotate
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1164 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell settings get system user_rotation
+adb -s emulator-5556 shell settings get system accelerometer_rotation
+adb -s emulator-5556 shell settings put system accelerometer_rotation 0
+adb -s emulator-5556 shell settings put system user_rotation 1
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell settings put system user_rotation 0
+adb -s emulator-5556 shell settings put system accelerometer_rotation 1
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media/135
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 792
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 993
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text 02A_QA_process_death
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1164 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell run-as com.kineticmusic.pendulum.debug cat shared_prefs/wav_export_pending_v1.xml
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 1182
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 993
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text 02A_QA_saf
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 149 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3020
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3020
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1266 3056
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out cat /sdcard/Download/02A_QA_saf_7f99e8ff.wav
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 993
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text 02A_QA_Long_name_for_readability_and_IME_01234567890123456789
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell settings get system font_scale
+adb -s emulator-5556 shell cmd locale get-app-locales com.kineticmusic.pendulum.debug
+adb -s emulator-5556 shell wm size 1080x2400
+adb -s emulator-5556 shell wm density 480
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell settings put system font_scale 1.3
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell wm density 440
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell settings put system font_scale 1.3
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 540 948
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell cmd locale set-app-locales com.kineticmusic.pendulum.debug --locales de-DE
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cmd locale set-app-locales com.kineticmusic.pendulum.debug
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell wm size reset
+adb -s emulator-5556 shell wm density reset
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 1841
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 1182
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input swipe 720 2708 737 2708 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input swipe 720 2492 464 2492 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input swipe 720 2924 336 2924 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input swipe 720 2948 720 2480 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 176 2933
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2948
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2204
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 375 2420
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input swipe 720 2663 720 1480 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2554
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1305 703
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input swipe 720 2720 553 2720 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1144 2204
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 370 2396
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input swipe 720 2600 720 1231 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input swipe 720 2600 720 1231 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 192 3024
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 393 2636
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 849 1703
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 149 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out cat /sdcard/Music/Kinetic Music/Untitled melody_fb2a1b73.wav
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1206 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 1460
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text 02A_QA_CUSTOM
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 1856
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 149 1365
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 2849
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out cat /sdcard/Music/Kinetic Music/02A_QA_CUSTOM_9b5b2af0.wav
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 720 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 918 2014
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 601 720
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1144 2204
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1257 321
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1262 321
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 586 2012
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 586 2012
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 exec-out run-as com.kineticmusic.pendulum.debug cat files/02a_instrumentation.json
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out run-as com.kineticmusic.pendulum.debug cat files/02a_instrumentation.json
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 280 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 220 2014
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 347 1314
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell settings get system font_scale
+adb -s emulator-5556 shell wm size 1080x2400
+adb -s emulator-5556 shell wm density 480
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell settings put system font_scale 1.3
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell wm density 440
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell settings put system font_scale 1.3
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 540 2072
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_02a_premium_lottie.mp4
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 exec-out cat /sdcard/Music/Kinetic Music/Magenta Current_c74ae1cb.wav
+adb -s emulator-5556 shell wm density 480
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 787 1773
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell settings put system font_scale 1.3
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 788 1954
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell wm density 440
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 789 1627
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell settings put system font_scale 1.3
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 789 1793
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell wm size reset
+adb -s emulator-5556 shell wm density reset
+adb -s emulator-5556 exec-out run-as com.kineticmusic.pendulum.debug cat files/02a_instrumentation.json
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 540 2226
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 280 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 220 2014
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 347 1314
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 1018 156
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell settings get system font_scale
+adb -s emulator-5556 shell pm path com.kineticmusic.pendulum.debug
+adb -s emulator-5556 shell sha256sum /data/app/~~uLk_3sfExBjgkZOdhqdvog==/com.kineticmusic.pendulum.debug-OfKqkAFGvzLpmqfL91xo_g==/base.apk
+adb -s emulator-5556 shell wm size 1080x2400
+adb -s emulator-5556 shell wm density 480
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell settings put system font_scale 1.3
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell wm density 440
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell settings put system font_scale 1.3
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 145 1293
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell input tap 540 2072
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_02a_premium_lottie.mp4
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 exec-out cat /sdcard/Music/Kinetic Music/Magenta Current_a0d42cd0.wav
+adb -s emulator-5556 shell wm density 480
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5554 emu avd name
+adb -s emulator-5554 shell pm path com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell sha256sum /data/app/~~UrgFCrT5C1xF2OPgJZuKSw==/com.kineticmusic.pendulum.debug-7qycWvjly606QbgxJmJWMw==/base.apk
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 280 3017
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 220 2014
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 347 1062
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell pm path com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell sha256sum /data/app/~~UrgFCrT5C1xF2OPgJZuKSw==/com.kineticmusic.pendulum.debug-7qycWvjly606QbgxJmJWMw==/base.apk
+adb -s emulator-5554 shell dumpsys audio
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell pm path com.kineticmusic.pendulum.debug
+adb -s emulator-5554 emu avd name
+adb -s emulator-5554 shell sha256sum /data/app/~~UrgFCrT5C1xF2OPgJZuKSw==/com.kineticmusic.pendulum.debug-7qycWvjly606QbgxJmJWMw==/base.apk
+adb -s emulator-5554 shell dumpsys audio
+adb -s emulator-5554 shell wm density
+adb -s emulator-5554 shell wm size
+adb -s emulator-5554 shell settings get system font_scale
+adb -s emulator-5554 emu avd name
+adb -s emulator-5554 shell pm path com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell sha256sum /data/app/~~h_ejRhqvWEYM69hJalwyUg==/com.kineticmusic.pendulum.debug-ZDgpBjwE06KbFBq915tExQ==/base.apk
+adb -s emulator-5554 shell dumpsys audio
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 280 3017
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 220 2014
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 347 1314
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 1018 156
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell settings get system font_scale
+adb -s emulator-5554 shell pm path com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell sha256sum /data/app/~~h_ejRhqvWEYM69hJalwyUg==/com.kineticmusic.pendulum.debug-ZDgpBjwE06KbFBq915tExQ==/base.apk
+adb -s emulator-5554 shell wm size 1080x2400
+adb -s emulator-5554 shell wm density 480
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell settings put system font_scale 1.3
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell wm density 440
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell settings put system font_scale 1.3
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 133 1230
+adb -s emulator-5554 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 540 2072
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 exec-out cat /sdcard/kinetic_02a_premium_lottie.mp4
+adb -s emulator-5554 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5554 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 exec-out cat /sdcard/Music/Kinetic Music/Magenta Current_714a9437.wav
+adb -s emulator-5554 shell wm density 480
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 787 1773
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell settings put system font_scale 1.3
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 788 1954
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell wm density 440
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 789 1627
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell settings put system font_scale 1.3
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 789 1793
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 291 1627
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 540 2226
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 696 143
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 884 1230
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 540 2072
+adb -s emulator-5554 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell input tap 540 2226
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_02a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell wm size reset
+adb -s emulator-5554 shell wm density reset
+adb -s emulator-5554 shell dumpsys audio
+adb -s emulator-5554 emu avd name
+adb -s emulator-5554 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending:_size:mime_type
+adb -s emulator-5554 exec-out cat /sdcard/Music/Kinetic Music/Magenta Current_714a9437.wav
+adb -s emulator-5554 shell pm path com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell sha256sum /data/app/~~h_ejRhqvWEYM69hJalwyUg==/com.kineticmusic.pendulum.debug-ZDgpBjwE06KbFBq915tExQ==/base.apk
+adb -s emulator-5554 shell wm size
+adb -s emulator-5554 shell wm density
+adb -s emulator-5554 shell settings get system font_scale
+adb -s emulator-5554 shell cmd locale get-app-locales com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell dumpsys audio
+adb -s emulator-5554 shell dumpsys audio

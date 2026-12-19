@@ -1,0 +1,82 @@
+{
+  "app_viewport_raw_pixels": [
+    0,
+    124,
+    1220,
+    2570
+  ],
+  "capture_method": "ADB exec-out screencap -p",
+  "ui_policy": "Six unmodified UI views. Hand/Face use real fullscreen HUD, controls and signature as protected image elements over owner-requested synthetic camera illustrations; tracking is illustrative. Uniform final scaling. No invented app components.",
+  "screenshots": [
+    {
+      "slug": "01_make_motion_musical",
+      "headline": "MAKE MOTION\nMUSICAL",
+      "size": 94,
+      "category": "THE CREATIVE EXPERIENCE",
+      "support": "A little motion. A melody of your own.",
+      "capture": "01b_composer_magenta_drift.png"
+    },
+    {
+      "slug": "02_explore_motion_styles",
+      "headline": "EXPLORE 19\nMOTION STYLES",
+      "size": 88,
+      "category": "VISUAL RHYTHM",
+      "support": "Find a new way to see your sound.",
+      "capture": "02_animation_catalog.png"
+    },
+    {
+      "slug": "03_shape_your_own_sound",
+      "headline": "SHAPE YOUR\nOWN SOUND",
+      "size": 96,
+      "category": "20 MODELED INSTRUMENTS",
+      "support": "From delicate keys to resonant strings.",
+      "capture": "03_instrument_catalog.png"
+    },
+    {
+      "slug": "04_mix_three_musical_layers",
+      "headline": "MIX THREE\nMUSICAL LAYERS",
+      "size": 86,
+      "category": "MORE DEPTH. MORE POSSIBILITY.",
+      "support": "Melody. Harmony. Atmosphere.",
+      "capture": "04_mixer_melody_harmony.png"
+    },
+    {
+      "slug": "05_play_with_hand_gestures",
+      "headline": "PLAY WITH\nHAND GESTURES",
+      "size": 88,
+      "category": "HAND MUSIC \u00b7 FULLSCREEN",
+      "support": "Change your gesture. Change the chord.",
+      "capture": "05f_hand_fullscreen_actual.png",
+      "camera_art": "hand"
+    },
+    {
+      "slug": "06_turn_expressions_into_music",
+      "headline": "TURN EXPRESSIONS\nINTO MUSIC",
+      "size": 78,
+      "category": "FACE MUSIC \u00b7 FULLSCREEN",
+      "support": "Smile to play. Explore with expression.",
+      "capture": "06c_face_fullscreen_actual.png",
+      "camera_art": "face"
+    },
+    {
+      "slug": "07_record_export_your_creations",
+      "headline": "RECORD & EXPORT\nYOUR CREATIONS",
+      "size": 80,
+      "category": "TAKE YOUR MUSIC FURTHER",
+      "support": "Export audio as WAV. Motion as MP4.",
+      "capture": "07b_mp4_export.png"
+    },
+    {
+      "slug": "08_save_replay_create_again",
+      "headline": "SAVE. REPLAY.\nCREATE AGAIN.",
+      "size": 90,
+      "category": "YOUR PERSONAL COLLECTION",
+      "support": "Keep your ideas. Make them your own.",
+      "capture": "08_my_creations_samples.png"
+    }
+  ],
+  "feature_graphic_captures": [
+    "01b_composer_magenta_drift.png",
+    "02_animation_catalog.png"
+  ]
+}

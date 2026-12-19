@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_guide_title_0">Entspanntes Gesicht</string>
+    <string name="face_guide_title_1">Lächeln</string>
+    <string name="face_guide_title_2">Kopf links / rechts</string>
+    <string name="face_guide_title_3">Brauen heben</string>
+    <string name="face_guide_title_4">Mund öffnen</string>
+    <string name="face_guide_title_5">Beide Augen schließen</string>
+    <string name="face_guide_caption_0">Still. Zur Kalibrierung in die Kamera schauen.</string>
+    <string name="face_guide_caption_1">Lächeln halten, um zu starten und weiterzuspielen.</string>
+    <string name="face_guide_caption_2">Weiterlächeln. Harmonie wechselt am nächsten Takt.</string>
+    <string name="face_guide_caption_3">Während der Musik eine hohe Harmonie ergänzen.</string>
+    <string name="face_guide_caption_4">Mehr Energie und Notendichte.</string>
+    <string name="face_guide_caption_5">Etwa eine Sekunde für einen Fill, dann öffnen.</string>
+    <string name="face_blink_note">Normales Blinzeln bewirkt nichts. Dreimal blinzeln ist nur ein Test, keine Spielgeste.</string>
+    <string name="face_detailed_guide">Ausführliche Anleitung</string>
+</resources>

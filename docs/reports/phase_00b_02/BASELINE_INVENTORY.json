@@ -1,0 +1,498 @@
+﻿{
+    "phase":  "00B-02",
+    "date":  "2026-11-12",
+    "timezone":  "Asia/Jakarta",
+    "git":  "NO_GIT_REPO",
+    "files":  [
+                  {
+                      "path":  "AGENTS.md",
+                      "bytes":  3040,
+                      "sha256":  "61a6ddea7093d76419e25d58136e9f519596307c47806d016559378e259238d5"
+                  },
+                  {
+                      "path":  "BOOTSTRAP_FILE_MANIFEST.json",
+                      "bytes":  6076,
+                      "sha256":  "95314db7f2f68786c20e28e54bbc31589c52aaec20e5f7d1857d3c54b93ebcd2"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  2697,
+                      "sha256":  "bd9a5514227db43a39aea0f6eb45a3d8ce27b3f9359144936221bf0c7553e55b"
+                  },
+                  {
+                      "path":  "codex/prompts/PHASE_00B_01_HYPER_MAGENTA_ASSETS_GLOBAL_MARKETS_R2.md",
+                      "bytes":  17122,
+                      "sha256":  "c37f460eb795d9796184f991a63b0ce110f06fd3946b998eb941931c8fbfff1b"
+                  },
+                  {
+                      "path":  "codex/prompts/PHASE_00C_00_DOCS_BOOTSTRAP.md",
+                      "bytes":  11406,
+                      "sha256":  "716e8e426e7246e7544a9db05226fee3edc76f85a8caee57434e26e3cd95c664"
+                  },
+                  {
+                      "path":  "design/authority/Kinetic_Music_Pendulum_PHASE_00A_R4_SYSTEM_DESIGN.md",
+                      "bytes":  26089,
+                      "sha256":  "b66b1a925537eb4c2927eb3b745540822ccc1b969a13a16d9493ec10922c8c81"
+                  },
+                  {
+                      "path":  "design/authority/Kinetic_Music_Pendulum_PHASE_00A_R4_True_Black_Prototype.html",
+                      "bytes":  92289,
+                      "sha256":  "377b534ead5178fc457837c079f0359e0383742bb39335b37614814cc06eacdc"
+                  },
+                  {
+                      "path":  "design/authority/Kinetic_Music_Pendulum_PHASE_00B_ASSET_PRODUCTION_SPEC.md",
+                      "bytes":  14739,
+                      "sha256":  "df27abda2ca8d7d8da9631d52433d918bcf250bc1e43aac5d158f947ea6f965c"
+                  },
+                  {
+                      "path":  "design/export/previews/home_360_font_100.png",
+                      "bytes":  44413,
+                      "sha256":  "6771da3d0904fe97770f56af8a722b6bcfb78a9e6d68be04f8abf4a928f26eec"
+                  },
+                  {
+                      "path":  "design/export/previews/home_360_font_130.png",
+                      "bytes":  50771,
+                      "sha256":  "f30b0ee6d499101133955e8bd6f97592a7ad1bea16efec6ef1fc2a59d093de7f"
+                  },
+                  {
+                      "path":  "design/export/previews/home_393_font_100.png",
+                      "bytes":  46126,
+                      "sha256":  "b1d5523b5a9d4b95402c51dcbd2d425e360aa49b159f9efd4fb98288dba8dde9"
+                  },
+                  {
+                      "path":  "design/export/previews/home_393_font_130.png",
+                      "bytes":  52037,
+                      "sha256":  "342f58c5c728a0acb038a35eb30d09523f6a47a7d1626a93fde672f7919fbe88"
+                  },
+                  {
+                      "path":  "design/export/previews/home_templates_render.png",
+                      "bytes":  124348,
+                      "sha256":  "fcb0e5d261561874e910e06055fd17480283703002c05e1e73decdab619a47c5"
+                  },
+                  {
+                      "path":  "design/export/previews/kinetic_music_mark_24.png",
+                      "bytes":  659,
+                      "sha256":  "36cf3f6888f59d5d7ef4d43be1ceb86b63014d3dded664ef8d361d6a0df75a6f"
+                  },
+                  {
+                      "path":  "design/export/previews/kinetic_music_mark_48.png",
+                      "bytes":  1934,
+                      "sha256":  "430f8f3f286a443db30114289326796e2d051af589aa5181692a0a03c6ca6c17"
+                  },
+                  {
+                      "path":  "design/export/previews/kinetic_music_mark_512.png",
+                      "bytes":  68798,
+                      "sha256":  "dd16e6b75cd512e9e69827bce74355b021f85c783f0eeecdb3c00f463c7d4e2e"
+                  },
+                  {
+                      "path":  "design/export/previews/onboarding_360_font_100.png",
+                      "bytes":  45713,
+                      "sha256":  "fea1756139fe94ca3ba12f5f68839097c124f5501731ed90f808b106df484f16"
+                  },
+                  {
+                      "path":  "design/export/previews/onboarding_360_font_130.png",
+                      "bytes":  46978,
+                      "sha256":  "1476d8769013caf06b4c952c0dc4d0190a48fe451c069f15c00da795fe4ba99b"
+                  },
+                  {
+                      "path":  "design/export/previews/onboarding_393_font_100.png",
+                      "bytes":  51031,
+                      "sha256":  "62be5c2ebbdc26e1d49931297d1b6e286bb140685e935dcc2fbdac53ac5d1b4f"
+                  },
+                  {
+                      "path":  "design/export/previews/onboarding_393_font_130.png",
+                      "bytes":  52289,
+                      "sha256":  "1ea545162e19b8f44e61f175400fa8e7391caac12c7ef177059bcac0d141616b"
+                  },
+                  {
+                      "path":  "design/export/previews/onboard_hear_motion_render.png",
+                      "bytes":  136200,
+                      "sha256":  "71725f51f77274b9e6e686754949038c4e022c3bf7e0f1feefbe715e227fa90a"
+                  },
+                  {
+                      "path":  "design/export/webp/home_templates.webp",
+                      "bytes":  79372,
+                      "sha256":  "140ce8c712632798ea28af0934a2942aa80bb9b5298578b948ed5ad4a6e965d2"
+                  },
+                  {
+                      "path":  "design/export/webp/home_templates_512.webp",
+                      "bytes":  31264,
+                      "sha256":  "a6560acfd42355e7a59b455cfacfd30eeebf95e0281414bbab05e1f3dfc645c6"
+                  },
+                  {
+                      "path":  "design/export/webp/onboard_hear_motion.webp",
+                      "bytes":  86518,
+                      "sha256":  "92ca818ade6cad6bdb5c8a43158c1a1b3c5d85810b8d8de03319b548147800e7"
+                  },
+                  {
+                      "path":  "design/inventory/ASSET_PREVIEW_CONTACT_SHEET.png",
+                      "bytes":  293612,
+                      "sha256":  "dae836f712d03ca788a8a9106461f2915596f55b7ba977b53aad775768c037a4"
+                  },
+                  {
+                      "path":  "design/inventory/ASSET_REGISTER.csv",
+                      "bytes":  7938,
+                      "sha256":  "233e63c487b82a24304716d9031d0d7dc29711a1a04b5cdd5e0d1d647c68b13f"
+                  },
+                  {
+                      "path":  "design/inventory/PREVIEW_LAYOUTS.html",
+                      "bytes":  7851,
+                      "sha256":  "16a1fe97b401978bac6a9ee3ec993a1a4238371c8b3d3d2215eb54854827ec0e"
+                  },
+                  {
+                      "path":  "design/inventory/RIGHTS_AND_LICENSES.md",
+                      "bytes":  3211,
+                      "sha256":  "e47ee080e17e28168a7f62d8ce166f50eb3461d8467f205777888eea4a33c886"
+                  },
+                  {
+                      "path":  "design/reference/R4_Composer_393.png",
+                      "bytes":  190632,
+                      "sha256":  "0991812e17d2fb8da98e2f432d383589b03b5ecd96f4d6c4903606a0aef1faf5"
+                  },
+                  {
+                      "path":  "design/reference/R4_Home_393.png",
+                      "bytes":  253519,
+                      "sha256":  "6f29420a6feb6c533246518b9802705b556c564234d3aefe35cb39d910a084a1"
+                  },
+                  {
+                      "path":  "design/source/brand/kinetic_music_mark.svg",
+                      "bytes":  2071,
+                      "sha256":  "2d9b3bac1a96545598546041ba82922dc2eb7ed78cad088a212cdb4ca9571409"
+                  },
+                  {
+                      "path":  "design/source/home/home_templates.svg",
+                      "bytes":  3054,
+                      "sha256":  "16d30a92f1e4e7ce8faa915ea16ca13cb021e83c94223ac1e36e9ac6019beead"
+                  },
+                  {
+                      "path":  "design/source/onboarding/onboard_hear_motion.svg",
+                      "bytes":  3176,
+                      "sha256":  "d87f5c9fbd5d89eba522f1b7412a081deb975ff46b3da5baa77cb99c32e6079f"
+                  },
+                  {
+                      "path":  "docs/authority/00_PROJECT_CHARTER.md",
+                      "bytes":  1615,
+                      "sha256":  "d776eb5a4a9ee33ea434201d5bfa40e3e63680ac2ea0e5f7ad6381d07b11804a"
+                  },
+                  {
+                      "path":  "docs/authority/01_OWNER_DECISIONS.md",
+                      "bytes":  2181,
+                      "sha256":  "51c22084f52606e3b5cf007fcd0c3a18eb759be020d22fce217ed9f0699b75b7"
+                  },
+                  {
+                      "path":  "docs/authority/02_DOCUMENT_AUTHORITY.md",
+                      "bytes":  2576,
+                      "sha256":  "7ef89ef46c66611f48c260188575109169c48562ef052851994d257f700ad75d"
+                  },
+                  {
+                      "path":  "docs/authority/03_DELTA_REPORT_UAT_PROTOCOL.md",
+                      "bytes":  3031,
+                      "sha256":  "de6ef6bdecfe775e0ea08c1956b79607a5fb6967d6759d4422734935403ff94a"
+                  },
+                  {
+                      "path":  "docs/authority/04_PHASE_GATES.md",
+                      "bytes":  2416,
+                      "sha256":  "328ab364d85c429515901e388bb1a88e5b164284ed081a40f8eb6594bcbe3925"
+                  },
+                  {
+                      "path":  "docs/authority/05_PENDING_DECISIONS.md",
+                      "bytes":  2336,
+                      "sha256":  "a65545417f7c44e4eefd9cee31a989bffabb45f75a288c12c847bed8161dee90"
+                  },
+                  {
+                      "path":  "docs/drafts/v1_1/03_SRD_PRODUCT_REQUIREMENTS_v1.1.md",
+                      "bytes":  16404,
+                      "sha256":  "155aa969aadc522a2bf4bfa766c6452fa5df590cc16869d3ebf869542e1e9800"
+                  },
+                  {
+                      "path":  "docs/drafts/v1_1/06_UI_UX_DESIGN_SYSTEM_AND_SCREENS_v1.1.md",
+                      "bytes":  14547,
+                      "sha256":  "2a532fbb19a9511665d2c1e97bfa9708a9df70416a10a1aa742e9b8463225f10"
+                  },
+                  {
+                      "path":  "docs/drafts/v1_1/ADR_00B_01_BOUNDED_SAMPLE_AND_GLOBAL_L10N.md",
+                      "bytes":  1812,
+                      "sha256":  "bab5bda57f41b4e44ff67be9e9d6c6e9ed227c8ed9b64277acb191d056e01751"
+                  },
+                  {
+                      "path":  "docs/drafts/v1_1/COMPETITOR_VISUAL_REFERENCE_MATRIX.md",
+                      "bytes":  5175,
+                      "sha256":  "f945185f57555560be3852ce37f9bc51ad9334f5603fd99d8bc0429f8079ba23"
+                  },
+                  {
+                      "path":  "docs/drafts/v1_1/DECISION_RECONCILIATION_PROPOSAL.md",
+                      "bytes":  4681,
+                      "sha256":  "959ee001be891d8670a6395c5231e9436a1746b6c9f07bdbb73730c3afb3292a"
+                  },
+                  {
+                      "path":  "docs/drafts/v1_1/LOCALIZATION_GLOBAL_MARKETS_SPEC.md",
+                      "bytes":  12432,
+                      "sha256":  "5f85cc79392476433096ed4f95e6702eaf3295e5981383e95b61e7584c7a013a"
+                  },
+                  {
+                      "path":  "docs/reference/PHASE_00_APK_ASSET_UIUX_14_DAY_PLAN.md",
+                      "bytes":  17038,
+                      "sha256":  "957f2b3d982823793662334ce45f38f9f1a1fe70bf69d328279063238d798f02"
+                  },
+                  {
+                      "path":  "docs/reference/README.md",
+                      "bytes":  380,
+                      "sha256":  "942833853246ea4b75d4b4fc76628844a8dbba03ca31cf99981ab2a5b4c08d94"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/PACK_SHA256.md",
+                      "bytes":  1998,
+                      "sha256":  "e433dcd7f7636da4fb00ca4886c5d4fed0c76cc15621e24643cb51e0d7584c7f"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/README.md",
+                      "bytes":  5319,
+                      "sha256":  "f15861dc570f658d11836695bb3b21ffff248fa72f2c2b4a7c46c7bd0242f592"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/codex/AGENTS.md",
+                      "bytes":  2646,
+                      "sha256":  "bc3ba083b20701cd2901a309fe0bf307b298c732fd68e6b9853ed11073cf0fa8"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/00_SOURCE_OF_TRUTH_AND_DECISIONS.md",
+                      "bytes":  5866,
+                      "sha256":  "1a266a11fdd39c9facdf6a507b0c371d0bb6aa65a24fc595b9ff707926e4acca"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/01_COMPETITOR_APK_AUDIT.md",
+                      "bytes":  8286,
+                      "sha256":  "338f447eb80eb7f0c6782c94244b690e84b7d1b2be522bdbdc22ea1df3148d72"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/02_FEATURE_PARITY_AND_DIFFERENTIATION.md",
+                      "bytes":  5484,
+                      "sha256":  "54b0cdb0a9533a0c2f1199c1b97213dcef6f95616ee1114c3ae446786e0ece11"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/03_SRD_PRODUCT_REQUIREMENTS.md",
+                      "bytes":  12202,
+                      "sha256":  "0ac24b2a52b7ad69f3ea4bbdb5b985cbf38507ab39fd0f7ba869be6baae69140"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/04_SYSTEM_ARCHITECTURE.md",
+                      "bytes":  6320,
+                      "sha256":  "5a44c4a47a1ff2f0265721bbc122f18a6cc65f626f112a546ef1911eb108eb8b"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/05_AUDIO_ANIMATION_EXPORT_DESIGN.md",
+                      "bytes":  7415,
+                      "sha256":  "b0bd589bdb44229ea8a1ad0e255c26458bc218ff5f512edeff3db8acb5608e7e"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/06_UI_UX_DESIGN_SYSTEM_AND_SCREENS.md",
+                      "bytes":  10017,
+                      "sha256":  "a8d2305c60d78078556fce1ca42a9fc8c3a9e44cd28b40559c4bb16706530054"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/07_DATA_STORAGE_PERMISSIONS_PRIVACY.md",
+                      "bytes":  5411,
+                      "sha256":  "1e19a63580dbc22750623c7930a28f45f8de329013e401a5330ef817c9806605"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/08_MONETIZATION_AND_ANALYTICS.md",
+                      "bytes":  5174,
+                      "sha256":  "caca0de9d239ead224140c1c663fd86887a0f6f9ca15ceaf15cbcab855d899a6"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/09_QA_UAT_ACCEPTANCE.md",
+                      "bytes":  5308,
+                      "sha256":  "6fdb51f7559e49ff6a6a74f157e8af778443711520be37f76a36e9d91b0da2e4"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/10_ROADMAP_EFFORT_RISK_AND_GATES.md",
+                      "bytes":  6202,
+                      "sha256":  "a872a36b72cce0ba036b8f4862d13f9335b8c6d385f01c3fd3a0362e75bf2928"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/11_RUNTIME_COMPETITOR_WALKTHROUGH.md",
+                      "bytes":  3862,
+                      "sha256":  "02935135cf9b0f4c0c42e2d8196c3d7be3f2f0ab3555eb1ee335017097cec6d4"
+                  },
+                  {
+                      "path":  "docs/reference/design_pack_v1/docs/12_TIER1_KEYWORD_EVIDENCE.md",
+                      "bytes":  3042,
+                      "sha256":  "8b3b69c0789a16978a3421e172e9840ec8ee9c68b0a3ff7e52e7b59783bb7bd7"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/01_PHASE_00B_01_REPORT.md",
+                      "bytes":  9258,
+                      "sha256":  "5ab76b30e07d452bc4fa7b7c8074d029994c1a2c3dce26dcba9ebf726bfff8d8"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/02_VISUAL_QA.md",
+                      "bytes":  3767,
+                      "sha256":  "7fdf01616dd03222db94efeee3eac554a1e649b7026367717ac145846a8f7a15"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/03_LOCALIZATION_SRD_CHANGELOG.md",
+                      "bytes":  3773,
+                      "sha256":  "e7773150b1bca9f1994f6f5549d1d37222d4d8d58dad5eacb6a7702664a54118"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/04_OWNER_UAT_CHECKLIST.md",
+                      "bytes":  2932,
+                      "sha256":  "298220520b765152916e3266eaed78760b8163607009028a165e962edf50c867"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/05_NEXT_PHASE_PLAN.md",
+                      "bytes":  2304,
+                      "sha256":  "7653dd0b6c634e663232cc09bf2d1cbc6cfe4b40590620f0c8fe488f6111ed00"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/06_VALIDATION_RESULTS.md",
+                      "bytes":  3978,
+                      "sha256":  "7f299136c14cb510f4be7947a37d8bb11294c5ece0acc6c6da1e17d252e372b8"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/author_phase_00b_01.py",
+                      "bytes":  32235,
+                      "sha256":  "ed26d36ce4b547e5a9ee5c6f66adfd4516641f7f8c0f15411d0560f723f68f8d"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/BASELINE_INVENTORY.json",
+                      "bytes":  9973,
+                      "sha256":  "75f0e2ea8d48285408e8f26eb5349141c2bf3c18bcb5b6933ab1dc812969438a"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/BROWSER_ASSETS_RESULTS.json",
+                      "bytes":  2327,
+                      "sha256":  "e3c5865dc9dc83eac1b0442383358c36955ab2a67ab31d89a6e3ec21f27743d4"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/BROWSER_PREVIEWS_RESULTS.json",
+                      "bytes":  8804,
+                      "sha256":  "4915239448fd11a488454f2705d35773440947d507b5f1238e0cf18ca0b97887"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/DELTA_MANIFEST.csv",
+                      "bytes":  7998,
+                      "sha256":  "1952add5fee2d5198e2b53b94265f34e964ef7651ed5044357b804394126f287"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/OFFICIAL_REFERENCE_CHECK.md",
+                      "bytes":  2064,
+                      "sha256":  "291f5ca061183d54cd82b343b4092b7aab8495fb7d9c67a969f80f29a1aaa7a9"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/PROTECTED_HASH_COMPARISON.csv",
+                      "bytes":  10163,
+                      "sha256":  "010a7877120a47036d02259fd4cb3e9169f7723f43a44c3994a5274751a40c92"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/render_phase_00b_01.mjs",
+                      "bytes":  6284,
+                      "sha256":  "4c59f23175629083d631c85b5ec8149ac7ef87705a71513ac35477b57a8c2558"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/REQUIREMENT_ID_COMPARISON.json",
+                      "bytes":  424,
+                      "sha256":  "de6042ce2cff2eda940a4a121e9d6a6cbd9e52f9798684bc58bbcaf14fdc4227"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/validate_phase_00b_01.py",
+                      "bytes":  21712,
+                      "sha256":  "d09051cfb3a506bcd0c60f09961ef97aebe7ed6974c7369fb15d2482c9741644"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00b_01/VALIDATION_RESULTS.json",
+                      "bytes":  6283,
+                      "sha256":  "a05ce2274f8a37246ef677e8da23f0e90a9f805703cb90788bf8bc13cec782ad"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/01_PHASE_00C_00_BOOTSTRAP_REPORT.md",
+                      "bytes":  7462,
+                      "sha256":  "a5b636327338af0a719b65ad706c66600a496383c39c1d37ef38e3832d397f3d"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/02_CONFLICT_REGISTER.md",
+                      "bytes":  10351,
+                      "sha256":  "619c8fd38e7b4ee4f8c7712ba5593f868199e0ee39e45cf68c2e9ab6ec0affaa"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/03_DOC_CROSSWALK.md",
+                      "bytes":  5850,
+                      "sha256":  "2f737cecea22493125b790f306fddf269e2c364696f43c1f6e6b42ef79ca0b4d"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/04_DOC_REQUIREMENT_TRACEABILITY.md",
+                      "bytes":  18161,
+                      "sha256":  "c4cf2253897b3105bf034ae467df39e81611091fa592b246ea63c9f0d26528ba"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/05_DESIGN_ASSET_READINESS.md",
+                      "bytes":  5190,
+                      "sha256":  "96509d1eb38e4649f282722e4e0b39ab78cd97cba7874f3ee1dbbf454c48fba0"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/06_VALIDATION_RESULTS.md",
+                      "bytes":  8586,
+                      "sha256":  "08d29ffac0f47f11cef1ccdf2602b959ac531924ff514de460765328b42c4c04"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/07_OWNER_UAT_CHECKLIST.md",
+                      "bytes":  2148,
+                      "sha256":  "d5d72578bc16ebc46ee0a631758709746a734300a518dd968824aed0038523d5"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/08_NEXT_PHASE_READINESS.md",
+                      "bytes":  2415,
+                      "sha256":  "b57f24b8eb9577a6a52ea6144364ada59d8b3381de47ae767de9e0e0f3351423"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/09_WORKSPACE_BASELINE.md",
+                      "bytes":  11585,
+                      "sha256":  "386f8ab6939b3d5f4e21756659a7668f87fe8c613b034873702c2b8c29dd13b6"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/BASELINE_INVENTORY.json",
+                      "bytes":  18018,
+                      "sha256":  "d924d524121133454641deffbd76bc2f93460ac79dc032137ccd07476de73edb"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/CONFLICT_REGISTER.md",
+                      "bytes":  213,
+                      "sha256":  "abffccda42cef5f2beadf41565057e46b890d92703adac342d7e6dd0380fb748"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/DELTA_MANIFEST.csv",
+                      "bytes":  3478,
+                      "sha256":  "9dc139760dfd30dd3f898cf5bcfe55d07bc25ec841b7663cf552fe6feedea239"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/DOC_CROSSWALK.md",
+                      "bytes":  100,
+                      "sha256":  "aff1b17dbdd0707b7e326d79aa11c3d0c6e066ffd83e03a5d6ff0be3a0b647b2"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/DOC_REQUIREMENT_TRACEABILITY.md",
+                      "bytes":  130,
+                      "sha256":  "88854869cff58e098af1de186391773460e57eeb318d47fc054ce564ac4d5ed9"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/REFERENCE_AUDIT.csv",
+                      "bytes":  35446,
+                      "sha256":  "863bfb297cbb2746edfb3c741bcc35ec1202f34b07c639124c1cd6a26aaad595"
+                  },
+                  {
+                      "path":  "docs/reports/phase_00c_00/validate_phase_00c_00.py",
+                      "bytes":  15003,
+                      "sha256":  "108729a140f95ea36c81404b1c7707f6e7fac705b7bdef32baf8c4bce9d31b0b"
+                  },
+                  {
+                      "path":  "handover/phase_00b_01/PHASE_00B_01_ASSETS_AND_L10N_DELTA.zip",
+                      "bytes":  1269762,
+                      "sha256":  "2cd0318c2786d1e3fec76c5150650ad67b45ec7d07c01ac034b9761b3f919166"
+                  },
+                  {
+                      "path":  "handover/phase_00c_00/PHASE_00C_00_DOCS_BOOTSTRAP_DELTA.zip",
+                      "bytes":  57183,
+                      "sha256":  "9ae828ac966607cad95366fad1f8e664033c10710db4b79d0c25b23d200f01a7"
+                  }
+              ]
+}

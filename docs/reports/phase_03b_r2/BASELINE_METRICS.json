@@ -1,0 +1,652 @@
+{
+  "label": "baseline",
+  "secondsPerCase": 8,
+  "refreshHz": 60.000004,
+  "mediaVolume": 15,
+  "mediaMaximum": 15,
+  "cases": [
+    {
+      "index": 0,
+      "pattern": "pendulum",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 50,
+      "song": false,
+      "frames": 75,
+      "underrunDelta": 0,
+      "fps": 9.320105718714851,
+      "frameIntervals": {
+        "n": 74,
+        "p50Ms": 89.9345,
+        "p95Ms": 131.895,
+        "p99Ms": 159.3525,
+        "overBudgetPct": 100,
+        "over33_33MsPct": 100
+      },
+      "drawCallbackCpuWall": {
+        "n": 75,
+        "p50Ms": 2.1884,
+        "p95Ms": 3.9938,
+        "p99Ms": 53.37,
+        "overBudgetPct": 1.3333333333333333,
+        "over33_33MsPct": 1.3333333333333333
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 2752512
+    },
+    {
+      "index": 1,
+      "pattern": "pendulum",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 100,
+      "song": false,
+      "frames": 74,
+      "underrunDelta": 0,
+      "fps": 9.226312523212707,
+      "frameIntervals": {
+        "n": 73,
+        "p50Ms": 112.7727,
+        "p95Ms": 146.804,
+        "p99Ms": 218.4637,
+        "overBudgetPct": 97.26027397260275,
+        "over33_33MsPct": 95.89041095890411
+      },
+      "drawCallbackCpuWall": {
+        "n": 74,
+        "p50Ms": 1.9684,
+        "p95Ms": 3.5971,
+        "p99Ms": 5.7371,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 2686976
+    },
+    {
+      "index": 2,
+      "pattern": "flower",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 50,
+      "song": false,
+      "frames": 73,
+      "underrunDelta": 0,
+      "fps": 9.204205657237171,
+      "frameIntervals": {
+        "n": 72,
+        "p50Ms": 95.6014,
+        "p95Ms": 149.8084,
+        "p99Ms": 218.0546,
+        "overBudgetPct": 97.22222222222223,
+        "over33_33MsPct": 95.83333333333333
+      },
+      "drawCallbackCpuWall": {
+        "n": 73,
+        "p50Ms": 1.8335,
+        "p95Ms": 4.4613,
+        "p99Ms": 17.0296,
+        "overBudgetPct": 1.36986301369863,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 2654208
+    },
+    {
+      "index": 3,
+      "pattern": "flower",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 100,
+      "song": false,
+      "frames": 73,
+      "underrunDelta": 0,
+      "fps": 9.173752827984503,
+      "frameIntervals": {
+        "n": 72,
+        "p50Ms": 91.3972,
+        "p95Ms": 153.4973,
+        "p99Ms": 216.0327,
+        "overBudgetPct": 98.61111111111111,
+        "over33_33MsPct": 98.61111111111111
+      },
+      "drawCallbackCpuWall": {
+        "n": 73,
+        "p50Ms": 1.8152,
+        "p95Ms": 2.6919,
+        "p99Ms": 11.5764,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 1,
+      "art.gc.gc-time": 49,
+      "art.gc.bytes-allocated": 2818048
+    },
+    {
+      "index": 4,
+      "pattern": "wave",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 50,
+      "song": false,
+      "frames": 74,
+      "underrunDelta": 0,
+      "fps": 9.202828899177147,
+      "frameIntervals": {
+        "n": 73,
+        "p50Ms": 124.5258,
+        "p95Ms": 133.1042,
+        "p99Ms": 197.7143,
+        "overBudgetPct": 100,
+        "over33_33MsPct": 98.63013698630137
+      },
+      "drawCallbackCpuWall": {
+        "n": 74,
+        "p50Ms": 1.4487,
+        "p95Ms": 2.2619,
+        "p99Ms": 8.2849,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 2719744
+    },
+    {
+      "index": 5,
+      "pattern": "wave",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 100,
+      "song": false,
+      "frames": 75,
+      "underrunDelta": 0,
+      "fps": 9.311099200174063,
+      "frameIntervals": {
+        "n": 74,
+        "p50Ms": 91.6339,
+        "p95Ms": 133.2088,
+        "p99Ms": 217.4019,
+        "overBudgetPct": 98.64864864864865,
+        "over33_33MsPct": 98.64864864864865
+      },
+      "drawCallbackCpuWall": {
+        "n": 75,
+        "p50Ms": 1.4937,
+        "p95Ms": 2.2938,
+        "p99Ms": 15.7818,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 2686976
+    },
+    {
+      "index": 6,
+      "pattern": "orbit",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 50,
+      "song": false,
+      "frames": 74,
+      "underrunDelta": 0,
+      "fps": 9.310165339736415,
+      "frameIntervals": {
+        "n": 73,
+        "p50Ms": 94.6428,
+        "p95Ms": 133.0364,
+        "p99Ms": 137.796,
+        "overBudgetPct": 100,
+        "over33_33MsPct": 100
+      },
+      "drawCallbackCpuWall": {
+        "n": 74,
+        "p50Ms": 2.1239,
+        "p95Ms": 3.4996,
+        "p99Ms": 55.4967,
+        "overBudgetPct": 1.3513513513513513,
+        "over33_33MsPct": 1.3513513513513513
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 2686976
+    },
+    {
+      "index": 7,
+      "pattern": "orbit",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 100,
+      "song": false,
+      "frames": 74,
+      "underrunDelta": 0,
+      "fps": 9.319573948400022,
+      "frameIntervals": {
+        "n": 73,
+        "p50Ms": 95.4577,
+        "p95Ms": 132.9142,
+        "p99Ms": 139.1312,
+        "overBudgetPct": 100,
+        "over33_33MsPct": 100
+      },
+      "drawCallbackCpuWall": {
+        "n": 74,
+        "p50Ms": 2.081,
+        "p95Ms": 3.3415,
+        "p99Ms": 14.5753,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 2686976
+    },
+    {
+      "index": 8,
+      "pattern": "spiral",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 50,
+      "song": false,
+      "frames": 75,
+      "underrunDelta": 0,
+      "fps": 9.352906050286228,
+      "frameIntervals": {
+        "n": 74,
+        "p50Ms": 89.4066,
+        "p95Ms": 131.8694,
+        "p99Ms": 216.9102,
+        "overBudgetPct": 98.64864864864865,
+        "over33_33MsPct": 98.64864864864865
+      },
+      "drawCallbackCpuWall": {
+        "n": 75,
+        "p50Ms": 1.8667,
+        "p95Ms": 3.3879,
+        "p99Ms": 18.9473,
+        "overBudgetPct": 1.3333333333333333,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 2719744
+    },
+    {
+      "index": 9,
+      "pattern": "spiral",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 100,
+      "song": false,
+      "frames": 74,
+      "underrunDelta": 0,
+      "fps": 9.346643499965124,
+      "frameIntervals": {
+        "n": 73,
+        "p50Ms": 91.0168,
+        "p95Ms": 133.0716,
+        "p99Ms": 210.4414,
+        "overBudgetPct": 97.26027397260275,
+        "over33_33MsPct": 97.26027397260275
+      },
+      "drawCallbackCpuWall": {
+        "n": 74,
+        "p50Ms": 1.9866,
+        "p95Ms": 4.941,
+        "p99Ms": 38.1994,
+        "overBudgetPct": 2.7027027027027026,
+        "over33_33MsPct": 1.3513513513513513
+      },
+      "art.gc.gc-count": 1,
+      "art.gc.gc-time": 72,
+      "art.gc.bytes-allocated": 2850816
+    },
+    {
+      "index": 10,
+      "pattern": "lissajous",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 50,
+      "song": false,
+      "frames": 72,
+      "underrunDelta": 0,
+      "fps": 9.133625572474104,
+      "frameIntervals": {
+        "n": 71,
+        "p50Ms": 101.335,
+        "p95Ms": 185.0058,
+        "p99Ms": 215.1825,
+        "overBudgetPct": 98.59154929577464,
+        "over33_33MsPct": 98.59154929577464
+      },
+      "drawCallbackCpuWall": {
+        "n": 72,
+        "p50Ms": 2.0683,
+        "p95Ms": 3.1326,
+        "p99Ms": 11.2313,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 2621440
+    },
+    {
+      "index": 11,
+      "pattern": "lissajous",
+      "balls": 12,
+      "bpm": 180,
+      "delta": 4,
+      "timbre": "SITAR",
+      "master": 100,
+      "song": false,
+      "frames": 75,
+      "underrunDelta": 0,
+      "fps": 9.3693144720761,
+      "frameIntervals": {
+        "n": 74,
+        "p50Ms": 90.5267,
+        "p95Ms": 135.4153,
+        "p99Ms": 214.5362,
+        "overBudgetPct": 98.64864864864865,
+        "over33_33MsPct": 98.64864864864865
+      },
+      "drawCallbackCpuWall": {
+        "n": 75,
+        "p50Ms": 2.2198,
+        "p95Ms": 3.5266,
+        "p99Ms": 24.7347,
+        "overBudgetPct": 1.3333333333333333,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 2719744
+    },
+    {
+      "index": 12,
+      "pattern": "pendulum",
+      "balls": 8,
+      "bpm": 84,
+      "delta": 16,
+      "timbre": "PIANO",
+      "master": 0,
+      "song": false,
+      "frames": 68,
+      "underrunDelta": 9,
+      "fps": 8.440524955804088,
+      "frameIntervals": {
+        "n": 67,
+        "p50Ms": 123.1063,
+        "p95Ms": 216.8295,
+        "p99Ms": 482.0332,
+        "overBudgetPct": 97.01492537313433,
+        "over33_33MsPct": 97.01492537313433
+      },
+      "drawCallbackCpuWall": {
+        "n": 68,
+        "p50Ms": 1.5074,
+        "p95Ms": 19.9131,
+        "p99Ms": 76.8014,
+        "overBudgetPct": 5.882352941176471,
+        "over33_33MsPct": 4.411764705882353
+      },
+      "art.gc.gc-count": 0,
+      "art.gc.gc-time": 0,
+      "art.gc.bytes-allocated": 1712128
+    },
+    {
+      "index": 13,
+      "pattern": "orbit",
+      "balls": 8,
+      "bpm": 72,
+      "delta": 16,
+      "timbre": "WARM_GLASS",
+      "master": 100,
+      "song": true,
+      "frames": 75,
+      "underrunDelta": 0,
+      "fps": 9.34608712169818,
+      "frameIntervals": {
+        "n": 74,
+        "p50Ms": 92.4436,
+        "p95Ms": 131.0077,
+        "p99Ms": 158.0348,
+        "overBudgetPct": 100,
+        "over33_33MsPct": 100
+      },
+      "drawCallbackCpuWall": {
+        "n": 75,
+        "p50Ms": 1.3681,
+        "p95Ms": 2.3689,
+        "p99Ms": 2.6735,
+        "overBudgetPct": 0,
+        "over33_33MsPct": 0
+      },
+      "art.gc.gc-count": 1,
+      "art.gc.gc-time": 57,
+      "art.gc.bytes-allocated": 25821184
+    }
+  ],
+  "dsp": [
+    {
+      "timbre": "PIANO",
+      "master": 0,
+      "frames": 720000,
+      "peak": 0,
+      "rms": 0,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 8.0492,
+        "p95Ms": 9.9091,
+        "p99Ms": 11.8818,
+        "overBudgetPct": 2.2743425728500357,
+        "over33_33MsPct": 0
+      }
+    },
+    {
+      "timbre": "PIANO",
+      "master": 50,
+      "frames": 720000,
+      "peak": 0.776373028755188,
+      "rms": 0.24939824866655316,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 7.3771,
+        "p95Ms": 10.092,
+        "p99Ms": 19.8315,
+        "overBudgetPct": 4.406538734896944,
+        "over33_33MsPct": 0.14214641080312723
+      }
+    },
+    {
+      "timbre": "PIANO",
+      "master": 100,
+      "frames": 720000,
+      "peak": 0.9069038033485413,
+      "rms": 0.42623973119343506,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 7.5046,
+        "p95Ms": 11.2901,
+        "p99Ms": 14.9484,
+        "overBudgetPct": 6.2544420753375976,
+        "over33_33MsPct": 0
+      }
+    },
+    {
+      "timbre": "SITAR",
+      "master": 0,
+      "frames": 720000,
+      "peak": 0,
+      "rms": 0,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 8.5965,
+        "p95Ms": 14.9657,
+        "p99Ms": 16.3243,
+        "overBudgetPct": 14.285714285714286,
+        "over33_33MsPct": 0
+      }
+    },
+    {
+      "timbre": "SITAR",
+      "master": 50,
+      "frames": 720000,
+      "peak": 0.7529217600822449,
+      "rms": 0.2361659464893265,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 8.3456,
+        "p95Ms": 16.7492,
+        "p99Ms": 22.4453,
+        "overBudgetPct": 15.849324804548685,
+        "over33_33MsPct": 0.42643923240938164
+      }
+    },
+    {
+      "timbre": "SITAR",
+      "master": 100,
+      "frames": 720000,
+      "peak": 0.9018282890319824,
+      "rms": 0.40926409598580205,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 8.1148,
+        "p95Ms": 10.0992,
+        "p99Ms": 14.7067,
+        "overBudgetPct": 3.269367448471926,
+        "over33_33MsPct": 0.07107320540156362
+      }
+    },
+    {
+      "timbre": "FLUTE",
+      "master": 0,
+      "frames": 720000,
+      "peak": 0,
+      "rms": 0,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 7.8009,
+        "p95Ms": 9.7676,
+        "p99Ms": 14.5622,
+        "overBudgetPct": 2.6297085998578535,
+        "over33_33MsPct": 0
+      }
+    },
+    {
+      "timbre": "FLUTE",
+      "master": 50,
+      "frames": 720000,
+      "peak": 0.6795359253883362,
+      "rms": 0.16714176581269383,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 8.0873,
+        "p95Ms": 10.8135,
+        "p99Ms": 15.2634,
+        "overBudgetPct": 5.188343994314144,
+        "over33_33MsPct": 0
+      }
+    },
+    {
+      "timbre": "FLUTE",
+      "master": 100,
+      "frames": 720000,
+      "peak": 0.8793346285820007,
+      "rms": 0.3071954421351521,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 7.6572,
+        "p95Ms": 10.2119,
+        "p99Ms": 14.4388,
+        "overBudgetPct": 3.9800995024875623,
+        "over33_33MsPct": 0
+      }
+    },
+    {
+      "timbre": "TABLA",
+      "master": 0,
+      "frames": 720000,
+      "peak": 0,
+      "rms": 0,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 7.7965,
+        "p95Ms": 9.6515,
+        "p99Ms": 11.5426,
+        "overBudgetPct": 2.6297085998578535,
+        "over33_33MsPct": 0.07107320540156362
+      }
+    },
+    {
+      "timbre": "TABLA",
+      "master": 50,
+      "frames": 720000,
+      "peak": 0.6860546469688416,
+      "rms": 0.19074729435745433,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 7.5788,
+        "p95Ms": 10.1949,
+        "p99Ms": 15.0088,
+        "overBudgetPct": 4.264392324093817,
+        "over33_33MsPct": 0
+      }
+    },
+    {
+      "timbre": "TABLA",
+      "master": 100,
+      "frames": 720000,
+      "peak": 0.8817697167396545,
+      "rms": 0.3439237708403018,
+      "fullScaleSamples": 0,
+      "isolatedRender": {
+        "n": 1407,
+        "p50Ms": 7.5331,
+        "p95Ms": 9.8834,
+        "p99Ms": 16.0332,
+        "overBudgetPct": 3.482587064676617,
+        "over33_33MsPct": 0
+      }
+    }
+  ],
+  "status": "EXECUTED_OWNER_UAT_PENDING"
+}

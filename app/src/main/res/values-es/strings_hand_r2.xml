@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_right_only">Mano derecha detectada — muestra la IZQUIERDA para los acordes</string>
+    <string name="hand_switching">Cambiando cámara…</string>
+    <string name="hand_choose_destination">Tu vídeo está listo. Elige dónde guardarlo.</string>
+    <string name="hand_destination_body">Elige galería o una ubicación propia. Solo se guarda un archivo.</string>
+    <string name="hand_save_gallery">Guardar en galería</string>
+    <string name="hand_choose_location">Elegir ubicación</string>
+    <string name="hand_saving">Guardando vídeo…</string>
+    <string name="hand_save_failed">No se pudo guardar. El vídeo verificado sigue disponible para reintentar.</string>
+    <string name="hand_rendering_audio">Generando audio del sintetizador…</string>
+    <string name="hand_muxing">Combinando cámara y audio…</string>
+    <string name="hand_verifying">Verificando vídeo y audio…</string>
+    <string name="hand_live_roles">1 mano: cualquiera toca acordes. 2 manos: IZQUIERDA acordes; DERECHA volumen y brillo.</string>
+    <string name="hand_chord_legend">Dedos → grado / acorde. El banco B añade VI y VII.</string>
+    <string name="hand_guide_r2">Una mano: 1–5 dedos, incluido el pulgar, sostienen un acorde. Cierra la mano o sal del encuadre para soltarlo. Sirve cualquier mano. Dos manos: IZQUIERDA acordes; DERECHA volumen con altura y brillo horizontal. Derecha sola: muestra izquierda. Banco A: I–V. Banco B: VI, VII, I, IV, V. Cambia sonido y modo sin cerrar la cámara. Grabación con cámara, esqueleto y sintetizador, sin micrófono. El vídeo frontal refleja la vista previa.</string>
+    <string name="hand_no_music">No se grabaron acordes audibles. Toca con el volumen mayor que cero y vuelve a grabar. No se guardó un vídeo silencioso.</string>
+</resources>

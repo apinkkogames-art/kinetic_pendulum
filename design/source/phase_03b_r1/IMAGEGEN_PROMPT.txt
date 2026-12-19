@@ -1,0 +1,5 @@
+Use case: stylized-concept. Asset type: original premium native music app Home hero artwork, landscape 3:2. A precisely art-directed kinetic sculpture: three slender tensioned brushed-black metal pendulum arcs, suspended polished dark glass orbs with finely edged hot magenta #FF2BB5 refraction and restrained ultraviolet #8854FF caustics, a tiny cyan #19F1FF accent. Sculptural, tangible instrument, sophisticated editorial campaign photography, macro product lighting, deep true #000000 black background, controlled luminous edges, extremely fine craftsmanship, restrained specular highlights. Place sculpture on right 60%, leave left 40% fully black negative space for separately rendered UI text. One focused cluster, not wallpaper. No stars, no nebula, no particles, no typography, no letters, no logos, no interface, no mockup. Premium music instrument identity Hyper Magenta Drive.
+
+Tool: built-in image_gen.imagegen. Generated 13 November 2026 for this project.
+Output: exec-c855ddfb-9264-4ab1-b304-63a0f7837271.png.
+No competitor asset used as input. Optimized runtime copy uses WebP quality 87.

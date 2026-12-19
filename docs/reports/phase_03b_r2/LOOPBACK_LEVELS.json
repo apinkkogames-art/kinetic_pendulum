@@ -1,0 +1,131 @@
+{
+  "status": "EXECUTED_LEVEL_MEASUREMENTS_ONLY",
+  "mediaVolume": "15/15 unchanged",
+  "windowsEndpoint": "NOT MEASURED",
+  "captures": {
+    "baseline": [
+      {
+        "avd": "POCO_F5_PRO",
+        "seconds": 8.0034375,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDbfs": -2.3058402313853916,
+        "rmsDbfs": -12.077145908243619,
+        "clippingCount": 0,
+        "sha256": "3228338b9c8ae8218d201d35c88cbcfac156e84885fc35a9988e57a98068d204",
+        "source": "Actual POCO emulator output, not physical endpoint listening or app media export",
+        "program": "PIANO",
+        "master": 50,
+        "media": "unchanged 15/15",
+        "instrumentationExit": 0
+      },
+      {
+        "avd": "POCO_F5_PRO",
+        "seconds": 8.0013125,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDbfs": -0.8670401318072878,
+        "rmsDbfs": -7.642832828959162,
+        "clippingCount": 0,
+        "sha256": "15cdd33793fb71cdc7bd3ccc5a8f42126437fba573d5af5d248f78b2e1670deb",
+        "source": "Actual POCO emulator output, not physical endpoint listening or app media export",
+        "program": "PIANO",
+        "master": 100,
+        "media": "unchanged 15/15",
+        "instrumentationExit": 0
+      },
+      {
+        "avd": "POCO_F5_PRO",
+        "seconds": 8.0064375,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDbfs": -2.4832377272884085,
+        "rmsDbfs": -12.730482639607363,
+        "clippingCount": 0,
+        "sha256": "2712636e7a38bc6c644ce985a50310115ea099e485e5d6f13da1c922cbcc89e6",
+        "source": "Actual POCO emulator output, not physical endpoint listening or app media export",
+        "program": "SITAR",
+        "master": 50,
+        "media": "unchanged 15/15",
+        "instrumentationExit": 0
+      },
+      {
+        "avd": "POCO_F5_PRO",
+        "seconds": 8.011229166666666,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDbfs": -0.9046122181597728,
+        "rmsDbfs": -7.874898287413248,
+        "clippingCount": 0,
+        "sha256": "eb1647128abd5ff1a77fc0413bea9a68fc9a93d2809c2819e1d92c31fae97531",
+        "source": "Actual POCO emulator output, not physical endpoint listening or app media export",
+        "program": "SITAR",
+        "master": 100,
+        "media": "unchanged 15/15",
+        "instrumentationExit": 0
+      }
+    ],
+    "post_verified": [
+      {
+        "avd": "POCO_F5_PRO",
+        "seconds": 8.007895833333333,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDbfs": -0.8723138961697054,
+        "rmsDbfs": -12.667132104919299,
+        "clippingCount": 0,
+        "sha256": "3787bbf65af52fc405ace681fc6513b5bf1fb602c9d81f4d2711d2ab6647ea73",
+        "source": "Actual POCO emulator output, not physical endpoint listening or app media export",
+        "program": "PIANO",
+        "master": 50,
+        "media": "unchanged 15/15",
+        "instrumentationExit": 0
+      },
+      {
+        "avd": "POCO_F5_PRO",
+        "seconds": 8.0098125,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDbfs": -0.7241166802978762,
+        "rmsDbfs": -7.777651371895024,
+        "clippingCount": 0,
+        "sha256": "1e4e3b6367a323d9f5969bb489354d54c36d095c0190407c86a1ed51ab21bf96",
+        "source": "Actual POCO emulator output, not physical endpoint listening or app media export",
+        "program": "PIANO",
+        "master": 100,
+        "media": "unchanged 15/15",
+        "instrumentationExit": 0
+      },
+      {
+        "avd": "POCO_F5_PRO",
+        "seconds": 8.009354166666666,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDbfs": -1.0580441231410762,
+        "rmsDbfs": -13.80756603709687,
+        "clippingCount": 0,
+        "sha256": "44fd0cda58046d2b92c93194e2733fb32cbe660bc39c6a970ed90fc48b80d529",
+        "source": "Actual POCO emulator output, not physical endpoint listening or app media export",
+        "program": "SITAR",
+        "master": 50,
+        "media": "unchanged 15/15",
+        "instrumentationExit": 0
+      },
+      {
+        "avd": "POCO_F5_PRO",
+        "seconds": 8.005375,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDbfs": -0.7241166802978762,
+        "rmsDbfs": -7.571530551992818,
+        "clippingCount": 0,
+        "sha256": "ea8d8cfe58fc0c6947033bb63f32ee82fd96482ae8ef4f3f7dca2afc1cf5b69d",
+        "source": "Actual POCO emulator output, not physical endpoint listening or app media export",
+        "program": "SITAR",
+        "master": 100,
+        "media": "unchanged 15/15",
+        "instrumentationExit": 0
+      }
+    ]
+  }
+}

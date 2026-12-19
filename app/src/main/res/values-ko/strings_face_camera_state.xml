@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_camera_ready">준비 완료 · 미소로 재생</string>
+    <string name="face_camera_preparing">카메라 준비 중…</string>
+</resources>

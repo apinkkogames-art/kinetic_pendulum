@@ -1,0 +1,115 @@
+{
+  "layout": [
+    {
+      "state": "setup",
+      "widthDp": 360,
+      "fontScale": "1.0",
+      "primaryVisible": true
+    },
+    {
+      "state": "setup",
+      "widthDp": 360,
+      "fontScale": "1.3",
+      "primaryVisible": true
+    },
+    {
+      "state": "setup",
+      "widthDp": 393,
+      "fontScale": "1.0",
+      "primaryVisible": true
+    },
+    {
+      "state": "setup",
+      "widthDp": 393,
+      "fontScale": "1.3",
+      "primaryVisible": true
+    },
+    {
+      "state": "success",
+      "widthDp": 360,
+      "fontScale": "1.0",
+      "shareReachable": true
+    },
+    {
+      "state": "success",
+      "widthDp": 360,
+      "fontScale": "1.3",
+      "shareReachable": true
+    },
+    {
+      "state": "success",
+      "widthDp": 393,
+      "fontScale": "1.0",
+      "shareReachable": true
+    },
+    {
+      "state": "success",
+      "widthDp": 393,
+      "fontScale": "1.3",
+      "shareReachable": true
+    },
+    {
+      "state": "progress",
+      "widthDp": 360,
+      "fontScale": "1.0",
+      "cancelVisible": true
+    },
+    {
+      "state": "progress",
+      "widthDp": 360,
+      "fontScale": "1.3",
+      "cancelVisible": true
+    },
+    {
+      "state": "progress",
+      "widthDp": 393,
+      "fontScale": "1.0",
+      "cancelVisible": true
+    },
+    {
+      "state": "progress",
+      "widthDp": 393,
+      "fontScale": "1.3",
+      "cancelVisible": true
+    }
+  ],
+  "unsavedBpmEdit": true,
+  "composerTextsAfterEdit": [
+    "Back",
+    "Magenta Current",
+    "Export",
+    "Save",
+    "Settings",
+    "Composer",
+    "Balls: 8 \u00b7 125 BPM \u00b7 \u0394 1/16",
+    "Unsaved changes",
+    "Expand canvas",
+    "Play",
+    "Reset",
+    "Simple",
+    "Sound",
+    "Visual",
+    "Balls",
+    "8",
+    "Balls",
+    "BPM",
+    "125",
+    "BPM",
+    "Tempo delta (1/X)",
+    "1/16",
+    "Tempo delta (1/X)",
+    "Root key",
+    "\u2304"
+  ],
+  "uiCreatedMediaRows": [
+    "Row: 14 _id=135, _display_name=02B_UI_Long_filename_1234567890123456789012345678901234567890_2a169fe2.mp4, is_pending=0, owner_package_name=com.kineticmusic.pendulum.debug"
+  ],
+  "externalVideoOpen": true,
+  "wavStillDiscoverable": true,
+  "configurationRecreationRetainsJob": true,
+  "cancelRetry": true,
+  "backgroundCancellation": true,
+  "wavPlayAndShareAfterGateRefactor": true,
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING",
+  "displayRestored": true
+}

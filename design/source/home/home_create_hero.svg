@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="640" viewBox="0 0 1024 640" fill="none">
+ <title>Kinetic Music: Pendulum — home create hero</title><desc>Original editable geometric light study, phase 00B-02. Transparent background; separate localized UI text. Owner visual acceptance pending.</desc>
+ <defs>
+ <linearGradient id="home-create-hero-spectrum" x1="180" y1="600" x2="880" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#8854FF" stop-opacity=".05"/><stop offset=".32" stop-color="#FF2BB5"/><stop offset=".7" stop-color="#FF2BB5"/><stop offset="1" stop-color="#19F1FF" stop-opacity=".2"/></linearGradient>
+ <linearGradient id="home-create-hero-arm" x1="400" y1="180" x2="680" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#19F1FF" stop-opacity=".4"/><stop offset=".5" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5"/></linearGradient>
+ <radialGradient id="home-create-hero-pearl" cx=".31" cy=".23" r=".78"><stop stop-color="#FCFAFF"/><stop offset=".14" stop-color="#FF2BB5"/><stop offset=".7" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5" stop-opacity=".45"/></radialGradient>
+ <radialGradient id="home-create-hero-mist"><stop stop-color="#FF2BB5" stop-opacity=".2"/><stop offset=".45" stop-color="#8854FF" stop-opacity=".07"/><stop offset="1" stop-color="#8854FF" stop-opacity="0"/></radialGradient>
+ <radialGradient id="home-create-hero-cyan-mist"><stop stop-color="#19F1FF" stop-opacity=".12"/><stop offset="1" stop-color="#19F1FF" stop-opacity="0"/></radialGradient>
+ <filter id="home-create-hero-light" x="-120%" y="-120%" width="340%" height="340%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="22" result="bloom"/><feComponentTransfer in="bloom" result="low"><feFuncA type="linear" slope=".3"/></feComponentTransfer><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="halo"/><feMerge><feMergeNode in="low"/><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <g id="hero-spatial-depth"><ellipse cx="512" cy="350" rx="324" ry="195" fill="url(#home-create-hero-mist)"/><ellipse cx="719" cy="289" rx="170" ry="180" fill="url(#home-create-hero-cyan-mist)"/>
+ <ellipse cx="515" cy="347" rx="285" ry="131" transform="rotate(-17 515 347)" stroke="#8854FF" stroke-width="1.4" opacity=".35"/>
+ <path d="M 276 435 Q 494 579 775 337" stroke="#8854FF" opacity=".3"/>
+ </g><g id="hero-pendulum-melody" filter="url(#home-create-hero-light)" stroke-linecap="round">
+ <path d="M 281 378 C 283 479 562 527 746 371" stroke="url(#home-create-hero-spectrum)" stroke-width="5"/>
+ <path d="M 466 133 L 337 374 M 466 133 L 425 440 M 466 133 L 532 459 M 466 133 L 653 420 M 466 133 L 746 330" stroke="url(#home-create-hero-arm)" stroke-width="2.2"/>
+ <path d="M 266 289 C 357 182 677 169 775 290" stroke="url(#home-create-hero-spectrum)" stroke-width="2.5"/>
+ <circle cx="466" cy="133" r="6" fill="#FCFAFF"/>
+ <circle cx="337" cy="374" r="10" fill="#8854FF"/><circle cx="425" cy="440" r="17" fill="#FF2BB5"/><circle cx="532" cy="459" r="22" fill="#FF2BB5"/><circle cx="653" cy="420" r="35" fill="url(#home-create-hero-pearl)"/><circle cx="746" cy="330" r="14" fill="#19F1FF"/>
+ <circle cx="643" cy="409" r="5" fill="#FCFAFF"/>
+ </g><g id="hero-sound-notation" stroke="#19F1FF" stroke-width="2" opacity=".42" stroke-linecap="round"><path d="M 401 548 V 558 M 427 537 V 569 M 453 527 V 579 M 479 540 V 566 M 505 548 V 558 M 531 539 V 567 M 557 530 V 576 M 583 541 V 565 M 609 548 V 558"/></g>
+</svg>

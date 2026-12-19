@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="video_choice">動画 (MP4)</string>
+    <string name="audio_choice">音声 (WAV)</string>
+    <string name="video_badge">オフライン動画・音声</string>
+    <string name="video_success">MP4を保存しました</string>
+    <string name="video_intro">動きを動画に</string>
+    <string name="video_extension">.mp4</string>
+    <string name="video_profile">縦向き • 9:16 • 720×1280 • 30 fps • AVC / MP4</string>
+    <string name="video_audio">AAC-LC • 48 kHz • 2チャンネル • 音声あり</string>
+    <string name="video_location">Movies/Kinetic Music/</string>
+    <string name="video_start">MP4を書き出す</string>
+    <string name="video_estimate">推定サイズ: %1$s MB</string>
+    <string name="video_rendering">動画描画・音声エンコード中</string>
+    <string name="video_finalizing">MP4を仕上げています</string>
+    <string name="video_progress">%1$d%% • 動画 %2$d / %3$d フレーム • 音声 %4$d サンプルフレーム</string>
+    <string name="video_write_error">動画の書き出しに失敗しました。空き容量とAVC/AAC対応を確認して再試行してください。</string>
+    <string name="video_actual_size">実際のサイズ: %1$s MB</string>
+    <string name="video_rate">AVC目標ビットレート: %1$d kb/s</string>
+    <string name="video_actual_duration">計測時間: %1$s 秒</string>
+</resources>

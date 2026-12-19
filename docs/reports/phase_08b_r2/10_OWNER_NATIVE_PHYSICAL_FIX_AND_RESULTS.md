@@ -1,0 +1,20 @@
+# Owner native follow-up — physical results
+
+**Native separation fix: executed physical checks PASS; OWNER UAT PENDING. Overall 08B-R2 remains PARTIAL for report 04's explicit gates.** POCO 24069PC21G API 36, serial df286ab3. All creatives are official SDK DEMO native ads; real callbacks are in CALLBACK_LEDGER.csv.
+
+The Harmonic Accompaniment feature panel now contains only its toggle and explanation/controls. NativeAdSlot is a sibling AFTER AccompanimentControls returns, outside that PremiumPanel, separated by 16dp black space plus the native's own margin. The independent native surface has Ad attribution and SDK-owned AdChoices/asset actions. No feature toggle, shared clickable parent or transparent ad click overlay. Physical screenshot `OWNER-LIVE-AUDIO-GATE/native_screens/hand_before_actual_audition.png` visually verifies the boundary. This is implementation evidence, not a guarantee of Google review outcome.
+
+| Physical case | Measured result and limit |
+|---|---|
+| OWNER-NATIVE-160-EVERY4 | Actual Templates and Songs native instances after organic items 4 AND 8 each; each full native height480px/density3=160dp. Browse portion passed bounds checks and SDK impressions. Runner later failed the additional audio probe, so the whole case remains FAIL_APP, not blanket PASS. Cadence code was unchanged by later Hand separation/live-audio fixes; positions12/16 are covered by deterministic cadence tests/source rather than claimed physical scrolling. |
+| OWNER-NATIVE-160-LAYOUTS | 12 combinations: three routes × 360/393dp × font1.0/1.3. Height160dp and all registered asset bounds checked. Templates widths984/1083px; Songs972/1071px. Earlier Hand widths912/1011px were INSIDE the panel and are superseded. |
+| OWNER-FINAL-HAND-LAYOUTS | Four combinations after card separation: Hand widths984/1083px, height480px=160dp, asset bounds checked. At 393dp/font1.3 only303px of the480px card was in viewport; this is scroll visibility, not measured card clipping. Local Compose constraints were used; global device density/font were untouched. This predates only the direct-audio guard fix; layout source is unchanged. |
+| OWNER-NATIVE-PERMISSION | Real com.google.android.permissioncontroller overlay; blocked embedded ads, zero new requests in protected window, no fullscreen return. |
+| OWNER-LIVE-AUDIO-GATE | Delivered APK, genuine UI finger-1 audition, independent PCM-start log,18 actual playing samples over2015ms; embeddedAllowed false during every observed playing sample, native removed and zero new requests. Earlier candidate's real short-audio safety race is fixed, not excused as vendor behavior. |
+| OWNER-LIVE-CAMERA-GATE | Delivered APK, real attached CameraX PreviewView; native guard disabled, zero new requests in the two-second protected window, no fullscreen on return. Original camera permission=false, temporary grant revoked afterwards. No camera frames were saved as QA evidence. |
+
+Normal compact native height is160dp, horizontal icon/text/CTA, optional primary media intentionally omitted via SDK nullable MediaView registration. Font may expand for longer accessible content; no claim covers every server creative/text/localization. Each visible four-item group has a stable identity. Request-once ownership, route/privacy/safety invalidation and disposal remain; Google fill and every slot receiving an impression are not guaranteed.
+
+Enabled SDK native-validator screenshots reported no implementation issues during layout QA. Official debug validator popup later disabled for DEBUG+testOnly to prevent interception of scrolling. Visible ad attribution, AdChoices and actual SDK callbacks remain enabled. Spoken-focus accessibility review is still owner pending.
+
+Raw screenshots, JSON and logs remain under `handover/phase_08b_r2/evidence_optional/<case>/`, excluded from DELTA. NATIVE_PHYSICAL_MEASUREMENTS.csv preserves exact dimensions, whole-run outcome, viewport visibility and per-case APK identity. Superseded every-three/square/112dp candidates are not delivered design. Core audio/camera/export algorithms, saved composition schema and original catalogs were unchanged.

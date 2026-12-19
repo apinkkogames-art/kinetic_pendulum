@@ -1,0 +1,31 @@
+path,action,sha256,bytes,reason
+app/build.gradle.kts,MODIFY,256bc5e068730b5732312390ed9965749d96c9dfce893cf2a7e0454b7e8c05f3,2336,Pinned scoped CameraX/MediaPipe dependencies and phase debug version
+app/src/androidTest/java/com/kineticmusic/pendulum/HandMusicVerification.kt,ADD,4b28f73d2fb42d9f3d0b3bd8e2e9caa0aef75b3f98dce0dc99cbc2252f23d81d,14026,"Meaningful chord, gesture, synth, camera, media, data and UI verification"
+app/src/main/AndroidManifest.xml,MODIFY,f13095b18cc769f084e63792a619645285a047e50dcc97dbc595170d57b63405,1499,Optional camera feature and CAMERA permission; remove network/mic merge capabilities
+app/src/main/assets/hand_landmarker.task,ADD,fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1,7819105,Required official licensed offline Hand Landmarker production model
+app/src/main/assets/licenses/Hand-Landmarker-NOTICE.txt,ADD,1a59d798fcff16649bb149863dd288cda7fb899d38632dbe8cccc0784848aded,977,Required model/license redistribution notice
+app/src/main/assets/licenses/MediaPipe-Apache-2.0.txt,ADD,8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8,12331,Required model/license redistribution notice
+app/src/main/java/com/kineticmusic/pendulum/audio/AudioEngine.kt,MODIFY,c37e3a5c5a411be59fb33644da68b2da50839b9fbe343b154e81c084350501fe,18197,Exclusive Hand/Composer audio ownership and bounded direct synth scheduling
+app/src/main/java/com/kineticmusic/pendulum/hand/HandCameraSession.kt,ADD,1dd7ac25075eafbf545341e6c3ab563ac7eadaf89afe9d76a68da755b0a0ada9,10495,Native/pure Kotlin Hand Music implementation within authorized phase
+app/src/main/java/com/kineticmusic/pendulum/hand/HandRecordingMux.kt,ADD,e2ee3974ca5503438dac749330d8f86a878bd7abcd6bb77f6e3cc2d3aa563d30,12079,Native/pure Kotlin Hand Music implementation within authorized phase
+app/src/main/java/com/kineticmusic/pendulum/hand/HandStudioController.kt,ADD,f004a26124858d41edb313fa27a0fbd0b4bd4912be9ab359a759083d5d8defc5,16152,Native/pure Kotlin Hand Music implementation within authorized phase
+app/src/main/java/com/kineticmusic/pendulum/ui/HandMusicScreen.kt,ADD,60dff205f96327ff860e2b6b621e71a4a515c873445889979cd72100f6f6f4bd,20717,Native/pure Kotlin Hand Music implementation within authorized phase
+app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt,MODIFY,f210a40dcbe7629387f702f15cb607ae5fa4a6abee95dc20b7678fb2026817b3,41044,Activate existing Hand card and bounded native route
+app/src/main/res/values-b+zh+Hant/strings_hand_music.xml,ADD,d53a59d7373e8026a09a95011643f7d4e1739a81003dcc748a3b3f0a11b97cb0,5711,Extracted Hand Music strings; seven translations are unverified drafts
+app/src/main/res/values-de/strings_hand_music.xml,ADD,ff330c194544d625d3c1e7fdc82818dc5ea134eb423aa4078c806188b4f44a3e,6055,Extracted Hand Music strings; seven translations are unverified drafts
+app/src/main/res/values-es/strings_hand_music.xml,ADD,ce851f02788cd7427461a21c4d4e7b26a79b3e8403e2793a9513b695148e5d0b,5996,Extracted Hand Music strings; seven translations are unverified drafts
+app/src/main/res/values-fr/strings_hand_music.xml,ADD,2a7d755f5d2c9613da71923ec3415a7313b0c3ed12ff60215bc82e327f12a5b6,6115,Extracted Hand Music strings; seven translations are unverified drafts
+app/src/main/res/values-ja/strings_hand_music.xml,ADD,458adbdb40d8e1135f520564b78e2f3a8888607e0387aecf40e1db0f8150f6ab,6710,Extracted Hand Music strings; seven translations are unverified drafts
+app/src/main/res/values-ko/strings_hand_music.xml,ADD,9d84f0cc868dc0aa9d12d3e7e340e87e04b301d7f89f7ed9028e25f5f7135a25,6446,Extracted Hand Music strings; seven translations are unverified drafts
+app/src/main/res/values-pt-rBR/strings_hand_music.xml,ADD,9315f86423b55a9e418759553ed21bc2c26b3153e72c0a91818e47a23f4cd4c2,5997,Extracted Hand Music strings; seven translations are unverified drafts
+app/src/main/res/values/strings_hand_music.xml,ADD,462c2d65d8325be3874b7ceaeb5ca7e53d494b7eb935d063be5df7cc643cd621,5816,Extracted Hand Music strings; seven translations are unverified drafts
+docs/reports/phase_06_r1/01_IMPLEMENTATION_REPORT.md,ADD,5c6ddbbbccc8c744d3941cac6cc3dc57ab585902d63cbe09080ae63beb8ffc4d,7343,"Concise phase report, scoped ADR, privacy/UAT or bounded handoff"
+docs/reports/phase_06_r1/02_CHORD_GESTURE_CAMERA_AUDIO_RECORDING_ADR.md,ADD,d4ab42acb2d02a0bed4bffb128ddee477468a5a9220daa3c56da0beea306785b,9887,"Concise phase report, scoped ADR, privacy/UAT or bounded handoff"
+docs/reports/phase_06_r1/03_BUILD_JVM_NATIVE_QA_EVIDENCE.md,ADD,8fa362efb264f0459021c007b9a0645918906a7902c77677f9bee80f18020ead,7325,"Concise phase report, scoped ADR, privacy/UAT or bounded handoff"
+docs/reports/phase_06_r1/04_OWNER_HAND_MUSIC_UAT_ID.md,ADD,65968991cf7c1da451c969c2a12b01dd94c9fe29015b4fbd966679c43d30d781,5746,"Concise phase report, scoped ADR, privacy/UAT or bounded handoff"
+docs/reports/phase_06_r1/05_PRIVACY_ASSET_DEPENDENCIES.md,ADD,3a8091ae2df64682157936a36c403d18a12fb6b63ae8b559f0ef7636ee7d8d65,9132,"Concise phase report, scoped ADR, privacy/UAT or bounded handoff"
+docs/reports/phase_06_r1/06_NEXT_PHASE_07_HANDOFF.md,ADD,bc6eb8f77aa301f812cedb93daf4047263ff58737a169b26087bd16c819f0806,1796,"Concise phase report, scoped ADR, privacy/UAT or bounded handoff"
+music/src/main/kotlin/com/kineticmusic/pendulum/hand/HandMusic.kt,ADD,b489c5981f47b284c6b05c76266e735bbd2e40cb9cd354ab6d7dfd44cb7df3ad,14803,Native/pure Kotlin Hand Music implementation within authorized phase
+music/src/main/kotlin/com/kineticmusic/pendulum/music/HandPcmSynth.kt,ADD,2f0501d01193ed8600741b4776805d70e433c2f9d8fa10897c2fa2e28c21a3af,3394,Native/pure Kotlin Hand Music implementation within authorized phase
+music/src/main/kotlin/com/kineticmusic/pendulum/music/InstrumentPrograms.kt,MODIFY,6fd55d479bcf20ea99eaf2cb8364cb6aec54151ac9d5d179cd1794ac5100955a,16197,Share existing recipes with separate lazy Hand-only sustain path
+music/src/test/kotlin/com/kineticmusic/pendulum/hand/HandMusicTest.kt,ADD,bff190653514d647b57aff9f95e82d171539b226e67681f079a5488fe28944e8,13367,"Meaningful chord, gesture, synth, camera, media, data and UI verification"

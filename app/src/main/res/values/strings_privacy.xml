@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_data">Privacy &amp; Data</string>
+    <string name="privacy_local">Camera inputs are processed on your device. Projects and recordings are saved locally; sharing sends only the files you choose. Music works offline.</string>
+    <string name="privacy_google">Google UMP manages advertising privacy choices. Google AdMob may use device and network data and local storage to deliver ads and prevent invalid traffic, subject to your choices and applicable settings.</string>
+    <string name="privacy_manage">Manage ad privacy options</string>
+    <string name="privacy_ump_availability">Google determines whether ad privacy options are required. No official form is currently available here.</string>
+    <string name="privacy_consent_error">Ad privacy could not be updated. Music remains available.</string>
+    <string name="privacy_retry">Retry privacy update</string>
+    <string name="privacy_policy_pending">Open Privacy Policy</string>
+</resources>

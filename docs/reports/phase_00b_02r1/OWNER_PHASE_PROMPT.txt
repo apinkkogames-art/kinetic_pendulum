@@ -1,0 +1,254 @@
+# KINETIC MUSIC: PENDULUM
+# EXECUTE PHASE 00B-02R1 — PREMIUM ATMOSPHERE BACKGROUND REVISION
+
+WORKSPACE
+D:\PROJECT\KINETIC_PENDULUM
+
+ROLE
+You are executing a design-only revision phase.
+Do NOT start Android implementation.
+Do NOT start PHASE 01A.
+Do NOT create Kotlin app code in this phase.
+This phase is strictly a visual asset and design review revision.
+
+CURRENT OWNER DECISION
+Previous visual direction is accepted only as a partial baseline.
+Owner requests a revision before Android implementation because:
+1. Home background is still too dark / too empty.
+2. Onboarding does not yet use strong generated background / visual WebP support.
+3. The app needs a more premium visual atmosphere while keeping the black shell.
+4. The style must remain professional, premium, neon cyber/plasma, not soft, not generic AI-looking.
+
+PRIMARY VISUAL DIRECTION
+Application listing name:
+Kinetic Music: Pendulum
+
+Core visual direction:
+- Exact black shell / background foundation
+- Hyper Magenta + Cyan + Violet glow system
+- Premium localized plasma atmosphere
+- Elegant neon light trails
+- Motion / sound / light identity
+- Minimal but high-value premium background composition
+- Stronger sense of depth, light, and visual richness
+- No wallpaper-like clutter
+- No stars, no random particles overload, no cheap sci-fi noise
+- No baked text inside artwork
+- No direct competitor asset copying
+- Original geometry only
+
+MANDATORY VISUAL RULES
+1. True black shell remains the base: #000000
+2. Background effects must be localized, not full noisy wallpaper.
+3. Home screen must feel more premium and more “alive” than previous version.
+4. Onboarding screens must have proper supporting visual background/atmosphere.
+5. The atmosphere must enhance readability, not reduce it.
+6. Text-safe zones must remain clear.
+7. Composer remains clean and should NOT become overloaded.
+8. Artwork must remain original and editable.
+9. No competitor media may be bundled into delivery ZIP.
+10. Separate decorative atmosphere assets from foreground feature illustrations when practical.
+
+REFERENCE MATERIALS TO REVIEW FIRST
+Read and inspect all relevant existing project references before changing anything:
+- design\reference\competitor\
+- any competitor ZIP or extracted JPEG review already present
+- existing phase 00B-01 and 00B-02 reports
+- existing asset registers
+- existing HTML review pages
+- existing home/onboarding previews
+- existing system design / UX docs
+- prior Hyper Magenta / Premium Plasma outputs
+
+If the competitor ZIP is present, use it as READ-ONLY REFERENCE ONLY.
+Do not redistribute competitor media.
+Do not include competitor source files inside the final DELTA ZIP.
+
+PHASE GOAL
+Revise the atmosphere/background system for:
+A. Home
+B. Onboarding
+
+The goal is to create stronger premium visual backgrounds and supporting WebP exports so the product feels more competitive before Android implementation begins.
+
+SCOPE OF WORK
+
+A. HOME BACKGROUND REVISION
+Revise the Home visual atmosphere so it is no longer too dark or too empty.
+Keep the shell black, but add a premium localized visual field behind and around the hero area.
+
+Required outcome:
+- The Home screen should feel richer and more premium.
+- Background should support the hero artwork and CTA.
+- The atmosphere should create depth, glow, and composition.
+- It must still feel controlled and professional.
+
+Create or revise at least:
+1. home_background_atmosphere_master.svg
+   - Editable master
+   - Large size suitable for export
+   - Transparent
+   - Original vector geometry
+   - No text
+2. home_background_atmosphere_full.webp
+   - Lossless or visually safe high-quality export
+3. home_background_atmosphere_720.webp
+4. home_background_atmosphere_512.webp
+
+B. ONBOARDING BACKGROUND REVISION
+Current onboarding needs stronger supporting visual backgrounds.
+Create premium background/atmosphere visual support for onboarding stories.
+
+Onboarding visual system should feel cohesive with the app but each screen can have its own emphasis.
+
+Create or revise background atmosphere support for:
+1. Hear Motion
+2. Shape Sound
+3. Share Creation
+
+For each onboarding scene, create editable background support assets and exports.
+
+Minimum expected deliverables:
+1. onboarding_hear_motion_background_master.svg
+2. onboarding_shape_sound_background_master.svg
+3. onboarding_share_creation_background_master.svg
+
+Export each into at least:
+- full-size webp
+- 720 webp
+
+If a shared system is better, that is allowed only if each screen still feels intentionally composed and visually complete.
+
+C. SCREEN COMPOSITION REVIEW
+Update the review compositions so owner can compare before/after clearly.
+
+You must produce a new offline review HTML showing:
+1. Home before vs revised after
+2. Onboarding three screens with revised backgrounds
+3. 360 dp and 393 dp captures
+4. 1.0x and 1.3x text scale checks where relevant
+5. Atmosphere ON/OFF comparison if useful
+6. Clear note that this is static visual review, not native Android rendering
+
+D. DESIGN SAFETY / PRODUCT READINESS
+Preserve readability and integration readiness.
+
+Must preserve:
+- text-safe regions
+- CTA readability
+- card readability
+- bottom navigation clarity
+- original black shell
+- localization readiness
+- no baked UI copy inside decorative assets
+
+E. DOCUMENTATION
+Update documentation and reports for this revision phase.
+
+Required outputs:
+1. Phase report markdown
+2. Owner UAT checklist markdown
+3. Asset register CSV or markdown
+4. Validation results markdown/json if used
+5. Integration notes for later Android Compose usage
+6. DELTA manifest
+7. DELTA ZIP (changed files only)
+
+REQUIRED FILES / OUTPUTS
+
+Place outputs under consistent project structure, for example:
+- design\source\
+- design\export\
+- design\inventory\
+- docs\reports\phase_00b_02r1\
+- handover\phase_00b_02r1\
+
+Required key outputs:
+1. design\inventory\PHASE_00B_02R1_PREMIUM_BACKGROUND_REVIEW.html
+2. design\inventory\PHASE_00B_02R1_CONTACT_SHEET.png
+3. docs\reports\phase_00b_02r1\01_PHASE_00B_02R1_REPORT.md
+4. docs\reports\phase_00b_02r1\04_OWNER_UAT_CHECKLIST.md
+5. handover\phase_00b_02r1\PHASE_00B_02R1_PREMIUM_BACKGROUND_DELTA.zip
+
+EXPECTED ASSET TYPES
+This phase may create:
+- SVG masters
+- PNG previews if needed
+- WebP exports
+- HTML review sheet
+- CSV/MD asset register
+
+Do NOT create Lottie unless absolutely necessary.
+Do NOT create Android production code.
+Do NOT create fake implementation screenshots that pretend to be native runtime.
+
+QUALITY STANDARD
+The result should feel:
+- premium
+- professional
+- marketable
+- visually stronger than previous revision
+- closer to competitor polish level
+- but still original
+- clean and production-minded
+- not over-designed
+- not noisy
+- not “AI random glow art”
+
+OWNER VISUAL TASTE TO HONOR
+- Wants stronger premium glow
+- Wants better background support
+- Wants black shell maintained
+- Wants Home to feel richer
+- Wants Onboarding to feel more finished
+- Does not want overly soft direction
+- Does not want bland minimal darkness
+- Wants a design that can compete visually
+
+VALIDATION REQUIREMENTS
+Perform actual validation and document results:
+- SVG validity
+- WebP export presence and decode success
+- transparency/alpha checks where applicable
+- no baked text in decorative assets
+- local review HTML opens offline
+- preview exports generated
+- DELTA ZIP integrity and SHA-256
+- unchanged protected files remain preserved where expected
+
+STOP CONDITIONS / CONSTRAINTS
+- No Git init, no commit, no push
+- No Android Studio project setup
+- No Kotlin implementation
+- No Gradle setup
+- No fake claims about native performance
+- No external paid API usage
+- No competitor media in ZIP
+
+OWNER ACCEPTANCE GATE
+At the end, stop and wait for owner review.
+Final status must be one of:
+- PASS
+- PARTIAL
+- FAIL
+
+Expected likely status:
+PARTIAL / OWNER_REVIEW_PENDING
+
+FINAL RESPONSE FORMAT FROM CODEX
+When finished, return:
+1. Short execution summary
+2. What changed
+3. Validation results
+4. Important limitations
+5. Exact file paths for:
+   - review HTML
+   - contact sheet
+   - report
+   - owner UAT checklist
+   - DELTA ZIP
+6. SHA-256 for the DELTA ZIP
+7. Explicit STOP notice:
+   “STOP at PHASE 00B-02R1. Await owner approval before PHASE 01A.”
+
+BEGIN NOW.

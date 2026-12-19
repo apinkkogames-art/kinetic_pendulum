@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Draft translation; native-language owner review pending. -->
+    <string name="animation_fps_title">Fréquence d’animation (FPS)</string>
+    <string name="animation_fps_auto">Auto</string>
+    <string name="animation_fps_30">30 FPS</string>
+    <string name="animation_fps_60">60 FPS</string>
+    <string name="animation_fps_auto_description">Auto (recommandé)</string>
+    <string name="animation_fps_30_description">30 FPS (Fluidité/Batterie)</string>
+    <string name="animation_fps_60_description">60 FPS (Élevé)</string>
+    <string name="animation_fps_hint">La fluidité s’adapte à votre appareil. L’export vidéo reste à 30 FPS.</string>
+    <string name="animation_fps_target">Cible ~%1$.0f FPS</string>
+    <string name="animation_fps_auto_target">Auto (recommandé) · Cible ~%1$.0f FPS</string>
+    <string name="animation_fps_measured">Écran %1$.0f Hz · Rendu GL ~%2$.0f FPS</string>
+    <string name="animation_fps_measuring_display">Écran %1$.0f Hz · Mesure…</string>
+    <string name="animation_fps_measuring">Mesure…</string>
+    <string name="animation_fps_reduced">60 FPS ne sont pas maintenus ; adaptation à ~%1$.0f FPS.</string>
+    <string name="animation_fps_limited">Le débit d’images est limité sur cet appareil.</string>
+</resources>

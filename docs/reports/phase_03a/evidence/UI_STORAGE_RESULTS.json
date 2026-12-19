@@ -1,0 +1,9 @@
+{
+  "harnessNote": "Resume after capitalized My Creations selector failed; initial Save and Save as New already executed.",
+  "save": true,
+  "saveAsNew": true,
+  "reopenPlay": true,
+  "rename": true,
+  "deleteOnlyNewQaRecords": true,
+  "status": "PASS_EXECUTED_UI_ASSERTIONS"
+}

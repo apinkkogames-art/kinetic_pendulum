@@ -1,0 +1,5 @@
+{
+  "nativeAll20ProgramApkSha256": "e3a8d066304d168cf7406c71a091343108756d9b0d188b557437a08c2fa340a3",
+  "instrumentSourceSha256": "51abc8d5555940363de9c5f4f1d23f051b2ce9c57c4f23c194498d528bcf88ff",
+  "note": "All 20 native program captures use this audio-identical candidate; subsequent build only changes Disc geometry/test."
+}

@@ -1,0 +1,63 @@
+{
+  "status": "TECHNICAL_AAB_PASS",
+  "OWNER_UAT": "PENDING",
+  "PLAY_UPLOAD_AUTHORIZED": false,
+  "package": "com.arkhdev.kineticpendulum",
+  "version_code": 2,
+  "admob_app_id": "ca-app-pub-2977279147214946~7758690533",
+  "production_units": [
+    "ca-app-pub-2977279147214946/4288338489",
+    "ca-app-pub-2977279147214946/9477085987",
+    "ca-app-pub-2977279147214946/2201231191"
+  ],
+  "production_demo_units_in_dex_or_resources": false,
+  "qa_uses_demo_units": true,
+  "permissions_unchanged_from_R5": true,
+  "firebase_json_unchanged": true,
+  "firebase_generated_match": true,
+  "minify": true,
+  "shrink_resources": true,
+  "debuggable": false,
+  "test_only": false,
+  "bundle_crc_duplicate_path_check": "PASS",
+  "signature": {
+    "official_bundletool_validate_exit": 0,
+    "jarsigner_verify_exit": 0,
+    "jarsigner_strict_exit": 4,
+    "strict_self_signed_warning": true,
+    "strict_chain_warning": true,
+    "strict_timestamp_warning": true,
+    "strict_streaming_warning": true,
+    "independent_verifier": {
+      "jarfile_all_payload_signed": true,
+      "signed_payload_entries": 655,
+      "certificate_sha256": "0329A5C23BA828FBEB921F5464FC740391CBEF52AE00565F2FABFA3B43EE91F9",
+      "manifest_entry_index": 657,
+      "total_entries": 658,
+      "jarinputstream_manifest_available": false,
+      "stream_signed_payload": 0,
+      "stream_unverified_payload": 655,
+      "duplicate_path_check": true
+    }
+  },
+  "signing_fingerprint": "03:29:A5:C2:3B:A8:28:FB:EB:92:1F:54:64:FC:74:03:91:CB:EF:52:AE:00:56:5F:2F:AB:FA:3B:43:EE:91:F9",
+  "native_16k_static": "PASS_20_LIBRARIES",
+  "runtime_16k": "NOT_TESTED",
+  "artifacts": {
+    "aab": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r6_fast_ads\\Kinetic_ARKHDEV_R6_SIGNED_RELEASE_OWNER_REVIEW.aab",
+      "bytes": 56372325,
+      "sha256": "e57c8e57e5a0518fa0aebc0c87f871ba1f39c565639adc277220982daa245965"
+    },
+    "qa_apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r6_fast_ads\\Kinetic_ARKHDEV_R6_ADS_DEMO_QA.apk",
+      "bytes": 147600319,
+      "sha256": "1fb762aac390736b4974fd95ec1330eb6edd507a897277bb518fe9649481780c"
+    },
+    "release_static_apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r6_fast_ads\\evidence_optional\\Kinetic_ARKHDEV_R6_RELEASE_STATIC_ONLY.apk",
+      "bytes": 94284029,
+      "sha256": "a180274538fc7ec36520e05b510a6f97005ebfc0be07bb7b5db6c29357e822b7"
+    }
+  }
+}

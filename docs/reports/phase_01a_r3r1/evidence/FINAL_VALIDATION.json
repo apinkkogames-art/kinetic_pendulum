@@ -1,0 +1,41 @@
+{
+  "phase": "01A-R3R1",
+  "nativePatterns": 19,
+  "nativeSelectedPrograms": 20,
+  "nativeLibraryCards": 19,
+  "motionFramesCompared": 19,
+  "motionClips": 9,
+  "storageAssertions": "PASS",
+  "oldOwnerRowsUnchanged": true,
+  "actualAndroidInstrumentation": "PASS",
+  "fixedVolumeAB": "PASS",
+  "calibration": "PASS",
+  "installedApkEqualsFinalBuild": true,
+  "installedApkSha256": "46cd9aa9012c8b51f39411c806d09424ee52031c8959a45fd8e32eecf37e1868",
+  "jvm": [
+    {
+      "suite": "com.kineticmusic.pendulum.music.FullCatalogTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "com.kineticmusic.pendulum.music.RemediationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "com.kineticmusic.pendulum.music.TimelineTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "ownerUat": "PENDING",
+  "perProgramOwnerListening": "PENDING",
+  "phaseStatus": "PARTIAL"
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "name": "loading",
+    "master": "design/source/phase_02a/export_loading_imagegen.png",
+    "masterSha256": "ed268779d04959a2feccd8e9e08feb8f29a18307ad7f650fd4c1893a9f851a9a",
+    "masterBytes": 1083534,
+    "sourceDimensions": [
+      1254,
+      1254
+    ],
+    "runtime": "app/src/main/res/drawable-nodpi/export_loading_art.webp",
+    "runtimeDimensions": [
+      512,
+      512
+    ],
+    "runtimeBytes": 66494,
+    "runtimeSha256": "a16fdc874465d36c57184b8172c7eaca74672de8f8977957d8306fcc8bf9e7f3",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "mode": "built-in image_gen, original no reference input",
+    "derivation": "Deterministic downscale/WebP encoding only, generated alpha preserved; original master unchanged."
+  },
+  {
+    "name": "success",
+    "master": "design/source/phase_02a/export_success_imagegen.png",
+    "masterSha256": "2bf737b16cadf194ac1b20c95d9030d2aa24076a0a03bcc29cfea61a21f5a99f",
+    "masterBytes": 997122,
+    "sourceDimensions": [
+      1254,
+      1254
+    ],
+    "runtime": "app/src/main/res/drawable-nodpi/export_success_art.webp",
+    "runtimeDimensions": [
+      512,
+      512
+    ],
+    "runtimeBytes": 46900,
+    "runtimeSha256": "4ae1c31e86047c07e4e9d73b1de4ee553c0a0020737889fa2bff8a09dd629560",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "mode": "built-in image_gen, original no reference input",
+    "derivation": "Deterministic downscale/WebP encoding only, generated alpha preserved; original master unchanged."
+  }
+]

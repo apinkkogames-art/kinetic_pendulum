@@ -1,0 +1,1 @@
+NO_GIT_REPO; no HEAD. Initial git status/rev-parse reported not a Git repository. No init/commit/push/reset/clean performed.

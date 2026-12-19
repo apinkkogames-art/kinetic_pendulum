@@ -1,0 +1,520 @@
+{
+  "source": "post_atrace.trace; separate perturbed profile run, not acceptance window",
+  "glSections": {
+    "eglGetDisplay": 1,
+    "open": 1,
+    "getPlatformDisplay": 1,
+    "setTargetStatsArray": 1,
+    "query": 14,
+    "connect": 4,
+    "setSwapInterval": 2,
+    "getConsumerName": 1,
+    "dequeueBuffer - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(BLAST Consumer)1": 14,
+    "dequeueBuffer": 14,
+    "cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(BLAST Consumer)1: 0": 17,
+    "allocateHelper": 5,
+    "HWC release fence 3 has signaled": 1,
+    "requestBuffer": 5,
+    "onSurfaceCreated": 1,
+    "onSurfaceChanged": 2,
+    "onDrawFrame": 12,
+    "eglSwapBuffers": 12,
+    "queueBuffer": 24,
+    "applyGrallocMetadataLocked": 12,
+    "addAndGetFrameTimestamps": 12,
+    "onFrameAvailable - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:0)": 2,
+    "acquireBuffer": 12,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:0)frame=1": 1,
+    "wait": 2,
+    "releaseBuffer": 1,
+    "Trace GPU completion fence 4": 1,
+    "HWC release fence 5 has signaled": 1,
+    "cancelBuffer": 2,
+    "disconnect": 2,
+    "waitWhileAllocatingLocked": 1,
+    "~GraphicBuffer": 2,
+    "free": 2,
+    "freeBuffer": 2,
+    "getReleasedBuffersExtended": 1,
+    "HWC release fence 7 has signaled": 1,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:0)frame=2": 1,
+    "Trace GPU completion fence 6": 1,
+    "cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(BLAST Consumer)1: 1": 12,
+    "HWC release fence 8 has signaled": 1,
+    "onFrameAvailable - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:1)": 3,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:1)frame=3": 1,
+    "Trace GPU completion fence 8": 1,
+    "cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(BLAST Consumer)1: 2": 9,
+    "HWC release fence 11 has signaled": 1,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:1)frame=4": 1,
+    "Trace GPU completion fence 10": 1,
+    "HWC release fence 12 has signaled": 1,
+    "onFrameAvailable - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:2)": 7,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:2)frame=5": 1,
+    "Trace GPU completion fence 11": 1,
+    "HWC release fence 13 has signaled": 1,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:2)frame=6": 1,
+    "Trace GPU completion fence 13": 1,
+    "HWC release fence 15 has signaled": 1,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:2)frame=7": 1,
+    "Trace GPU completion fence 14": 1,
+    "Trace HWC release fence 16": 1,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:2)frame=8": 1,
+    "GPU completion fence 15 has signaled": 1,
+    "HWC release fence 17 has signaled": 1,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:1)frame=9": 1,
+    "Trace GPU completion fence 16": 1,
+    "Trace HWC release fence 18": 1,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:2)frame=10": 1,
+    "GPU completion fence 17 has signaled": 1,
+    "HWC release fence 19 has signaled": 1,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:2)frame=11": 1,
+    "Trace GPU completion fence 18": 1,
+    "Trace HWC release fence 20": 1,
+    "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:2)frame=12": 1,
+    "Trace GPU completion fence 19": 1
+  },
+  "slowSections": [
+    {
+      "pid": "1122",
+      "thread": "s.nexuslauncher",
+      "section": "Choreographer#doFrame 1298726",
+      "n": 1,
+      "p50": 104.17799999777344,
+      "p95": 104.17799999777344,
+      "max": 104.17799999777344
+    },
+    {
+      "pid": "516",
+      "thread": "binder:516_3",
+      "section": "present",
+      "n": 22,
+      "p50": 89.1219999994064,
+      "p95": 169.45699999996577,
+      "max": 241.81699999826378
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "presentAndGetReleaseFences",
+      "n": 22,
+      "p50": 89.28800000103365,
+      "p95": 169.5980000004056,
+      "max": 241.95999999938067
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "presentFrameAndReleaseLayers for EMU_display_0 (4619827259835644672)",
+      "n": 22,
+      "p50": 89.31900000061432,
+      "p95": 169.6300000003248,
+      "max": 241.99199999929988
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 13.27ms",
+      "n": 1,
+      "p50": 165.89900000326452,
+      "p95": 165.89900000326452,
+      "max": 165.89900000326452
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present",
+      "n": 22,
+      "p50": 89.71849999943515,
+      "p95": 170.2369999984512,
+      "max": 242.41000000256463
+    },
+    {
+      "pid": "964",
+      "thread": "RenderThread",
+      "section": "eglSwapBuffersWithDamageKHR",
+      "n": 2,
+      "p50": 130.14450000082434,
+      "p95": 88.96000000095228,
+      "max": 171.3290000006964
+    },
+    {
+      "pid": "1122",
+      "thread": "RenderThread",
+      "section": "eglSwapBuffersWithDamageKHR",
+      "n": 2,
+      "p50": 129.84699999833538,
+      "p95": 85.85299999685958,
+      "max": 173.84099999981117
+    },
+    {
+      "pid": "1122",
+      "thread": "s.nexuslauncher",
+      "section": "Choreographer#doFrame - resynced to 1298740 in 27.6ms",
+      "n": 1,
+      "p50": 81.68599999771686,
+      "p95": 81.68599999771686,
+      "max": 81.68599999771686
+    },
+    {
+      "pid": "1122",
+      "thread": "s.nexuslauncher",
+      "section": "Choreographer#doFrame 1298734",
+      "n": 1,
+      "p50": 81.7380000007688,
+      "p95": 81.7380000007688,
+      "max": 81.7380000007688
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 11.42ms",
+      "n": 1,
+      "p50": 86.6089999981341,
+      "p95": 86.6089999981341,
+      "max": 86.6089999981341
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 5.73ms",
+      "n": 1,
+      "p50": 84.23399999810499,
+      "p95": 84.23399999810499,
+      "max": 84.23399999810499
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 2.64ms",
+      "n": 1,
+      "p50": 84.3380000005709,
+      "p95": 84.3380000005709,
+      "max": 84.3380000005709
+    },
+    {
+      "pid": "560",
+      "thread": "RegionSampling",
+      "section": "present for RegionSampling",
+      "n": 12,
+      "p50": 1.397500000166474,
+      "p95": 3.9550000001327135,
+      "max": 281.6659999989497
+    },
+    {
+      "pid": "560",
+      "thread": "RegionSampling",
+      "section": "present",
+      "n": 12,
+      "p50": 1.477499998145504,
+      "p95": 4.035999998450279,
+      "max": 281.75000000192085
+    },
+    {
+      "pid": "24753",
+      "thread": "RenderThread",
+      "section": "eglSwapBuffersWithDamageKHR",
+      "n": 8,
+      "p50": 66.83449999945879,
+      "p95": 119.61000000155764,
+      "max": 196.1989999981597
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 13.94ms",
+      "n": 1,
+      "p50": 84.80000000054133,
+      "p95": 84.80000000054133,
+      "max": 84.80000000054133
+    },
+    {
+      "pid": "24753",
+      "thread": ".pendulum.debug",
+      "section": "Choreographer#doFrame - resynced to 1298760 in 35.1ms",
+      "n": 1,
+      "p50": 104.5300000005227,
+      "p95": 104.5300000005227,
+      "max": 104.5300000005227
+    },
+    {
+      "pid": "24753",
+      "thread": ".pendulum.debug",
+      "section": "Choreographer#doFrame 1298535",
+      "n": 1,
+      "p50": 107.92899999796646,
+      "p95": 107.92899999796646,
+      "max": 107.92899999796646
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 9.74ms",
+      "n": 1,
+      "p50": 84.407000002102,
+      "p95": 84.407000002102,
+      "max": 84.407000002102
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 5.82ms",
+      "n": 1,
+      "p50": 92.09000000191736,
+      "p95": 92.09000000191736,
+      "max": 92.09000000191736
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 11.05ms",
+      "n": 1,
+      "p50": 82.8269999983604,
+      "p95": 82.8269999983604,
+      "max": 82.8269999983604
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 12.75ms",
+      "n": 1,
+      "p50": 137.8420000000915,
+      "p95": 137.8420000000915,
+      "max": 137.8420000000915
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 4.10ms",
+      "n": 1,
+      "p50": 70.58500000130152,
+      "p95": 70.58500000130152,
+      "max": 70.58500000130152
+    },
+    {
+      "pid": "24753",
+      "thread": ".pendulum.debug",
+      "section": "Choreographer#doFrame 1298785",
+      "n": 1,
+      "p50": 450.9649999999965,
+      "p95": 450.9649999999965,
+      "max": 450.9649999999965
+    },
+    {
+      "pid": "24753",
+      "thread": "GLThread 61",
+      "section": "allocateHelper",
+      "n": 5,
+      "p50": 134.6799999992072,
+      "p95": 180.45400000119116,
+      "max": 348.40799999801675
+    },
+    {
+      "pid": "24753",
+      "thread": "GLThread 61",
+      "section": "dequeueBuffer",
+      "n": 13,
+      "p50": 99.38999999940279,
+      "p95": 184.77700000221375,
+      "max": 348.46699999980046
+    },
+    {
+      "pid": "24753",
+      "thread": "GLThread 61",
+      "section": "dequeueBuffer - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(BLAST Consumer)1",
+      "n": 13,
+      "p50": 99.51799999907962,
+      "p95": 184.83000000196625,
+      "max": 348.5689999979513
+    },
+    {
+      "pid": "24753",
+      "thread": "GLThread 61",
+      "section": "onSurfaceCreated",
+      "n": 1,
+      "p50": 38.72300000148243,
+      "p95": 38.72300000148243,
+      "max": 38.72300000148243
+    },
+    {
+      "pid": "24753",
+      "thread": "GLThread 61",
+      "section": "onDrawFrame",
+      "n": 12,
+      "p50": 3.6010000003443565,
+      "p95": 13.805999999021878,
+      "max": 31.25
+    },
+    {
+      "pid": "24753",
+      "thread": "GLThread 61",
+      "section": "queueBuffer",
+      "n": 24,
+      "p50": 1.005500000246684,
+      "p95": 3.302000000985572,
+      "max": 37.546999999904074
+    },
+    {
+      "pid": "24753",
+      "thread": "GLThread 61",
+      "section": "eglSwapBuffers",
+      "n": 11,
+      "p50": 103.39999999996508,
+      "p95": 132.71800000075018,
+      "max": 264.53500000206986
+    },
+    {
+      "pid": "24753",
+      "thread": ".pendulum.debug",
+      "section": "Choreographer#doFrame - resynced to 1298816 in 30.5ms",
+      "n": 1,
+      "p50": 408.42800000245916,
+      "p95": 408.42800000245916,
+      "max": 408.42800000245916
+    },
+    {
+      "pid": "24753",
+      "thread": ".pendulum.debug",
+      "section": "Choreographer#doFrame 1298792",
+      "n": 1,
+      "p50": 408.91199999896344,
+      "p95": 408.91199999896344,
+      "max": 408.91199999896344
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 12.87ms",
+      "n": 1,
+      "p50": 185.50699999832432,
+      "p95": 185.50699999832432,
+      "max": 185.50699999832432
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 13.31ms",
+      "n": 1,
+      "p50": 242.31200000212993,
+      "p95": 242.31200000212993,
+      "max": 242.31200000212993
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 13.69ms",
+      "n": 1,
+      "p50": 169.96999999901163,
+      "p95": 169.96999999901163,
+      "max": 169.96999999901163
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 8.04ms",
+      "n": 1,
+      "p50": 120.85799999840674,
+      "p95": 120.85799999840674,
+      "max": 120.85799999840674
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 2.06ms",
+      "n": 1,
+      "p50": 145.14500000223052,
+      "p95": 145.14500000223052,
+      "max": 145.14500000223052
+    },
+    {
+      "pid": "24753",
+      "thread": ".pendulum.debug",
+      "section": "Choreographer#doFrame 1299412",
+      "n": 1,
+      "p50": 14.197000000422122,
+      "p95": 14.197000000422122,
+      "max": 14.197000000422122
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 13.01ms",
+      "n": 1,
+      "p50": 85.27700000195182,
+      "p95": 85.27700000195182,
+      "max": 85.27700000195182
+    },
+    {
+      "pid": "24753",
+      "thread": "GLThread 61",
+      "section": "onFrameAvailable - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:2)",
+      "n": 7,
+      "p50": 1.1129999984405003,
+      "p95": 3.1640000015613623,
+      "max": 37.225000000034925
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 13.53ms",
+      "n": 1,
+      "p50": 117.0270000002347,
+      "p95": 117.0270000002347,
+      "max": 117.0270000002347
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 11.04ms",
+      "n": 1,
+      "p50": 85.1860000002489,
+      "p95": 85.1860000002489,
+      "max": 85.1860000002489
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 12.90ms",
+      "n": 1,
+      "p50": 114.21700000209967,
+      "p95": 114.21700000209967,
+      "max": 114.21700000209967
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 13.30ms",
+      "n": 1,
+      "p50": 87.18299999964074,
+      "p95": 87.18299999964074,
+      "max": 87.18299999964074
+    },
+    {
+      "pid": "24753",
+      "thread": "GLThread 61",
+      "section": "acquireNextBufferLocked - cc25cac SurfaceView[com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity]#1(f:0,a:2)frame=10",
+      "n": 1,
+      "p50": 37.162000000535045,
+      "p95": 37.162000000535045,
+      "max": 37.162000000535045
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 12.06ms",
+      "n": 1,
+      "p50": 114.80500000106986,
+      "p95": 114.80500000106986,
+      "max": 114.80500000106986
+    },
+    {
+      "pid": "560",
+      "thread": "surfaceflinger",
+      "section": "present for EMU_display_0 (4619827259835644672) vsyncIn 12.11ms",
+      "n": 1,
+      "p50": 85.98699999856763,
+      "p95": 85.98699999856763,
+      "max": 85.98699999856763
+    }
+  ]
+}

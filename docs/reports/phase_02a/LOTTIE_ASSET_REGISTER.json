@@ -1,0 +1,28 @@
+[
+  {
+    "name": "loading",
+    "frames": 120,
+    "fps": 30,
+    "seconds": 4.0,
+    "layers": 3,
+    "bytes": 97233,
+    "sha256": "f09aecd5a9e6cf0244181ce49a2adfd1efeeabced438149bfc97dc76e565735b",
+    "imageAssetEmbedded": true,
+    "networkResources": false,
+    "runtime": "app/src/main/res/raw/export_loading_premium.json",
+    "editableSource": "design/motion/phase_02a/export_loading_premium.json"
+  },
+  {
+    "name": "success",
+    "frames": 72,
+    "fps": 30,
+    "seconds": 2.4,
+    "layers": 1,
+    "bytes": 63764,
+    "sha256": "c0b2fc7def3922a95cb1db85ccbc4d6d1e1bd5a0faed19b3fbc547827f69dc76",
+    "imageAssetEmbedded": true,
+    "networkResources": false,
+    "runtime": "app/src/main/res/raw/export_success_premium.json",
+    "editableSource": "design/motion/phase_02a/export_success_premium.json"
+  }
+]

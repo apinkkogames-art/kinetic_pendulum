@@ -1,0 +1,51 @@
+[
+  {
+    "source": "design/source/backgrounds/home_plasma_atmosphere.svg",
+    "width": 1080,
+    "height": 1400,
+    "transparent": true,
+    "export": "design/export/webp/backgrounds/home_plasma_atmosphere.webp"
+  },
+  {
+    "source": "design/source/backgrounds/onboarding_plasma_atmosphere.svg",
+    "width": 1080,
+    "height": 1600,
+    "transparent": true,
+    "export": "design/export/webp/backgrounds/onboarding_plasma_atmosphere.webp"
+  },
+  {
+    "source": "design/source/home/home_create_hero.svg",
+    "width": 1024,
+    "height": 640,
+    "transparent": true,
+    "export": "design/export/webp/home/home_create_hero.webp"
+  },
+  {
+    "source": "design/source/home/home_creations.svg",
+    "width": 1024,
+    "height": 640,
+    "transparent": true,
+    "export": "design/export/webp/home/home_creations.webp"
+  },
+  {
+    "source": "design/source/onboarding/onboard_shape_sound.svg",
+    "width": 1080,
+    "height": 1270,
+    "transparent": true,
+    "export": "design/export/webp/onboarding/onboard_shape_sound.webp"
+  },
+  {
+    "source": "design/source/onboarding/onboard_share_creation.svg",
+    "width": 1080,
+    "height": 1270,
+    "transparent": true,
+    "export": "design/export/webp/onboarding/onboard_share_creation.webp"
+  },
+  {
+    "source": "design/source/onboarding/onboard_hear_motion_cinematic_proposal.svg",
+    "width": 1080,
+    "height": 1270,
+    "transparent": true,
+    "export": "design/export/webp/onboarding/onboard_hear_motion_cinematic_proposal.webp"
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "template": "Magenta Current",
+    "pattern": "Pendulum",
+    "changedGlPixelsAbove12": 52805,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Glass Garden",
+    "pattern": "Flower",
+    "changedGlPixelsAbove12": 39983,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Violet Cascade",
+    "pattern": "Wave",
+    "changedGlPixelsAbove12": 72154,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Cyan Constellation",
+    "pattern": "Orbit",
+    "changedGlPixelsAbove12": 84462,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Amber Horizon",
+    "pattern": "Half Disc",
+    "changedGlPixelsAbove12": 32294,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Silver Dial",
+    "pattern": "Disc",
+    "changedGlPixelsAbove12": 48464,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Bouncing Copper",
+    "pattern": "Bounding",
+    "changedGlPixelsAbove12": 64254,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Porcelain Spiral",
+    "pattern": "Spiral",
+    "changedGlPixelsAbove12": 50133,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Carousel Keys",
+    "pattern": "Roundabout",
+    "changedGlPixelsAbove12": 74906,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Velvet Passage",
+    "pattern": "Tunnel",
+    "changedGlPixelsAbove12": 49755,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Stellar Chimes",
+    "pattern": "Star",
+    "changedGlPixelsAbove12": 30930,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Carmine Strings",
+    "pattern": "Heart",
+    "changedGlPixelsAbove12": 41777,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Endless Breath",
+    "pattern": "Infinity",
+    "changedGlPixelsAbove12": 22371,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Radial Resonance",
+    "pattern": "Spoke",
+    "changedGlPixelsAbove12": 38863,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Double Sun",
+    "pattern": "Fan",
+    "changedGlPixelsAbove12": 49825,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Aurora Plucks",
+    "pattern": "Aurora Ribbon",
+    "changedGlPixelsAbove12": 49778,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Woven Silk",
+    "pattern": "Lissajous Loom",
+    "changedGlPixelsAbove12": 64538,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Tidal Raga",
+    "pattern": "Tidal Interference",
+    "changedGlPixelsAbove12": 45772,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  },
+  {
+    "template": "Helix Pizzicato",
+    "pattern": "Helix Bloom",
+    "changedGlPixelsAbove12": 67794,
+    "source": "actual paused config vs playing native frame; UI controls excluded; no FPS claim"
+  }
+]

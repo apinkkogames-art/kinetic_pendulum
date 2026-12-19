@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="video_choice">Vidéo (MP4)</string>
+    <string name="audio_choice">Audio (WAV)</string>
+    <string name="video_badge">VIDÉO ET AUDIO HORS LIGNE</string>
+    <string name="video_success">MP4 ENREGISTRÉ</string>
+    <string name="video_intro">Transformez le mouvement en film</string>
+    <string name="video_extension">.mp4</string>
+    <string name="video_profile">Portrait • 9:16 • 720×1280 • 30 fps • AVC / MP4</string>
+    <string name="video_audio">AAC-LC • 48 kHz • 2 canaux • audio inclus</string>
+    <string name="video_location">Movies/Kinetic Music/</string>
+    <string name="video_start">Exporter en MP4</string>
+    <string name="video_estimate">Taille estimée : %1$s Mo</string>
+    <string name="video_rendering">Rendu vidéo et encodage audio</string>
+    <string name="video_finalizing">Finalisation du MP4</string>
+    <string name="video_progress">%1$d%% • Vidéo %2$d / %3$d images • Audio %4$d trames</string>
+    <string name="video_write_error">Échec de la vidéo. Vérifiez l’espace libre et la prise en charge AVC/AAC, puis réessayez.</string>
+    <string name="video_actual_size">Taille réelle : %1$s Mo</string>
+    <string name="video_rate">Débit AVC cible : %1$d kb/s</string>
+    <string name="video_actual_duration">Durée mesurée : %1$s s</string>
+</resources>

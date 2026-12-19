@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mixer_mode">Modo de instrumento</string>
+    <string name="mixer_single">Único</string>
+    <string name="mixer_layered">Capas</string>
+    <string name="mixer_single_hint">Un instrumento toca todas las notas, incluidos los acordes.</string>
+    <string name="mixer_melody">Melodía</string>
+    <string name="mixer_harmony">Armonía</string>
+    <string name="mixer_atmosphere">Atmósfera</string>
+    <string name="mixer_layer_name">%1$d · %2$s</string>
+    <string name="mixer_program_description">Instrumento de %1$s</string>
+    <string name="mixer_layer_volume">Volumen de capa</string>
+    <string name="mixer_volume_description">Volumen de %1$s</string>
+    <string name="mixer_mute">Silenciar</string>
+    <string name="mixer_solo">Solo</string>
+    <string name="mixer_mute_description">Silenciar %1$s</string>
+    <string name="mixer_solo_description">Solo %1$s</string>
+    <string name="mixer_silent">Todas las capas están en silencio. Revisa los niveles, Solo y Silenciar.</string>
+    <string name="mixer_solo_hint">Solo reproduce las capas seleccionadas. Silenciar tiene prioridad.</string>
+    <string name="mixer_procedural_hint">Bolas: (1, 4, 7, 10), (2, 5, 8, 11), (3, 6, 9, 12).</string>
+    <string name="mixer_score_hint">Las capas 1–3 usan sus instrumentos del mezclador.</string>
+    <string name="mixer_editor_layer">Capa %1$d · %2$s · %3$s</string>
+</resources>

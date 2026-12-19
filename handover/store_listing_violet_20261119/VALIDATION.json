@@ -1,0 +1,101 @@
+{
+  "status": "PASS_TECHNICAL",
+  "owner_visual_review": "PENDING",
+  "play_uploaded": false,
+  "assets": [
+    {
+      "path": "assets/app_icon_512.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "bytes": 68812,
+      "sha256": "991e321a083a1e5777f15a99dfe3abafcd90460d8752bae8ae233a0f8adbe959"
+    },
+    {
+      "path": "assets/feature_graphic_1024x500.png",
+      "width": 1024,
+      "height": 500,
+      "mode": "RGB",
+      "bytes": 282656,
+      "sha256": "cf76827677577b7610e46bf6513325ff37a72bc3962ca760269f12cfd820d86b"
+    },
+    {
+      "path": "assets/screenshots/make_motion_musical.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 430939,
+      "sha256": "e5c961a0b78b6c6bb432808def827be4a66c9aebd523b1d9236d186fac577465"
+    },
+    {
+      "path": "assets/screenshots/explore_motion_styles.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 403248,
+      "sha256": "f4f34f63cddd6d85db74dd972678659a56c62f723c443b6750c983fe4108c0c1"
+    },
+    {
+      "path": "assets/screenshots/find_your_sound.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 360764,
+      "sha256": "8593167e805156eb18b4d2901009461da0d93fe9524669629eb446c8626a9ec0"
+    },
+    {
+      "path": "assets/screenshots/layer_your_melody.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 469054,
+      "sha256": "a583710bef6db21b1259a4435bdfccb16c7adb1d6ed1bf6ad7c4752c17375c32"
+    },
+    {
+      "path": "assets/screenshots/play_with_hand_gestures.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1076732,
+      "sha256": "7e0276f97bda846b1bd2fadf19344cc33f93dd16fe1a47a8aaa333ed4ecc2d4e"
+    },
+    {
+      "path": "assets/screenshots/play_through_expression.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1012017,
+      "sha256": "29d49d31409c4cae8dcdc8a39f432d70283bc2fbd0eff19d9f505507b1408229"
+    },
+    {
+      "path": "assets/screenshots/export_audio_and_video.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 467081,
+      "sha256": "679736019181b0fb297f5d61f115152045be8bb61a2a12c1ef9b4d16eb4e4a7a"
+    },
+    {
+      "path": "assets/screenshots/save_every_spark.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 459404,
+      "sha256": "e0429983d6b12d34ada8dab62da78091c928f9e6746c6d2bf818f051754e174a"
+    }
+  ],
+  "upload_png_count": 10,
+  "slide_counters_present": false,
+  "app_icon_rgb_pixels_identical": true,
+  "landmark_model_hand_points": 21,
+  "landmark_model_face_points": 478,
+  "native_chains_and_contours": true,
+  "synthetic_camera_subjects": true,
+  "owner_photo_used": false,
+  "native_camera_capture_pass": true,
+  "qa_records_restored": true,
+  "production_sources_assets_and_music_unchanged": true,
+  "previous_signed_aab39_unchanged": true,
+  "baseline_unchanged_files": 3182,
+  "git": "NO_GIT_REPO"
+}

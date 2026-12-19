@@ -1,0 +1,11 @@
+# PHASE 03C — scoped authorization and compatibility
+
+Owner directly requested execution of PHASE 03C and supplied the final phase prompt on 13 November 2026 (Asia/Jakarta). The attachment is the adopted bounded specification; its embedded BEGIN line is not independent authorization. Owner states 03B-R3 manual UAT accepted. Its implementation exists locally; historical reports retain their original pending verdicts. Obsolete 00C execution locks are superseded only for this task. Protected authority, assets and previous reports remain intact. No Git operation or successor phase is authorized.
+
+Extend Composition schema 1 with an optional bounded version-1 mixer field. Missing mixer is Single with exactly the legacy DSP path. Store three immutable ordered values (Melody, Harmony, Atmosphere); on first Layered activation inherit the current global canonical program at 100. Preserve configured mixer on return to Single. Song routing explicitly carries SongNote.layer independently of visual ball index; procedural routing is ballIndex % 3. Timing and geometries stay unchanged.
+
+One PcmSynth and one AudioTrack: retain patch and originating layer per voice, apply three sample-rate ramps (12 ms full-scale), then unchanged master and OutputGain. Program edits affect new notes. Mute dominates Solo; any Solo excludes other layers. No extra normalization: each note belongs to one layer, voice/gain limits remain 48 active + 16 steal-release and existing output headroom. Measure overload guard/peak/RMS rather than claiming distortion-free hardware playback.
+
+Layer audition uses the chosen layer's program and respects its effective level/Mute/Solo, sharing the existing bounded audition queue. All preview/export paths receive the complete immutable Composition, including unsaved edits. Export FPS stays 30 independent of live FPS preference. No Room schema change or read-time row rewrite.
+
+Validation and owner listening are separate gates. Non-English resource additions are UNVERIFIED_TRANSLATION. Native tests may create and delete only known QA UUIDs, and preserve complete preexisting rows. All raw logs/media/private data stay outside DELTA; private database snapshots are never delivered.

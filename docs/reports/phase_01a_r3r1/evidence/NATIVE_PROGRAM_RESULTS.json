@@ -1,0 +1,342 @@
+[
+  {
+    "program": "Piano",
+    "modelIdentity": "piano",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -2.483943352183233,
+      "rmsDbfs": -11.782095497121132,
+      "clippingCount": 0,
+      "sha256": "373aec7a1c63f4bd849a6cd3cf5d32247d396cec63418bb5e76d29068e1669ff",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Electric Piano",
+    "modelIdentity": "electric_piano",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -1.9439674972604937,
+      "rmsDbfs": -11.3317337993281,
+      "clippingCount": 0,
+      "sha256": "e6d5870eaf2b2a1de07daeb5dd5d94f17a77904d72ae4480ec0dc4adea9af1ac",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Music Box",
+    "modelIdentity": "music_box",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -2.667937056888058,
+      "rmsDbfs": -12.175682858723217,
+      "clippingCount": 0,
+      "sha256": "56857e104e1e740bad2ea946a5f14dbed22a8dfd8721670b1ddb6f80fadee1a8",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Celesta",
+    "modelIdentity": "celesta",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -3.7921201333285226,
+      "rmsDbfs": -14.406129394371195,
+      "clippingCount": 0,
+      "sha256": "a4b21f5895b2573f6f5b38612baca4ede7fe8aa61c14043743f6c07661a3c125",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Jal Tarang",
+    "modelIdentity": "jal_tarang",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -1.763821893786254,
+      "rmsDbfs": -10.054013214183149,
+      "clippingCount": 0,
+      "sha256": "4168eeac474e7ada4ae79000d1352d7290b65a6db6657274be877f864ca1c1b5",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Kalimba",
+    "modelIdentity": "kalimba",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -3.463309214679385,
+      "rmsDbfs": -12.883222739108202,
+      "clippingCount": 0,
+      "sha256": "483a1d8e63bdfb9f66adb563df3c01d57878985515d0999a49fa6bec3e53e648",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Marimba",
+    "modelIdentity": "marimba",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -3.112668357169168,
+      "rmsDbfs": -13.68605408215036,
+      "clippingCount": 0,
+      "sha256": "e15fa81088042bd72147e4319e3655232abedd825bac79b0aed8e1a8bebc1870",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Xylophone",
+    "modelIdentity": "xylophone",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -4.319724408625357,
+      "rmsDbfs": -15.47912816701393,
+      "clippingCount": 0,
+      "sha256": "7c6860003b73784672356746ee8a1fd4645c72220b646b598984748f0956ec17",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Glockenspiel",
+    "modelIdentity": "glockenspiel",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -2.36201937566254,
+      "rmsDbfs": -12.454579881592698,
+      "clippingCount": 0,
+      "sha256": "9a3a0899b47216c86d03aa777e45a84131c341caf9c66ee5dd87941d753f5b53",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Tubular Bells",
+    "modelIdentity": "tubular_bells",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -2.3120644449359102,
+      "rmsDbfs": -11.369975081655095,
+      "clippingCount": 0,
+      "sha256": "6537be76e855fd679664c84323327e5f0419e6d03fd2fbbf6e73ec2d2795606d",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Steel Drum",
+    "modelIdentity": "steel_drum",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -3.1221563637470062,
+      "rmsDbfs": -13.116678816646761,
+      "clippingCount": 0,
+      "sha256": "ac24a737f7062e0f178265e127b847458d96cf2fe0c362dee16e7b4f90acadf0",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Harp",
+    "modelIdentity": "harp",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -2.1428423287193024,
+      "rmsDbfs": -11.408382143150682,
+      "clippingCount": 0,
+      "sha256": "71ad52564667e470e4377fbb3e2f2c88d05ecc27748ce5ade93d12e5357ee805",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Guitar",
+    "modelIdentity": "guitar",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -3.5140090655768423,
+      "rmsDbfs": -14.422151550290096,
+      "clippingCount": 0,
+      "sha256": "c0140ce3afa00aac84050f9a50b40f97ad54447d3f17a60340c5a859a6a6c96f",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Koto",
+    "modelIdentity": "koto",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -2.5626262054810898,
+      "rmsDbfs": -13.397857105594046,
+      "clippingCount": 0,
+      "sha256": "d2e78099bc56e76d315d65f4fe33b755bd68534d563cde2a425ff628532f271a",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Sitar",
+    "modelIdentity": "sitar",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -2.7690696843808964,
+      "rmsDbfs": -13.039519335982527,
+      "clippingCount": 0,
+      "sha256": "df2f46d3e3e8b24d4a9daf5286f570beaec072a6b607bb2705c0d61c62340a80",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Pizzicato Strings",
+    "modelIdentity": "pizzicato_strings",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -2.077951333888274,
+      "rmsDbfs": -13.596079035566211,
+      "clippingCount": 0,
+      "sha256": "dcf63f27902504286af8f46527cf9864e44a74234faf73c10168123a5ef02e20",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Flute",
+    "modelIdentity": "flute",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -1.7456546420847143,
+      "rmsDbfs": -11.17503240060751,
+      "clippingCount": 0,
+      "sha256": "eafe01f2a6dfb02760f8abbd7786271942c93fff094335613f436e1dc7710285",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Tabla",
+    "modelIdentity": "tabla",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -2.7957264199766514,
+      "rmsDbfs": -15.503045903547918,
+      "clippingCount": 0,
+      "sha256": "63a91d0b3931ac1cf438e2cf7e36310bee440ba8edb29c8f5380097e0174a949",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Synth",
+    "modelIdentity": "synth",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.019979166666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -2.4066662442508764,
+      "rmsDbfs": -11.551010148052203,
+      "clippingCount": 0,
+      "sha256": "01a5fe0aef368cdcf4320e3e0f430c8f5c902db4419d2f5bd7ebb0552aaa1e32",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  },
+  {
+    "program": "Warm Glass",
+    "modelIdentity": "warm_glass",
+    "selectionVerified": true,
+    "actualOutput": {
+      "avd": "POCO_F5_PRO",
+      "seconds": 3.0099791666666667,
+      "sampleRate": 48000,
+      "channels": 2,
+      "peakDbfs": -1.992510721419132,
+      "rmsDbfs": -10.989441110216486,
+      "clippingCount": 0,
+      "sha256": "e07764bd0cb9f0acd1ee6ead0f661bc2761eb962c3a5133fc22978c938e03175",
+      "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+    },
+    "perceivedDistinctness": "OWNER_PENDING"
+  }
+]

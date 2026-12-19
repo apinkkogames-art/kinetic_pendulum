@@ -1,0 +1,23 @@
+{
+  "files": [
+    "candidate_repeat_cancelled.xml",
+    "composer_manual_resume.xml",
+    "composer_paused_after_export.xml",
+    "composer_playing_before_export.xml",
+    "glass_final_setup.xml",
+    "glass_final_success.xml",
+    "magenta_final_progress.xml",
+    "magenta_final_setup.xml",
+    "magenta_final_success.xml",
+    "native_export_setup_magenta.xml",
+    "native_external_glass.xml",
+    "native_magenta_progress.xml",
+    "native_magenta_success.xml",
+    "native_magenta_success_candidate.xml",
+    "native_playing_after_export.xml",
+    "native_share_chooser.xml",
+    "retry_after_cancel_setup.xml",
+    "retry_after_cancel_success.xml"
+  ],
+  "change": "Canonical XML declaration utf8 -> utf-8 only; node attributes and native screenshot bytes unchanged."
+}

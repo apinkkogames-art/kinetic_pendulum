@@ -1,0 +1,172 @@
+{
+  "mode": "smoke",
+  "label": "post",
+  "displayHz": 60.000004,
+  "applicationRefreshHz": 60.000004,
+  "supportedModes": [
+    60.000004
+  ],
+  "idleCallbacksIn2s": 0,
+  "idleChoreographerScheduled": false,
+  "liveSwitches": [
+    {
+      "selected": "FPS_30",
+      "clockBefore": 1110666666,
+      "clockAfter": 3536000000,
+      "underrunDelta": 0
+    },
+    {
+      "selected": "FPS_60",
+      "clockBefore": 3536000000,
+      "clockAfter": 5916000000,
+      "underrunDelta": 0
+    },
+    {
+      "selected": "AUTO",
+      "clockBefore": 5916000000,
+      "clockAfter": 8318666666,
+      "underrunDelta": 0
+    }
+  ],
+  "fpsSwitchTrackStartsUnchanged": true,
+  "switchWorker": {
+    "sampleRate": 48000,
+    "blockFrames": 512,
+    "budgetMs": 10.666666666666666,
+    "blocks": 1069,
+    "render": {
+      "samples": 1069,
+      "p50Ms": 2.4893,
+      "p95Ms": 4.4992,
+      "p99Ms": 8.5237,
+      "overBlockBudgetPct": 0.2806361085126286
+    },
+    "write": {
+      "samples": 1069,
+      "p50Ms": 0.0161,
+      "p95Ms": 81.3132,
+      "p99Ms": 85.4805,
+      "overBlockBudgetPct": 9.915809167446211
+    },
+    "renderCpuMs": 2934.274409,
+    "partialWrites": 0,
+    "writeErrors": 0,
+    "minimumFrames": 4360,
+    "capacityFrames": 12000,
+    "activeFrames": 9600,
+    "bufferGrowths": 0,
+    "underruns": 0,
+    "peak": 0.9199968576431274,
+    "rms": 0.35160077729605205
+  },
+  "ballsAudioStress": [
+    {
+      "balls": 2,
+      "clockNanos": 4556000000,
+      "worker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 426,
+        "render": {
+          "samples": 426,
+          "p50Ms": 1.1518,
+          "p95Ms": 3.0801,
+          "p99Ms": 5.0071,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 426,
+          "p50Ms": 0.0185,
+          "p95Ms": 80.8901,
+          "p99Ms": 85.6512,
+          "overBlockBudgetPct": 11.737089201877934
+        },
+        "renderCpuMs": 538.734746,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9199725389480591,
+        "rms": 0.3038783738741615
+      }
+    },
+    {
+      "balls": 8,
+      "clockNanos": 4578666666,
+      "worker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 423,
+        "render": {
+          "samples": 423,
+          "p50Ms": 2.4178,
+          "p95Ms": 4.7022,
+          "p99Ms": 6.3854,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 423,
+          "p50Ms": 0.0166,
+          "p95Ms": 81.6463,
+          "p99Ms": 86.1118,
+          "overBlockBudgetPct": 10.16548463356974
+        },
+        "renderCpuMs": 1109.393616,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9199969172477722,
+        "rms": 0.35929235114691876
+      }
+    },
+    {
+      "balls": 12,
+      "clockNanos": 4556000000,
+      "worker": {
+        "sampleRate": 48000,
+        "blockFrames": 512,
+        "budgetMs": 10.666666666666666,
+        "blocks": 423,
+        "render": {
+          "samples": 423,
+          "p50Ms": 2.5119,
+          "p95Ms": 5.368,
+          "p99Ms": 6.3298,
+          "overBlockBudgetPct": 0
+        },
+        "write": {
+          "samples": 423,
+          "p50Ms": 0.0173,
+          "p95Ms": 79.6934,
+          "p99Ms": 85.2409,
+          "overBlockBudgetPct": 9.929078014184396
+        },
+        "renderCpuMs": 1168.945005,
+        "partialWrites": 0,
+        "writeErrors": 0,
+        "minimumFrames": 4360,
+        "capacityFrames": 12000,
+        "activeFrames": 9600,
+        "bufferGrowths": 0,
+        "underruns": 0,
+        "peak": 0.9199844002723694,
+        "rms": 0.34652131525008223
+      }
+    }
+  ],
+  "expandedNormalSurfacePauseResume": true,
+  "songPreviewSwitchClockContinuous": true,
+  "backgroundNoAutoResume": true,
+  "rotationDataStorePersistedAndNewGlSurface": true,
+  "savedNoRecords": true,
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

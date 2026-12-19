@@ -1,0 +1,12 @@
+{
+  "mode": "recovery_verify",
+  "renders": [],
+  "capabilities": {
+    "video": "c2.android.avc.encoder",
+    "audio": "c2.android.aac.encoder",
+    "bitrate": 3500000,
+    "mode": 1
+  },
+  "stalePendingRemovedAfterProcessRestart": true,
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

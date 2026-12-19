@@ -1,0 +1,21 @@
+Google MediaPipe Face Landmarker, float16 bundle, version 1, unmodified.
+Copyright Google LLC / MediaPipe authors. Apache License, Version 2.0.
+See the existing bundled MediaPipe-Apache-2.0.txt for full license terms.
+
+Pinned download (never downloaded at runtime):
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+Bytes: 3758596
+SHA-256: 64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff
+
+Official task/model documentation:
+https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker
+Model cards, each identifies Apache License, Version 2.0:
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MediaPipe%20Face%20Mesh%20V2.pdf
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Blendshape%20V2.pdf
+https://storage.googleapis.com/mediapipe-assets/MediaPipe%20BlazeFace%20Model%20Card%20(Short%20Range).pdf
+
+Expected: 478 face landmarks, 52 blendshape coefficients, 4x4 pose matrix.
+Only on-device interactive musical control. No identification, clinical emotion
+inference, face upload, remote service, or competitor asset. Measurements and
+calibration are ephemeral. User-requested recorded videos contain their face.
+Uses the existing MediaPipe tasks-vision 1.2.3 native distribution; no duplicate JNI.

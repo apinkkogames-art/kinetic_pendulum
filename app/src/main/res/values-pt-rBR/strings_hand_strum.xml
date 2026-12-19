@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_ready_quiet">PRONTO · mude o gesto</string>
+    <string name="hand_strum_attack">TOCANDO</string>
+    <string name="hand_released">LIBERADO</string>
+    <string name="hand_play_chord">Tocar acorde</string>
+    <string name="hand_release_chord">Soltar</string>
+    <string name="hand_one_role_r3">Qualquer mão · acordes automáticos</string>
+    <string name="hand_two_roles_r3">ESQUERDA · acordes / DIREITA · expressão</string>
+    <string name="hand_motion_hint">1–4 dedos: tocar / mudar acorde\nPUNHO: acorde 5 · CINCO ABERTOS: PARAR\nSem botão ou movimento para baixo</string>
+    <string name="hand_guide_r3">Mantenha 1–4 dedos brevemente para tocar automaticamente. Segure o gesto para sustentar; mude os dedos para trocar de acorde suavemente. Não é necessário Play Chord nem mover a mão para baixo.\n\nCinco dedos abertos param o som. Abra a palma e feche o punho para o acorde 5. Um punho já fechado permanece silencioso até abrir e fechar novamente.\n\n1 mão aceita qualquer mão. Com 2 mãos, a ESQUERDA toca e a DIREITA controla volume e brilho. A esquerda funciona sozinha; a direita sozinha não toca acordes.\n\nPlay Chord é opcional. Release para até mudar o gesto. A gravação usa câmera, esqueleto e síntese, sem microfone.</string>
+    <string name="hand_open_stop">PALMA ABERTA · PARAR</string>
+    <string name="hand_fist_five">Punho · 5</string>
+    <string name="hand_touch_hint">Os gestos tocam automaticamente. Play Chord é opcional. Release para até mudar o gesto.</string>
+    <string name="hand_chord_row">%1$s → %2$s · %3$s</string>
+    <string name="hand_full_stage">Tela cheia</string>
+    <string name="hand_show_controls">Mostrar controles</string>
+    <string name="hand_backing_title">Acompanhamento harmônico</string>
+    <string name="hand_backing_hint">Opcional, começa no próximo acorde tocado. Mesma tonalidade e harmonia; palma aberta ou Soltar para ambos. Volume relativo ao gesto. A prévia toca a mixagem.</string>
+    <string name="hand_backing_pad">Pad</string>
+    <string name="hand_backing_pulse">Pulso</string>
+    <string name="hand_backing_arp">Arpejo</string>
+    <string name="hand_backing_level">Acompanhamento · %1$d%% do gesto</string>
+    <string name="hand_backing_volume">Volume do acompanhamento</string>
+    <string name="hand_backing_bpm">Tempo · %1$d BPM</string>
+    <string name="hand_backing_tempo">Tempo do acompanhamento</string>
+    <string name="hand_backing_register">Registro</string>
+    <string name="hand_backing_low">Grave −2</string>
+    <string name="hand_backing_warm">Quente −1</string>
+    <string name="hand_backing_same">Igual</string>
+    <string name="hand_backing_brightness">Brilho do acompanhamento</string>
+    <string name="hand_backing_instrument">Instrumento do acompanhamento</string>
+    <string name="hand_gallery_open">Minhas gravações</string>
+    <string name="hand_gallery_actions">Opções da gravação</string>
+    <string name="hand_delete_title">Excluir gravação?</string>
+    <string name="hand_delete_body">Excluir %1$s deste dispositivo? Não é possível desfazer.</string>
+    <string name="hand_delete_failed">Não foi possível excluir. O local selecionado pode não permitir a exclusão.</string>
+</resources>

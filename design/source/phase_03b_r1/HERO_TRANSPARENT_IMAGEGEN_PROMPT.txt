@@ -1,0 +1,12 @@
+Tool: built-in image_gen.imagegen edit, transparent_background=true.
+13 November2026. Input: first-party home_sculpture_imagegen.png.
+
+Remove the entire external black background and empty backdrop to real alpha.
+Preserve the three pendulum sculptures, their metal arcs, glass orbs, circular base,
+magenta/violet/cyan color, geometry/composition/camera and fine craftsmanship.
+Keep dark object interiors. Preserve soft luminous edges with natural partial alpha.
+No opaque black plate, baked checkerboard, floor rectangle, props, words or UI.
+The cutout will composite natively over the approved full Home atmosphere.
+
+Master: home_hero_transparent_imagegen.png.
+Runtime: bg_home_premium.webp, RGBA with measured transparent corners.

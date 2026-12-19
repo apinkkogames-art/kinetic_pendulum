@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_guide_title_0">放鬆表情</string>
+    <string name="face_guide_title_1">微笑</string>
+    <string name="face_guide_title_2">頭轉左 / 右</string>
+    <string name="face_guide_title_3">抬起眉毛</string>
+    <string name="face_guide_title_4">張開嘴巴</string>
+    <string name="face_guide_title_5">閉上雙眼</string>
+    <string name="face_guide_caption_0">靜音。看向相機完成校準。</string>
+    <string name="face_guide_caption_1">保持微笑即可開始並持續播放編曲。</string>
+    <string name="face_guide_caption_2">保持微笑。下一小節切換和聲。</string>
+    <string name="face_guide_caption_3">演奏中加入高音和聲。</string>
+    <string name="face_guide_caption_4">增加音樂能量與音符密度。</string>
+    <string name="face_guide_caption_5">閉眼約一秒觸發一次加花，再睜眼。</string>
+    <string name="face_blink_note">一般眨眼不會觸發效果。眨眼三次只是測試，並非演奏手勢。</string>
+    <string name="face_detailed_guide">詳細指南</string>
+</resources>

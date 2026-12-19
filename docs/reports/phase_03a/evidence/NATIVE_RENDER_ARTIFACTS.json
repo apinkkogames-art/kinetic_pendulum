@@ -1,0 +1,27 @@
+[
+  {
+    "path": "handover/phase_03a/evidence/neon_nocturne_15s.mp4",
+    "bytes": 6754498,
+    "sha256": "0aaa846e9c927b2fd63b0e2e14846295ac7e9f3ffa2863c8a3ed4c66e2a0cf3f"
+  },
+  {
+    "path": "handover/phase_03a/evidence/neon_nocturne_30s.wav",
+    "bytes": 5760044,
+    "sha256": "f922de1aafd5e1823dc5b631ad3eaae870a9db290ae6d35a6395d97d6377b15d"
+  },
+  {
+    "path": "handover/phase_03a/evidence/electric_bloom_15s.mp4",
+    "bytes": 6761185,
+    "sha256": "ec834c63dcfacb1fe5a5a82a838b0b1c910e8626ac562db1ce411adbea9aef69"
+  },
+  {
+    "path": "handover/phase_03a/evidence/electric_bloom_30s.wav",
+    "bytes": 5760044,
+    "sha256": "4c1764a2f8b00010eea30e85f8997a4f7969debdf60df2ba66578d9734ef1cc1"
+  },
+  {
+    "path": "handover/phase_03a/evidence/legacy_15s.mp4",
+    "bytes": 6791650,
+    "sha256": "9f67421d4f74dfb34cd85248dbd46a6f87d773e369fc76d551bfd9e5a22d2ed2"
+  }
+]

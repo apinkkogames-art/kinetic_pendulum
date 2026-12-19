@@ -1,0 +1,13 @@
+{
+  "installedCatalogCandidateApkSha256": "6d5ae70fdb2070a4709901ff85d989baff3d90df999cce2dacc9d6812de74fbc",
+  "glSourceSha256": "f114e49120df9c8921104bea296f09f6a9ecdafdd619107a9f7a6eb21634fef8",
+  "geometrySourceSha256": "4df2a5a954f11b9efceb4cb88ca15b5dbb0a030777f16c36374d1bc89a1ac787",
+  "note": "Catalog initially captured on candidate. Only Disc changed (uniform unique initial phases) and was recaptured on final APK. Reverse-patch SHA verifies every other geometry byte unchanged. GL source unchanged.",
+  "discFinalRecapture": {
+    "apkSha256": "46cd9aa9012c8b51f39411c806d09424ee52031c8959a45fd8e32eecf37e1868",
+    "finalGeometrySourceSha256": "105739124baaa7ebca33dde63429c49bf413fe976c57f19b35e7b7eb80b0cbec",
+    "allOtherGeometrySourceIdentical": true,
+    "frame": "mode_06.png",
+    "motion": "motion_06.mp4"
+  }
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_right_only">右手を検出 — コードには左手を見せてください</string>
+    <string name="hand_switching">カメラを切り替え中…</string>
+    <string name="hand_choose_destination">動画の準備ができました。保存先を選んでください。</string>
+    <string name="hand_destination_body">ギャラリーまたは別の保存先を選択します。ファイルは1つだけ保存されます。</string>
+    <string name="hand_save_gallery">ギャラリーに保存</string>
+    <string name="hand_choose_location">保存先を選択</string>
+    <string name="hand_saving">動画を保存中…</string>
+    <string name="hand_save_failed">保存できませんでした。検証済みの動画で再試行できます。</string>
+    <string name="hand_rendering_audio">シンセ音声を作成中…</string>
+    <string name="hand_muxing">カメラ映像と音声を結合中…</string>
+    <string name="hand_verifying">映像と音声を検証中…</string>
+    <string name="hand_live_roles">片手：左右どちらでもコード。両手：左手でコード、右手で音量と明るさ。</string>
+    <string name="hand_chord_legend">指の数 → 度数 / コード。バンクBはVIとVIIを追加。</string>
+    <string name="hand_guide_r2">片手：親指を含む1～5本の指でコードを保持します。手を閉じるか画面から離すと停止します。左右どちらも使えます。両手：左手でコード、右手の高さで音量、横位置で明るさを制御します。右手だけなら左手を見せてください。バンクA：I～V。B：VI、VII、I、IV、V。カメラを閉じずに音とモードを変更できます。録画には実際のカメラ映像、骨格とシンセ音声が含まれ、マイクは使いません。前面の録画は鏡像です。</string>
+    <string name="hand_no_music">聞こえるコードが録音されませんでした。音量を上げてコードを演奏し、再度録画してください。無音の動画は保存されていません。</string>
+</resources>

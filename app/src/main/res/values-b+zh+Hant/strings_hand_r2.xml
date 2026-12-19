@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_right_only">偵測到右手 — 請伸出左手演奏和弦</string>
+    <string name="hand_switching">正在切換相機…</string>
+    <string name="hand_choose_destination">影片已準備好。請選擇儲存位置。</string>
+    <string name="hand_destination_body">選擇相簿或其他位置，只會儲存一個檔案。</string>
+    <string name="hand_save_gallery">儲存至相簿</string>
+    <string name="hand_choose_location">選擇位置</string>
+    <string name="hand_saving">正在儲存影片…</string>
+    <string name="hand_save_failed">儲存失敗。已驗證的影片仍可重試。</string>
+    <string name="hand_rendering_audio">正在產生合成音訊…</string>
+    <string name="hand_muxing">正在合併相機畫面與音訊…</string>
+    <string name="hand_verifying">正在驗證影片與音訊…</string>
+    <string name="hand_live_roles">單手：左右手皆可演奏和弦。雙手：左手演奏和弦，右手控制音量與明亮度。</string>
+    <string name="hand_chord_legend">手指數 → 音級 / 和弦。B組加入VI與VII。</string>
+    <string name="hand_guide_r2">單手：伸出含拇指在內的1～5指可持續和弦。握拳或離開畫面即停止，左右手皆可。雙手：左手和弦，右手高度控制音量，橫向位置控制明亮度。只有右手時請伸出左手。A組：I～V。B組：VI、VII、I、IV、V。相機開啟時可調整音色與模式。錄影包含真實相機、骨架及合成音訊，不使用麥克風。前置錄影與預覽同為鏡像。</string>
+    <string name="hand_no_music">未錄到可聽見的和弦。請提高音量並演奏和弦後重新錄影。未儲存無聲影片。</string>
+</resources>

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "EVIDENCE_UI_magenta_final_30s.wav",
+    "bytes": 5760044,
+    "sha256": "d00a4dc9853cf07d4892e9ca4f88a087f89b83bc807c0ceec3d3bab01af632f0",
+    "durationSeconds": 30.0,
+    "frames": 1440000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.83587646484375,
+    "rms": 0.2420413759358703,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.20131184354364634
+      },
+      "middle": {
+        "frame": 720000,
+        "rms": 0.22812658122766782
+      },
+      "end": {
+        "frame": 1392000,
+        "rms": 0.2535848485754272
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "mediaStore": {
+      "_id": "125",
+      "_display_name": "Magenta Current_e88d9213.wav",
+      "relative_path": "Music/Kinetic Music/",
+      "is_pending": "0",
+      "_size": "5760044",
+      "mime_type": "audio/x-wav"
+    },
+    "uri": "content://media/external_primary/audio/media/125",
+    "source": "Actual native Composer Export WAV UI; first-party template/test creation",
+    "uiResultVerified": true,
+    "elapsedMeasuredSeconds": 213.54814649999753,
+    "transportStillPlayingAfterExport": true
+  }
+]

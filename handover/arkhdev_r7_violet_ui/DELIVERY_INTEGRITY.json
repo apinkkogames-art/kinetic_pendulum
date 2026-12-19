@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "zip": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r7_violet_ui\\Kinetic_ARKHDEV_R7_VIOLET_UI_LEAN_DELTA.zip",
+  "bytes": 570732,
+  "sha256": "85d8cfc7c60f4d21bda9ab7527e7ff46da6f63280c10c42e2ed373253548eb46",
+  "apk": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r7_violet_ui\\Kinetic_ARKHDEV_R7_VIOLET_UI_DEMO_QA.apk",
+    "bytes": 148193887,
+    "sha256": "cd972e759c6d25187fac26561bbf481278bd6df8b93659cbc8122f15a304ceed",
+    "demo_units": [
+      "ca-app-pub-3940256099942544/9257395921",
+      "ca-app-pub-3940256099942544/1033173712",
+      "ca-app-pub-3940256099942544/2247696110"
+    ]
+  },
+  "actions": {
+    "MODIFY": 31,
+    "ADD": 19,
+    "DELETE": 0
+  },
+  "crc": true,
+  "duplicate_paths": false,
+  "unsafe_paths": false,
+  "membership_and_file_hashes": true,
+  "manifest": {
+    "path": "handover/arkhdev_r7_violet_ui/DELTA_MANIFEST.csv",
+    "sha256": "aaa4ba338ad5edf89f67026fb9d67aee3ba7d4886237380e58db96d4b9b85d9d"
+  },
+  "manifest_self_entry": "Metadata included once; self hash external to prevent circularity",
+  "evidence_in_delta": false,
+  "protected_source_verification": true,
+  "owner_uat": "PENDING"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "locale": "de-DE",
+    "picker_recreation": "PASS",
+    "translation": "UNVERIFIED_TRANSLATION"
+  },
+  {
+    "locale": "fr-FR",
+    "picker_recreation": "PASS",
+    "translation": "UNVERIFIED_TRANSLATION"
+  },
+  {
+    "locale": "es-ES",
+    "picker_recreation": "PASS",
+    "translation": "UNVERIFIED_TRANSLATION"
+  },
+  {
+    "locale": "ja-JP",
+    "picker_recreation": "PASS",
+    "translation": "UNVERIFIED_TRANSLATION"
+  },
+  {
+    "locale": "ko-KR",
+    "picker_recreation": "PASS",
+    "translation": "UNVERIFIED_TRANSLATION"
+  },
+  {
+    "locale": "pt-BR",
+    "picker_recreation": "PASS",
+    "translation": "UNVERIFIED_TRANSLATION"
+  },
+  {
+    "locale": "zh-Hant",
+    "picker_recreation": "PASS",
+    "translation": "UNVERIFIED_TRANSLATION"
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "status": "TECHNICAL_AAB_PASS",
+  "owner_uat": "PENDING",
+  "play_uploaded": false,
+  "application_id": "com.akrh.mlb_guide",
+  "title": "Kinetic: Pendulum Melody",
+  "version_name": "2.4.6",
+  "version_code": 38,
+  "prior_local_version_code": 37,
+  "min_sdk": 29,
+  "target_sdk": 36,
+  "certificate_sha256": "52819E58489FE24933EAB1655C905A9B4777635F72B4D7FC2B37B032C9EF27A3",
+  "old_and_new_payload_signatures_match": true,
+  "admob_app_id": "ca-app-pub-2977279147214946~6595928004",
+  "production_ad_units": {
+    "NATIVE": "ca-app-pub-2977279147214946/6698919370",
+    "APP_OPEN": "ca-app-pub-2977279147214946/8113457565",
+    "INTERSTITIAL": "ca-app-pub-2977279147214946/7887445489"
+  },
+  "demo_or_previous_ad_ids_in_release": false,
+  "firebase_service_sdks_manifest_config_removed": true,
+  "google_services_json_deleted": true,
+  "mediapipe_transitive_local_encoder_helpers": [
+    {
+      "group": "com.google.firebase",
+      "name": "firebase-encoders",
+      "version": "17.0.0"
+    },
+    {
+      "group": "com.google.firebase",
+      "name": "firebase-encoders-json",
+      "version": "18.0.0"
+    },
+    {
+      "group": "com.google.firebase",
+      "name": "firebase-encoders-proto",
+      "version": "16.0.0"
+    }
+  ],
+  "bundletool_validation": "PASS",
+  "jarsigner_verify_exit": 0,
+  "jarsigner_strict_exit": 4,
+  "self_signed_certificate_warning": true,
+  "native_16k_static_libraries": 20,
+  "native_16k_runtime": "NOT_RUN",
+  "external_mythic_inputs_unchanged": true,
+  "artifacts": {
+    "aab": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\repack_mythic\\Kinetic_Pendulum_Melody_2.4.6_38_RELEASE.aab",
+      "bytes": 54561553,
+      "sha256": "5f22155114a0dbda71d94e8224c802b9c705e0719a7b90eabe1899db08701675"
+    },
+    "apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\repack_mythic\\Kinetic_Pendulum_Melody_2.4.6_38_RELEASE.apk",
+      "bytes": 92716541,
+      "sha256": "46f7763b06fd3c1777e1d6701df4327dc30f9ba37b9fbbd4b0059d0242287892"
+    }
+  }
+}

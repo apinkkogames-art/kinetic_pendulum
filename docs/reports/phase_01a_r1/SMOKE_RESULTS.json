@@ -1,0 +1,38 @@
+{
+  "phase": "01A-R1",
+  "technical_result": "PASS",
+  "owner_uat": "PENDING",
+  "build": "PASS exit 0",
+  "lint": "PASS 0 errors, 15 warnings",
+  "jvm": "3 executed; 0 failures/errors/skips",
+  "native_checks": {
+    "onboarding_home_create": "PASS",
+    "moving_GL_and_frozen_pause": "PASS RGB comparison",
+    "actual_audio_output": "PASS emulator PCM capture; owner listening PENDING",
+    "play_pause_resume_reset": "PASS",
+    "final_exact_frame_adapter_repeated_resume": "PASS",
+    "committed_controls": "PASS",
+    "room_exact_fields_after_restart": "PASS",
+    "save_new_update_copy_rename_confirmed_delete": "PASS",
+    "four_templates": "PASS",
+    "offline_cold_start_play_save_reopen_and_template": "PASS",
+    "seven_locale_picker_recreations_dirty_state": "PASS; all translations UNVERIFIED_TRANSLATION",
+    "framework_app_locale_system_default": "PASS API 36",
+    "sampled_360_393_font_1_0_1_3": "PASS interactions/captures; full accessibility matrix NOT RUN",
+    "background_pause_return": "PASS"
+  },
+  "not_run": [
+    "physical-device UAT",
+    "human listening/quality acceptance",
+    "native-speaker review",
+    "instrumentation",
+    "API 29-32 runtime",
+    "full process-death dirty recovery",
+    "TalkBack/full translated primary-flow matrix",
+    "acoustic latency",
+    "benchmark/10-minute soak",
+    "export/ads/camera/release tests"
+  ],
+  "apk_bytes": 36285557,
+  "apk_sha256": "4f7531a08ee251c98b119fc72aa5955382c91b1e62cb225464cd7678c28aa2e3"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS_EXACT_TITLE_ONLY_SCOPE",
+  "changed_existing": [
+    "app/build.gradle.kts",
+    "app/src/androidTest/java/com/kineticmusic/pendulum/IdentityMigrationVerification.kt",
+    "app/src/androidTest/java/com/kineticmusic/pendulum/OptimizedUiVerification.java",
+    "app/src/main/assets/information/open_source_notices.txt",
+    "app/src/main/assets/information/privacy_status.txt",
+    "app/src/main/assets/information/terms_status.txt",
+    "app/src/main/java/com/kineticmusic/pendulum/video/ExportSignature.kt",
+    "app/src/main/res/values/strings.xml",
+    "app/src/main/res/values/strings_r3.xml",
+    "app/src/main/res/values-b+zh+Hant/strings_r3.xml",
+    "app/src/main/res/values-de-rDE/strings_r3.xml",
+    "app/src/main/res/values-es-rES/strings_r3.xml",
+    "app/src/main/res/values-fr-rFR/strings_r3.xml",
+    "app/src/main/res/values-ja-rJP/strings_r3.xml",
+    "app/src/main/res/values-ko-rKR/strings_r3.xml",
+    "app/src/main/res/values-pt-rBR/strings_r3.xml"
+  ],
+  "preserved_baseline_files": 3223,
+  "no_deletions": true,
+  "original_signing_inputs_and_previous_aab_and_10_store_png_unchanged": true,
+  "audio_ads_ump_camera_room_permissions_models_icons_dependency_sources_unchanged": true,
+  "version_name": "2.4.9",
+  "version_code": 41,
+  "application_id": "com.akrh.mlb_guide",
+  "git": "NO_GIT_REPO"
+}

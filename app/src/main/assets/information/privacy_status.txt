@@ -1,0 +1,15 @@
+PRIVACY & DATA — KINETIC: PENDULUM MUSIC
+
+Developer: Arkh Dev. Support and privacy contact: akrh.dev08@gmail.com.
+Privacy Policy: https://sites.google.com/view/kineticmelody
+Open the full policy from Settings > Privacy & Data. This information describes app features and controls; it does not replace the published policy.
+
+Composer, Songs, editable scores and saved creations work on the device. Saved compositions use local app storage; preferences and custom camera presets also remain on the device. WAV and MP4 exports and camera recordings can be saved or shared using Android. A receiving app handles shared content under its own policies.
+
+Hand Music and Face Music are optional camera features. Camera permission is requested for these features. Hand and facial movement processing runs on the device; camera measurements and media remain on the device unless you choose to share a recording. The app does not request microphone permission. Face Music maps detected movements to musical controls and does not identify emotions.
+
+Google advertising services and the User Messaging Platform (UMP) use network access. Ad requests depend on UMP eligibility and app safety controls. Ads can be unavailable or skipped without preventing saving or sharing. Advertising services may process device and network information and use local storage, subject to applicable choices and settings. Privacy Choices can be reopened from Privacy & Data when UMP makes them available. The app does not infer personalized, non-personalized or limited-ad serving from eligibility alone.
+
+This version does not include usage analytics, crash reporting or remote performance reporting. Advertising privacy choices remain managed by Google UMP.
+
+Deleting a creation removes its local saved entry. Exported or shared files are separate copies. Android manages app-data removal and uninstall; Android app backup is disabled for this app. “Share with friends” shares an app-introduction message without attaching compositions or media.

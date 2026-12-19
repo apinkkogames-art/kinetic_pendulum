@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_guide_title_0">Visage détendu</string>
+    <string name="face_guide_title_1">Sourire</string>
+    <string name="face_guide_title_2">Tête gauche / droite</string>
+    <string name="face_guide_title_3">Lever les sourcils</string>
+    <string name="face_guide_title_4">Ouvrir la bouche</string>
+    <string name="face_guide_title_5">Fermer les deux yeux</string>
+    <string name="face_guide_caption_0">Silence. Regardez la caméra pour calibrer.</string>
+    <string name="face_guide_caption_1">Gardez le sourire pour lancer et maintenir la musique.</string>
+    <string name="face_guide_caption_2">Gardez le sourire. Harmonie à la prochaine mesure.</string>
+    <string name="face_guide_caption_3">Ajoutez une harmonie aiguë pendant la musique.</string>
+    <string name="face_guide_caption_4">Augmentez énergie et densité de notes.</string>
+    <string name="face_guide_caption_5">Une seconde pour un fill, puis rouvrez les yeux.</string>
+    <string name="face_blink_note">Un clignement normal ne fait rien. Trois clignements sont un test, pas un geste musical.</string>
+    <string name="face_detailed_guide">Guide détaillé</string>
+</resources>

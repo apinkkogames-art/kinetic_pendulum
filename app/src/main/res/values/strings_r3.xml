@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- R3: draft translations; native-speaker review pending. -->
+<resources>
+    <string name="audio_preferences">Audio preferences</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="terms_service">Terms of service</string>
+    <string name="open_source_licenses">Open-source licenses</string>
+    <string name="about_app">About the app</string>
+    <string name="make_it_yours">Make it yours.</string>
+    <string name="settings_intro">A space tuned to you.</string>
+    <string name="personalize">PERSONALIZE</string>
+    <string name="preferences_section">Preferences</string>
+    <string name="audio_section">Audio</string>
+    <string name="audio_preferences_summary">Sound and volume for your melody</string>
+    <string name="support_community">Support &amp; community</string>
+    <string name="share_friends">Share with friends</string>
+    <string name="share_app_text">I am creating music from motion with Kinetic: Pendulum Music, an offline pendulum music app.</string>
+    <string name="rate_app">Rate us</string>
+    <string name="store_unavailable">Available when the app launches on Google Play</string>
+    <string name="legal_information">Legal &amp; information</string>
+    <string name="share_unavailable">No sharing app is available on this device.</string>
+    <string name="current_melody">Current melody</string>
+    <string name="audio_open_melody">Open a melody, then visit Settings to adjust its volume. Sound, root key and scale are available in the composer.</string>
+    <string name="app_version">Version %1$s</string>
+    <string name="alpha_info">Create music with 20 modeled instruments, 19 motion patterns, editable scores, and WAV or MP4 export. Hand Music and Face Music use on-device camera processing.</string>
+    <string name="expanded_player">EXPANDED PLAYER</string>
+    <string name="show_controls">Show controls</string>
+    <string name="expand_canvas">Expand canvas</string>
+    <string name="home_hero_note">Find a rhythm. Follow the light.</string>
+    <string name="start_something">FIND YOUR START</string>
+    <string name="your_collection">YOUR COLLECTION</string>
+    <string name="rate_unavailable">No app is available to open the store page.</string>
+</resources>

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "adb",
+    "-s",
+    "emulator-5554",
+    "shell",
+    "am",
+    "instrument",
+    "-w",
+    "-e",
+    "song",
+    "legacy",
+    "com.kineticmusic.pendulum.debug.test/com.kineticmusic.pendulum.SongVerification"
+  ],
+  "exitCode": 0,
+  "elapsedSeconds": 25.58
+}

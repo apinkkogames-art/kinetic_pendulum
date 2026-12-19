@@ -1,0 +1,180 @@
+{
+  "mode": "gl",
+  "label": "post",
+  "displayHz": 60.000004,
+  "supportedModes": [
+    60.000004
+  ],
+  "catalog": {
+    "renderer": "Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 3060\/PCIe\/SSE2)",
+    "cases": [
+      {
+        "pattern": "pendulum",
+        "palette": "hyper_magenta",
+        "litPixels": 11297,
+        "rgbaSha256": "30f969a4b985b2b595b47e4343967d2ee511c9d02cc2f16a960bc2e4353097c8"
+      },
+      {
+        "pattern": "half_disc",
+        "palette": "hyper_magenta",
+        "litPixels": 10148,
+        "rgbaSha256": "ba2e6e865b0063bcf7de9caa0036679d170ce7c250f0e6f71eb04958239a79cc"
+      },
+      {
+        "pattern": "disc",
+        "palette": "hyper_magenta",
+        "litPixels": 9298,
+        "rgbaSha256": "0349d73212247c55e673adf9deb7a16123c41a84229727b2351ce43c31103000"
+      },
+      {
+        "pattern": "bounding",
+        "palette": "hyper_magenta",
+        "litPixels": 18466,
+        "rgbaSha256": "baf6cbb96253d082f3ef2cda410cbb26493d39727cded0ad68fb2fc993dc6937"
+      },
+      {
+        "pattern": "wave",
+        "palette": "hyper_magenta",
+        "litPixels": 11492,
+        "rgbaSha256": "92619a6eb89aef3d3c1b2f22ca1d2bbdf293fd49b3e21416424a4d18ced46546"
+      },
+      {
+        "pattern": "spiral",
+        "palette": "hyper_magenta",
+        "litPixels": 17207,
+        "rgbaSha256": "9cc0ac9c7754a8861abb9477d5ed4fc6f07d739ffd87b37619942858a3fdfc10"
+      },
+      {
+        "pattern": "roundabout",
+        "palette": "hyper_magenta",
+        "litPixels": 10063,
+        "rgbaSha256": "67fc34ba129228de90e5905350ff0cf90832bcda6f69e99e24eb48d0fff44b1d"
+      },
+      {
+        "pattern": "tunnel",
+        "palette": "hyper_magenta",
+        "litPixels": 9921,
+        "rgbaSha256": "a39abd7b9169d578f97624992778e6709834acf82fd635ad232ba2c7254e999f"
+      },
+      {
+        "pattern": "orbit",
+        "palette": "hyper_magenta",
+        "litPixels": 10990,
+        "rgbaSha256": "43052c2e10f679e2288d3e1268aa7a0b040fc447a13b3f44fb3f6476008da329"
+      },
+      {
+        "pattern": "flower",
+        "palette": "hyper_magenta",
+        "litPixels": 10318,
+        "rgbaSha256": "cdb2653dcc62ddddf5643b4a244f3d42f591ddc8013c1fd6fed11450c8faaf9a"
+      },
+      {
+        "pattern": "star",
+        "palette": "hyper_magenta",
+        "litPixels": 9672,
+        "rgbaSha256": "5f045d66ec2bef0f94bff82b520af60c7e14bd76850db2dc547a64bf93a30535"
+      },
+      {
+        "pattern": "heart",
+        "palette": "hyper_magenta",
+        "litPixels": 8679,
+        "rgbaSha256": "ef672db7c612a557f5b9f8998dd1df2710cf146c0aee68f7163f3c1a8770f066"
+      },
+      {
+        "pattern": "infinity",
+        "palette": "hyper_magenta",
+        "litPixels": 6898,
+        "rgbaSha256": "cc35b1c10d2ef7caa311d708d3aa2e8686ba6bdc0e77b71a45ccda520801b132"
+      },
+      {
+        "pattern": "spoke",
+        "palette": "hyper_magenta",
+        "litPixels": 9759,
+        "rgbaSha256": "f48451b5c510f8e79a82901a66d9837ebc5169ddb14032eafb1e6e7feb191a64"
+      },
+      {
+        "pattern": "fan",
+        "palette": "hyper_magenta",
+        "litPixels": 8573,
+        "rgbaSha256": "e46508e883084fdf207d5dfcb6de5734dc84d061cb1b95de94def0feeffae66d"
+      },
+      {
+        "pattern": "aurora_ribbon",
+        "palette": "hyper_magenta",
+        "litPixels": 12825,
+        "rgbaSha256": "1c1b52331c72114198353fd0f3f05dd3fd8656c217a9c1a8c13202743d5ccff9"
+      },
+      {
+        "pattern": "lissajous_loom",
+        "palette": "hyper_magenta",
+        "litPixels": 14978,
+        "rgbaSha256": "4806b01cc0e2f03a9a343b88f43bd2ab4cba17de90e03d42b92c1502a0728029"
+      },
+      {
+        "pattern": "tidal_interference",
+        "palette": "hyper_magenta",
+        "litPixels": 14109,
+        "rgbaSha256": "4c9d20b8b1b518327aacca5c049974ee71ff505285fdd2efe7b4c48c0c275f85"
+      },
+      {
+        "pattern": "helix_bloom",
+        "palette": "hyper_magenta",
+        "litPixels": 10037,
+        "rgbaSha256": "026a8e67e3f009dabf1ec54fbfc040d3bc23d83b8a0179821acfcf513a1e0538"
+      },
+      {
+        "pattern": "flower",
+        "palette": "hyper_magenta",
+        "litPixels": 10318,
+        "rgbaSha256": "cdb2653dcc62ddddf5643b4a244f3d42f591ddc8013c1fd6fed11450c8faaf9a"
+      },
+      {
+        "pattern": "flower",
+        "palette": "laser_cyan",
+        "litPixels": 10318,
+        "rgbaSha256": "e71238caf8a87c539889a4bd3a248784f35bdc6732ce9f1bdc7e7ab3c14e03b7"
+      },
+      {
+        "pattern": "flower",
+        "palette": "ultraviolet",
+        "litPixels": 10318,
+        "rgbaSha256": "405cf650e6f06952002b40d42e105830a32cc00366514d46f76651508784713f"
+      },
+      {
+        "pattern": "flower",
+        "palette": "gold_pulse",
+        "litPixels": 10318,
+        "rgbaSha256": "11b87b4170726cd7ba86957b9bece788b7430ed90467c889f8371a2cae9d511f"
+      },
+      {
+        "pattern": "flower",
+        "palette": "aurora_gradient",
+        "litPixels": 10318,
+        "rgbaSha256": "2f9385beb63c9dc520f8309a815fad90f6b3da63ac0eb205c196a33fcae3ae9e"
+      },
+      {
+        "pattern": "flower",
+        "palette": "rainbow_spectrum",
+        "litPixels": 10318,
+        "rgbaSha256": "5ebd3336c865fd146413ea51547c0643e57b869aa07a0d467b945388f96df28f"
+      },
+      {
+        "pattern": "flower",
+        "palette": "pastel_dream",
+        "litPixels": 10318,
+        "rgbaSha256": "266103d98371c9474bcc317b5a061e5b32d863afe37e3962969a8b7846948d17"
+      },
+      {
+        "pattern": "flower",
+        "palette": "monochrome_glow",
+        "litPixels": 10318,
+        "rgbaSha256": "bf7ac0b81f354032dcd7572dbead2e66f7a67316c92f7a705e9bd704a798b825"
+      }
+    ],
+    "patterns": 19,
+    "palettes": 8,
+    "resourceRecreate": true,
+    "status": "PASS_EXECUTED_GLES_ASSERTIONS_OWNER_UAT_PENDING"
+  },
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

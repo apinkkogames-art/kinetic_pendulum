@@ -1,0 +1,8 @@
+{
+  "originalRows": 3,
+  "finalRows": 3,
+  "allOriginalRowsUnchanged": true,
+  "roomUserVersionBefore": 1,
+  "roomUserVersionAfter": 1,
+  "comparison": "UUID + complete-row SHA256 including title/timestamps/schema/JSON; no database delivered"
+}

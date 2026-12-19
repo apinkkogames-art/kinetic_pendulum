@@ -1,0 +1,102 @@
+{
+  "legacyWav30Frames": 1440000,
+  "legacyWavSha256": "bbe212884a5d787bada53882873ed32e34b1e5f5541ea211f3f9c2c8ab6ef839",
+  "legacyMp415": {
+    "uri": "content://media/external_primary/video/media/200",
+    "bytes": 6733541,
+    "sha256": "47f5c45c14140b5637f5f6b34f45a4e531d0e475b8bf1a4b3dce51f5935bcfdf",
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "trackCount": 2,
+    "selectedSeconds": 15,
+    "durationToleranceUs": 80000,
+    "tracks": [
+      {
+        "mime": "audio/mp4a-latm",
+        "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=15021300, mime=audio/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=709, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+        "samples": 704,
+        "firstPtsUs": 0,
+        "lastPtsUs": 15000000,
+        "durationUs": 15021300,
+        "maxVideoCadenceErrorUs": null
+      },
+      {
+        "mime": "video/avc",
+        "format": "{track-id=2, level=4096, mime=video/avc, frame-count=450, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=15000000, display-height=1280, width=720, color-range=2, max-input-size=33422, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+        "samples": 450,
+        "firstPtsUs": 0,
+        "lastPtsUs": 14966666,
+        "durationUs": 15000000,
+        "maxVideoCadenceErrorUs": 0
+      }
+    ],
+    "measuredDurationUs": 15021300,
+    "videoEncoder": "c2.android.avc.encoder",
+    "audioEncoder": "c2.android.aac.encoder",
+    "bitrate": 3500000,
+    "bitrateMode": 1,
+    "skippedPrimingPackets": 2,
+    "primingCompensationFrames": 2048,
+    "pcmPeak": 0.515411376953125,
+    "pcmRms": 0.10709518328537403
+  },
+  "sync": {
+    "method": "Android AAC decoder; PCM cross-correlation +/-2048 samples, deterministic PhaseSnapshot crossings and actual video orb pixels",
+    "decodedFrames": 720896,
+    "firstDecodedAudioPtsUs": 0,
+    "toleranceUs": 33334,
+    "measuredLagRangeDriftUs": 0,
+    "points": [
+      {
+        "targetSeconds": 1,
+        "eventNanos": 1019541206,
+        "ball": 6,
+        "nearestVideoFrame": 31,
+        "visualRoundingUs": 13792.127,
+        "audioLagSamples": 0,
+        "audioLagUs": 0,
+        "correlation": 0.9993810422275144,
+        "expectedOrbPixel": [
+          203,
+          477
+        ],
+        "orbNeighborhoodMaxBrightness": 765,
+        "combinedAvErrorUs": 13792.127
+      },
+      {
+        "targetSeconds": 7.5,
+        "eventNanos": 7476635514,
+        "ball": 5,
+        "nearestVideoFrame": 224,
+        "visualRoundingUs": -9968.848,
+        "audioLagSamples": 0,
+        "audioLagUs": 0,
+        "correlation": 0.9994570323790202,
+        "expectedOrbPixel": [
+          419,
+          564
+        ],
+        "orbNeighborhoodMaxBrightness": 765,
+        "combinedAvErrorUs": 9968.848
+      },
+      {
+        "targetSeconds": 14,
+        "eventNanos": 13985706432,
+        "ball": 1,
+        "nearestVideoFrame": 420,
+        "visualRoundingUs": 14293.568,
+        "audioLagSamples": 0,
+        "audioLagUs": 0,
+        "correlation": 0.9994297776334964,
+        "expectedOrbPixel": [
+          205,
+          776
+        ],
+        "orbNeighborhoodMaxBrightness": 764,
+        "combinedAvErrorUs": 14293.568
+      }
+    ]
+  },
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

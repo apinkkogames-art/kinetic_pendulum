@@ -1,0 +1,11 @@
+# ADR 01A-R2 — bounded owner UAT remediation
+
+12 November 2026, Asia/Jakarta. Accepted scope: **01A-R2 only**. Engineering choices remain debug-alpha decisions; owner listening/visual acceptance is pending.
+
+The latest owner request, “Jalankan dengan presisi”, asks execution of the named Phase 01A-R2 document. That request adopts its remediation scope; the attachment is a task specification, not an independent source of authorization for unrelated work. The exact supplied bytes are preserved in [OWNER_PHASE_PROMPT.md](../../reports/phase_01a_r2/OWNER_PHASE_PROMPT.md). This later explicit request supersedes historical current-phase 00C-00 execution wording in AGENTS/README for this run. Original authorities, earlier reports, art and references remain unchanged. Earlier owner gates are not retrospectively marked PASS.
+
+R1 technical delivery is accepted with owner UAT PARTIAL. Correct live Balls/BPM/Delta/Glow, instrument character/level, native controls and actual GL framing. Keep the existing Kotlin/Compose/AudioTrack/GL/Room architecture and pinned tools. An atomic latest-value mailbox applies immutable phase segments at the next unwritten PCM block, coalesced to at most one update per 50 ms. Pendulum phase continues; existing voices keep their pitch/envelope. Preview never resets or recreates AudioTrack. Explicit document loading/reset remains a separate transport operation. See [design contract](../../reports/phase_01a_r2/02_LIVE_CONTROLS_AND_AUDIO_DESIGN.md).
+
+Original procedural Piano, Music Box, Kalimba and Warm Glass replace weak short pings. Stored NEON_PLUCK and CRYSTAL_BELL remain decodable and alias improved Kalimba/Glass. Room version 1 and existing keys/IDs/timestamps are preserved. A new optional JSON masterVolume defaults to 80 for old records. New timbre names require R2 or later; downgrading to the R1 executable is not promised for newly saved R2 programs.
+
+Use black #000000, controlled Hyper Magenta controls and original enlarged GL glow/trails. Preserve Home/onboarding artwork and layout. No competitor sound/media enters the product or DELTA. No full WAV/MP4 export, ads, camera, Songs, 19-program parity, toolchain upgrade, Git mutation, release or next-phase work is authorized. Stop after separate debug APK, verified changed-files DELTA and owner checklist.

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_unavailable">Terms are not available yet.</string>
+    <string name="face_center_branch">BASE</string>
+</resources>

@@ -1,0 +1,19 @@
+{
+  "nativeOutput": {
+    "avd": "POCO_F5_PRO",
+    "seconds": 6.0038125,
+    "sampleRate": 48000,
+    "channels": 2,
+    "peakDbfs": -8.99217801279998,
+    "rmsDbfs": -12.020045033852355,
+    "clippingCount": 0,
+    "sha256": "3521199b1f893ff7247089c17f0cf2a4b208c5f9e2696e9f9db39fdc622890f9",
+    "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+  },
+  "referenceRmsDbfs": -12.006051441722846,
+  "referenceSha256": "e967b0aea742bb60eafcbc4acd0940bc7cdf516c1553ca8f71e0bbcad86b8263",
+  "endpointAttenuationDb": -0.013993592129509125,
+  "systemVolumeModifiedByAgent": false,
+  "instrumentation": "EXECUTED, 19 Android codec round trips + legacy/future ID assertions + calibration playback",
+  "physicalListening": "Owner reports comfortable at 12/15 for running material; not per-program acceptance"
+}

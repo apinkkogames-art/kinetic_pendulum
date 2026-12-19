@@ -1,0 +1,22 @@
+{
+  "avd": "POCO_F5_PRO\r\r\nOK",
+  "serial": "emulator-5554",
+  "installedSha256BeforeUpdate": "1dd7e96299d01460cf796d09956f24a51d5201887cde1c8a71c5c2b0ba3f3d5f",
+  "buildSha256": "b6edb8e11b502d34ccb6c915c5e7723b334139ed54a3a6a2038106608963fa7b",
+  "currentRowDigests": [
+    {
+      "idSha256": "d2cbc62bea2417655da5c1139196af502dbc997e8b0716582fc77ccece2a1c2b",
+      "rowSha256": "05799d3fefc810c9a9f1f4fb8098883254d8346fb31bbfbf74dcfb033b832400"
+    }
+  ],
+  "volumeNow": {
+    "current": 5,
+    "max": 15
+  },
+  "density": "Physical density: 480\r\n",
+  "size": "Physical size: 1440x3200\r\n",
+  "fontScale": "1.0",
+  "olderInstalledApkMatchesBaselinePaths": [
+    "handover/phase_01a_r3/Kinetic_Music_Pendulum_01A_R3_debug.apk"
+  ]
+}

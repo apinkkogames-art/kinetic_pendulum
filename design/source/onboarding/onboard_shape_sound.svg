@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1270" viewBox="0 0 1080 1270" fill="none">
+ <title>Kinetic Music: Pendulum — onboard shape sound</title><desc>Original editable geometric light study, phase 00B-02. Transparent background; separate localized UI text. Owner visual acceptance pending.</desc>
+ <defs>
+ <linearGradient id="onboard-shape-sound-spectrum" x1="180" y1="600" x2="880" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#8854FF" stop-opacity=".05"/><stop offset=".32" stop-color="#FF2BB5"/><stop offset=".7" stop-color="#FF2BB5"/><stop offset="1" stop-color="#19F1FF" stop-opacity=".2"/></linearGradient>
+ <linearGradient id="onboard-shape-sound-arm" x1="400" y1="180" x2="680" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#19F1FF" stop-opacity=".4"/><stop offset=".5" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5"/></linearGradient>
+ <radialGradient id="onboard-shape-sound-pearl" cx=".31" cy=".23" r=".78"><stop stop-color="#FCFAFF"/><stop offset=".14" stop-color="#FF2BB5"/><stop offset=".7" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5" stop-opacity=".45"/></radialGradient>
+ <radialGradient id="onboard-shape-sound-mist"><stop stop-color="#FF2BB5" stop-opacity=".2"/><stop offset=".45" stop-color="#8854FF" stop-opacity=".07"/><stop offset="1" stop-color="#8854FF" stop-opacity="0"/></radialGradient>
+ <radialGradient id="onboard-shape-sound-cyan-mist"><stop stop-color="#19F1FF" stop-opacity=".12"/><stop offset="1" stop-color="#19F1FF" stop-opacity="0"/></radialGradient>
+ <filter id="onboard-shape-sound-light" x="-120%" y="-120%" width="340%" height="340%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="22" result="bloom"/><feComponentTransfer in="bloom" result="low"><feFuncA type="linear" slope=".3"/></feComponentTransfer><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="halo"/><feMerge><feMergeNode in="low"/><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <g id="shape-depth"><ellipse cx="540" cy="555" rx="343" ry="315" fill="url(#onboard-shape-sound-mist)"/>
+ <ellipse cx="540" cy="579" rx="283" ry="161" transform="rotate(-25 540 579)" stroke="#8854FF" stroke-width="1.5" opacity=".3"/>
+ </g><g id="shape-trajectory" filter="url(#onboard-shape-sound-light)" stroke-linecap="round">
+ <path d="M 281 629 C 240 315 610 284 747 435 C 859 558 660 767 459 701 C 252 634 433 407 583 459 C 720 507 611 662 515 612" stroke="url(#onboard-shape-sound-spectrum)" stroke-width="6"/>
+ <path d="M 491 267 L 685 623" stroke="url(#onboard-shape-sound-arm)" stroke-width="5"/><circle cx="491" cy="267" r="8" fill="#FCFAFF"/><circle cx="685" cy="623" r="38" fill="url(#onboard-shape-sound-pearl)"/>
+ <path d="M 322 841 H 747" stroke="#8854FF" stroke-width="2" opacity=".5"/>
+ <path d="M 360 816 V 867 M 447 801 V 881 M 534 827 V 855 M 621 808 V 875 M 708 819 V 862" stroke="#19F1FF" stroke-width="4" opacity=".65"/>
+ <circle cx="447" cy="841" r="13" fill="#FF2BB5"/><circle cx="621" cy="834" r="10" fill="#19F1FF"/>
+ </g>
+</svg>

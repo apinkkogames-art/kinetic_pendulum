@@ -1,0 +1,9 @@
+# Scoped08C authorization and preservation
+
+Owner explicitly invoked the complete08C release-hardening prompt, later resumed its checkpoint and directly revised App Open to entry2/every safe re-entry. These authorize this bounded implementation and key creation/signing, not Play upload, live ads, account changes, Git mutations or a successor phase. Historical00C/08B execution locks are superseded only within this scope; protected authority/reference files were not rewritten. ADR09 details the later product decision.
+
+No dependency/toolchain upgrade, new app identity, banner, asset regeneration, music/camera algorithm rewrite, Room migration or destructive schema fallback. The only production runtime changes outside build configuration are compile-time ad-unit selection, release eligibility/QA diagnostics, owner-authorized App Open policy/lifecycle/preload priority, Settings contact/placeholder cleanup and eight onboarding descriptions/contact labels. Precise Flogger/MediaPipe rules repair observed R8 compatibility failures. Original source/asset hashes are checked by delivery integrity.
+
+Main-package reinstall for a signing-certificate conflict is expressly authorized for the owner's dummy test POCO in the phase prompt. Actual backup/restore and affected data, if performed, must be reported in07/FINAL_STATE; no unrelated app/data/external music may be cleared. Controlled QA instrumentation packages are distinct by Android convention. No app clear/uninstall should be inferred merely from build success.
+
+One-time migration helper and obsolete newly-created Kotlin harness were removed during implementation; these were never baseline files. Baseline DELETE count remains0. No final ZIP contains those obsolete helpers. The original checkpoint is retained locally as historical evidence, not a current completion report.

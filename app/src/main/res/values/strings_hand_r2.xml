@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_right_only">Right hand detected — show your LEFT hand for chords</string>
+    <string name="hand_switching">Switching camera…</string>
+    <string name="hand_choose_destination">Your video is ready. Choose where to save.</string>
+    <string name="hand_destination_body">Camera, moving hand landmarks and synth audio are verified before saving. Choosing a location creates one file there; it does not also publish a gallery copy.</string>
+    <string name="hand_save_gallery">Save to gallery</string>
+    <string name="hand_choose_location">Choose location</string>
+    <string name="hand_saving">Saving video…</string>
+    <string name="hand_save_failed">Save failed. Choose a destination to retry; your verified video is still available.</string>
+    <string name="hand_rendering_audio">Rendering synth audio…</string>
+    <string name="hand_muxing">Combining camera overlay and audio…</string>
+    <string name="hand_verifying">Verifying video and audio…</string>
+    <string name="hand_live_roles">1 Hand: either hand plays chords. 2 Hands: LEFT plays chords; RIGHT controls volume and brightness.</string>
+    <string name="hand_chord_legend">Finger count → degree / chord. Bank B adds degrees VI and VII.</string>
+    <string name="hand_guide_r2">1 Hand: use either physical hand. Extend 1–5 fingers, including the thumb, to hold one chord. Close your hand or leave the frame to release. Hold signs clearly in good light.\n\n2 Hands: your physical LEFT hand plays chords; your RIGHT hand controls volume with height and brightness horizontally. RIGHT alone changes expression; show LEFT for chords. Missing RIGHT returns smoothly to neutral.\n\nUse Sound &amp; mode while the camera stays open to change key, scale, bank, instrument or volume. Bank A covers degrees I–V; Bank B covers VI, VII, I, IV, V. Record captures the camera, tracked skeleton and synth sound, without a microphone. Camera switching is disabled during recording. Selfie recordings match the mirrored preview.</string>
+    <string name="hand_no_music">No audible chords were recorded. Play a chord with music volume above zero, then record again. No silent video was saved.</string>
+</resources>

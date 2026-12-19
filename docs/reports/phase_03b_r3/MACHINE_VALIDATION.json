@@ -1,0 +1,39 @@
+{
+  "status": "PASS_EXECUTED_CHECKS_OWNER_UAT_PENDING",
+  "jvm": {
+    "tests": 48,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Error": 0,
+    "Warning": 69
+  },
+  "buildCommand": ".\\gradlew.bat :music:test :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug '-PkineticTestRunner=com.kineticmusic.pendulum.AdaptiveFpsVerification' --console=plain",
+  "buildLog": "handover/phase_03b_r3/evidence_optional/BUILD_FINAL.log",
+  "nativeAssertions": {
+    "performanceWindows": 9,
+    "layoutCases": 4,
+    "programs": 20,
+    "songs": 12,
+    "templates": 19,
+    "glReadbacks": 27,
+    "all20PcmR2ByteIdentical": true,
+    "glReadbacksR2Equal": true,
+    "fpsSwitchTrackStartsUnchanged": true,
+    "idleCallbacks": 0
+  },
+  "notRun": [
+    "Physical Android",
+    "90/120/144Hz native display",
+    "API29 runtime",
+    "Human TalkBack listening/navigation acceptance",
+    "Human full-volume speaker/headphone crackle acceptance",
+    "10-minute thermal/audio soak",
+    "Full60/120-second MP4 owner acceptance"
+  ],
+  "rootCauseHistoricalNineFps": "NOT_REPRODUCED; R2 already59\u201360 callback FPS in this session; no R3 speedup attribution",
+  "phaseVerdict": "PARTIAL",
+  "ownerUat": "PENDING"
+}

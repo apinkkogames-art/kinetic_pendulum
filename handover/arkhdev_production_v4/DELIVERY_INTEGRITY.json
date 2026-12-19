@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "baseline_files_checked": 417,
+  "baseline_files_byte_identical": 410,
+  "old_package_path_unchanged_on_emulator": true,
+  "git_status": "NO_GIT_REPO",
+  "delta": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_production_v4\\Kinetic_Pendulum_Music_PRODUCTION_v4_DELTA.zip",
+    "bytes": 34822,
+    "sha256": "4b3da7c386025d179df62a4ed4c414ea87e9b8125e273842211fe4f946d37658",
+    "add": 4,
+    "modify": 7,
+    "delete": 0,
+    "zip_crc": "PASS",
+    "duplicate_path_traversal": "PASS",
+    "manifest_membership": "PASS",
+    "all_member_hashes": "PASS",
+    "manifest_self_sha256": "a985ed100d8b87c464d96d94955616eda85100ad4e98fe078075b68a44de895d"
+  },
+  "debug_apk": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_production_v4\\Kinetic_Pendulum_Music_DEMO_QA_DEBUG.apk",
+    "bytes": 142869423,
+    "sha256": "c0ce0c5323d4f724485a28858b658fd275c05d1cd13755d51bb9cd5b5362490a"
+  },
+  "production_aab": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_production_v4\\Kinetic_Pendulum_Music_PRODUCTION_v4.aab",
+    "bytes": 54618695,
+    "sha256": "c8c5e9159edec4d05db0265fcd59bce617f9a367370f08c984f2fbc5bcb14a6c"
+  }
+}

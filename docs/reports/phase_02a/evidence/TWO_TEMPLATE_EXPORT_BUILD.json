@@ -1,0 +1,9 @@
+{
+  "installedApkSha256": "f851e00ebb14f17c9ca73d86417d6fbf56729880c8958b405591cc39ecf6d530",
+  "sources": {
+    "D:\\PROJECT\\KINETIC_PENDULUM\\music\\src\\main\\kotlin\\com\\kineticmusic\\pendulum\\music\\InstrumentPrograms.kt": "51abc8d5555940363de9c5f4f1d23f051b2ce9c57c4f23c194498d528bcf88ff",
+    "D:\\PROJECT\\KINETIC_PENDULUM\\music\\src\\main\\kotlin\\com\\kineticmusic\\pendulum\\music\\OfflineWavRenderer.kt": "78dec1b1ab3afadd7adc8955cae833f220576263485242bce1944b47a578b188",
+    "D:\\PROJECT\\KINETIC_PENDULUM\\app\\src\\main\\java\\com\\kineticmusic\\pendulum\\audio\\WavExportController.kt": "35cdc87c5a922559e98571fa31c354b4a41eab5b5d3dce00e5dde7d13b3b372d"
+  },
+  "sourceCollectionNote": "DSP source hashes identify unchanged source used for exports. Controller working source already includes the subsequent orphan-picker-result cleanup; that small final change was not in the installed APK used for these two exports."
+}

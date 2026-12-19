@@ -1,0 +1,152 @@
+{
+  "status": "PASS_TITLE_ONLY_PIXELS",
+  "assets": [
+    {
+      "path": "feature_graphic_1024x500.png",
+      "width": 1024,
+      "height": 500,
+      "bytes": 282655,
+      "sha256": "fb945b7b4be46072609f9c7da74be8987f52c0d19962c93bacb1fedc9f7128e7",
+      "changed_pixel_bbox": [
+        308,
+        185,
+        413,
+        227
+      ],
+      "only_title_region_changed": true,
+      "original_png_sha256": "cf76827677577b7610e46bf6513325ff37a72bc3962ca760269f12cfd820d86b",
+      "html_title_only_change": true
+    },
+    {
+      "path": "screenshots/make_motion_musical.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 430728,
+      "sha256": "f550990f9ec294e69837c1f1264d7883820bf4cbedc81ca655a888eaf0363577",
+      "changed_pixel_bbox": [
+        271,
+        101,
+        324,
+        119
+      ],
+      "only_title_region_changed": true,
+      "original_png_sha256": "e5c961a0b78b6c6bb432808def827be4a66c9aebd523b1d9236d186fac577465",
+      "html_title_only_change": true
+    },
+    {
+      "path": "screenshots/explore_motion_styles.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 403066,
+      "sha256": "45ef5db6c2ac31e98e3942b3c3352dde75e79a20207b911c225a2c0db465b328",
+      "changed_pixel_bbox": [
+        271,
+        101,
+        324,
+        119
+      ],
+      "only_title_region_changed": true,
+      "original_png_sha256": "f4f34f63cddd6d85db74dd972678659a56c62f723c443b6750c983fe4108c0c1",
+      "html_title_only_change": true
+    },
+    {
+      "path": "screenshots/find_your_sound.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 360537,
+      "sha256": "fd6c4202dfaa15f28577b3a0373d61741a892fb7554c1ca23c9da399d45123b8",
+      "changed_pixel_bbox": [
+        271,
+        101,
+        324,
+        119
+      ],
+      "only_title_region_changed": true,
+      "original_png_sha256": "8593167e805156eb18b4d2901009461da0d93fe9524669629eb446c8626a9ec0",
+      "html_title_only_change": true
+    },
+    {
+      "path": "screenshots/layer_your_melody.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 468854,
+      "sha256": "530c3f54a2b3edf12502faa100187b7a6d480cf7024250b6e90adc6b54267ea9",
+      "changed_pixel_bbox": [
+        271,
+        101,
+        324,
+        119
+      ],
+      "only_title_region_changed": true,
+      "original_png_sha256": "a583710bef6db21b1259a4435bdfccb16c7adb1d6ed1bf6ad7c4752c17375c32",
+      "html_title_only_change": true
+    },
+    {
+      "path": "screenshots/play_with_hand_gestures.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 1076467,
+      "sha256": "2d792cb5d750544c2aa60284ccb06e5dd67cbc8f1cddecbdbde2aa47e24847ae",
+      "changed_pixel_bbox": [
+        271,
+        101,
+        324,
+        119
+      ],
+      "only_title_region_changed": true,
+      "original_png_sha256": "7e0276f97bda846b1bd2fadf19344cc33f93dd16fe1a47a8aaa333ed4ecc2d4e",
+      "html_title_only_change": true
+    },
+    {
+      "path": "screenshots/play_through_expression.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 1011763,
+      "sha256": "9276c867d6980b55ca9372b4a7c75367b2fe166a97bfc77f0b05881bca0767ed",
+      "changed_pixel_bbox": [
+        271,
+        101,
+        324,
+        119
+      ],
+      "only_title_region_changed": true,
+      "original_png_sha256": "29d49d31409c4cae8dcdc8a39f432d70283bc2fbd0eff19d9f505507b1408229",
+      "html_title_only_change": true
+    },
+    {
+      "path": "screenshots/export_audio_and_video.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 466883,
+      "sha256": "9292c10be48fa8328878e864e064b1514330a53d0bb83cb100eb7c0a4ec62e4f",
+      "changed_pixel_bbox": [
+        271,
+        101,
+        324,
+        119
+      ],
+      "only_title_region_changed": true,
+      "original_png_sha256": "679736019181b0fb297f5d61f115152045be8bb61a2a12c1ef9b4d16eb4e4a7a",
+      "html_title_only_change": true
+    },
+    {
+      "path": "screenshots/save_every_spark.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 459182,
+      "sha256": "3e9d6e0a2eed4f8faabafa80092c67e58ea6bcb9cd88bd1d361d1a2a59f291f9",
+      "changed_pixel_bbox": [
+        271,
+        101,
+        324,
+        119
+      ],
+      "only_title_region_changed": true,
+      "original_png_sha256": "e0429983d6b12d34ada8dab62da78091c928f9e6746c6d2bf818f051754e174a",
+      "html_title_only_change": true
+    }
+  ],
+  "count": 9,
+  "icon_unchanged_not_reexported": true,
+  "subjects_and_tracking_unchanged": true
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mixer_mode">樂器模式</string>
+    <string name="mixer_single">單一</string>
+    <string name="mixer_layered">分層</string>
+    <string name="mixer_single_hint">一種樂器演奏所有音符與和弦。</string>
+    <string name="mixer_melody">旋律</string>
+    <string name="mixer_harmony">和聲</string>
+    <string name="mixer_atmosphere">氛圍</string>
+    <string name="mixer_layer_name">%1$d · %2$s</string>
+    <string name="mixer_program_description">%1$s樂器</string>
+    <string name="mixer_layer_volume">音層音量</string>
+    <string name="mixer_volume_description">%1$s音量</string>
+    <string name="mixer_mute">靜音</string>
+    <string name="mixer_solo">獨奏</string>
+    <string name="mixer_mute_description">將%1$s靜音</string>
+    <string name="mixer_solo_description">%1$s獨奏</string>
+    <string name="mixer_silent">所有音層均無聲。請檢查靜音、獨奏與音量。</string>
+    <string name="mixer_solo_hint">只播放獨奏音層。靜音始終優先。</string>
+    <string name="mixer_procedural_hint">球體分配：(1, 4, 7, 10)、(2, 5, 8, 11)、(3, 6, 9, 12)。</string>
+    <string name="mixer_score_hint">樂譜音層1–3使用對應混音器的樂器。</string>
+    <string name="mixer_editor_layer">音層%1$d · %2$s · %3$s</string>
+</resources>

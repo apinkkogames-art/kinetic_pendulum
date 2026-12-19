@@ -1,0 +1,13 @@
+{
+  "command": [
+    "adb",
+    "-s",
+    "emulator-5554",
+    "install",
+    "-r",
+    "-t",
+    "D:\\PROJECT\\KINETIC_PENDULUM\\app\\build\\outputs\\apk\\androidTest\\debug\\app-debug-androidTest.apk"
+  ],
+  "exitCode": 0,
+  "elapsedSeconds": 0.28
+}

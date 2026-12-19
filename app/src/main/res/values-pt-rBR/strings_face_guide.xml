@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_guide_title_0">Rosto relaxado</string>
+    <string name="face_guide_title_1">Sorriso</string>
+    <string name="face_guide_title_2">Cabeça esquerda / direita</string>
+    <string name="face_guide_title_3">Levantar sobrancelhas</string>
+    <string name="face_guide_title_4">Abrir a boca</string>
+    <string name="face_guide_title_5">Fechar os dois olhos</string>
+    <string name="face_guide_caption_0">Silêncio. Olhe para a câmera para calibrar.</string>
+    <string name="face_guide_caption_1">Mantenha o sorriso para iniciar e continuar.</string>
+    <string name="face_guide_caption_2">Continue sorrindo. Harmonia no próximo compasso.</string>
+    <string name="face_guide_caption_3">Adicione harmonia aguda durante a música.</string>
+    <string name="face_guide_caption_4">Aumente energia e densidade de notas.</string>
+    <string name="face_guide_caption_5">Segure um segundo para uma virada e reabra.</string>
+    <string name="face_blink_note">Uma piscada normal não faz nada. Três piscadas são só um teste, não um gesto musical.</string>
+    <string name="face_detailed_guide">Guia detalhado</string>
+</resources>

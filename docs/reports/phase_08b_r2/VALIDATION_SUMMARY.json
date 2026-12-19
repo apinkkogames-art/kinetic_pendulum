@@ -1,0 +1,34 @@
+{
+  "phase": "08B-R2",
+  "status": "PARTIAL_WITH_EXPLICIT_BLOCKERS",
+  "owner_gate": "PENDING",
+  "tests": {
+    "app/build/test-results/testFirebaseQaUnitTest": {
+      "tests": 82,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "music/build/test-results/test": {
+      "tests": 131,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "lint": {
+    "Warning": 109
+  },
+  "apk": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM\\handover\\phase_08b_r2\\Kinetic_Music_Pendulum_08B_R2_testOnly.apk",
+    "bytes": 147956397,
+    "sha256": "dc9119b9a3bafd9ebe5aacc7f8dc3b7be40ac6004fc93a184830b92032276ff5"
+  },
+  "physical_attempts": 53,
+  "dispositions": {
+    "PASS_EXPECTED_SKIP": 23,
+    "BLOCKED_ENV": 6,
+    "PASS_DISPLAY": 16,
+    "FAIL_APP": 8
+  }
+}

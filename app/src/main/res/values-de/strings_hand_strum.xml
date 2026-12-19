@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_ready_quiet">BEREIT · Fingergeste ändern</string>
+    <string name="hand_strum_attack">SPIELT</string>
+    <string name="hand_released">LOSGELASSEN</string>
+    <string name="hand_play_chord">Akkord spielen</string>
+    <string name="hand_release_chord">Loslassen</string>
+    <string name="hand_one_role_r3">Beide Hände · automatische Akkorde</string>
+    <string name="hand_two_roles_r3">LINKS · Akkorde / RECHTS · Ausdruck</string>
+    <string name="hand_motion_hint">1–4 Finger: spielen / Akkord wechseln\nFAUST: Akkord 5 · FÜNF OFFEN: STOPP\nOhne Taste oder Abwärtsbewegung</string>
+    <string name="hand_guide_r3">Halte 1–4 Finger kurz, um automatisch zu spielen. Halte die Geste für einen anhaltenden Akkord; ändere die Fingerzahl für einen fließenden Wechsel. Keine Taste und keine Abwärtsbewegung erforderlich.\n\nFünf offene Finger stoppen den Klang. Öffne die Hand und schließe die Faust für Akkord 5. Eine beim Eintritt geschlossene Faust bleibt bis zum erneuten Öffnen und Schließen stumm.\n\n1 Hand akzeptiert beide Hände. Bei 2 Händen spielt LINKS die Akkorde, RECHTS steuert Lautstärke und Klanghelligkeit. Links funktioniert allein; rechts spielt keine Akkorde.\n\nPlay Chord ist optional. Release stoppt bis zur neuen Fingergeste. Aufnahme mit Kamera, Skelett und Synthese, ohne Mikrofon.</string>
+    <string name="hand_open_stop">OFFENE HAND · STOPP</string>
+    <string name="hand_fist_five">Faust · 5</string>
+    <string name="hand_touch_hint">Gesten spielen automatisch. Play Chord ist optional. Release stoppt bis zur neuen Fingergeste.</string>
+    <string name="hand_chord_row">%1$s → %2$s · %3$s</string>
+    <string name="hand_full_stage">Vollbild</string>
+    <string name="hand_show_controls">Steuerung zeigen</string>
+    <string name="hand_backing_title">Harmonische Begleitung</string>
+    <string name="hand_backing_hint">Optional, beginnt mit dem nächsten gespielten Akkord. Gleiche Tonart und Harmonie; offene Hand oder Loslassen stoppt beide. Lautstärke relativ zur Geste. Vorschau spielt die Mischung.</string>
+    <string name="hand_backing_pad">Fläche</string>
+    <string name="hand_backing_pulse">Puls</string>
+    <string name="hand_backing_arp">Arpeggio</string>
+    <string name="hand_backing_level">Begleitung · %1$d%% der Geste</string>
+    <string name="hand_backing_volume">Begleitlautstärke</string>
+    <string name="hand_backing_bpm">Tempo · %1$d BPM</string>
+    <string name="hand_backing_tempo">Begleittempo</string>
+    <string name="hand_backing_register">Lage</string>
+    <string name="hand_backing_low">Tief −2</string>
+    <string name="hand_backing_warm">Warm −1</string>
+    <string name="hand_backing_same">Gleich</string>
+    <string name="hand_backing_brightness">Helligkeit der Begleitung</string>
+    <string name="hand_backing_instrument">Begleitinstrument</string>
+    <string name="hand_gallery_open">Meine Aufnahmen</string>
+    <string name="hand_gallery_actions">Aufnahmeoptionen</string>
+    <string name="hand_delete_title">Aufnahme löschen?</string>
+    <string name="hand_delete_body">%1$s von diesem Gerät löschen? Dies kann nicht rückgängig gemacht werden.</string>
+    <string name="hand_delete_failed">Die Aufnahme konnte nicht gelöscht werden. Der Speicherort erlaubt dies möglicherweise nicht.</string>
+</resources>

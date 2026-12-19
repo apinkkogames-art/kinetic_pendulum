@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- R3: draft translations; native-speaker review pending. -->
+<resources>
+    <string name="audio_preferences">오디오 설정</string>
+    <string name="privacy_policy">개인정보 처리방침</string>
+    <string name="terms_service">이용약관</string>
+    <string name="open_source_licenses">오픈 소스 라이선스</string>
+    <string name="about_app">앱 정보</string>
+    <string name="make_it_yours">나만의 설정.</string>
+    <string name="settings_intro">내 소리에 맞춘 공간.</string>
+    <string name="personalize">맞춤 설정</string>
+    <string name="preferences_section">환경 설정</string>
+    <string name="audio_section">오디오</string>
+    <string name="audio_preferences_summary">멜로디의 소리와 음량</string>
+    <string name="support_community">지원 및 커뮤니티</string>
+    <string name="share_friends">친구와 공유</string>
+    <string name="share_app_text">오프라인 진자 음악 앱 Kinetic: Pendulum Music으로 움직임에서 음악을 만들고 있어요.</string>
+    <string name="rate_app">평가하기</string>
+    <string name="store_unavailable">Google Play 출시 후 이용 가능</string>
+    <string name="legal_information">법률 및 정보</string>
+    <string name="share_unavailable">이 기기에 공유 앱이 없습니다.</string>
+    <string name="current_melody">현재 멜로디</string>
+    <string name="audio_open_melody">멜로디를 연 뒤 설정에서 음량을 조절하세요. 음색, 기본음, 음계는 작곡 화면에서 바꿀 수 있습니다.</string>
+    <string name="app_version">버전 %1$s</string>
+    <string name="alpha_info">20가지 모델 악기, 19가지 움직임, 악보 편집과 WAV·MP4 내보내기로 음악을 만드세요. Hand Music과 Face Music의 카메라 처리는 기기에서 이루어집니다.</string>
+    <string name="expanded_player">확장 플레이어</string>
+    <string name="show_controls">컨트롤 표시</string>
+    <string name="expand_canvas">캔버스 확장</string>
+    <string name="home_hero_note">리듬을 찾고 빛을 따라가세요.</string>
+    <string name="start_something">시작을 찾아보세요</string>
+    <string name="your_collection">내 컬렉션</string>
+    <string name="rate_unavailable">스토어 페이지를 열 수 있는 앱이 없습니다.</string>
+</resources>

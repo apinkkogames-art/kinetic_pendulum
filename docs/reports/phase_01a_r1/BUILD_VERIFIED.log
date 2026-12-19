@@ -1,0 +1,109 @@
+
+D:\PROJECT\KINETIC_PENDULUM>if "Windows_NT" == "Windows_NT" setlocal
+
+D:\PROJECT\KINETIC_PENDULUM>set DIRNAME=D:\PROJECT\KINETIC_PENDULUM\ 
+
+D:\PROJECT\KINETIC_PENDULUM>if "D:\PROJECT\KINETIC_PENDULUM\" == "" set DIRNAME=. 
+
+D:\PROJECT\KINETIC_PENDULUM>set APP_BASE_NAME=gradlew 
+
+D:\PROJECT\KINETIC_PENDULUM>set APP_HOME=D:\PROJECT\KINETIC_PENDULUM\ 
+
+D:\PROJECT\KINETIC_PENDULUM>for %i in ("D:\PROJECT\KINETIC_PENDULUM\") do set APP_HOME=%~fi 
+
+D:\PROJECT\KINETIC_PENDULUM>set APP_HOME=D:\PROJECT\KINETIC_PENDULUM\ 
+
+D:\PROJECT\KINETIC_PENDULUM>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+D:\PROJECT\KINETIC_PENDULUM>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+D:\PROJECT\KINETIC_PENDULUM>set JAVA_HOME=C:\Program Files\Microsoft\jdk-17.0.20.8-hotspot 
+
+D:\PROJECT\KINETIC_PENDULUM>set JAVA_EXE=C:\Program Files\Microsoft\jdk-17.0.20.8-hotspot/bin/java.exe 
+
+D:\PROJECT\KINETIC_PENDULUM>if exist "C:\Program Files\Microsoft\jdk-17.0.20.8-hotspot/bin/java.exe" goto execute 
+
+D:\PROJECT\KINETIC_PENDULUM>set CLASSPATH= 
+
+D:\PROJECT\KINETIC_PENDULUM>"C:\Program Files\Microsoft\jdk-17.0.20.8-hotspot/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "" -jar "D:\PROJECT\KINETIC_PENDULUM\\gradle\wrapper\gradle-wrapper.jar" :app:assembleDebug :app:lintDebug :music:test --console plain 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :music:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :music:processResources NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:processDebugNavigationResources
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:mergeDebugResources
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :music:compileKotlin
+> Task :music:compileJava NO-SOURCE
+> Task :music:classes UP-TO-DATE
+> Task :music:jar
+> Task :app:processDebugResources
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :music:compileTestKotlin
+> Task :music:compileTestJava NO-SOURCE
+> Task :music:processTestResources NO-SOURCE
+> Task :music:testClasses UP-TO-DATE
+> Task :app:kspDebugKotlin
+> Task :music:test
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:mergeProjectDexDebug
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:generateDebugAndroidTestLintModel
+> Task :app:generateDebugLintReportModel
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:mergeDebugJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleDebug
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :app:lintAnalyzeDebug
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///D:/PROJECT/KINETIC_PENDULUM/app/build/reports/lint-results-debug.html
+
+> Task :app:lintDebug
+
+BUILD SUCCESSFUL in 22s
+53 actionable tasks: 27 executed, 26 up-to-date
+
+D:\PROJECT\KINETIC_PENDULUM>if 0 EQU 0 goto mainEnd 
+
+D:\PROJECT\KINETIC_PENDULUM>if "Windows_NT" == "Windows_NT" endlocal
+EXIT_CODE=0

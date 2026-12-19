@@ -1,0 +1,15 @@
+import groovy.json.JsonOutput
+gradle.projectsEvaluated {
+    def app = gradle.rootProject.findProject(':app')
+    app.tasks.register('r3RuntimeInventory') {
+        doLast {
+            def items = app.configurations.getByName('debugRuntimeClasspath').resolvedConfiguration.resolvedArtifacts.collect {
+                [group: it.moduleVersion.id.group, name: it.moduleVersion.id.name, version: it.moduleVersion.id.version,
+                 fileName: it.file.name, file: it.file.absolutePath]
+            }.sort { a,b -> (a.group+':'+a.name) <=> (b.group+':'+b.name) }
+            def dest = new File(System.getProperty('java.io.tmpdir'), 'kinetic_r3_runtime_inventory.json')
+            dest.text = JsonOutput.prettyPrint(JsonOutput.toJson(items))
+            println 'R3 runtime metadata written to task-specific temporary JSON.'
+        }
+    }
+}

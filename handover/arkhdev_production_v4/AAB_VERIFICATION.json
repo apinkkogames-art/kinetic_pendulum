@@ -1,0 +1,166 @@
+{
+  "release": {
+    "version_code": 4,
+    "version_name": "2.4.9",
+    "package": "com.arkhdev.kineticpendulum",
+    "admob_app_id": "ca-app-pub-2977279147214946~7758690533",
+    "demo_units": false,
+    "ad_units": [
+      "ca-app-pub-2977279147214946/4288338489",
+      "ca-app-pub-2977279147214946/9477085987",
+      "ca-app-pub-2977279147214946/2201231191"
+    ],
+    "target_sdk": 36,
+    "min_sdk": 29,
+    "r8": true,
+    "resource_shrinking": true,
+    "page_alignment": "16K",
+    "elf_16k_libraries": 20,
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "aab": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_production_v4\\Kinetic_Pendulum_Music_PRODUCTION_v4.aab",
+      "bytes": 54618695,
+      "sha256": "c8c5e9159edec4d05db0265fcd59bce617f9a367370f08c984f2fbc5bcb14a6c"
+    },
+    "signature": {
+      "official_bundletool_validate_exit": 0,
+      "jarsigner_verify_exit": 0,
+      "jarsigner_strict_exit": 4,
+      "strict_self_signed_warning": true,
+      "strict_chain_warning": true,
+      "strict_timestamp_warning": true,
+      "strict_streaming_warning": true,
+      "independent_verifier": {
+        "jarfile_all_payload_signed": true,
+        "signed_payload_entries": 643,
+        "certificate_sha256": "0329A5C23BA828FBEB921F5464FC740391CBEF52AE00565F2FABFA3B43EE91F9",
+        "manifest_entry_index": 645,
+        "total_entries": 646,
+        "jarinputstream_manifest_available": false,
+        "stream_signed_payload": 0,
+        "stream_unverified_payload": 643,
+        "duplicate_path_check": true
+      }
+    },
+    "mapping": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\app\\build\\outputs\\mapping\\release\\mapping.txt",
+      "bytes": 87867444,
+      "sha256": "17c40afd23f8df81ec6f106897ea9b410a38a21290160e153ee7ef06bd767651"
+    },
+    "direct_apk_16k_zipalign": true,
+    "bundletool_apk_16k_zipalign": true
+  },
+  "standard": {
+    "version_code": 2,
+    "version_name": "2.4.9",
+    "package": "com.arkhdev.kineticpendulum",
+    "admob_app_id": "ca-app-pub-2977279147214946~7758690533",
+    "demo_units": false,
+    "ad_units": [
+      "ca-app-pub-2977279147214946/4288338489",
+      "ca-app-pub-2977279147214946/9477085987",
+      "ca-app-pub-2977279147214946/2201231191"
+    ],
+    "target_sdk": 36,
+    "min_sdk": 29,
+    "r8": true,
+    "resource_shrinking": true,
+    "page_alignment": "16K",
+    "elf_16k_libraries": 20,
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "aab": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\app\\build\\outputs\\bundle\\standard\\app-standard.aab",
+      "bytes": 54620313,
+      "sha256": "aadc53e8ffcbd45b7601a59e3fb69901755a24a1fe7391df5793e5d9326973ab"
+    },
+    "signature": {
+      "official_bundletool_validate_exit": 0,
+      "jarsigner_verify_exit": 0,
+      "jarsigner_strict_exit": 4,
+      "strict_self_signed_warning": true,
+      "strict_chain_warning": true,
+      "strict_timestamp_warning": true,
+      "strict_streaming_warning": true,
+      "independent_verifier": {
+        "jarfile_all_payload_signed": true,
+        "signed_payload_entries": 643,
+        "certificate_sha256": "0329A5C23BA828FBEB921F5464FC740391CBEF52AE00565F2FABFA3B43EE91F9",
+        "manifest_entry_index": 645,
+        "total_entries": 646,
+        "jarinputstream_manifest_available": false,
+        "stream_signed_payload": 0,
+        "stream_unverified_payload": 643,
+        "duplicate_path_check": true
+      }
+    },
+    "mapping": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\app\\build\\outputs\\mapping\\standard\\mapping.txt",
+      "bytes": 87866731,
+      "sha256": "657e830f9e3a64ce1ccc25b06ef27225b21b1e62410a5f3ee1dcbfe0386f9bb2"
+    }
+  },
+  "closedTest": {
+    "version_code": 3,
+    "version_name": "2.4.9-closed",
+    "package": "com.arkhdev.kineticpendulum",
+    "admob_app_id": "ca-app-pub-2977279147214946~7758690533",
+    "demo_units": true,
+    "ad_units": [
+      "ca-app-pub-3940256099942544/9257395921",
+      "ca-app-pub-3940256099942544/2247696110",
+      "ca-app-pub-3940256099942544/1033173712"
+    ],
+    "target_sdk": 36,
+    "min_sdk": 29,
+    "r8": true,
+    "resource_shrinking": true,
+    "page_alignment": "16K",
+    "elf_16k_libraries": 20,
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "aab": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\app\\build\\outputs\\bundle\\closedTest\\app-closedTest.aab",
+      "bytes": 54620043,
+      "sha256": "8b685d7f541b9ee6010b93b55acaa2032de5d05108759226217af059982a3293"
+    },
+    "signature": {
+      "official_bundletool_validate_exit": 0,
+      "jarsigner_verify_exit": 0,
+      "jarsigner_strict_exit": 4,
+      "strict_self_signed_warning": true,
+      "strict_chain_warning": true,
+      "strict_timestamp_warning": true,
+      "strict_streaming_warning": true,
+      "independent_verifier": {
+        "jarfile_all_payload_signed": true,
+        "signed_payload_entries": 643,
+        "certificate_sha256": "0329A5C23BA828FBEB921F5464FC740391CBEF52AE00565F2FABFA3B43EE91F9",
+        "manifest_entry_index": 645,
+        "total_entries": 646,
+        "jarinputstream_manifest_available": false,
+        "stream_signed_payload": 0,
+        "stream_unverified_payload": 643,
+        "duplicate_path_check": true
+      }
+    },
+    "mapping": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\app\\build\\outputs\\mapping\\closedTest\\mapping.txt",
+      "bytes": 87867077,
+      "sha256": "a41e48b92e86fb3877164af2bf10036f37c9bed7dcc23b1fd1a50fa594a4bb76"
+    }
+  }
+}

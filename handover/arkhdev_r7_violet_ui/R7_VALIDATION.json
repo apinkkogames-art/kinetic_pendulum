@@ -1,0 +1,82 @@
+{
+  "status": "PASS_TARGETED_STATIC_CHECKS",
+  "changed_baseline_files": [
+    "app/src/androidTest/AndroidManifest.xml",
+    "app/src/main/res/drawable/face_guide_brows.xml",
+    "app/src/main/res/drawable/ic_launcher_monochrome.xml",
+    "app/src/main/res/drawable-nodpi/brand_mark.png",
+    "app/src/main/res/drawable-nodpi/brand_mark_foreground.png",
+    "app/src/main/res/drawable-nodpi/ic_launcher_foreground.png",
+    "app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+    "app/src/main/res/mipmap-mdpi/ic_launcher.png",
+    "app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+    "app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+    "app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+    "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+    "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+    "app/src/main/res/raw/export_loading_premium.json",
+    "app/src/main/res/values/styles.xml",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/ArrangementScreen.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/ExportMotionHero.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/ExportPremiumComponents.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/FaceMusicScreen.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/HandMusicScreen.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/NativeAdLayouts.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/PremiumComponents.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/ui/SongsScreen.kt",
+    "design/source/brand/kinetic_music_mark.svg",
+    "design/export/previews/kinetic_music_mark_24.png",
+    "design/export/previews/kinetic_music_mark_48.png",
+    "design/export/previews/kinetic_music_mark_512.png"
+  ],
+  "unchanged_baseline_files": 956,
+  "unchanged_original_files": 587,
+  "protected_music_renderer_files": 21,
+  "closed_test_files_unchanged": 4,
+  "contrast_ratios": {
+    "normal_white_on_primary_start": 7.342,
+    "normal_white_on_primary_end": 6.025,
+    "normal_secondary_on_brightest_panel": 7.063,
+    "control_accent_on_surface": 4.074,
+    "normal_highlight_on_surface": 6.158,
+    "normal_highlight_on_selected_panel": 4.709,
+    "control_border_on_brightest_panel": 3.428,
+    "control_accent_on_brightest_panel": 3.116
+  },
+  "lottie": [
+    {
+      "file": "app/src/main/res/raw/export_loading_premium.json",
+      "fps": 30,
+      "frames": 120,
+      "layers": 3,
+      "embedded_images": 1,
+      "structure_and_bitmap_unchanged": true
+    },
+    {
+      "file": "app/src/main/res/raw/export_success_premium.json",
+      "fps": 30,
+      "frames": 72,
+      "layers": 1,
+      "embedded_images": 1,
+      "structure_and_bitmap_unchanged": true
+    }
+  ],
+  "apk": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r7_violet_ui\\Kinetic_ARKHDEV_R7_VIOLET_UI_DEMO_QA.apk",
+    "bytes": 148193887,
+    "sha256": "cd972e759c6d25187fac26561bbf481278bd6df8b93659cbc8122f15a304ceed",
+    "demo_units": [
+      "ca-app-pub-3940256099942544/9257395921",
+      "ca-app-pub-3940256099942544/1033173712",
+      "ca-app-pub-3940256099942544/2247696110"
+    ]
+  },
+  "bitmap_strategy": "UI decorations: native matrix, original alpha/sizes/geometry preserved. Owner-authorized icon: native SVG exports.",
+  "manifest_permissions_sdk_unchanged": true,
+  "owner_data": "No private files read, no save/delete/migration, no uninstall/clear; install -r, including R6 debug -d for exact before captures",
+  "owner_uat": "PENDING"
+}

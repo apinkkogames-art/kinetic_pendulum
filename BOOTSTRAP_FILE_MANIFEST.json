@@ -1,0 +1,166 @@
+{
+  "package": "Kinetic Music: Pendulum Phase 00C-00",
+  "count": 32,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "61a6ddea7093d76419e25d58136e9f519596307c47806d016559378e259238d5",
+      "bytes": 3040
+    },
+    {
+      "path": "README.md",
+      "sha256": "11038273153d2be30eb890420334e20b7217371997f53fb0340ea39771e8c479",
+      "bytes": 2667
+    },
+    {
+      "path": "codex/prompts/PHASE_00C_00_DOCS_BOOTSTRAP.md",
+      "sha256": "0af389805ae963664df0b7421cebba9052a7d37306d46e2ce7612c562a22457b",
+      "bytes": 11188
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00A_R4_SYSTEM_DESIGN.md",
+      "sha256": "b66b1a925537eb4c2927eb3b745540822ccc1b969a13a16d9493ec10922c8c81",
+      "bytes": 26089
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00A_R4_True_Black_Prototype.html",
+      "sha256": "377b534ead5178fc457837c079f0359e0383742bb39335b37614814cc06eacdc",
+      "bytes": 92289
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00B_ASSET_PRODUCTION_SPEC.md",
+      "sha256": "df27abda2ca8d7d8da9631d52433d918bcf250bc1e43aac5d158f947ea6f965c",
+      "bytes": 14739
+    },
+    {
+      "path": "design/reference/R4_Composer_393.png",
+      "sha256": "0991812e17d2fb8da98e2f432d383589b03b5ecd96f4d6c4903606a0aef1faf5",
+      "bytes": 190632
+    },
+    {
+      "path": "design/reference/R4_Home_393.png",
+      "sha256": "6f29420a6feb6c533246518b9802705b556c564234d3aefe35cb39d910a084a1",
+      "bytes": 253519
+    },
+    {
+      "path": "docs/authority/00_PROJECT_CHARTER.md",
+      "sha256": "d776eb5a4a9ee33ea434201d5bfa40e3e63680ac2ea0e5f7ad6381d07b11804a",
+      "bytes": 1615
+    },
+    {
+      "path": "docs/authority/01_OWNER_DECISIONS.md",
+      "sha256": "51c22084f52606e3b5cf007fcd0c3a18eb759be020d22fce217ed9f0699b75b7",
+      "bytes": 2181
+    },
+    {
+      "path": "docs/authority/02_DOCUMENT_AUTHORITY.md",
+      "sha256": "7ef89ef46c66611f48c260188575109169c48562ef052851994d257f700ad75d",
+      "bytes": 2576
+    },
+    {
+      "path": "docs/authority/03_DELTA_REPORT_UAT_PROTOCOL.md",
+      "sha256": "de6ef6bdecfe775e0ea08c1956b79607a5fb6967d6759d4422734935403ff94a",
+      "bytes": 3031
+    },
+    {
+      "path": "docs/authority/04_PHASE_GATES.md",
+      "sha256": "328ab364d85c429515901e388bb1a88e5b164284ed081a40f8eb6594bcbe3925",
+      "bytes": 2416
+    },
+    {
+      "path": "docs/authority/05_PENDING_DECISIONS.md",
+      "sha256": "a65545417f7c44e4eefd9cee31a989bffabb45f75a288c12c847bed8161dee90",
+      "bytes": 2336
+    },
+    {
+      "path": "docs/reference/PHASE_00_APK_ASSET_UIUX_14_DAY_PLAN.md",
+      "sha256": "957f2b3d982823793662334ce45f38f9f1a1fe70bf69d328279063238d798f02",
+      "bytes": 17038
+    },
+    {
+      "path": "docs/reference/README.md",
+      "sha256": "942833853246ea4b75d4b4fc76628844a8dbba03ca31cf99981ab2a5b4c08d94",
+      "bytes": 380
+    },
+    {
+      "path": "docs/reference/design_pack_v1/PACK_SHA256.md",
+      "sha256": "e433dcd7f7636da4fb00ca4886c5d4fed0c76cc15621e24643cb51e0d7584c7f",
+      "bytes": 1998
+    },
+    {
+      "path": "docs/reference/design_pack_v1/README.md",
+      "sha256": "f15861dc570f658d11836695bb3b21ffff248fa72f2c2b4a7c46c7bd0242f592",
+      "bytes": 5319
+    },
+    {
+      "path": "docs/reference/design_pack_v1/codex/AGENTS.md",
+      "sha256": "bc3ba083b20701cd2901a309fe0bf307b298c732fd68e6b9853ed11073cf0fa8",
+      "bytes": 2646
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/00_SOURCE_OF_TRUTH_AND_DECISIONS.md",
+      "sha256": "1a266a11fdd39c9facdf6a507b0c371d0bb6aa65a24fc595b9ff707926e4acca",
+      "bytes": 5866
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/01_COMPETITOR_APK_AUDIT.md",
+      "sha256": "338f447eb80eb7f0c6782c94244b690e84b7d1b2be522bdbdc22ea1df3148d72",
+      "bytes": 8286
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/02_FEATURE_PARITY_AND_DIFFERENTIATION.md",
+      "sha256": "54b0cdb0a9533a0c2f1199c1b97213dcef6f95616ee1114c3ae446786e0ece11",
+      "bytes": 5484
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/03_SRD_PRODUCT_REQUIREMENTS.md",
+      "sha256": "0ac24b2a52b7ad69f3ea4bbdb5b985cbf38507ab39fd0f7ba869be6baae69140",
+      "bytes": 12202
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/04_SYSTEM_ARCHITECTURE.md",
+      "sha256": "5a44c4a47a1ff2f0265721bbc122f18a6cc65f626f112a546ef1911eb108eb8b",
+      "bytes": 6320
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/05_AUDIO_ANIMATION_EXPORT_DESIGN.md",
+      "sha256": "b0bd589bdb44229ea8a1ad0e255c26458bc218ff5f512edeff3db8acb5608e7e",
+      "bytes": 7415
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/06_UI_UX_DESIGN_SYSTEM_AND_SCREENS.md",
+      "sha256": "a8d2305c60d78078556fce1ca42a9fc8c3a9e44cd28b40559c4bb16706530054",
+      "bytes": 10017
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/07_DATA_STORAGE_PERMISSIONS_PRIVACY.md",
+      "sha256": "1e19a63580dbc22750623c7930a28f45f8de329013e401a5330ef817c9806605",
+      "bytes": 5411
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/08_MONETIZATION_AND_ANALYTICS.md",
+      "sha256": "caca0de9d239ead224140c1c663fd86887a0f6f9ca15ceaf15cbcab855d899a6",
+      "bytes": 5174
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/09_QA_UAT_ACCEPTANCE.md",
+      "sha256": "6fdb51f7559e49ff6a6a74f157e8af778443711520be37f76a36e9d91b0da2e4",
+      "bytes": 5308
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/10_ROADMAP_EFFORT_RISK_AND_GATES.md",
+      "sha256": "a872a36b72cce0ba036b8f4862d13f9335b8c6d385f01c3fd3a0362e75bf2928",
+      "bytes": 6202
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/11_RUNTIME_COMPETITOR_WALKTHROUGH.md",
+      "sha256": "02935135cf9b0f4c0c42e2d8196c3d7be3f2f0ab3555eb1ee335017097cec6d4",
+      "bytes": 3862
+    },
+    {
+      "path": "docs/reference/design_pack_v1/docs/12_TIER1_KEYWORD_EVIDENCE.md",
+      "sha256": "8b3b69c0789a16978a3421e172e9840ec8ee9c68b0a3ff7e52e7b59783bb7bd7",
+      "bytes": 3042
+    }
+  ]
+}

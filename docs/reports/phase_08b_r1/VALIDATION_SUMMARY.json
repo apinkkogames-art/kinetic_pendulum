@@ -1,0 +1,116 @@
+{
+  "tests": [
+    {
+      "suite": "app/build/test-results/testFirebaseQaUnitTest",
+      "tests": 70,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "music/build/test-results/test",
+      "tests": 131,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "lint": {
+    "Warning": 109
+  },
+  "apk": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM\\handover\\phase_08b_r1\\Kinetic_Music_Pendulum_08B_R1_testOnly.apk",
+    "bytes": 146080333,
+    "sha256": "d31d172255308279a84980bd2436c454e46d0fa5219aefd315ff2c0317e04d0b"
+  },
+  "counts": {
+    "AO-01": {},
+    "AO-02": {
+      "EXPECTED_SKIP": 11,
+      "OPPORTUNITY": 11,
+      "PRESENTED": 1,
+      "SDK_IMPRESSION": 1,
+      "SDK_DISMISSED": 1,
+      "ENDED": 1
+    },
+    "AO-03": {
+      "EXPECTED_SKIP": 21
+    },
+    "IN-01": {
+      "OPPORTUNITY": 3,
+      "PRESENTED": 1,
+      "SDK_IMPRESSION": 1,
+      "SDK_DISMISSED": 1,
+      "ENDED": 1
+    },
+    "IN-02": {
+      "OPPORTUNITY": 1
+    },
+    "IN-03": {
+      "OPPORTUNITY": 2,
+      "PRESENTED": 2,
+      "SDK_IMPRESSION": 2,
+      "SDK_DISMISSED": 2,
+      "ENDED": 2
+    },
+    "IN-04": {
+      "OPPORTUNITY": 1
+    },
+    "IN-05": {
+      "OPPORTUNITY": 1,
+      "PRESENTED": 1,
+      "SDK_IMPRESSION": 1,
+      "SDK_DISMISSED": 1,
+      "ENDED": 1
+    },
+    "IN-06": {
+      "OPPORTUNITY": 1,
+      "PRESENTED": 1,
+      "SDK_IMPRESSION": 1,
+      "SDK_DISMISSED": 1,
+      "ENDED": 1
+    },
+    "IN-07": {
+      "OPPORTUNITY": 6,
+      "PRESENTED": 1,
+      "SDK_IMPRESSION": 1,
+      "SDK_DISMISSED": 1,
+      "ENDED": 1
+    },
+    "NA-01": {
+      "REQUESTED": 25,
+      "LOADED": 17,
+      "RENDERED": 17,
+      "SDK_IMPRESSION": 16
+    },
+    "BA-01": {},
+    "NA-02": {
+      "REQUESTED": 6,
+      "LOADED": 6,
+      "RENDERED": 6,
+      "SDK_IMPRESSION": 6
+    },
+    "NA-03": {
+      "REQUESTED": 22,
+      "LOADED": 14,
+      "RENDERED": 14,
+      "SDK_IMPRESSION": 14
+    },
+    "NA-04": {},
+    "NA-05": {},
+    "NA-06": {
+      "REQUESTED": 12,
+      "LOADED": 10,
+      "RENDERED": 10,
+      "SDK_IMPRESSION": 8
+    },
+    "NA-07": {},
+    "BA-02": {},
+    "NO-01": {},
+    "NO-02": {},
+    "NO-03": {
+      "EXPECTED_SKIP": 3
+    }
+  },
+  "owner_banner": "REMOVED_BY_LATEST_OWNER_REQUEST",
+  "owner_audio_hand_sample": "CLEAN_REPORTED_BY_OWNER",
+  "programmatic_limited_ads": "OWNER_VERIFIED_ON_NOT_DIRECT_CONSOLE_ACCESS"
+}

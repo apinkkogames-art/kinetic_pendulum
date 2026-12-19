@@ -1,0 +1,51 @@
+path,action,sha256,bytes,reason
+app/src/androidTest/AndroidManifest.xml,MODIFY,bc901c906875bbd63886f0d6314ce9a162866e1cf5bb036fa41945f004c1d345,2864,Narrow R7 layout/Lottie runner; not production behavior
+app/src/androidTest/java/com/kineticmusic/pendulum/R7VisualVerification.kt,ADD,e1658d25c33cd0bb0630f217e38e5b466191aedb78e4cdb6c9cd8ac2630f2f04,8149,Narrow R7 layout/Lottie runner; not production behavior
+app/src/main/java/com/kineticmusic/pendulum/ui/ArrangementScreen.kt,MODIFY,f77dc66d94092f393ce169339fcba1c417814cebb7be7261929ff6e40e84424d,18259,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/java/com/kineticmusic/pendulum/ui/ExportMotionHero.kt,MODIFY,c1406ccb7ac62296dc160243350b19f023df962ac0dc2f5297f88ea04779fcd9,1885,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/java/com/kineticmusic/pendulum/ui/ExportPremiumComponents.kt,MODIFY,33866418e4d667233fe678e8f47f21c214e55c3bdea4f287121c466b765eb6ff,3721,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/java/com/kineticmusic/pendulum/ui/FaceMusicScreen.kt,MODIFY,4b1f5e29aac6b49599788af978455fece86789233e0bb2ce522e05ef8cfd0ae4,25862,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/java/com/kineticmusic/pendulum/ui/HandMusicScreen.kt,MODIFY,64aea38f666295e66c17f403a5a9b9fb7fafe719f673344506c47792e8cfeeb6,40297,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/java/com/kineticmusic/pendulum/ui/NativeAdLayouts.kt,MODIFY,38ce99671ab381bb9cc551fc355d869cc78ef0b566ebf7c8da5d8922489f7ad3,4458,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt,MODIFY,d6d31b9f98f2cf54d516ce944c17d85f77a1918081dc1d9deca5271e9ab5614f,44529,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/java/com/kineticmusic/pendulum/ui/PremiumComponents.kt,MODIFY,43f511b0da8f91e64756c0a241338c8b1f03f85bce78bb3af999c908a61fde7a,6690,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/java/com/kineticmusic/pendulum/ui/SongsScreen.kt,MODIFY,7140ed6d2bf78c2ff4d9af4f29f1d5b41b59a103fb565ed5e8e60074b0950afc,12903,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/java/com/kineticmusic/pendulum/ui/StudioArtwork.kt,ADD,25916a8a1015808dacaf39e584a5c67cec5262f6318e45d70da54e1de90c2ed9,922,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/res/drawable-nodpi/brand_mark.png,MODIFY,35e40a5f11b2001faef5b6a290038337ce4f31eb14d5ef801744c7f03e6b433d,64316,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/drawable-nodpi/brand_mark_foreground.png,MODIFY,b4c67b23d0de034c26f487196fd04eedf513daf4ae7cb0271a13ef45a5be74ad,89367,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/drawable-nodpi/ic_launcher_foreground.png,MODIFY,951a27acb29b144487d279cb5d97fb9a89712932e52b61ddd3959f13d48c948c,45908,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/drawable/face_guide_brows.xml,MODIFY,95375d18edf996f8322d8617b3f6369b25be83e44df45b1b6bc79dd16ec932d4,1736,UI-only Face Music violet palette/art filter; no renderer or functional change
+app/src/main/res/drawable/ic_launcher_monochrome.xml,MODIFY,1ab64a50ae5ec33affe60a2e0a8cc510448ff23feb1f8670adcded0624e9f984,1206,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/mipmap-hdpi/ic_launcher.png,MODIFY,54ef61dcf4e6d14fecf3c4169b19b4c89c4857c443efc5527a501c8ecfd8c994,4397,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/mipmap-hdpi/ic_launcher_round.png,MODIFY,51c1ccab7efa1795a00741af4a2e34429279553a39700b731809ddc99ca726fb,4889,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/mipmap-mdpi/ic_launcher.png,MODIFY,9a301dd6f01007a74c84843b6c8a0d1cb4bba39ff7d96f41306879e9f6a03809,2676,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/mipmap-mdpi/ic_launcher_round.png,MODIFY,5fb22ed0ff4d50f3291146e4a649f4a74c2a726d36abfd1606fb8cc04988abc0,2938,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/mipmap-xhdpi/ic_launcher.png,MODIFY,067d689016b711531be6edf8a6d305b3a874970536aebd286879c931d1677901,6571,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/mipmap-xhdpi/ic_launcher_round.png,MODIFY,bc0d7b071153ad1163c57185153ae033fd0056dfdddbffeb022d8bb74efd87f0,7359,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/mipmap-xxhdpi/ic_launcher.png,MODIFY,b3a10b19b0b5a69c2fe6948f1ae13115c897b3fac5e149a69dd882d6cddc8c9a,11955,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png,MODIFY,8de07581a1fe19dee499da0bda145d3a6def3888fc523720d52281f0022912bb,13013,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,MODIFY,df812099c86f6315e6173f856260fdd5ea66ee90733a423aed9c5119bd465eb8,18080,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png,MODIFY,e93b4ec65a32152be1d455a8cdaaa97b7bccf7d512190a5f1a5a659187aabee9,19731,Owner-authorized new violet/cyan pendulum icon
+app/src/main/res/raw/export_loading_premium.json,MODIFY,7309e31eea83e44bbb2625430eeb5243799b4778d70f3526c388e9526215142c,97293,Two decorative stroke colors only; animation data preserved
+app/src/main/res/values/styles.xml,MODIFY,f0fe9e964547b1b0dee7789b8ceca4fa6733c4c1e0545f9531369795019ea0e3,478,UI-only Face Music violet palette/art filter; no renderer or functional change
+design/export/previews/kinetic_music_mark_24.png,MODIFY,05501d832b20f703f83622678ad4e874a3004b92ce1d7216447a2c13f7481854,1093,Owner-authorized new violet/cyan pendulum icon
+design/export/previews/kinetic_music_mark_48.png,MODIFY,ea08a16d06ee96662d20a9f4b8aa3eb8cefe84c82e18144bb419bda5653e07c3,2174,Owner-authorized new violet/cyan pendulum icon
+design/export/previews/kinetic_music_mark_512.png,MODIFY,35e40a5f11b2001faef5b6a290038337ce4f31eb14d5ef801744c7f03e6b433d,64316,Owner-authorized new violet/cyan pendulum icon
+design/source/brand/kinetic_music_mark.svg,MODIFY,66a01ced9d034ae96d25cf030ae1462750ef29e7a3b8d7b1b739ef66a5585d45,2746,Owner-authorized new violet/cyan pendulum icon
+handover/arkhdev_r7_violet_ui/R7_CHANGED_FILES.md,ADD,1edd0833b3a9a5e5623752dd0eed62b805c1f540e4932c3027bd9a0c70db8d2c,6653,"R7 handover, verification or owner-requested icon512"
+handover/arkhdev_r7_violet_ui/R7_FACE_MUSIC_PALETTE_SOURCE.md,ADD,0334fda6beecbc3ea66e960c8124f23e4d34a434ca9e60654b1873964a9a0107,2075,"R7 handover, verification or owner-requested icon512"
+handover/arkhdev_r7_violet_ui/R7_OWNER_HANDOVER_ID.md,ADD,011d329a8fed6b1a6dbee6dbe9548a2d3fd6531d4c2e9ebef62347f2ae0e239a,5123,"R7 handover, verification or owner-requested icon512"
+handover/arkhdev_r7_violet_ui/R7_OWNER_UAT_CHECKLIST_ID.md,ADD,73ccf37ce6c702bf3b337098a73b8de01debab5fd3c1e120bac536a1c2048b17,1761,"R7 handover, verification or owner-requested icon512"
+handover/arkhdev_r7_violet_ui/R7_PROTECTED_19_MOTIONS_EVIDENCE.md,ADD,575d74f8346ffa1dead5f10aafff26df4320ae0a10d7e78e2d67a0a6515393c2,5079,"R7 handover, verification or owner-requested icon512"
+handover/arkhdev_r7_violet_ui/R7_SCOPED_AUTHORIZATION_ADR.md,ADD,4fa6f24dd6163194a3bbf2b07b593a79ba16b0c3b1a0a1335bce19019b66b85b,2978,"R7 handover, verification or owner-requested icon512"
+handover/arkhdev_r7_violet_ui/R7_UI_RECOLOR_INVENTORY.md,ADD,548c056faa7e0db77f3575606441216dfea96eccf0ea6e2bf2282808bfbd5e1d,4192,"R7 handover, verification or owner-requested icon512"
+handover/arkhdev_r7_violet_ui/R7_VALIDATION.json,ADD,ee6f13694aa2e231006ed28163d9ec2fb1fabf69c888ad2afb3e1bc9e71f03bf,3803,"R7 handover, verification or owner-requested icon512"
+handover/arkhdev_r7_violet_ui/icon/Kinetic_ARKHDEV_PLAY_ICON_512.png,ADD,35e40a5f11b2001faef5b6a290038337ce4f31eb14d5ef801744c7f03e6b433d,64316,"R7 handover, verification or owner-requested icon512"
+scripts/arkhdev_r7/baseline.py,ADD,3e7e8cee8ff8ac4e3d11eb43049e2740e4074e7f5082e1584e5a66f7c9486fb2,1744,Reproducible R7 preview/validation/packaging helper
+scripts/arkhdev_r7/capture.py,ADD,423635b2db6775d319eecc595037e027e320b23f50f7493086f269a6b959b8a0,2113,Reproducible R7 preview/validation/packaging helper
+scripts/arkhdev_r7/deliver.py,ADD,a26af7c715dba62316844e4906efe34f28071cf0d59be3139dfcc506e9ba9618,12208,Reproducible R7 preview/validation/packaging helper
+scripts/arkhdev_r7/export_icon.py,ADD,0740889587693946fe3eee8be52da0f562270b1e7913cb92f405bafa8b099b88,6161,Reproducible R7 preview/validation/packaging helper
+scripts/arkhdev_r7/recolor_vectors.py,ADD,316cadcdaf66ab4f68e175044e6c29dab745654d4595af8a3e0eca42c4afba25,1917,Reproducible R7 preview/validation/packaging helper
+scripts/arkhdev_r7/six_previews.py,ADD,8ffed9375928c07d70d8f4770b2ecf8004240f391b33d2d8b90847f76e072b47,1004,Reproducible R7 preview/validation/packaging helper
+scripts/arkhdev_r7/startup_preview.py,ADD,770bd942d0077f28809b810798e82343c10ae0ec2a3bf7bae2a86f5aed41dab3,991,Reproducible R7 preview/validation/packaging helper
+scripts/arkhdev_r7/verify.py,ADD,d47d37cffc72dc6ada587628f4c9ba81b47e1ea48b70f5f327f8c5b56efd312b,6810,Reproducible R7 preview/validation/packaging helper

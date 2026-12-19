@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-13 Asia/Jakarta",
+  "avd": "POCO_F5_PRO\r\r\nOK",
+  "serial": "emulator-5554",
+  "api": "36",
+  "model": "sdk_gphone64_x86_64",
+  "abi": "x86_64",
+  "java": "openjdk version \"17.0.20\" 2026-07-21 LTS\r\nOpenJDK Runtime Environment Microsoft-14653939 (build 17.0.20+8-LTS)\r\nOpenJDK 64-Bit Server VM Microsoft-14653939 (build 17.0.20+8-LTS, mixed mode, sharing)",
+  "gradle": "8.14.3",
+  "AGP": "8.13.2",
+  "kotlin": "2.3.21",
+  "ksp": "2.3.10",
+  "compileSdk": 36,
+  "targetSdk": 36,
+  "minSdk": 29,
+  "finalSize": "Physical size: 1440x3200",
+  "finalDensity": "Physical density: 480",
+  "finalFont": "1.0"
+}

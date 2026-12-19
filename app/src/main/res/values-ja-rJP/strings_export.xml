@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_action">書き出す</string>
+    <string name="export_title">オーディオを書き出す</string>
+    <string name="export_audio_badge">音楽を持ち出そう</string>
+    <string name="export_intro">メロディーをファイルに。</string>
+    <string name="export_filename">ファイル名</string>
+    <string name="export_extension">.wav</string>
+    <string name="export_name_hint">/ \\ : * ? \" &lt; &gt; | を含まない名前を入力してください（64文字以内）。</string>
+    <string name="export_duration">再生時間</string>
+    <string name="export_seconds">%1$d s</string>
+    <string name="export_format">WAV • PCM 16-bit • 48 kHz</string>
+    <string name="export_dual_mono">デュアルモノステレオ • 左右のチャンネルは同一です</string>
+    <string name="export_size">推定サイズ：%1$s MB</string>
+    <string name="export_location">Music/Kinetic Music/</string>
+    <string name="export_foreground_policy">書き出し中はアプリを開いたままにしてください。アプリを離れると安全にキャンセルされます。</string>
+    <string name="export_snapshot_note">現在の編集内容を先頭から書き出します。WAVの保存で作品が保存・変更されることはありません。</string>
+    <string name="export_start">WAVを書き出す</string>
+    <string name="export_choose_location">保存先を選ぶ</string>
+    <string name="export_rendering">音楽をレンダリング中</string>
+    <string name="export_saving">確認して保存中</string>
+    <string name="export_percent">%1$d%%</string>
+    <string name="export_time_progress">%1$d秒処理済み / 合計%2$d秒</string>
+    <string name="export_success">音楽の準備ができました。</string>
+    <string name="export_play">再生 / 開く</string>
+    <string name="export_share">共有</string>
+    <string name="export_another">別のファイルを書き出す</string>
+    <string name="export_done">完了</string>
+    <string name="export_chosen_location">選択したドキュメントの保存先</string>
+    <string name="export_saved_note">音声ファイルとして保存しました。編集可能な作品は変更されていません。</string>
+    <string name="export_cancelled">書き出しをキャンセルしました</string>
+    <string name="export_cancelled_body">完成したWAVは公開されていません。作品は保持されています。</string>
+    <string name="export_background_cancelled">アプリが前面から離れたため書き出しをキャンセルしました。開いたまま再試行してください。</string>
+    <string name="export_error">オーディオを書き出せませんでした</string>
+    <string name="export_retry">再試行</string>
+    <string name="export_write_error">保存先の空き容量とアクセス権を確認し、再試行してください。</string>
+    <string name="export_cleanup_error">未完成のファイルを削除できませんでした。保存先でその未完成の書き出しファイルを削除してから再試行してください。</string>
+    <string name="export_picker_error">ドキュメント選択アプリがありません。「WAVを書き出す」でMusicに保存してください。</string>
+    <string name="export_no_player">音声プレーヤーがありません。「共有」で別のアプリからWAVを開いてください。</string>
+    <string name="export_open_error">ファイルを開けませんでした。移動または削除された可能性があります。</string>
+    <string name="export_summary">%1$d個のボール • %2$d BPM • %3$s</string>
+    <string name="export_playback_policy">書き出し開始時に再生を一時停止します。再生位置は保持されます。完了後、作曲画面で「再生」を押して再開してください。</string>
+    <string name="export_loading_headline">音楽をかたちに。</string>
+    <string name="export_result_badge">WAVを保存しました</string>
+</resources>

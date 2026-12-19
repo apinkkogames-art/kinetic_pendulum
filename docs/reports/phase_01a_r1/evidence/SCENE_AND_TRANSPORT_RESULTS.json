@@ -1,0 +1,57 @@
+{
+  "play_scene_difference_bbox": [
+    72,
+    40,
+    658,
+    490
+  ],
+  "pause_scene_difference_bbox": null,
+  "delivery_play_b_360_texts": [
+    "Precision_01A",
+    "Save",
+    "Balls: 10 \u00b7 119 BPM \u00b7 \u0394 1/30",
+    "Pause",
+    "Reset",
+    "Simple",
+    "Sound",
+    "Visual",
+    "Balls: 10",
+    "2\u201312",
+    "BPM: 119",
+    "30\u2013180",
+    "Tempo delta (1/X): 1/30",
+    "4\u201332"
+  ],
+  "delivery_pause_b_360_texts": [
+    "Precision_01A",
+    "Save",
+    "Balls: 10 \u00b7 119 BPM \u00b7 \u0394 1/30",
+    "Resume",
+    "Reset",
+    "Simple",
+    "Sound",
+    "Visual",
+    "Balls: 10",
+    "2\u201312",
+    "BPM: 119",
+    "30\u2013180",
+    "Tempo delta (1/X): 1/30",
+    "4\u201332"
+  ],
+  "delivery_background_paused_360_texts": [
+    "Precision_01A",
+    "Save",
+    "Balls: 10 \u00b7 119 BPM \u00b7 \u0394 1/30",
+    "Resume",
+    "Reset",
+    "Simple",
+    "Sound",
+    "Visual",
+    "Balls: 10",
+    "2\u201312",
+    "BPM: 119",
+    "30\u2013180",
+    "Tempo delta (1/X): 1/30",
+    "4\u201332"
+  ]
+}

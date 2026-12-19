@@ -1,0 +1,14 @@
+{
+  "textOnBlack": {
+    "primaryText": 20.257332219651836,
+    "secondaryText": 9.522701198336105,
+    "cyan": 15.067453381129194
+  },
+  "whiteOnPrimarySurfaces": {
+    "ctaStart": 6.287401700812464,
+    "ctaEnd": 6.063894139672333,
+    "dialogPrimary": 6.640102172310518
+  },
+  "background": "#000000",
+  "policy": "Primary white, secondary lavender, cyan accents. White CTA labels on dark magenta/violet. Native artwork and text have separate layout bounds."
+}

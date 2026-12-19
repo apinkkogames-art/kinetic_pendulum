@@ -1,0 +1,78 @@
+[
+  {
+    "path": "design/export/previews/phase_00b_02/crop_templates_360.png",
+    "from": "design/export/previews/phase_00b_02/home_360_font_100.png",
+    "css_rect": {
+      "x": 21,
+      "y": 422,
+      "right": 173,
+      "bottom": 557,
+      "width": 152,
+      "height": 135
+    },
+    "pixel_box": [
+      21,
+      422,
+      173,
+      557
+    ],
+    "method": "Exact pixel crop of final Home screenshot; floor origin / ceil far edge preserves fractional CSS coverage"
+  },
+  {
+    "path": "design/export/previews/phase_00b_02/crop_creations_360.png",
+    "from": "design/export/previews/phase_00b_02/home_360_font_100.png",
+    "css_rect": {
+      "x": 187,
+      "y": 422,
+      "right": 339,
+      "bottom": 557,
+      "width": 152,
+      "height": 135
+    },
+    "pixel_box": [
+      187,
+      422,
+      339,
+      557
+    ],
+    "method": "Exact pixel crop of final Home screenshot; floor origin / ceil far edge preserves fractional CSS coverage"
+  },
+  {
+    "path": "design/export/previews/phase_00b_02/crop_templates_393.png",
+    "from": "design/export/previews/phase_00b_02/home_393_font_100.png",
+    "css_rect": {
+      "x": 21,
+      "y": 422,
+      "right": 189.5,
+      "bottom": 557,
+      "width": 168.5,
+      "height": 135
+    },
+    "pixel_box": [
+      21,
+      422,
+      190,
+      557
+    ],
+    "method": "Exact pixel crop of final Home screenshot; floor origin / ceil far edge preserves fractional CSS coverage"
+  },
+  {
+    "path": "design/export/previews/phase_00b_02/crop_creations_393.png",
+    "from": "design/export/previews/phase_00b_02/home_393_font_100.png",
+    "css_rect": {
+      "x": 203.5,
+      "y": 422,
+      "right": 372,
+      "bottom": 557,
+      "width": 168.5,
+      "height": 135
+    },
+    "pixel_box": [
+      203,
+      422,
+      372,
+      557
+    ],
+    "method": "Exact pixel crop of final Home screenshot; floor origin / ceil far edge preserves fractional CSS coverage"
+  }
+]

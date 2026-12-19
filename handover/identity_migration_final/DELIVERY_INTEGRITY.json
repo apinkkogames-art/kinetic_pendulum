@@ -1,0 +1,51 @@
+{
+  "zip": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\identity_migration_final\\Kinetic_ARKHDEV_FINAL_R3_LEAN_DELTA.zip",
+    "bytes": 111367,
+    "sha256": "d8baad4862995d69a036944eb3de4229a406156870e5e232183fd2301dbc4dd9",
+    "members": 46,
+    "crc": "PASS",
+    "duplicates": "PASS_NONE",
+    "path_traversal": "PASS_NONE",
+    "manifest_membership": "PASS",
+    "per_file_hashes": "PASS",
+    "sensitive_configuration_scan": "PASS"
+  },
+  "manifest": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\docs\\reports\\identity_migration_final\\DELTA_MANIFEST.csv",
+    "bytes": 6284,
+    "sha256": "8c0af658e5432990649ee9fdb2f9a615e8ec1374c9e8a4c96808333f7f2fa667",
+    "self_hash_convention": "Manifest itself is included and hash-covered here, not recursively in itself."
+  },
+  "all_changes_inventory": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\docs\\reports\\identity_migration_final\\ALL_CHANGES.csv",
+    "bytes": 7727,
+    "sha256": "5ed3b009b9491bd3696d51b5ceba930ad5d31fd598f291f1276e30943d6e7bc0",
+    "bookkeeping_note": "ALL_CHANGES and DELTA_MANIFEST are counted as ADD and hash-covered externally, avoiding circular hashes."
+  },
+  "all_changes": {
+    "MODIFY": 29,
+    "ADD": 18,
+    "DELETE": 0
+  },
+  "delta_archive_changes": {
+    "MODIFY": 28,
+    "ADD": 18,
+    "DELETE": 0
+  },
+  "excluded_local_config_changes": [
+    {
+      "path": "local.properties",
+      "classification": "MODIFY",
+      "bytes": 163,
+      "sha256": "3f4a3f12576663782cafd140fcbefe5600db38aeeb65e9d94a607c0c52f0d001",
+      "delta_included": false,
+      "reason": "LOCAL_CONFIG_OR_PRIVATE_MATERIAL_EXCLUDED"
+    }
+  ],
+  "source_preserved": true,
+  "source_files_verified": 3086,
+  "deleted": [],
+  "owner_uat": "PENDING",
+  "play_upload_authorized": false
+}

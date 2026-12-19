@@ -1,0 +1,32 @@
+[
+  {
+    "path": "handover/phase_02b/evidence/production_pendulum_15s.mp4",
+    "bytes": 6816866,
+    "sha256": "04e3d9a46e43ceb7b1e0971659ab3df7fbe8549b2a4835b94f54426710690b56"
+  },
+  {
+    "path": "handover/phase_02b/evidence/production_flower_30s.mp4",
+    "bytes": 9343243,
+    "sha256": "1902f9c31054a92db9b7cc80e1367b8ebe6eda82775124cd7bcd6267f5bbef8c"
+  },
+  {
+    "path": "handover/phase_02b/evidence/production_wave_15s.mp4",
+    "bytes": 6850720,
+    "sha256": "fa85408841794bb99904d7a34a836a8e98e2397c7d64ca23b7e4008fe106ec14"
+  },
+  {
+    "path": "handover/phase_02b/evidence/production_orbit_15s.mp4",
+    "bytes": 3989921,
+    "sha256": "a87733c0874feacfbf0c287c0dbd9083be867d973291c8d771db6d23c2d18642"
+  },
+  {
+    "path": "handover/phase_02b/evidence/production_helix_bloom_15s.mp4",
+    "bytes": 6766891,
+    "sha256": "a8077478536ac568738b1d527a1c6adae5e388c5f149daab0bfc6dbf039af7bc"
+  },
+  {
+    "path": "handover/phase_02b/evidence/UI_unsaved_125bpm_15s.mp4",
+    "bytes": 6854381,
+    "sha256": "83ee54c76578d3661c3b90076b0732030f00ac3440e57caf893dd0b463b6c65e"
+  }
+]

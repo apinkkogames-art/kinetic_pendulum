@@ -1,0 +1,11 @@
+{
+  "avd": "POCO_F5_PRO",
+  "seconds": 3.0099791666666667,
+  "sampleRate": 48000,
+  "channels": 2,
+  "peakDbfs": -3.112668357169168,
+  "rmsDbfs": -13.68605408215036,
+  "clippingCount": 0,
+  "sha256": "e15fa81088042bd72147e4319e3655232abedd825bac79b0aed8e1a8bebc1870",
+  "source": "Actual POCO emulator output, not physical endpoint listening or app media export"
+}

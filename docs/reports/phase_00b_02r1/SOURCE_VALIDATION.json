@@ -1,0 +1,30 @@
+[
+  {
+    "path": "design/source/backgrounds/phase_00b_02r1/home_background_atmosphere_master.svg",
+    "ids": 18,
+    "paths": 8,
+    "rendered_text": 0,
+    "result": "PASS"
+  },
+  {
+    "path": "design/source/backgrounds/phase_00b_02r1/onboarding_hear_motion_background_master.svg",
+    "ids": 18,
+    "paths": 8,
+    "rendered_text": 0,
+    "result": "PASS"
+  },
+  {
+    "path": "design/source/backgrounds/phase_00b_02r1/onboarding_shape_sound_background_master.svg",
+    "ids": 18,
+    "paths": 8,
+    "rendered_text": 0,
+    "result": "PASS"
+  },
+  {
+    "path": "design/source/backgrounds/phase_00b_02r1/onboarding_share_creation_background_master.svg",
+    "ids": 18,
+    "paths": 8,
+    "rendered_text": 0,
+    "result": "PASS"
+  }
+]

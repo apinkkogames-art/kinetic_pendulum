@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <title>Kinetic Music: Pendulum — original kinetic mark</title>
+  <desc>R5 refinement of the original first-party open orbit and suspended weight using the owner Neon Pendulum Arc reference: upper-right break, magenta/violet left orbit, cyan right orbit, raised halo pivot and restrained polished weight.</desc>
+  <defs>
+    <linearGradient id="orbit-light" x1="240" y1="78" x2="127" y2="409" gradientUnits="userSpaceOnUse"><stop stop-color="#FF24BD"/><stop offset=".4" stop-color="#ED27EA"/><stop offset="1" stop-color="#8854FF"/></linearGradient>
+    <linearGradient id="cyan-light" x1="414" y1="160" x2="278" y2="433" gradientUnits="userSpaceOnUse"><stop stop-color="#28D9FF"/><stop offset=".6" stop-color="#19F1FF"/><stop offset="1" stop-color="#28D9FF"/></linearGradient>
+    <linearGradient id="arm-light" x1="247" y1="140" x2="307" y2="326" gradientUnits="userSpaceOnUse"><stop stop-color="#FCFAFF"/><stop offset=".3" stop-color="#FFB4ED"/><stop offset="1" stop-color="#FF24BD"/></linearGradient>
+    <radialGradient id="weight-light" cx=".32" cy=".24" r=".85"><stop stop-color="#FF83DE"/><stop offset=".35" stop-color="#E41EAF"/><stop offset=".72" stop-color="#790B96"/><stop offset="1" stop-color="#AC44FF"/></radialGradient>
+    <filter id="focused-light" x="-70%" y="-70%" width="240%" height="240%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="9" result="broad"/><feComponentTransfer in="broad" result="dim"><feFuncA type="linear" slope=".18"/></feComponentTransfer><feGaussianBlur in="SourceGraphic" stdDeviation="3" result="halo"/><feComponentTransfer in="halo" result="soft"><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode in="dim"/><feMergeNode in="soft"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect id="black-underlay" width="512" height="512" fill="#000000"/>
+  <g id="open-orbit" stroke-linecap="round" filter="url(#focused-light)">
+    <path d="M 390 125 C 330 62 236 58 152 111 C 56 172 45 286 109 366 C 141 408 186 431 239 433" stroke="url(#orbit-light)" stroke-width="20"/>
+    <path d="M 414 161 C 453 214 457 280 424 338 C 389 402 333 432 271 433" stroke="url(#cyan-light)" stroke-width="19"/>
+    <path d="M 203 447 Q 225 454 240 452" stroke="#FF24BD" stroke-width="4" opacity=".65"/>
+    <path d="M 272 452 Q 294 450 310 443" stroke="#28D9FF" stroke-width="4" opacity=".65"/>
+  </g>
+  <g id="suspended-weight" filter="url(#focused-light)">
+    <circle cx="247" cy="140" r="27" stroke="#E62ACC" stroke-width="1.5" opacity=".5"/>
+    <path d="M 247 140 L 307 326" stroke="url(#arm-light)" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="247" cy="140" r="12" fill="#FCFAFF" stroke="#FF83DE" stroke-width="3"/>
+    <circle cx="307" cy="326" r="43" fill="url(#weight-light)" stroke="#FF8AE3" stroke-width="2"/>
+    <path d="M 279 310 Q 283 294 299 294" stroke="#FFE5F7" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

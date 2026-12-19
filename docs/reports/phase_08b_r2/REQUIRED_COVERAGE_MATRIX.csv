@@ -1,0 +1,23 @@
+requirement,disposition,actual_evidence,limit
+AO-R2-01,PASS_EXPECTED_SKIP,AO-R2-01-FINAL,First-ever reset required UMP; no init/request before choice; no forced App Open
+AO-R2-02,PASS_DISPLAY,OWNER-NO-COOLDOWN-01;02,Actual SDK cache/show/impression/dismiss retained-process startup
+AO-R2-03,PASS_DISPLAY,OWNER-NO-COOLDOWN-02,New show 14.888s after preceding App Open dismissed; no self cooldown
+AO-R2-04,PASS_DISPLAY,OWNER-NO-COOLDOWN-03;AO-R2-04-BOUNCE-FINAL,Real 5.263s away single foreground show; 1s bounce suppressed
+AO-R2-05,PASS_EXPECTED_SKIP,AO-R2-05-OWNER-FINAL,Real force-stop cold no cache; NOT_READY; no late Home overlay during 12s
+AO-R2-06,PASS_EXPECTED_SKIP,AO-R2-01-FINAL;UMP-R2-E03,Required form false eligibility before choice; actual refusal/accept SDK outcomes
+AO-R2-07,NOT_TESTED,AO-R2-07-RECREATE-FINAL;AO-R2-07-MUSIC-FINAL;AO-R2-08-HAND-RECORDING-FINAL;UMP-R2-U04-POLICY-FINAL,"Partial physical coverage; actual rotation, every Face/export/permission/browser return not exhaustive"
+AO-R2-08,PASS_EXPECTED_SKIP,AO-R2-08;REG-SONG-DELIVERY;AO-R2-08-HAND-RECORDING-FINAL,Actual cached App Open blocked by SHARED_GAP after interstitial on prior R2 candidate; unchanged cross-format logic plus final JVM guard coverage
+AO-R2-09,NOT_TESTED,UMP-R2-E07-OFFLINE;AO-R2-05-OWNER-FINAL,"Offline/cold observed; physical four-hour expiry, server no-fill, forced SDK show-failure not observed; unit cases separate"
+AO-R2-10,NOT_TESTED,CALLBACK_LEDGER.csv;08_MEASURED_NATIVE_STARTUP_AND_SCOPE_GAPS.md,Real official callbacks proven; statistical paired TTI/frame-pacing comparison not completed
+UMP-R2-E01,PASS_EXPECTED_SKIP,AO-R2-01-FINAL,Official EEA form and eligibility ordering
+UMP-R2-E02,PASS_EXPECTED_SKIP,AO-R2-01-FINAL,Actual refuse; SDK true afterwards is not personalization proof
+UMP-R2-E03,PASS_EXPECTED_SKIP,UMP-R2-E03;UMP-R2-E04-FINAL,Actual Consent/Accept all actions; one initialization per process
+UMP-R2-E04,BLOCKED_ENV,UMP-R2-E04;UMP-R2-E04-FINAL,"Purpose/vendor edits actual; stored purpose bits retained, official reopened toggles differ"
+UMP-R2-E05,NOT_TESTED,UMP-R2-E03;UMP-R2-E04-FINAL;UMP-R2-U05-FINAL,"Real preexisting fullscreen caches cleared at form open; SDK false after rejection not offered, not fabricated; native destruction source/generation checked"
+UMP-R2-E06,PASS_EXPECTED_SKIP,UMP-R2-E04-REOPEN;UMP-R2-U02-FINAL;OWNER-NO-COOLDOWN-02,Actual restarted processes and retained-task new startup update without form loop
+UMP-R2-E07,PASS_EXPECTED_SKIP,UMP-R2-E07-OFFLINE;network_restoration.json;OWNER-NO-COOLDOWN-01,Actual radios off / previous eligibility / recoverable error / restoration / later actual online loads
+UMP-R2-U01,PASS_EXPECTED_SKIP,UMP-R2-U01;UMP-R2-U05-FINAL,Official regulated-US options via Settings
+UMP-R2-U02,PASS_EXPECTED_SKIP,UMP-R2-U02;UMP-R2-U02-FINAL,Fully rendered opt-out selected after process restart
+UMP-R2-U03,PASS_EXPECTED_SKIP,UMP-R2-U02;UMP-R2-U03,Actual alternate selected then retained after restart; cache invalidation
+UMP-R2-U04,PASS_EXPECTED_SKIP,UMP-R2-U04-POLICY-FINAL;UMP-R2-E07-OFFLINE,Required/not-required signals and fresh real HTTPS external browser
+UMP-R2-U05,PASS_EXPECTED_SKIP,UMP-R2-U05-FINAL;UMP-R2-U02-FINAL,Actual analytics/diagnostic integration choice changes did not override rendered opt-out; switches restored

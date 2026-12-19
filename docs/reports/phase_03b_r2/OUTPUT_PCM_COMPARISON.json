@@ -1,0 +1,246 @@
+{
+  "status": "INCONCLUSIVE_TIME_ALIGNMENT",
+  "reason": "The output-only helper concatenates streaming packets without retaining AudioPacket timestamps. Automatic alignment gives inconsistent correlations/offsets; these results do not establish dropout absence, live drift, or route distortion.",
+  "attempts": [
+    {
+      "label": "baseline",
+      "program": "PIANO",
+      "master": 50,
+      "mediaVolume": "15/15 unchanged",
+      "points": [
+        {
+          "captureSecond": 0.5,
+          "sourceOffsetFrames": 1132,
+          "normalizedCorrelation": 0.5970881476379635,
+          "gain": 0.5939065285550319,
+          "residualRms": 0.20472716261716345
+        },
+        {
+          "captureSecond": 3.5,
+          "sourceOffsetFrames": 680,
+          "normalizedCorrelation": 0.9999898877476802,
+          "gain": 0.9994959467715208,
+          "residualRms": 0.0009437946903058435
+        },
+        {
+          "captureSecond": 6.5,
+          "sourceOffsetFrames": 136,
+          "normalizedCorrelation": 0.9999930545729933,
+          "gain": 0.9995854104763268,
+          "residualRms": 0.0009125450244409214
+        }
+      ],
+      "source": "Emulator output before Windows speaker/headphone route. High correlation is identity evidence, not listening signoff."
+    },
+    {
+      "label": "baseline",
+      "program": "PIANO",
+      "master": 100,
+      "mediaVolume": "15/15 unchanged",
+      "points": [
+        {
+          "captureSecond": 0.5,
+          "sourceOffsetFrames": 159734,
+          "normalizedCorrelation": 0.4939909896600855,
+          "gain": 0.4596426341229477,
+          "residualRms": 0.33677702350174904
+        },
+        {
+          "captureSecond": 3.5,
+          "sourceOffsetFrames": 166291,
+          "normalizedCorrelation": 0.5697850721648657,
+          "gain": 0.4737786179665785,
+          "residualRms": 0.296996928901676
+        },
+        {
+          "captureSecond": 6.5,
+          "sourceOffsetFrames": 154736,
+          "normalizedCorrelation": 0.5177342131516298,
+          "gain": 0.5156964606664265,
+          "residualRms": 0.37606132807963233
+        }
+      ],
+      "source": "Emulator output before Windows speaker/headphone route. High correlation is identity evidence, not listening signoff."
+    },
+    {
+      "label": "baseline",
+      "program": "SITAR",
+      "master": 50,
+      "mediaVolume": "15/15 unchanged",
+      "points": [
+        {
+          "captureSecond": 0.5,
+          "sourceOffsetFrames": 884,
+          "normalizedCorrelation": 0.41255181002049807,
+          "gain": 0.4008174668416811,
+          "residualRms": 0.20262733299943464
+        },
+        {
+          "captureSecond": 3.5,
+          "sourceOffsetFrames": -5726,
+          "normalizedCorrelation": 0.4474644777752398,
+          "gain": 0.520668094786611,
+          "residualRms": 0.2015294625384171
+        },
+        {
+          "captureSecond": 6.5,
+          "sourceOffsetFrames": -989,
+          "normalizedCorrelation": 0.5722103952417066,
+          "gain": 0.5866253602652864,
+          "residualRms": 0.20699862629655097
+        }
+      ],
+      "source": "Emulator output before Windows speaker/headphone route. High correlation is identity evidence, not listening signoff."
+    },
+    {
+      "label": "baseline",
+      "program": "SITAR",
+      "master": 100,
+      "mediaVolume": "15/15 unchanged",
+      "points": [
+        {
+          "captureSecond": 0.5,
+          "sourceOffsetFrames": -5849,
+          "normalizedCorrelation": 0.9992629023611158,
+          "gain": 0.995891840499091,
+          "residualRms": 0.015549714242131859
+        },
+        {
+          "captureSecond": 3.5,
+          "sourceOffsetFrames": -420,
+          "normalizedCorrelation": 0.5754189063588144,
+          "gain": 0.5524339953693446,
+          "residualRms": 0.2943979896342116
+        },
+        {
+          "captureSecond": 6.5,
+          "sourceOffsetFrames": -5265,
+          "normalizedCorrelation": 0.8203719498126973,
+          "gain": 0.8297238445472085,
+          "residualRms": 0.2724655237303866
+        }
+      ],
+      "source": "Emulator output before Windows speaker/headphone route. High correlation is identity evidence, not listening signoff."
+    },
+    {
+      "label": "post_verified",
+      "program": "PIANO",
+      "master": 50,
+      "mediaVolume": "15/15 unchanged",
+      "points": [
+        {
+          "captureSecond": 0.5,
+          "sourceOffsetFrames": -2183,
+          "normalizedCorrelation": 0.6467228036735225,
+          "gain": 0.6428518672899081,
+          "residualRms": 0.16988882989071594
+        },
+        {
+          "captureSecond": 3.5,
+          "sourceOffsetFrames": -2822,
+          "normalizedCorrelation": 0.999994548129457,
+          "gain": 0.9994708144755441,
+          "residualRms": 0.0005604283657239812
+        },
+        {
+          "captureSecond": 6.5,
+          "sourceOffsetFrames": -3298,
+          "normalizedCorrelation": 0.9999975650013627,
+          "gain": 0.9996192079759073,
+          "residualRms": 0.0005811963933530669
+        }
+      ],
+      "source": "Emulator output before Windows speaker/headphone route. High correlation is identity evidence, not listening signoff."
+    },
+    {
+      "label": "post_verified",
+      "program": "PIANO",
+      "master": 100,
+      "mediaVolume": "15/15 unchanged",
+      "points": [
+        {
+          "captureSecond": 0.5,
+          "sourceOffsetFrames": 119808,
+          "normalizedCorrelation": 0.0,
+          "gain": 0.0,
+          "residualRms": 0.0
+        },
+        {
+          "captureSecond": 3.5,
+          "sourceOffsetFrames": 125109,
+          "normalizedCorrelation": 0.689539364765427,
+          "gain": 0.654151162797985,
+          "residualRms": 0.3422574843284205
+        },
+        {
+          "captureSecond": 6.5,
+          "sourceOffsetFrames": 131025,
+          "normalizedCorrelation": 0.4602587329116164,
+          "gain": 0.5376038197494456,
+          "residualRms": 0.42168765837606204
+        }
+      ],
+      "source": "Emulator output before Windows speaker/headphone route. High correlation is identity evidence, not listening signoff."
+    },
+    {
+      "label": "post_verified",
+      "program": "SITAR",
+      "master": 50,
+      "mediaVolume": "15/15 unchanged",
+      "points": [
+        {
+          "captureSecond": 0.5,
+          "sourceOffsetFrames": 118800,
+          "normalizedCorrelation": 0.0,
+          "gain": 0.0,
+          "residualRms": 0.0
+        },
+        {
+          "captureSecond": 3.5,
+          "sourceOffsetFrames": 119367,
+          "normalizedCorrelation": 0.5489237987550969,
+          "gain": 0.5809676432770302,
+          "residualRms": 0.19231376547543955
+        },
+        {
+          "captureSecond": 6.5,
+          "sourceOffsetFrames": 122583,
+          "normalizedCorrelation": 0.4853957438640912,
+          "gain": 0.4089776782879863,
+          "residualRms": 0.16100584766753992
+        }
+      ],
+      "source": "Emulator output before Windows speaker/headphone route. High correlation is identity evidence, not listening signoff."
+    },
+    {
+      "label": "post_verified",
+      "program": "SITAR",
+      "master": 100,
+      "mediaVolume": "15/15 unchanged",
+      "points": [
+        {
+          "captureSecond": 0.5,
+          "sourceOffsetFrames": -3162,
+          "normalizedCorrelation": 0.37002028605508513,
+          "gain": 0.38122242669717876,
+          "residualRms": 0.39951978648032416
+        },
+        {
+          "captureSecond": 3.5,
+          "sourceOffsetFrames": -3325,
+          "normalizedCorrelation": 0.5005759126162882,
+          "gain": 0.4894458173158709,
+          "residualRms": 0.30668974027075574
+        },
+        {
+          "captureSecond": 6.5,
+          "sourceOffsetFrames": -5534,
+          "normalizedCorrelation": 0.7308299610787429,
+          "gain": 0.7121053816373542,
+          "residualRms": 0.3149919013236072
+        }
+      ],
+      "source": "Emulator output before Windows speaker/headphone route. High correlation is identity evidence, not listening signoff."
+    }
+  ]
+}

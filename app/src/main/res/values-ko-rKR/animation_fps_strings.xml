@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Draft translation; native-language owner review pending. -->
+    <string name="animation_fps_title">애니메이션 프레임 속도 (FPS)</string>
+    <string name="animation_fps_auto">자동</string>
+    <string name="animation_fps_30">30 FPS</string>
+    <string name="animation_fps_60">60 FPS</string>
+    <string name="animation_fps_auto_description">자동 (권장)</string>
+    <string name="animation_fps_30_description">30 FPS (부드러움/배터리)</string>
+    <string name="animation_fps_60_description">60 FPS (높음)</string>
+    <string name="animation_fps_hint">기기에 맞춰 부드럽게 재생합니다. 동영상 내보내기는 30 FPS로 유지됩니다.</string>
+    <string name="animation_fps_target">목표 ~%1$.0f FPS</string>
+    <string name="animation_fps_auto_target">자동 (권장) · 목표 ~%1$.0f FPS</string>
+    <string name="animation_fps_measured">화면 %1$.0f Hz · GL 렌더링 ~%2$.0f FPS</string>
+    <string name="animation_fps_measuring_display">화면 %1$.0f Hz · 측정 중…</string>
+    <string name="animation_fps_measuring">측정 중…</string>
+    <string name="animation_fps_reduced">60 FPS를 유지할 수 없어 ~%1$.0f FPS로 조정합니다.</string>
+    <string name="animation_fps_limited">이 기기에서는 프레임 출력이 제한됩니다.</string>
+</resources>

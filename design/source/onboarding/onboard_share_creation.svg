@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1270" viewBox="0 0 1080 1270" fill="none">
+ <title>Kinetic Music: Pendulum — onboard share creation</title><desc>Original editable geometric light study, phase 00B-02. Transparent background; separate localized UI text. Owner visual acceptance pending.</desc>
+ <defs>
+ <linearGradient id="onboard-share-creation-spectrum" x1="180" y1="600" x2="880" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#8854FF" stop-opacity=".05"/><stop offset=".32" stop-color="#FF2BB5"/><stop offset=".7" stop-color="#FF2BB5"/><stop offset="1" stop-color="#19F1FF" stop-opacity=".2"/></linearGradient>
+ <linearGradient id="onboard-share-creation-arm" x1="400" y1="180" x2="680" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#19F1FF" stop-opacity=".4"/><stop offset=".5" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5"/></linearGradient>
+ <radialGradient id="onboard-share-creation-pearl" cx=".31" cy=".23" r=".78"><stop stop-color="#FCFAFF"/><stop offset=".14" stop-color="#FF2BB5"/><stop offset=".7" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5" stop-opacity=".45"/></radialGradient>
+ <radialGradient id="onboard-share-creation-mist"><stop stop-color="#FF2BB5" stop-opacity=".2"/><stop offset=".45" stop-color="#8854FF" stop-opacity=".07"/><stop offset="1" stop-color="#8854FF" stop-opacity="0"/></radialGradient>
+ <radialGradient id="onboard-share-creation-cyan-mist"><stop stop-color="#19F1FF" stop-opacity=".12"/><stop offset="1" stop-color="#19F1FF" stop-opacity="0"/></radialGradient>
+ <filter id="onboard-share-creation-light" x="-120%" y="-120%" width="340%" height="340%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="22" result="bloom"/><feComponentTransfer in="bloom" result="low"><feFuncA type="linear" slope=".3"/></feComponentTransfer><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="halo"/><feMerge><feMergeNode in="low"/><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <g id="share-depth"><ellipse cx="534" cy="567" rx="335" ry="316" fill="url(#onboard-share-creation-mist)"/>
+ <ellipse cx="540" cy="835" rx="234" ry="34" stroke="#8854FF" stroke-width="1.5" opacity=".3"/>
+ </g><g id="share-composition-frame" stroke-linecap="round" filter="url(#onboard-share-creation-light)">
+ <path d="M 352 295 Q 352 279 369 279 H 658 Q 677 279 677 298 V 725 Q 677 744 658 744 H 371 Q 352 744 352 724 Z" stroke="url(#onboard-share-creation-spectrum)" stroke-width="3"/>
+ <path d="M 492 360 L 586 548" stroke="url(#onboard-share-creation-arm)" stroke-width="4"/>
+ <path d="M 404 534 Q 493 649 606 535" stroke="url(#onboard-share-creation-spectrum)" stroke-width="5"/>
+ <circle cx="492" cy="360" r="7" fill="#FCFAFF"/><circle cx="586" cy="548" r="31" fill="url(#onboard-share-creation-pearl)"/><circle cx="404" cy="534" r="10" fill="#19F1FF"/>
+ <path d="M 406 669 H 426 M 442 655 V 683 M 463 644 V 694 M 484 657 V 681 M 506 662 V 676 H 624" stroke="#FF2BB5" stroke-width="3"/>
+ </g><g id="share-outward-intent" stroke-linecap="round" stroke-linejoin="round" filter="url(#onboard-share-creation-light)">
+ <path d="M 621 482 C 750 468 789 376 793 293 M 746 329 L 793 283 L 827 336" stroke="#19F1FF" stroke-width="4"/>
+ <circle cx="782" cy="407" r="4" fill="#19F1FF"/><circle cx="707" cy="786" r="5" fill="#FFCF58"/>
+ </g>
+</svg>

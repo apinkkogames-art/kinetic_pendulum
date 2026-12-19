@@ -1,0 +1,9 @@
+{
+  "status": "PASS_EXACT_HISTORICAL_BASELINE_RESTORED",
+  "path": "docs/reports/phase_03a/evidence/UI_ADB_COMMANDS.log",
+  "baselineBytes": 59293,
+  "restoredSha256": "e934287bba1ac4ba6c0de6d3cb27250d107f186b2e82b0722bedf988c646d4a5",
+  "recoveredPhaseAppendBytes": 464,
+  "recoveredPhaseAppendSha256": "5a4079d93718c4ee6c6914ced90a1d724959ae30a1aa06c2825bf51e799017fe",
+  "recoveredLines": 7
+}

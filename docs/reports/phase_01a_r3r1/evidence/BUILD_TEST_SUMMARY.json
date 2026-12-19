@@ -1,0 +1,41 @@
+{
+  "gradleCommand": "gradlew.bat :music:test :app:assembleDebug :app:lintDebug :app:assembleDebugAndroidTest",
+  "exitCode": 0,
+  "jvm": [
+    {
+      "suite": "com.kineticmusic.pendulum.music.FullCatalogTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "com.kineticmusic.pendulum.music.RemediationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "com.kineticmusic.pendulum.music.TimelineTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "lintSeverities": {
+    "Warning": 36
+  },
+  "lintIds": {
+    "UnusedAttribute": 1,
+    "AndroidGradlePluginVersion": 1,
+    "GradleDependency": 6,
+    "ConfigurationScreenWidthHeight": 6,
+    "ModifierParameter": 1,
+    "DataExtractionRules": 1,
+    "UnusedResources": 18,
+    "IconLauncherShape": 1,
+    "ViewConstructor": 1
+  }
+}

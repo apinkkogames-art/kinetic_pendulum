@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1270" viewBox="0 0 1080 1270" fill="none">
+  <title>Kinetic Music: Pendulum — Hear motion cinematic proposal — OWNER_REVIEW</title>
+  <desc>Suspended weight follows a swing arc into a rhythmic sound trace. Original Codex-authored geometry. All onboarding copy is outside this illustration.</desc>
+  <defs>
+    <linearGradient id="hear-cinematic-swing-light" x1="310" y1="607" x2="752" y2="651" gradientUnits="userSpaceOnUse"><stop stop-color="#8854FF" stop-opacity=".15"/><stop offset=".48" stop-color="#FF2BB5"/><stop offset="1" stop-color="#FF2BB5"/></linearGradient>
+    <linearGradient id="hear-cinematic-arm-light" x1="506" y1="287" x2="684" y2="645" gradientUnits="userSpaceOnUse"><stop stop-color="#19F1FF"/><stop offset=".48" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5"/></linearGradient>
+    <linearGradient id="hear-cinematic-sound-light" x1="270" y1="875" x2="815" y2="875" gradientUnits="userSpaceOnUse"><stop stop-color="#8854FF"/><stop offset=".42" stop-color="#FF2BB5"/><stop offset="1" stop-color="#19F1FF"/></linearGradient>
+    <radialGradient id="hear-cinematic-weight-light" cx=".3" cy=".22" r=".85"><stop stop-color="#FCFAFF"/><stop offset=".17" stop-color="#FF2BB5"/><stop offset="1" stop-color="#8854FF"/></radialGradient>
+    <filter id="hear-cinematic-focused-light" x="-90%" y="-90%" width="280%" height="280%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="22" result="broad"/><feComponentTransfer in="broad" result="dim"><feFuncA type="linear" slope=".26"/></feComponentTransfer><feGaussianBlur in="SourceGraphic" stdDeviation="6" result="halo"/><feMerge><feMergeNode in="dim"/><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="hear-cinematic-local-depth"><stop stop-color="#8854FF" stop-opacity=".12"/><stop offset="1" stop-color="#8854FF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="540" cy="610" rx="340" ry="300" fill="url(#hear-cinematic-local-depth)"/>
+  <g id="hear-cinematic-swing-construction" stroke="#8854FF" stroke-width="2">
+    <path d="M 295 596 A 382 382 0 0 0 759 595" opacity=".32"/>
+    <path d="M 506 287 L 377 648" opacity=".22"/>
+    <path d="M 506 287 V 690" opacity=".32"/>
+    <ellipse cx="540" cy="974" rx="225" ry="27" opacity=".2"/>
+  </g>
+  <g id="hear-cinematic-motion" filter="url(#hear-cinematic-focused-light)" stroke-linecap="round">
+    <path d="M 316 608 Q 447 794 684 645" stroke="url(#hear-cinematic-swing-light)" stroke-width="8"/>
+    <path d="M 506 287 L 684 645" stroke="url(#hear-cinematic-arm-light)" stroke-width="7"/>
+    <circle cx="506" cy="287" r="10" fill="#FCFAFF"/>
+    <circle cx="684" cy="645" r="42" fill="url(#hear-cinematic-weight-light)"/>
+    <circle cx="672" cy="632" r="8" fill="#FCFAFF"/>
+    <circle cx="377" cy="648" r="13" fill="#8854FF" opacity=".6"/>
+  </g>
+  <g id="hear-cinematic-sound-relation" stroke-linecap="round">
+    <path d="M 684 709 C 684 777 615 780 599 822" stroke="#FF2BB5" stroke-width="2" opacity=".55"/>
+    <g filter="url(#hear-cinematic-focused-light)">
+      <path d="M 266 878 H 340 C 362 878 361 847 380 847 C 401 847 401 915 422 915 C 447 915 444 811 468 811 C 495 811 490 940 518 940 C 548 940 541 802 569 802 C 598 802 590 917 616 917 C 638 917 640 840 662 840 C 682 840 685 878 706 878 H 814" stroke="url(#hear-cinematic-sound-light)" stroke-width="6"/>
+      <circle cx="569" cy="802" r="8" fill="#FFCF58"/>
+      <circle cx="814" cy="878" r="6" fill="#19F1FF"/>
+    </g>
+  </g>
+</svg>

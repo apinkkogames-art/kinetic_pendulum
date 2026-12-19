@@ -1,0 +1,16 @@
+      topResumedActivity=ActivityRecord{241148132 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}
+  * Task{80f31f2 #107 type=standard A=10217:com.kineticmusic.pendulum.debug U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    mLastPausedActivity: ActivityRecord{20021501 u0 com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity t107}
+    * Hist  #0: ActivityRecord{20021501 u0 com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity t107}
+      packageName=com.kineticmusic.pendulum.debug processName=com.kineticmusic.pendulum.debug
+      app=ProcessRecord{93a2fee 31617:com.kineticmusic.pendulum.debug/u0a217}
+      Intent { flg=0x10000000 xflg=0x5 cmp=com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity }
+      rootOfTask=true task=Task{80f31f2 #107 type=standard A=10217:com.kineticmusic.pendulum.debug}
+      taskAffinity=10217:com.kineticmusic.pendulum.debug
+      mActivityComponent=com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+      baseDir=/data/app/~~nvOFXxgewZ_lhNIMdR0ATQ==/com.kineticmusic.pendulum.debug-SYFwDkv1NRkK6ENfUCU4dA==/base.apk
+      dataDir=/data/user/0/com.kineticmusic.pendulum.debug
+      windows=[Window{7b45565 u0 com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity}, Window{ae0b9f5 u0 com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity}]
+      * Task{80f31f2 #107 type=standard A=10217:com.kineticmusic.pendulum.debug U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        * ActivityRecord{20021501 u0 com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity t107}
+        (fullscreen) Task{80f31f2 #107 type=standard A=10217:com.kineticmusic.pendulum.debug}

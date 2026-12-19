@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kineticmusic.pendulum.music.TimelineTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-12T22:52:33.394Z" hostname="APINKKO" time="0.293">
+  <properties/>
+  <testcase name="pauseResumeReset" classname="com.kineticmusic.pendulum.music.TimelineTest" time="0.002"/>
+  <testcase name="adjacentWindowsAndTieOrder" classname="com.kineticmusic.pendulum.music.TimelineTest" time="0.001"/>
+  <testcase name="pcmBlockBoundariesAndAudibleSignal" classname="com.kineticmusic.pendulum.music.TimelineTest" time="0.29"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

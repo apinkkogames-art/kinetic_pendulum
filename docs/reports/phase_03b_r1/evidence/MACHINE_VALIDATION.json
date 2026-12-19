@@ -1,0 +1,78 @@
+{
+  "tests": [
+    {
+      "name": "com.kineticmusic.pendulum.music.FullCatalogTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "4.556"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.OfflineWavTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "83.562"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.RemediationTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "3.968"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.ScoreEditorTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.015"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.SongArrangementTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "11.835"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.TimelineTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.588"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.VideoTimelineTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "3.56"
+    }
+  ],
+  "totalTests": 38,
+  "lintErrors": 0,
+  "lintWarnings": 69,
+  "lintCategories": {
+    "UnusedAttribute": 1,
+    "AndroidGradlePluginVersion": 1,
+    "GradleDependency": 6,
+    "ConfigurationScreenWidthHeight": 6,
+    "ModifierParameter": 3,
+    "PluralsCandidate": 2,
+    "DataExtractionRules": 1,
+    "UnusedResources": 39,
+    "IconLauncherShape": 1,
+    "ViewConstructor": 1,
+    "UseKtx": 8
+  },
+  "git": "NO_GIT_REPO",
+  "visualDecision": "ADR_03B_R1_RESTORE_HYPER_MAGENTA"
+}

@@ -1,0 +1,946 @@
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 332 1632
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Neon
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67
+adb -s emulator-5554 shell input text zzz_no_song
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1038 1359
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 381 2040
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 381 2040
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 2466
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 586 2012
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 586 2012
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1841
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell wm size
+adb -s emulator-5554 shell wm density
+adb -s emulator-5554 shell settings get system font_scale
+adb -s emulator-5554 shell cmd locale get-app-locales com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 332 1632
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Neon%sNocturne
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Glass%sHorizon
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Electric%sBloom
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Moonlit%sClock
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Solar%sWaltz
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Rain%sRibbon
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Violet%sDrift
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Golden%sTide
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Orbit%sRunner
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Midnight%sArcade
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Lumen%sGarden
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Paper%sComet
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 355 612
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 610 612
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 853 612
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1112 612
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 128 612
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text %s%snEoN%s%s
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 191 756
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 191 756
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1257 984
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 332 1632
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 191 756
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1257 984
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 191 756
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Electric%sBloom
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1038 1359
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 381 2040
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cmd locale set-app-locales com.kineticmusic.pendulum.debug --locales 
+adb -s emulator-5554 shell wm size reset
+adb -s emulator-5554 shell wm density reset
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell wm size
+adb -s emulator-5554 shell wm density
+adb -s emulator-5554 shell settings get system font_scale
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 332 1632
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Electric%sBloom
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1038 1359
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 381 2040
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1059 2040
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Solar%sWaltz
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1038 1359
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 381 2112
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1059 2112
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text Neon
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1038 1359
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 381 2040
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67
+adb -s emulator-5554 shell input text Neon
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1038 1359
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 381 2040
+adb -s emulator-5554 shell input keyevent 3
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1059 2040
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell wm size 1080x2400
+adb -s emulator-5554 shell wm density 480
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 332 1632
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Solar
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 768 1416
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input swipe 540 1911 540 657 300
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 2130
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 1474
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell settings put system font_scale 1.3
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 353 1741
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 480
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Solar
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 768 1574
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input swipe 540 1911 540 657 300
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 2120
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 1513
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell wm size 1179x2556
+adb -s emulator-5554 shell wm density 480
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 332 1632
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 589 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Solar
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 842 1416
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 590 2364
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 589 1552
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell settings put system font_scale 1.3
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 353 1741
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 589 480
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Solar
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 842 1574
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input swipe 589 2036 589 688 300
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 589 2276
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 589 1591
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell wm size 1080x2400
+adb -s emulator-5554 shell settings put system font_scale 1.3
+adb -s emulator-5554 shell cmd locale set-app-locales com.kineticmusic.pendulum.debug --locales de-DE
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 353 1947
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 480
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Solar
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 768 1650
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input swipe 540 1911 540 657 300
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 2120
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 1611
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell cmd locale set-app-locales com.kineticmusic.pendulum.debug --locales ja-JP
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 356 1747
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 480
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Solar
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 768 1574
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input swipe 540 1911 540 657 300
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 2120
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 1616
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell cmd locale set-app-locales com.kineticmusic.pendulum.debug --locales 
+adb -s emulator-5554 shell wm size reset
+adb -s emulator-5554 shell wm density reset
+adb -s emulator-5554 shell settings put system font_scale 1.0
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 332 1632
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Solar
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1038 1359
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 2310
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1206 156
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1460
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text 03A_UI_Solar_QA
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1856
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1206 156
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1388
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text 03A_UI_Solar_Copy_QA
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 756 1658
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1928
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 918 2269
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 670 720
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 586 2012
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 586 2012
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 474 1089
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1460
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text 03A_UI_Solar_Renamed_QA
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1856
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 699 1089
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1775
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 699 1089
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1775
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 332 1632
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 444
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Neon
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1038 1359
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 2238
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1018 156
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1173
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text 03A_UI_Neon_WAV
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 480 1533
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 2843
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell content query --uri content://media/external_primary/audio/media --projection _id:_display_name:relative_path:is_pending
+adb -s emulator-5554 pull /sdcard/Music/Kinetic Music/03A_UI_Neon_WAV_b34fa1a3.wav D:\PROJECT\KINETIC_PENDULUM\handover\phase_03a\evidence\03A_UI_Neon_WAV_b34fa1a3.wav
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 382 1773
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1057 1773
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 3011
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1018 156
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 907 312
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 1173
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5554 shell input text 03A_UI_Neon_MP4
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 146 1533
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 3011
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell content query --uri content://media/external_primary/video/media --projection _id:_display_name:relative_path:is_pending
+adb -s emulator-5554 pull /sdcard/Movies/Kinetic Music/03A_UI_Neon_MP4_9011a0e2.mp4 D:\PROJECT\KINETIC_PENDULUM\handover\phase_03a\evidence\03A_UI_Neon_MP4_9011a0e2.mp4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 382 2097
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1057 2097
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 720 3011
+adb -s emulator-5554 shell wm size
+adb -s emulator-5554 shell wm density
+adb -s emulator-5554 shell settings get system font_scale
+adb -s emulator-5554 shell wm size 1080x2400
+adb -s emulator-5554 shell wm density 480
+adb -s emulator-5554 shell settings put system font_scale 1.3
+adb -s emulator-5554 shell cmd locale set-app-locales com.kineticmusic.pendulum.debug --locales de-DE
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 353 1947
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 480
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Solar
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 768 1650
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input swipe 540 1911 540 657 300
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 2120
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell cmd locale set-app-locales com.kineticmusic.pendulum.debug --locales ja-JP
+adb -s emulator-5554 shell am force-stop com.kineticmusic.pendulum.debug
+adb -s emulator-5554 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 356 1747
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 480
+adb -s emulator-5554 shell input keyevent 123
+adb -s emulator-5554 shell input text Solar
+adb -s emulator-5554 shell input keyevent 4
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 768 1574
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input swipe 540 1911 540 657 300
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 540 2120
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 exec-out screencap -p
+adb -s emulator-5554 shell cmd locale set-app-locales com.kineticmusic.pendulum.debug --locales 
+adb -s emulator-5554 shell wm size reset
+adb -s emulator-5554 shell wm density reset
+adb -s emulator-5554 shell settings put system font_scale 1.0

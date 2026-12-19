@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Draft translation; native-language owner review pending. -->
+    <string name="animation_fps_title">Animationsbildrate (FPS)</string>
+    <string name="animation_fps_auto">Auto</string>
+    <string name="animation_fps_30">30 FPS</string>
+    <string name="animation_fps_60">60 FPS</string>
+    <string name="animation_fps_auto_description">Auto (empfohlen)</string>
+    <string name="animation_fps_30_description">30 FPS (Flüssig/Akku)</string>
+    <string name="animation_fps_60_description">60 FPS (Hoch)</string>
+    <string name="animation_fps_hint">Flüssige Wiedergabe passt sich dem Gerät an. Videoexport bleibt bei 30 FPS.</string>
+    <string name="animation_fps_target">Ziel ~%1$.0f FPS</string>
+    <string name="animation_fps_auto_target">Auto (empfohlen) · Ziel ~%1$.0f FPS</string>
+    <string name="animation_fps_measured">Display %1$.0f Hz · GL-Rendering ~%2$.0f FPS</string>
+    <string name="animation_fps_measuring_display">Display %1$.0f Hz · Messung…</string>
+    <string name="animation_fps_measuring">Messung…</string>
+    <string name="animation_fps_reduced">60 FPS werden nicht gehalten; Anpassung auf ~%1$.0f FPS.</string>
+    <string name="animation_fps_limited">Die Bildausgabe ist auf diesem Gerät begrenzt.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kineticmusic.pendulum.music.OfflineWavTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-13T00:45:40.220Z" hostname="APINKKO" time="47.254">
+  <properties/>
+  <testcase name="musicalFieldsChangePcmAndVisualFieldsDoNot" classname="com.kineticmusic.pendulum.music.OfflineWavTest" time="10.467"/>
+  <testcase name="exactHeaderAllDurationsAndDigitalSilence" classname="com.kineticmusic.pendulum.music.OfflineWavTest" time="10.098"/>
+  <testcase name="repeatAndBlockSizesAreByteIdenticalIncludingDenseVoiceStealing" classname="com.kineticmusic.pendulum.music.OfflineWavTest" time="6.595"/>
+  <testcase name="allTwentyProgramsFiniteNonSilentDualMonoAndBounded" classname="com.kineticmusic.pendulum.music.OfflineWavTest" time="16.663"/>
+  <testcase name="quantizerEndpointsAndInvalidSamplesFail" classname="com.kineticmusic.pendulum.music.OfflineWavTest" time="0.0"/>
+  <testcase name="globalGateRejectsConcurrentRequestWithoutQueue" classname="com.kineticmusic.pendulum.music.OfflineWavTest" time="0.002"/>
+  <testcase name="parityWithLiveSynthAtZeroAndFadeEndsAtDigitalZero" classname="com.kineticmusic.pendulum.music.OfflineWavTest" time="3.427"/>
+  <testcase name="cancelAndWriteFailureCloseOutputAndProgressCountsWrittenFrames" classname="com.kineticmusic.pendulum.music.OfflineWavTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,70 @@
+{
+  "phase": "00B-02",
+  "automated_asset_status": "PASS",
+  "phase_status": "PARTIAL",
+  "owner_visual_acceptance": "PENDING",
+  "git": "NO_GIT_REPO",
+  "baseline_files": 98,
+  "unchanged_baseline_files": 97,
+  "modified_baseline_files": {
+    "docs/drafts/v1_1/06_UI_UX_DESIGN_SYSTEM_AND_SCREENS_v1.1.md": "APPEND_ONLY"
+  },
+  "new_masters": 7,
+  "webp_exports": 15,
+  "browser": {
+    "captures": 33,
+    "primary_matrix": 16,
+    "text_rectangles": 208,
+    "minimum_local_contrast": 4.739,
+    "controls_checked": 64,
+    "overflows": 0,
+    "atmosphere_on_off": [
+      {
+        "screen": "home",
+        "changed_pixel_bbox": [
+          20,
+          146,
+          361,
+          441
+        ]
+      },
+      {
+        "screen": "hear",
+        "changed_pixel_bbox": [
+          35,
+          213,
+          348,
+          423
+        ]
+      },
+      {
+        "screen": "shape",
+        "changed_pixel_bbox": [
+          35,
+          213,
+          348,
+          423
+        ]
+      },
+      {
+        "screen": "share",
+        "changed_pixel_bbox": [
+          35,
+          213,
+          348,
+          423
+        ]
+      }
+    ],
+    "status": "PASS"
+  },
+  "requirements": {
+    "FR": 46,
+    "NFR": 16,
+    "UX": 19
+  },
+  "native_build_compilation_execution": "NOT RUN / NOT COMPILED",
+  "device_emulator_UAT": "NOT RUN",
+  "competitor_visual_comparison": "17 late-arriving JPEGs directly inspected; static evidence only; reference ZIP excluded and hash-pinned",
+  "zip_validation": "Executed after closure; emitted by --package/--verify, not self-hashed into this file"
+}

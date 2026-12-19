@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_action">匯出</string>
+    <string name="export_title">匯出音訊</string>
+    <string name="export_audio_badge">隨身帶走你的音樂</string>
+    <string name="export_intro">將旋律化為檔案。</string>
+    <string name="export_filename">檔案名稱</string>
+    <string name="export_extension">.wav</string>
+    <string name="export_name_hint">請使用不含 / \\ : * ? \" &lt; &gt; | 的名稱（最多64個字元）。</string>
+    <string name="export_duration">播放長度</string>
+    <string name="export_seconds">%1$d s</string>
+    <string name="export_format">WAV • PCM 16-bit • 48 kHz</string>
+    <string name="export_dual_mono">雙單聲道立體聲 • 左右聲道相同</string>
+    <string name="export_size">預估大小：%1$s MB</string>
+    <string name="export_location">Music/Kinetic Music/</string>
+    <string name="export_foreground_policy">匯出時請保持此應用程式開啟。離開應用程式將安全取消匯出。</string>
+    <string name="export_snapshot_note">從開頭匯出目前的編輯內容。儲存WAV不會儲存或變更作品。</string>
+    <string name="export_start">匯出WAV</string>
+    <string name="export_choose_location">選擇儲存位置</string>
+    <string name="export_rendering">正在算繪音樂</string>
+    <string name="export_saving">正在驗證並儲存</string>
+    <string name="export_percent">%1$d%%</string>
+    <string name="export_time_progress">已處理%1$d秒 / 共%2$d秒</string>
+    <string name="export_success">音樂已準備就緒。</string>
+    <string name="export_play">播放 / 開啟</string>
+    <string name="export_share">分享</string>
+    <string name="export_another">匯出另一個檔案</string>
+    <string name="export_done">完成</string>
+    <string name="export_chosen_location">所選的文件位置</string>
+    <string name="export_saved_note">已儲存為音訊檔案。可編輯的作品維持不變。</string>
+    <string name="export_cancelled">已取消匯出</string>
+    <string name="export_cancelled_body">未發布完成的WAV。你的作品已保留。</string>
+    <string name="export_background_cancelled">應用程式離開前景，因此已取消匯出。請保持開啟並重試。</string>
+    <string name="export_error">無法匯出音訊</string>
+    <string name="export_retry">重試</string>
+    <string name="export_write_error">請確認可用儲存空間與目的地存取權限後重試。</string>
+    <string name="export_cleanup_error">目的地無法移除未完成的檔案。請先到所選位置移除該未完成的匯出檔案再重試。</string>
+    <string name="export_picker_error">沒有可用的文件選擇器。請使用「匯出WAV」儲存至Music。</string>
+    <string name="export_no_player">沒有可用的音訊播放器。請使用「分享」在其他應用程式開啟WAV。</string>
+    <string name="export_open_error">無法開啟檔案。檔案可能已移動或刪除。</string>
+    <string name="export_summary">%1$d個球 • %2$d BPM • %3$s</string>
+    <string name="export_playback_policy">開始匯出時會暫停播放，並保留播放位置。完成後請在作曲畫面點選「播放」繼續。</string>
+    <string name="export_loading_headline">讓聲音逐漸成形。</string>
+    <string name="export_result_badge">WAV已儲存</string>
+</resources>

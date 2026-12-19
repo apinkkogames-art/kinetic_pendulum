@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="640" viewBox="0 0 1024 640" fill="none">
+ <title>Kinetic Music: Pendulum — home creations</title><desc>Original editable geometric light study, phase 00B-02. Transparent background; separate localized UI text. Owner visual acceptance pending.</desc>
+ <defs>
+ <linearGradient id="home-creations-spectrum" x1="180" y1="600" x2="880" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#8854FF" stop-opacity=".05"/><stop offset=".32" stop-color="#FF2BB5"/><stop offset=".7" stop-color="#FF2BB5"/><stop offset="1" stop-color="#19F1FF" stop-opacity=".2"/></linearGradient>
+ <linearGradient id="home-creations-arm" x1="400" y1="180" x2="680" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#19F1FF" stop-opacity=".4"/><stop offset=".5" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5"/></linearGradient>
+ <radialGradient id="home-creations-pearl" cx=".31" cy=".23" r=".78"><stop stop-color="#FCFAFF"/><stop offset=".14" stop-color="#FF2BB5"/><stop offset=".7" stop-color="#8854FF"/><stop offset="1" stop-color="#FF2BB5" stop-opacity=".45"/></radialGradient>
+ <radialGradient id="home-creations-mist"><stop stop-color="#FF2BB5" stop-opacity=".2"/><stop offset=".45" stop-color="#8854FF" stop-opacity=".07"/><stop offset="1" stop-color="#8854FF" stop-opacity="0"/></radialGradient>
+ <radialGradient id="home-creations-cyan-mist"><stop stop-color="#19F1FF" stop-opacity=".12"/><stop offset="1" stop-color="#19F1FF" stop-opacity="0"/></radialGradient>
+ <filter id="home-creations-light" x="-120%" y="-120%" width="340%" height="340%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="22" result="bloom"/><feComponentTransfer in="bloom" result="low"><feFuncA type="linear" slope=".3"/></feComponentTransfer><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="halo"/><feMerge><feMergeNode in="low"/><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <g id="creations-archive-depth"><ellipse cx="527" cy="334" rx="269" ry="223" fill="url(#home-creations-mist)"/>
+ <path d="M 336 207 L 638 160 Q 653 158 656 175 L 700 444 Q 702 461 687 464 L 385 510 Q 368 512 365 496 L 321 228 Q 318 211 336 207 Z" stroke="#8854FF" stroke-width="2" opacity=".4"/>
+ <path d="M 389 186 L 692 217 Q 707 218 705 236 L 678 502 Q 676 520 660 518 L 357 488" stroke="#19F1FF" stroke-width="1.5" opacity=".27"/>
+ </g><g id="creations-kept-melody" stroke-linecap="round" filter="url(#home-creations-light)">
+ <path d="M 344 244 Q 344 230 361 230 H 661 Q 679 230 679 247 V 478 Q 679 496 661 496 H 361 Q 344 496 344 478 Z" stroke="url(#home-creations-spectrum)" stroke-width="3"/>
+ <path d="M 499 270 L 571 390" stroke="url(#home-creations-arm)" stroke-width="3"/><circle cx="499" cy="270" r="4" fill="#FCFAFF"/>
+ <path d="M 406 373 Q 467 450 591 375" stroke="url(#home-creations-spectrum)" stroke-width="4"/>
+ <circle cx="571" cy="390" r="23" fill="url(#home-creations-pearl)"/><circle cx="406" cy="373" r="8" fill="#19F1FF"/>
+ <path d="M 405 455 H 421 M 434 448 V 462 M 449 438 V 472 M 464 445 V 465 M 479 451 V 459 H 604" stroke="#FF2BB5" stroke-width="2.5"/>
+ </g><g id="creations-bookmark" stroke="#19F1FF" stroke-width="2"><path d="M 606 230 V 292 L 624 280 L 642 292 V 230"/></g>
+</svg>

@@ -1,0 +1,15 @@
+Tool: built-in image_gen.imagegen. Original generation, 13 November2026.
+No reference image or competitor asset supplied. Owner explicitly requested a full
+Home background in restored Hyper Magenta/RGB Cyberfunk, not only hero art.
+
+Tall portrait9:20 original premium native-app background. Exact black foundation,
+precision smoked-glass light guides, chrome pendulum-orbit arcs along outer edges,
+dominant #FF2BB5 refractions, #8854FF depth and sparse #19F1FF highlights. Three
+purposeful light compositions at upper-left/mid-right/lower-left connected by fine
+kinetic arcs. Visible designed atmosphere throughout the viewport; central70% stays
+dark/calm for native readable content. Commercial editorial quality, asymmetry,
+layered depth, no repeated rainbow wash. No text/logo/phone/UI/cards/buttons,
+stars/galaxy/particles/navy wallpaper. No bright light through the main content column.
+
+Master: home_cyberfunk_full_imagegen.png.
+Runtime: app/src/main/res/drawable-nodpi/bg_home_cyberfunk_full.webp.

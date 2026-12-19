@@ -1,0 +1,54 @@
+{
+  "status": "PASS for file/evidence integrity; OWNER_UAT_PENDING",
+  "catalogs": [
+    "values",
+    "values-b+zh+Hant",
+    "values-de-rDE",
+    "values-es-rES",
+    "values-fr-rFR",
+    "values-ja-rJP",
+    "values-ko-rKR",
+    "values-pt-rBR"
+  ],
+  "translatableStringKeysPerCatalog": 88,
+  "decodedNativePngCount": 64,
+  "matrixPngCount": 16,
+  "matrixDimensions": "720x1560 / 786x1704, density320, font1.0/1.3",
+  "audio": [
+    {
+      "file": "native_default_PIANO_84_A_MINOR_PENTATONIC_8.wav",
+      "sha256": "315a8f07c44dec64b66d6b2be547717832c1727d8ae493804d7a1ca6d3caa224",
+      "seconds": 12.000020833333334,
+      "rmsDbfs": -12.298744739106645,
+      "peakDbfs": -1.9575721253798275
+    },
+    {
+      "file": "native_KALIMBA_112_D_NATURAL_MINOR_10.wav",
+      "sha256": "dff67670d52983673e6555d817eb435e54cd917fd5d9a253907d2b3c0d870fbd",
+      "seconds": 8.002333333333333,
+      "rmsDbfs": -11.802978288969303,
+      "peakDbfs": -2.0880586500724925
+    },
+    {
+      "file": "native_MUSIC_BOX_64_C_MAJOR_6.wav",
+      "sha256": "29e8aa0e7a3126162f8d99acbb5073c9770c6ac7735f720b7dd90e9b02cbbaa3",
+      "seconds": 12.009979166666668,
+      "rmsDbfs": -13.299589554737977,
+      "peakDbfs": -3.538673603427042
+    },
+    {
+      "file": "native_WARM_GLASS_96_G_MINOR_PENTATONIC_12.wav",
+      "sha256": "b845156ba9f72c21c24d12839415177b1afe5f8489bc8868a6dc10d49efb33e3",
+      "seconds": 8.008395833333333,
+      "rmsDbfs": -9.044758723809611,
+      "peakDbfs": -1.2505874112129602
+    }
+  ],
+  "nativeVideoSeconds": 20.0043,
+  "nativeVideoBytes": 3515448,
+  "liveAppliedSnapshots": 72,
+  "liveCommits": 3,
+  "extraTrackStartsDuringDrag": 0,
+  "protectedOriginalRoomRows": 2,
+  "localReportLinks": "PASS"
+}

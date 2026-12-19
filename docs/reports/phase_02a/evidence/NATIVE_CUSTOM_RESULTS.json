@@ -1,0 +1,128 @@
+{
+  "draft": {
+    "file": "EVIDENCE_UI_custom_unsaved_15s.wav",
+    "bytes": 2880044,
+    "sha256": "7d2f4b381d0a497bf655f4718e4b974b75bb2daec17fe8cf7d909904892f08a0",
+    "durationSeconds": 15.0,
+    "frames": 720000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.5343017578125,
+    "rms": 0.12275808626167885,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.10703017322978718
+      },
+      "middle": {
+        "frame": 360000,
+        "rms": 0.13144102447449577
+      },
+      "end": {
+        "frame": 672000,
+        "rms": 0.10445452647413882
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "mediaStore": {
+      "_id": "138",
+      "_display_name": "Untitled melody_fb2a1b73.wav",
+      "relative_path": "Music/Kinetic Music/",
+      "is_pending": "0",
+      "_size": "NULL",
+      "mime_type": "audio/x-wav"
+    },
+    "uri": "content://media/external_primary/audio/media/138",
+    "source": "Actual native Composer Export WAV UI; first-party template/test creation",
+    "uiResultVerified": true
+  },
+  "saved": {
+    "file": "EVIDENCE_UI_custom_saved_15s.wav",
+    "bytes": 2880044,
+    "sha256": "7d2f4b381d0a497bf655f4718e4b974b75bb2daec17fe8cf7d909904892f08a0",
+    "durationSeconds": 15.0,
+    "frames": 720000,
+    "sampleRate": 48000,
+    "channels": 2,
+    "encoding": "PCM16_LE format tag 1",
+    "byteRate": 192000,
+    "blockAlign": 4,
+    "peak": 0.5343017578125,
+    "rms": 0.12275808626167885,
+    "fullScaleSamples": 0,
+    "dualMonoIdentical": true,
+    "lastFrame": [
+      0,
+      0
+    ],
+    "decodeSegments": {
+      "start": {
+        "frame": 0,
+        "rms": 0.10703017322978718
+      },
+      "middle": {
+        "frame": 360000,
+        "rms": 0.13144102447449577
+      },
+      "end": {
+        "frame": 672000,
+        "rms": 0.10445452647413882
+      }
+    },
+    "decoder": "Python wave + struct + array",
+    "mediaStore": {
+      "_id": "139",
+      "_display_name": "02A_QA_CUSTOM_9b5b2af0.wav",
+      "relative_path": "Music/Kinetic Music/",
+      "is_pending": "0",
+      "_size": "2880044",
+      "mime_type": "audio/x-wav"
+    },
+    "uri": "content://media/external_primary/audio/media/139",
+    "source": "Actual native Composer Export WAV UI; first-party template/test creation",
+    "uiResultVerified": true
+  },
+  "composition": {
+    "schemaVersion": 1,
+    "balls": 5,
+    "bpm": 105,
+    "delta": 11,
+    "root": 9,
+    "scale": "NATURAL_MINOR",
+    "timbre": "KOTO",
+    "intensity": 70,
+    "masterVolume": 38,
+    "pattern": "helix_bloom",
+    "palette": "laser_cyan",
+    "register": 0,
+    "motif": 0
+  },
+  "unsavedExportNoRoomWrite": true,
+  "savedExportPreservesRowIdentityAndPayload": true,
+  "draftAndSavedPcmIdentical": true,
+  "reopenVisualSelectors": true,
+  "expandedPlayerAndPlayback": true,
+  "preservation": {
+    "baselineCount": 4,
+    "currentCount": 5,
+    "allOriginalRowsUnchanged": true,
+    "sameRows": false,
+    "mediaVolumeBefore": {
+      "current": 15,
+      "max": 15
+    },
+    "mediaVolumeNow": {
+      "current": 15,
+      "max": 15
+    }
+  }
+}

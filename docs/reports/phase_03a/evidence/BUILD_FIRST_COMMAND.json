@@ -1,0 +1,13 @@
+{
+  "command": [
+    "D:\\PROJECT\\KINETIC_PENDULUM\\gradlew.bat",
+    ":music:test",
+    ":app:assembleDebug",
+    ":app:assembleDebugAndroidTest",
+    ":app:lintDebug",
+    "-PkineticTestRunner=com.kineticmusic.pendulum.SongVerification",
+    "--console=plain"
+  ],
+  "exitCode": 0,
+  "elapsedSeconds": 71.1
+}

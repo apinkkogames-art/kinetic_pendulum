@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Draft translation; native-language owner review pending. -->
+    <string name="animation_fps_title">Fotogramas de animación (FPS)</string>
+    <string name="animation_fps_auto">Auto</string>
+    <string name="animation_fps_30">30 FPS</string>
+    <string name="animation_fps_60">60 FPS</string>
+    <string name="animation_fps_auto_description">Auto (recomendado)</string>
+    <string name="animation_fps_30_description">30 FPS (Fluidez/Batería)</string>
+    <string name="animation_fps_60_description">60 FPS (Alto)</string>
+    <string name="animation_fps_hint">La fluidez se adapta al dispositivo. El vídeo se exporta a 30 FPS.</string>
+    <string name="animation_fps_target">Objetivo ~%1$.0f FPS</string>
+    <string name="animation_fps_auto_target">Auto (recomendado) · Objetivo ~%1$.0f FPS</string>
+    <string name="animation_fps_measured">Pantalla %1$.0f Hz · Renderizado GL ~%2$.0f FPS</string>
+    <string name="animation_fps_measuring_display">Pantalla %1$.0f Hz · Midiendo…</string>
+    <string name="animation_fps_measuring">Midiendo…</string>
+    <string name="animation_fps_reduced">No se mantienen 60 FPS; adaptando a ~%1$.0f FPS.</string>
+    <string name="animation_fps_limited">La entrega de fotogramas es limitada en este dispositivo.</string>
+</resources>

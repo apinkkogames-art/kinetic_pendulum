@@ -1,0 +1,11 @@
+{
+  "before": {
+    "count": 3,
+    "fullRowsSha256": "fbf98d9aa70f6c7468a4a42036ff3b383f662f47526aa1aab6fdd447cbe3e837"
+  },
+  "after": {
+    "count": 3,
+    "fullRowsSha256": "fbf98d9aa70f6c7468a4a42036ff3b383f662f47526aa1aab6fdd447cbe3e837"
+  },
+  "exactMatch": true
+}

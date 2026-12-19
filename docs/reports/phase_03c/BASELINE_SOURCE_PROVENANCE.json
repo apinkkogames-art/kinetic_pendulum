@@ -1,0 +1,62 @@
+[
+  {
+    "path": "app/build.gradle.kts",
+    "baselineSha256": "bcde6b440af145b8f0fa6c45caeb10c57881c0ec6287aa31990b372dc88fc439",
+    "record": "03b_r3",
+    "matches": true
+  },
+  {
+    "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/Music.kt",
+    "baselineSha256": "2bda6730969411fe2b05e7d9a8102f8f6754ec6085c47bba90c017a5a1c33312",
+    "record": "03a",
+    "matches": true
+  },
+  {
+    "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/InstrumentPrograms.kt",
+    "baselineSha256": "50f02b40fd4c3e436c5497deabbdd4f6b3403e13d54a7aa59df046e50b9fe995",
+    "record": "03b_r2",
+    "matches": true
+  },
+  {
+    "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/SongArrangement.kt",
+    "baselineSha256": "c243d146d111918f064bffbc0dd9f4097d331b0412370f71f7eb03b9b1f00895",
+    "record": "03a",
+    "matches": true
+  },
+  {
+    "path": "app/src/main/java/com/kineticmusic/pendulum/audio/AudioEngine.kt",
+    "baselineSha256": "33f0832a41decfcbe3265ba41b0a7b4e695dcb869701bf7da28f9a9c8aa1ea85",
+    "record": "03b_r2",
+    "matches": true
+  },
+  {
+    "path": "app/src/main/java/com/kineticmusic/pendulum/data/Storage.kt",
+    "baselineSha256": "26fb688ecac9c6149f88fdf9eae5ef04a70ee92d0aa6042416ddbd65ae386927",
+    "record": "03b_r3",
+    "matches": true
+  },
+  {
+    "path": "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt",
+    "baselineSha256": "a6bc3da4a6f4aad2ce847dfcd4535a2328e3617b1a5bc49db66e8361f8fabe7f",
+    "record": "03b_r3",
+    "matches": true
+  },
+  {
+    "path": "app/src/main/java/com/kineticmusic/pendulum/ui/KineticConfiguration.kt",
+    "baselineSha256": "e501b673011b86bf37f9c4979626c5a853b30f6a9b67de40697cad95a761eac9",
+    "record": "03b_r1",
+    "matches": true
+  },
+  {
+    "path": "app/src/main/java/com/kineticmusic/pendulum/ui/ArrangementScreen.kt",
+    "baselineSha256": "63215e407e6f280c6558affff2355d94736ea8d648c791c98374a773bdf75232",
+    "record": "03b_r1",
+    "matches": true
+  },
+  {
+    "path": "app/src/androidTest/java/com/kineticmusic/pendulum/AdaptiveFpsVerification.kt",
+    "baselineSha256": "eaf8a7cb0e969db5337e607aa392e6722ac91cfa941b64800b1ce5d5f01560d1",
+    "record": "03b_r3",
+    "matches": true
+  }
+]

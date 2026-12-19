@@ -1,0 +1,665 @@
+adb shell am force-stop com.kineticmusic.pendulum.debug
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 694 163
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 839
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 663 293
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 147 1336
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 230 759
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 304 938
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 663 293
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 304 938
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 659 938
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 392 1066
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 131 1310
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1408
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 738 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 304 1135
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input swipe 393 643 525 643 500
+adb shell input keyevent 4
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 630 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 762
+adb shell input keyevent 123
+adb shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb shell input text R3_Premium_UX_UAT
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1070
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 628 1582
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 433 531
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 392 1066
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 316 777
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 762
+adb shell input keyevent 123
+adb shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb shell input text R3_Premium_UX_Reviewed
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1070
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 466 825
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1110
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 477 555
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 392 1066
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 738 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 273 723
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 429 908
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 738 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 268 723
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 429 1292
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 738 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 267 763
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 429 792
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 312 891
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 680 147
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 303 1421
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell dumpsys activity activities
+adb shell dumpsys activity activities
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input swipe 390 1350 390 500 400
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 274 962
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 292 1108
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 326 1254
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 275 1400
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input keyevent 4
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 158 1582
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 839
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1160
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1060
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell am force-stop com.kineticmusic.pendulum.debug
+adb shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 526 1336
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 477 555
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 158 1582
+adb shell am force-stop com.kineticmusic.pendulum.debug
+adb shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 839
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 630 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1186
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1060
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 526 1336
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 316 825
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1186
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 466 825
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1110
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 158 1582
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 694 163
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input swipe 390 1350 390 500 400
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 326 1254
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell input keyevent 4
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 839
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 630 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 762
+adb shell input keyevent 123
+adb shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb shell input text R3_Delete_Smoke
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1070
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 526 1336
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 466 777
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 994
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 158 1582
+adb shell wm size 720x1560
+adb shell settings put system font_scale 1.0
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 628 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 273 715
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell input keyevent 4
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 360 831
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 597 285
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 564 147
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 360 1110
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 147
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 360 984
+adb shell wm size 720x1560
+adb shell settings put system font_scale 1.3
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 628 169
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 302 738
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell input keyevent 4
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 360 865
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 574 308
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 554 147
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 360 1143
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 147
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 360 1011
+adb shell wm size 786x1704
+adb shell settings put system font_scale 1.3
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 694 177
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 302 746
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell input keyevent 4
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 873
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 640 316
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 620 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1219
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1087
+adb shell wm size 786x1704
+adb shell settings put system font_scale 1.0
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 839
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 304 938
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 663 293
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 667 293
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 304 938
+adb shell input keyevent 3
+adb shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 48 155
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 393 1060
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell am force-stop com.kineticmusic.pendulum.debug
+adb shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb shell pidof com.kineticmusic.pendulum.debug
+adb logcat -d --pid=23042 -s PendulumAudio:I AndroidRuntime:E
+adb shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 694 163
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input swipe 390 1350 390 500 400
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 326 1254
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input keyevent 4
+adb shell input keyevent 4
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb devices -l
+adb shell getprop ro.build.fingerprint
+adb shell getprop ro.build.version.sdk
+adb shell wm size
+adb shell wm density
+adb shell settings get system font_scale
+adb shell cat /proc/meminfo

@@ -1,0 +1,209 @@
+{
+  "method": "Independent Python ISO-BMFF stsd/tkhd/mdhd/stsz/stts parser",
+  "status": "PASS",
+  "files": [
+    {
+      "path": "docs/reports/phase_02b/evidence/development_3s.mp4",
+      "bytes": 1297335,
+      "sha256": "4b70c10689977343b1dec3f1052f3a390b0a0d827820c60cf8ffa54e150f5258",
+      "tracks": [
+        {
+          "handler": "soun",
+          "codec": "mp4a",
+          "sampleCount": 141,
+          "timescale": 48000,
+          "durationTicks": 145024,
+          "durationUs": 3021333.3333333335,
+          "sttsTicks": 145024
+        },
+        {
+          "handler": "vide",
+          "codec": "avc1",
+          "sampleCount": 90,
+          "timescale": 90000,
+          "durationTicks": 270000,
+          "durationUs": 3000000.0,
+          "sttsTicks": 270000,
+          "width": 720.0,
+          "height": 1280.0,
+          "averageFps": 30.0,
+          "maxCadenceErrorUs": 0.0
+        }
+      ]
+    },
+    {
+      "path": "handover/phase_02b/evidence/production_flower_30s.mp4",
+      "bytes": 9343243,
+      "sha256": "1902f9c31054a92db9b7cc80e1367b8ebe6eda82775124cd7bcd6267f5bbef8c",
+      "tracks": [
+        {
+          "handler": "soun",
+          "codec": "mp4a",
+          "sampleCount": 1407,
+          "timescale": 48000,
+          "durationTicks": 1441024,
+          "durationUs": 30021333.333333332,
+          "sttsTicks": 1441024
+        },
+        {
+          "handler": "vide",
+          "codec": "avc1",
+          "sampleCount": 900,
+          "timescale": 90000,
+          "durationTicks": 2700000,
+          "durationUs": 30000000.0,
+          "sttsTicks": 2700000,
+          "width": 720.0,
+          "height": 1280.0,
+          "averageFps": 30.0,
+          "maxCadenceErrorUs": 0.0
+        }
+      ]
+    },
+    {
+      "path": "handover/phase_02b/evidence/production_helix_bloom_15s.mp4",
+      "bytes": 6766891,
+      "sha256": "a8077478536ac568738b1d527a1c6adae5e388c5f149daab0bfc6dbf039af7bc",
+      "tracks": [
+        {
+          "handler": "soun",
+          "codec": "mp4a",
+          "sampleCount": 704,
+          "timescale": 48000,
+          "durationTicks": 721024,
+          "durationUs": 15021333.333333334,
+          "sttsTicks": 721024
+        },
+        {
+          "handler": "vide",
+          "codec": "avc1",
+          "sampleCount": 450,
+          "timescale": 90000,
+          "durationTicks": 1350000,
+          "durationUs": 15000000.0,
+          "sttsTicks": 1350000,
+          "width": 720.0,
+          "height": 1280.0,
+          "averageFps": 30.0,
+          "maxCadenceErrorUs": 0.0
+        }
+      ]
+    },
+    {
+      "path": "handover/phase_02b/evidence/production_orbit_15s.mp4",
+      "bytes": 3989921,
+      "sha256": "a87733c0874feacfbf0c287c0dbd9083be867d973291c8d771db6d23c2d18642",
+      "tracks": [
+        {
+          "handler": "soun",
+          "codec": "mp4a",
+          "sampleCount": 704,
+          "timescale": 48000,
+          "durationTicks": 721024,
+          "durationUs": 15021333.333333334,
+          "sttsTicks": 721024
+        },
+        {
+          "handler": "vide",
+          "codec": "avc1",
+          "sampleCount": 450,
+          "timescale": 90000,
+          "durationTicks": 1350000,
+          "durationUs": 15000000.0,
+          "sttsTicks": 1350000,
+          "width": 720.0,
+          "height": 1280.0,
+          "averageFps": 30.0,
+          "maxCadenceErrorUs": 0.0
+        }
+      ]
+    },
+    {
+      "path": "handover/phase_02b/evidence/production_pendulum_15s.mp4",
+      "bytes": 6816866,
+      "sha256": "04e3d9a46e43ceb7b1e0971659ab3df7fbe8549b2a4835b94f54426710690b56",
+      "tracks": [
+        {
+          "handler": "soun",
+          "codec": "mp4a",
+          "sampleCount": 704,
+          "timescale": 48000,
+          "durationTicks": 721024,
+          "durationUs": 15021333.333333334,
+          "sttsTicks": 721024
+        },
+        {
+          "handler": "vide",
+          "codec": "avc1",
+          "sampleCount": 450,
+          "timescale": 90000,
+          "durationTicks": 1350000,
+          "durationUs": 15000000.0,
+          "sttsTicks": 1350000,
+          "width": 720.0,
+          "height": 1280.0,
+          "averageFps": 30.0,
+          "maxCadenceErrorUs": 0.0
+        }
+      ]
+    },
+    {
+      "path": "handover/phase_02b/evidence/production_wave_15s.mp4",
+      "bytes": 6850720,
+      "sha256": "fa85408841794bb99904d7a34a836a8e98e2397c7d64ca23b7e4008fe106ec14",
+      "tracks": [
+        {
+          "handler": "soun",
+          "codec": "mp4a",
+          "sampleCount": 704,
+          "timescale": 48000,
+          "durationTicks": 721024,
+          "durationUs": 15021333.333333334,
+          "sttsTicks": 721024
+        },
+        {
+          "handler": "vide",
+          "codec": "avc1",
+          "sampleCount": 450,
+          "timescale": 90000,
+          "durationTicks": 1350000,
+          "durationUs": 15000000.0,
+          "sttsTicks": 1350000,
+          "width": 720.0,
+          "height": 1280.0,
+          "averageFps": 30.0,
+          "maxCadenceErrorUs": 0.0
+        }
+      ]
+    },
+    {
+      "path": "handover/phase_02b/evidence/UI_unsaved_125bpm_15s.mp4",
+      "bytes": 6854381,
+      "sha256": "83ee54c76578d3661c3b90076b0732030f00ac3440e57caf893dd0b463b6c65e",
+      "tracks": [
+        {
+          "handler": "soun",
+          "codec": "mp4a",
+          "sampleCount": 704,
+          "timescale": 48000,
+          "durationTicks": 721024,
+          "durationUs": 15021333.333333334,
+          "sttsTicks": 721024
+        },
+        {
+          "handler": "vide",
+          "codec": "avc1",
+          "sampleCount": 450,
+          "timescale": 90000,
+          "durationTicks": 1350000,
+          "durationUs": 15000000.0,
+          "sttsTicks": 1350000,
+          "width": 720.0,
+          "height": 1280.0,
+          "averageFps": 30.0,
+          "maxCadenceErrorUs": 0.0
+        }
+      ]
+    }
+  ]
+}

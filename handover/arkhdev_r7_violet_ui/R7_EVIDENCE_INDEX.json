@@ -1,0 +1,537 @@
+[
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_composer.png",
+    "bytes": 435946,
+    "sha256": "6b89dd3952985126f92d3968f0e5a23e08048672f06b45e7d7b789e9449fb8a8"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_composer.xml",
+    "bytes": 28637,
+    "sha256": "3c5bb562e70f4c24abdfd14b6dad99c19c708caf52f336f02f555187261b89c3"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_face.png",
+    "bytes": 708586,
+    "sha256": "4d0512e290ee381b4af73bdf2d7c125febef1325bcddd53cdfdf1e178e4b33e5"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_face.xml",
+    "bytes": 32403,
+    "sha256": "d7f972d9f84a5d8a3ac780878452474c4194fb14ab5821739b1a88fc2f836801"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_hand.png",
+    "bytes": 506613,
+    "sha256": "7d2bb343082610bb14de6e1bc2cd60a92d370862383fbe4e264477187ea27307"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_hand.xml",
+    "bytes": 17672,
+    "sha256": "94986cf80b5e22af2e9c0b954d2291ee4966fb28116dbeb2dc4b534a797b379c"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_home.png",
+    "bytes": 1242681,
+    "sha256": "40e73e97251f4eee9a5602bf661cabc8ee7b98ace447e671b400066ff3dbc83e"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_home.xml",
+    "bytes": 27641,
+    "sha256": "643aff76b7f837b973eeced56e814688ef181713131939051456b34f3f9b2c94"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_popup.png",
+    "bytes": 578468,
+    "sha256": "54eafb34d0a994c9312376307bf6416b9135a7e37faacd18e4cdeaa49dfc22cc"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_popup.xml",
+    "bytes": 8132,
+    "sha256": "618da12a208748b17ffc5c21403e5ddfeba6b97735a95b67dc89feaba69853d0"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_settings.png",
+    "bytes": 691762,
+    "sha256": "35b417bad334500af01ca15a5ecd919fe4b0ce0866559847f62ab9ded31e341d"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_settings.xml",
+    "bytes": 25223,
+    "sha256": "58efe5737edac932f2f171edaf9f94b44ff0d2b68e0d685f05e60be1696b6bec"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_startup_0.png",
+    "bytes": 267072,
+    "sha256": "6a560fcd79bac86adacb68596b05141b13be0a6dbb7526c03e970c65e54877cc"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_startup_1.png",
+    "bytes": 261903,
+    "sha256": "94308ca337d7bc5271c17b4f2cd160c712be49c8af824b6725d8b01f604d87b6"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_startup_2.png",
+    "bytes": 266706,
+    "sha256": "8b66433d0e937a668b0efbb3e6be254664460bb9e5201f0e9e3f121af99654c1"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/after_startup_3.png",
+    "bytes": 267701,
+    "sha256": "4a3edbf4cf51b6392291827476dd39cf9598cf28e15b9ce8e05c993c3c2310e4"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/apk_badging.txt",
+    "bytes": 7698,
+    "sha256": "d6edb52113b874364dfc5adb998f2cff0346ac00557aa8234f627bad6e5a4afa"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/apk_certificate.txt",
+    "bytes": 624,
+    "sha256": "df9695377f3415885440871d9d689d4af05afddb87928b59cc86b6c16fbfde65"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/assembleDebug.log",
+    "bytes": 16554,
+    "sha256": "9d910d18b0586fef0e9dc235a134781a0a8499374f89f45617ec85af8c3c1e5d"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/assembleDebug_delivery.log",
+    "bytes": 13376,
+    "sha256": "bc76c9a613ae432c0fdfc519057e7d76448160dc8ced4e0466e378c5a4e53be3"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/assembleDebug_final.log",
+    "bytes": 8904,
+    "sha256": "3d787968c8772bbe7d4f11ffea91b4972b32b64e4f1741e991c1523dcdfe79a2"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/assembleDebug_with_icon.log",
+    "bytes": 13204,
+    "sha256": "da8b35ab7c50507f28fbd419edf8fed0ab6731100c8c0cf1aeafc13d123445f7"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/assembleVisualRunner.log",
+    "bytes": 11306,
+    "sha256": "ac04d662a55174b08dd154b804d4f6033bd3ef43b7507ca6e5fd4cb5e73a5ce2"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/assembleVisualRunner_cancel.log",
+    "bytes": 11306,
+    "sha256": "95d45a2179f7c81638e39b8fbe61c526d89035bb5dea093df7a29a2ca1c74e68"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/assembleVisualRunner_final.log",
+    "bytes": 11308,
+    "sha256": "b81f8dc2440623279594c244fce58b79fd39c1b086419de468e45b56f2ba09ce"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_composer.png",
+    "bytes": 419444,
+    "sha256": "8120a20e98f6fb864db2cd3f5b3a998a5ae58b6f3b6ec85a9c5fa5f8048397e6"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_composer.xml",
+    "bytes": 28637,
+    "sha256": "3c5bb562e70f4c24abdfd14b6dad99c19c708caf52f336f02f555187261b89c3"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_face.png",
+    "bytes": 687597,
+    "sha256": "571a8bcd3d70684529656efddd02bd1d29d389a756b60428880e50e606a3aec8"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_face.xml",
+    "bytes": 32403,
+    "sha256": "d7f972d9f84a5d8a3ac780878452474c4194fb14ab5821739b1a88fc2f836801"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_hand.png",
+    "bytes": 501266,
+    "sha256": "fc46eb9a342025ae4aa65fdf55ee722a5b88d69c6c1c455caf9e8f36f9a276a8"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_hand.xml",
+    "bytes": 17672,
+    "sha256": "94986cf80b5e22af2e9c0b954d2291ee4966fb28116dbeb2dc4b534a797b379c"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_home.png",
+    "bytes": 1482824,
+    "sha256": "3d0a65828cef108b290c7c3046eb9573306c40c8ce3d9384ad1d573361820654"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_home.xml",
+    "bytes": 27642,
+    "sha256": "3889cdc4eb7b7dfbc2e078ddff345d9e26b9c251fb54861dcd5e59cda8b9d693"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_popup.png",
+    "bytes": 569138,
+    "sha256": "199bd79d94d8b2f933fc8e78bd2f09d7a652c93db8fb2a3922f6847e40a5cff5"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_popup.xml",
+    "bytes": 8132,
+    "sha256": "618da12a208748b17ffc5c21403e5ddfeba6b97735a95b67dc89feaba69853d0"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_settings.png",
+    "bytes": 685473,
+    "sha256": "eea2adf98df24ffb2d50de5acb5c05179259b1df6db9d703cc9ccc5ebe33b4c8"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/before_settings.xml",
+    "bytes": 25223,
+    "sha256": "58efe5737edac932f2f171edaf9f94b44ff0d2b68e0d685f05e60be1696b6bec"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/closed_test_before.json",
+    "bytes": 687,
+    "sha256": "6ad204f15651068f32d2dfa69acc936293355f070db78fb5fb404ef13b4f351c"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/composer_before_small.png",
+    "bytes": 55183,
+    "sha256": "b78a9e181820406ea88bed7be4f39d5163e2f028af62ea172f57032a7f1723e5"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/composer_stage_after.png",
+    "bytes": 28386,
+    "sha256": "53666bdab17e672fe814f2641d8a50ff48af2af4c57750f55463192c9a4bada0"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/composer_stage_before.png",
+    "bytes": 489444,
+    "sha256": "112984af348f6eef99f4fc54eddd21312f8b8bdbca065fac4615b6644888c415"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/final_home.png",
+    "bytes": 1243723,
+    "sha256": "7573c7252cfc84a502fca39eb040f26dc70f2d667f25c2601d6de7ab25a97609"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/final_home.xml",
+    "bytes": 27641,
+    "sha256": "643aff76b7f837b973eeced56e814688ef181713131939051456b34f3f9b2c94"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/icon_before.png",
+    "bytes": 94379,
+    "sha256": "67c368751fa0bbd5a1e880b753f2520f2881738638ac7bb42fb0af4e25fc4d26"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/icon_foreground_render.png",
+    "bytes": 214853,
+    "sha256": "e0be7d642088743aa76e700fe9479719d66d581fac1c23f9ebe145d46a390098"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/icon_render_command.json",
+    "bytes": 771,
+    "sha256": "fe719cfda4c97b30c71cd235cf8b921fd5c28a37c460b0a871f15b0a7543e168"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/icon_validation.json",
+    "bytes": 548,
+    "sha256": "286411895bfd6f1c3838d57c023f05fd70c59c7c6712b0c34e4402072077991c"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual_check.txt",
+    "bytes": 504,
+    "sha256": "dc9a8fb393abc51d418600de74ed02478fa78f3d9232e97a12e77088556bf38b"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual_check_complete.txt",
+    "bytes": 894,
+    "sha256": "aef3d71dcbdd542627bda1537d03866e10d431778abae64daa5f1b97d67ba52b"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual_check_final.txt",
+    "bytes": 154,
+    "sha256": "c9ac8915bace1ceee659f58f7c5d262c2d70eda3dc616e7175836bd62de27e00"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/protected_source_hashes.json",
+    "bytes": 6304,
+    "sha256": "63d424e0b54cddc31714c276ebbf132aa51710726228c5f0ee8c74f25ababa16"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/r6_qa_certificate.txt",
+    "bytes": 624,
+    "sha256": "df9695377f3415885440871d9d689d4af05afddb87928b59cc86b6c16fbfde65"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/R7_before_after_contact.png",
+    "bytes": 820754,
+    "sha256": "b3eef14a2ae60c4d2999729c01780c89b4c7821e07260062707667642e3668d3"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/R7_lottie_native_contact.png",
+    "bytes": 149596,
+    "sha256": "9dff95ea9eac698980708a0c46d03d9f6d3e8ae1cefda1b500f16d69ec24eac6"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/R7_native_layout_contact.png",
+    "bytes": 1376186,
+    "sha256": "8e4ec0a8012c5f31d39704da163b63b340dbfd0fd99ab480bf4b663a9bfdbf61"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/renderer_crop_comparison.json",
+    "bytes": 138,
+    "sha256": "46fa8f7da8d456b047b0478732dc2b2bc9e388c5233bbaf3c43167a1d6ececf6"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/render_icon.html",
+    "bytes": 2803,
+    "sha256": "c7fbe8a68ed9a3dc0b564fff78533b4d70fff881ac4e765a8d2dd48ed8d87902"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/source_before.json",
+    "bytes": 294362,
+    "sha256": "cb790aa4cf087becb51bb4a424f55e6c89a8bf030267e65192790704b2666a70"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/startup_capture.json",
+    "bytes": 674,
+    "sha256": "2253f693ac51b175a56924c797a4259c5701d02055508b5b1b128ba3ba9f280a"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/verify.log",
+    "bytes": 7612,
+    "sha256": "f6df51a19f2b9bfaa109c05d2ec306949dcca1d1f15a61866542616248b178a7"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_first_attempt/debug_small.png",
+    "bytes": 67957,
+    "sha256": "596c90c33eefeb588d70adbdd112c966d574489697805d85807bb8891be002b1"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_first_attempt/layout_360_1.0_composer.png",
+    "bytes": 410859,
+    "sha256": "572f035ebc381478fb2b59261e302a28ed0431a20b67ac77c4171981cb049a3c"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_first_attempt/layout_360_1.0_face.png",
+    "bytes": 589177,
+    "sha256": "c54d92ab24849b48bd8d1127e6fd8a804625f5501aa68cf3555bff95efafd0b7"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_first_attempt/layout_360_1.0_hand.png",
+    "bytes": 559901,
+    "sha256": "58ccf5f60fbc8389246b6737a2a238eaa824d11516102d36ce307c7e586c0a04"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_first_attempt/layout_360_1.0_home.png",
+    "bytes": 1118279,
+    "sha256": "c3b9eb6cee5ae4925c5fffc84498299be0c2fc754e448d470f1562ee3b517e10"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_first_attempt/layout_360_1.0_popup.png",
+    "bytes": 531426,
+    "sha256": "8abc1deedf98dea0d1992f1b66d6bd26a6ebd9bde711197b99c7e47db7ab0f88"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_first_attempt/layout_360_1.0_settings.png",
+    "bytes": 548433,
+    "sha256": "8cbdd59bcf851f5bb64371d8ce11fcada96422039022b85c52186a47a15596c7"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_first_attempt/layout_360_1.3_composer.png",
+    "bytes": 533807,
+    "sha256": "25b6b66d500e192cb2ea11a08ac98ba7a09f8fd888d52d05b039c2e017c03b4e"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_first_attempt/layout_360_1.3_home.png",
+    "bytes": 833751,
+    "sha256": "ebd01270a4ee41bfeb5ac96cc5d4b4bc58002789287ac2b50867828206a31e6a"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_first_attempt/result.json",
+    "bytes": 255,
+    "sha256": "9b9c58bda2bcb579d099987504e69657101b968ea48de5507a29de4ccc1ac94e"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.0_composer.png",
+    "bytes": 411101,
+    "sha256": "3299a4314a89dc4a56b5441a7d0c557f67762413a9573bc62845b29431bf216b"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.0_face.png",
+    "bytes": 695045,
+    "sha256": "5b0a7e0b6241a7e58ba62c60072a78c2e30fa533b5e67ccf49e874229613abeb"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.0_hand.png",
+    "bytes": 387765,
+    "sha256": "5e3c09f04bb6051babe66ee7e6418d7057d278b5e44557ef29119665bd47a9ff"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.0_home.png",
+    "bytes": 1118259,
+    "sha256": "4f6e50b6c5e5e48731e01bf8ae19df3c7838e2af9344f994120bfa8d3133d5db"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.0_popup.png",
+    "bytes": 531624,
+    "sha256": "301532cc38a58ae95f1953e56ca50361c0cf7931ea2e7a0d33e79d28c844679d"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.0_settings.png",
+    "bytes": 584325,
+    "sha256": "78fd5b00e59d020be75ed59064884b704ced69e38e2ea7c13b94087f5dfd800e"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.3_composer.png",
+    "bytes": 413478,
+    "sha256": "b65040b2338f6b3a494e4eb413659ec24b1e65b3307a07646f58f6460edbfd3d"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.3_face.png",
+    "bytes": 672090,
+    "sha256": "f72b3be2077bb7ca00528ad17c2c55528c5b4e98f8b1ca54ca4635538dfef65b"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.3_hand.png",
+    "bytes": 269470,
+    "sha256": "b5d5b3a445436cf1d3d4a6c6a68d1ae2803721e85ab4b4bc92c2d831ed8dee10"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.3_home.png",
+    "bytes": 1104835,
+    "sha256": "7dcc156381802d6b7e1e5d221279fc20d65abf67619c6b4a04bb6faa9aa986a6"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.3_popup.png",
+    "bytes": 535057,
+    "sha256": "fd3884f9febc43fe387574e9770707dc4ea760118a350c70976fd41161ca8ae2"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_360_1.3_settings.png",
+    "bytes": 603838,
+    "sha256": "58b823d0d4cdb0d348d772bdfa88fee0e95e3337648ca78ce2e322a90839384f"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.0_composer.png",
+    "bytes": 398126,
+    "sha256": "1f9d241462cf96a48d248fb4e9b3367b350682bc16975aa7a7ef28cca54baa1f"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.0_face.png",
+    "bytes": 735142,
+    "sha256": "94b7adfe3be9bed800bb3af1144b30073c9054f53f3231a907bdd6300885528d"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.0_hand.png",
+    "bytes": 440854,
+    "sha256": "54c0940973cd718d5dfdfb698457819028004df8414b3554f353384c3f9b5e0a"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.0_home.png",
+    "bytes": 1129706,
+    "sha256": "91aedbead37e0c19240cc9cc90d4bf1da2a31b6ec5a9aa4a85deddf4c09212b6"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.0_popup.png",
+    "bytes": 523713,
+    "sha256": "8989b570270bf14f03fc984ce2fdc262f19abc07f4a043f2c51eba914f7a75ec"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.0_settings.png",
+    "bytes": 621463,
+    "sha256": "7ce5d43f18c81dc0ee5c2b179959584da928724d6b1d4038d44edf681559c0f3"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.3_composer.png",
+    "bytes": 410554,
+    "sha256": "c88bb8308867f2adecc9de0bca6c8b060f3eda20ec6a23795edcc0573453ff0d"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.3_face.png",
+    "bytes": 678184,
+    "sha256": "9399770e6b348eb884cb05ae486c42ae8fc220b6037ca52c4bd828e022df9046"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.3_hand.png",
+    "bytes": 297113,
+    "sha256": "b9569ec1dab0b06d961a5247fc2fed8742ae6b5f282ae0aeb80d2b5144ad5e39"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.3_home.png",
+    "bytes": 1107081,
+    "sha256": "113cf8457bdb6f3232c6efa9e0d88a7026b15943e9d2f43d9feb5cb7ee48f8c2"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.3_popup.png",
+    "bytes": 534737,
+    "sha256": "e4d016f7904ef9d10fee2f6ceb3682e315a2d5542a612fa4af112c4b0f7979e6"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/layout_393_1.3_settings.png",
+    "bytes": 600923,
+    "sha256": "8d63ffcd1191673a39011b4bee465d5673c1ea2fc44e8381a7cee9af6dc899ea"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/lottie_loading_native.png",
+    "bytes": 487066,
+    "sha256": "2a1045373ce05b62ccadfb4f2f09c107ea2d5568f86e117452c8f0848c7bb971"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/lottie_success_native.png",
+    "bytes": 457526,
+    "sha256": "288dde3117e6bfec7fc3e357cee789fbad90012fd8dbe6e92b909160fe4f8532"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/evidence_optional/native_visual/result.json",
+    "bytes": 559,
+    "sha256": "a4997b8eb19b7b295d89b8a63dbd9b9d8cbed3110e425ceb5a216ff67f15d03c"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/icon/ADAPTIVE_MASK_REVIEW.png",
+    "bytes": 38487,
+    "sha256": "e3aff44665a2aa099de4100a385a92cadc916076bd5fe71ca043eb20a9b739d4"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/icon/icon_192.png",
+    "bytes": 14499,
+    "sha256": "d9036c42c3dfbd5e957e59c64c49cfe680e7e3c7fb5a2e5a2e9a04a232dda62d"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/icon/icon_24.png",
+    "bytes": 1093,
+    "sha256": "05501d832b20f703f83622678ad4e874a3004b92ce1d7216447a2c13f7481854"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/icon/icon_48.png",
+    "bytes": 2174,
+    "sha256": "ea08a16d06ee96662d20a9f4b8aa3eb8cefe84c82e18144bb419bda5653e07c3"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/icon/icon_512.png",
+    "bytes": 64316,
+    "sha256": "35e40a5f11b2001faef5b6a290038337ce4f31eb14d5ef801744c7f03e6b433d"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/icon/icon_72.png",
+    "bytes": 3576,
+    "sha256": "4483817c53356e12a88b37b78778a58b8c93e0d736849f31a8473b3aa7b98dde"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/icon/ICON_BEFORE_AFTER.png",
+    "bytes": 163776,
+    "sha256": "321b8b0e698e55f54f80e4af43d40785072430850dd0a4e5d0cd7921f0bcb19d"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/icon/ICON_SIZE_REVIEW.png",
+    "bytes": 92426,
+    "sha256": "64133368c3306ad0571d6db932c33330d766260b279a76c1c7585461852a8ce0"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/icon/Kinetic_ARKHDEV_PLAY_ICON_512.png",
+    "bytes": 64316,
+    "sha256": "35e40a5f11b2001faef5b6a290038337ce4f31eb14d5ef801744c7f03e6b433d"
+  },
+  {
+    "path": "handover/arkhdev_r7_violet_ui/icon/kinetic_music_mark_master.svg",
+    "bytes": 2746,
+    "sha256": "66a01ced9d034ae96d25cf030ae1462750ef29e7a3b8d7b1b739ef66a5585d45"
+  }
+]

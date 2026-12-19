@@ -1,0 +1,2221 @@
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 720 1182
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb shell input tap 586 2012
+adb shell uiautomator dump /sdcard/kinetic_r3_window.xml
+adb shell cat /sdcard/kinetic_r3_window.xml
+adb exec-out screencap -p
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 203 1766
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 318 1206
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 318 1206
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 911 333
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_r3r1_motion_01.mp4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 917 333
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 275 2066
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 911 333
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_r3r1_motion_02.mp4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 917 333
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 639 540 560 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 576 540 497 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 513 540 434 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 449 540 370 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 384 540 305 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 322 540 243 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 259 540 180 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 196 540 117 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 142 540 85 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 110 540 77 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 99 540 74 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 96 540 73 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 94 540 73 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 295 642
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 911 333
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_r3r1_motion_03.mp4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 917 333
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 639 540 560 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 577 540 498 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 511 540 432 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 448 540 369 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 383 540 304 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 321 540 242 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 257 540 178 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 193 540 114 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 137 540 83 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 108 540 76 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 100 540 74 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 96 540 73 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 96 540 73 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 95 540 73 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 95 540 73 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 95 540 73 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 95 540 73 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 95 540 73 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 2232
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 217 2232
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 203 1766
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 342 1946
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 911 333
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_r3r1_motion_04.mp4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 917 333
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 295 858
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 236 1771
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 322 591
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 306 1471
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 286 329
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 300 1297
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 291 2056
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 310 1076
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 295 1906
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 330 790
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 251 1750
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 283 544
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 911 333
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_r3r1_motion_16.mp4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 917 333
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 246 1519
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 911 333
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_r3r1_motion_17.mp4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 917 333
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 242 763
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 911 333
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_r3r1_motion_18.mp4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 917 333
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 294 1696
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 911 333
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_r3r1_motion_19.mp4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 917 333
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 217 2232
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1084
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 345 1781
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 521 989
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 521 989
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1165
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1341
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1517
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1693
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1869
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 2045
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 2221
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1990 540 1156 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1177
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 799
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1353
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 799
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1529
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 799
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1705
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 799
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1881
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 799
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 2057
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 799
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 2233
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 799
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1990 540 1156 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1454
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1630
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1806
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 2114
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 2158
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 813
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 956 527
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 217 2232
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 203 1766
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 236 1681
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 911 333
+adb -s emulator-5556 exec-out cat /sdcard/kinetic_r3r1_motion_06.mp4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 917 333
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 217 2232
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1084
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 339 1715
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1933 540 928 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 629 1491
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 360 1935
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 658 1797
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 345 1781
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1990 540 1156 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1990 540 1156 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1630
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 956 527
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 867 143
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1041
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text R3R1_QA_Heart
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1466
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 339 1715
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1933 540 928 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1933 540 928 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 205 1761
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 360 1935
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 658 1411
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 345 1781
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1990 540 1156 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1892
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 956 527
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 867 143
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 975
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text R3R1_QA_Copy
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 573 1284
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1532
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 339 1715
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1933 540 928 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1933 540 928 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 174 2187
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 867 143
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 975
+adb -s emulator-5556 shell input keyevent 123
+adb -s emulator-5556 shell input keyevent 67 67 67 67 67 67 67 67 67 67 67 67
+adb -s emulator-5556 shell input text R3R1_QA_Copy
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1532
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 911 295
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 917 295
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 722 1767
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 527 1216
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 2055 74 2055 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 2055 74 2055 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 2055 540 2055 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 2055 1005 2055 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 231 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1769 74 1769 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1967 74 1967 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 2165 74 2165 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1769 1005 1769 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1967 1005 1967 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 2165 1005 2165 500
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input keyevent 3
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell wm density 480
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 844 1488
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 370 1716
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell settings put system font_scale 1.3
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 392 1727
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell wm density 440
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 339 1715
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell settings put system font_scale 1.3
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 361 1725
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell settings put system font_scale 1.0
+adb -s emulator-5556 shell wm density 440
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 217 2232
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 953 154
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 203 1766
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 310 600
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 863 2232
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 526 1771
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 849 1506
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 emu avd name
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 install -r handover/phase_01a_r3/Kinetic_Music_Pendulum_01A_R3_debug.apk
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 217 2232
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1084
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 install -r app/build/outputs/apk/debug/app-debug.apk
+adb -s emulator-5556 shell am start -W -n com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 217 2232
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1084
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 shell dumpsys audio
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 415 1330
+adb -s emulator-5556 shell input keyevent 4
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 540 1452
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 217 2232
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 203 1766
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input swipe 540 1677 540 468 350
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell input tap 280 3017
+adb -s emulator-5556 shell uiautomator dump /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 shell cat /sdcard/kinetic_r3r1_window.xml
+adb -s emulator-5556 exec-out screencap -p

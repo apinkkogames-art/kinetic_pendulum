@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="songs">노래</string>
+    <string name="songs_subtitle">네 부분으로 구성된 오리지널 음악</string>
+    <string name="song_ambient">앰비언트</string>
+    <string name="song_search">노래 검색</string>
+    <string name="song_clear">지우기</string>
+    <string name="song_favorites">즐겨찾기</string>
+    <string name="song_favorite">%1$s 즐겨찾기 추가</string>
+    <string name="song_unfavorite">%1$s 즐겨찾기 해제</string>
+    <string name="song_preview">미리 듣기</string>
+    <string name="song_open">열기</string>
+    <string name="song_stop">정지</string>
+    <string name="song_use">이 노래 사용</string>
+    <string name="song_empty_favorites">즐겨찾는 노래가 여기에 표시됩니다.</string>
+    <string name="song_no_results">일치하는 노래가 없습니다. 검색이나 카테고리를 바꾸세요.</string>
+    <string name="song_art">%1$s 아트워크</string>
+    <string name="song_meta">%1$d BPM · %2$s · %3$s</string>
+    <string name="song_form">곡 구성</string>
+    <string name="song_intro">인트로 · 도입</string>
+    <string name="song_main">주제 A · 반복 동기</string>
+    <string name="song_variation">변주 B · 대조 응답</string>
+    <string name="song_outro">아웃트로 · 종지</string>
+    <string name="song_section_time">%1$s  %2$s–%3$s</string>
+    <string name="song_progress">%1$s / %2$s</string>
+    <string name="song_loop_policy">미리 듣기는 한 번 재생합니다. 작곡 화면은 끝 쉼표를 포함한 전체 곡을 반복합니다. WAV와 MP4도 같은 악보를 처음부터 반복하며 선택한 길이 안의 마지막 200ms에 페이드합니다.</string>
+    <string name="song_edit_boundary">근음은 악보를 이조하고 공 수와 델타는 움직임을 바꿉니다. 작곡된 음계는 고정입니다. 음표와 구절 편집은 이후에 추가됩니다.</string>
+    <string name="song_restore_error">이 초안을 복원할 수 없습니다. 원본 데이터는 보존됩니다. 저장한 작품을 열거나 새 사본을 시작하세요.</string>
+    <string name="song_neon_nocturne">Neon Nocturne</string>
+    <string name="song_glass_horizon">Glass Horizon</string>
+    <string name="song_electric_bloom">Electric Bloom</string>
+    <string name="song_moonlit_clock">Moonlit Clock</string>
+    <string name="song_solar_waltz">Solar Waltz</string>
+    <string name="song_rain_ribbon">Rain Ribbon</string>
+    <string name="song_violet_drift">Violet Drift</string>
+    <string name="song_golden_tide">Golden Tide</string>
+    <string name="song_orbit_runner">Orbit Runner</string>
+    <string name="song_midnight_arcade">Midnight Arcade</string>
+    <string name="song_lumen_garden">Lumen Garden</string>
+    <string name="song_paper_comet">Paper Comet</string>
+    <string name="song_desc_neon_nocturne">여유로운 유리 음색이 높고 긴 응답으로 펼쳐집니다.</string>
+    <string name="song_desc_glass_horizon">부드러운 상승에 오르골의 다양한 리듬이 답합니다.</string>
+    <string name="song_desc_electric_bloom">싱코페이션 신스 훅이 변화하는 베이스를 엮습니다.</string>
+    <string name="song_desc_moonlit_clock">밤 시계의 맥박을 가로지르는 종소리입니다.</string>
+    <string name="song_desc_solar_waltz">3박자 피아노 왈츠가 상승하는 응답으로 이어집니다.</string>
+    <string name="song_desc_rain_ribbon">하강하는 칼림바 소리가 늦은 응답을 위한 틈을 만듭니다.</string>
+    <string name="song_desc_violet_drift">긴 고요 속을 떠도는 숨결 같은 플루트입니다.</string>
+    <string name="song_desc_golden_tide">변화하는 화음 근음을 따르는 하프 아르페지오입니다.</string>
+    <string name="song_desc_orbit_runner">짧은 마림바 동기가 대조적인 반복을 이끕니다.</string>
+    <string name="song_desc_midnight_arcade">일렉트릭 피아노 훅이 밝은 고음역으로 도약합니다.</string>
+    <string name="song_desc_lumen_garden">드문 첼레스타 호출에 먼 울림이 답합니다.</string>
+    <string name="song_desc_paper_comet">짧은 현악 구절이 단호한 리듬 종지로 닫힙니다.</string>
+    <plurals name="song_count">
+        <item quantity="other">%1$d곡</item>
+    </plurals>
+</resources>

@@ -1,0 +1,21 @@
+{
+  "method": "Built-in image_gen.imagegen; transparent_background=true",
+  "created_date": "2026-11-15",
+  "owner_instruction": "Generate hand and face illustrations; never show owner's face; preserve actual app screenshots.",
+  "assets": [
+    {
+      "file": "synthetic_hand.png",
+      "prompt": "Use case: ads-marketing. Asset type: transparent photographic cutout for Kinetic Music: Pendulum English store listing. Primary request: an isolated photorealistic adult human LEFT hand with wrist and a small portion of forearm, palm facing camera, index middle and ring fingers raised and relaxed apart, thumb holds pinky folded. Anatomically accurate three-finger music gesture, five fingers total, natural medium brown skin texture, elegant short clean nails, no jewelry. Wrist enters from bottom center, all fingertips fully in frame with generous transparent margins. Premium editorial studio photography, refined magenta rim light on left and cyan rim light on right, neutral soft key light so the skin stays real, crisp detailed silhouette. Portrait composition, centered subject. Completely transparent background with real alpha. No person face, no phone, no interface, no graphic symbols, no typography, no particles or watermark. This is an illustrative hand model, not an app screenshot.",
+      "role": "Generation reference only, retained outside DELTA. Final owner correction places the model inside fullscreen camera UI.",
+      "current_reference_path": "handover/store_listing/evidence_optional/generation_references/synthetic_hand.png",
+      "sha256": "735352aa169bee5f476833293c333988606b36adb786d72aaddf028d9a163c2a"
+    },
+    {
+      "file": "synthetic_face.png",
+      "prompt": "Use case: ads-marketing. Asset type: transparent photographic portrait cutout for Kinetic Music: Pendulum English store listing. Primary request: a completely fictional adult female creative music enthusiast aged around 28, warm medium complexion, short dark curly hair, centered front-facing head and shoulders, looking directly at camera with a clear natural warm smile, eyebrows gently lifted. Black minimal crew-neck top, no jewelry. A polished editorial studio portrait with natural skin pores and believable facial proportions. Refined Hyper Magenta rim lighting on left and cyan edge light on right with soft neutral face lighting, dark luxe music-technology brand mood. Portrait composition with the complete hair silhouette and shoulders inside frame, generous transparent margins. Completely transparent background with real alpha. No phone, no interface, no text, no geometric face markers, no watermark. Entirely synthetic identity, no celebrity or real person reference. This is an illustrative model, not an app screenshot.",
+      "role": "Generation reference only, retained outside DELTA. Final owner correction places the model inside fullscreen camera UI.",
+      "current_reference_path": "handover/store_listing/evidence_optional/generation_references/synthetic_face.png",
+      "sha256": "b7cb821f0ecade57c8a007406a3ac59683fea0f849f0adc2390c8b0a949514e3"
+    }
+  ]
+}

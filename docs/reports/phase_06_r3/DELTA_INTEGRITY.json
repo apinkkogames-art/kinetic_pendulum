@@ -1,0 +1,1278 @@
+{
+  "phase": "06-R3",
+  "ownerGate": "PENDING",
+  "git": "NO_GIT_REPO",
+  "payloadCounts": {
+    "ADD": 21,
+    "MODIFY": 13,
+    "DELETE": 0
+  },
+  "approvedRemovals": [],
+  "protectedBaselineFilesExact": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "fae97af44c2b3b4bbe0c1578f3d6db01391ffc9939721531b11e7703f32b2231"
+    },
+    {
+      "path": "README.md",
+      "sha256": "bd9a5514227db43a39aea0f6eb45a3d8ce27b3f9359144936221bf0c7553e55b"
+    },
+    {
+      "path": "app/schemas/com.kineticmusic.pendulum.data.CreationDatabase/1.json",
+      "sha256": "471f028866522761bb80d1adeabb801cd1dfe11bc3be527bdb45996db490fbcd"
+    },
+    {
+      "path": "app/src/androidTest/assets/calibration.wav",
+      "sha256": "e967b0aea742bb60eafcbc4acd0940bc7cdf516c1553ca8f71e0bbcad86b8263"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/AdaptiveFpsVerification.kt",
+      "sha256": "4ae972da486317332bb6e808fbd9760e7a6596ef284be5c268c6458f198a1ad9"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/AvSyncMeasurement.kt",
+      "sha256": "fca4a70c3dabff58ec5c0816c54ea57dd94671dd14805a4f5c4125c7fe442c34"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/EditorVerification.kt",
+      "sha256": "e99dd3a059272db8af820c8714898a6f9a4948ddea5f27a2228b19d596347702"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/EndpointCalibration.kt",
+      "sha256": "e56885903563a87e5bba19d826defeffb64911d20247746d05d7f8ba233f3690"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/GlCatalogCheck.kt",
+      "sha256": "2270a8c6a9ae0405bff59debcf94e4cc86d952927e69440f9fc9e9937528f8b0"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/LayerMixerVerification.kt",
+      "sha256": "95af6d2d0e2f33cbe16f3cdec84cc7dd8923e7940dab0a43bd9061eac075bcab"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/LegacyVerification.kt",
+      "sha256": "18808bdad155f352b7dbf4a3e4f8a7c99e99131b8e807c6dff14875cb6231e19"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/Mp4ExportVerification.kt",
+      "sha256": "ae3b07705b889daeb4bdf83d1b0b8ac8f63b92bcaeccb1b7fec408387f9288ef"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/RealtimeVerification.kt",
+      "sha256": "c872772847d3ba4b1993fd2031af0f851a516fcfbe4a760600ed7842faf0e826"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/SongVerification.kt",
+      "sha256": "256f03d2841aa70e2f41c8a42dab78314a13fef493c19d9e126863892e7120c4"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/WavExportVerification.kt",
+      "sha256": "fabf88a1688aea9e865c4acb3573d43c1670454608d46ae9fd5618fb73b08229"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "f13095b18cc769f084e63792a619645285a047e50dcc97dbc595170d57b63405"
+    },
+    {
+      "path": "app/src/main/assets/hand_landmarker.task",
+      "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1"
+    },
+    {
+      "path": "app/src/main/assets/information/open_source_notices.txt",
+      "sha256": "2d4ee685eb7fa15bec884f13b0d39ff9455f8230fe4fab9aaa088a24293eff4a"
+    },
+    {
+      "path": "app/src/main/assets/information/privacy_status.txt",
+      "sha256": "8533c8fc2d0bff855602932bd52938a114d82abfafe233e2262c8af58b4c8fd4"
+    },
+    {
+      "path": "app/src/main/assets/information/terms_status.txt",
+      "sha256": "3f8394a72381ad4d7286811045608bb48f14ae6be013fa2e2582f2843e4ad99b"
+    },
+    {
+      "path": "app/src/main/assets/licenses/CameraX-Effects-NOTICE.txt",
+      "sha256": "a92d94ee431b92e8c7b47d1ad2b15a89a6a18ac9d8220c0a793286314a9e4a96"
+    },
+    {
+      "path": "app/src/main/assets/licenses/Hand-Landmarker-NOTICE.txt",
+      "sha256": "1a59d798fcff16649bb149863dd288cda7fb899d38632dbe8cccc0784848aded"
+    },
+    {
+      "path": "app/src/main/assets/licenses/MediaPipe-Apache-2.0.txt",
+      "sha256": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/MainActivity.kt",
+      "sha256": "6ba1fed08500846fec7263faaa3068388c410f976d3c3e56b66e65b3578c8ea1"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/PendulumApplication.kt",
+      "sha256": "d9a23f09a8c7325c80c01f4a8beedd5ba9ebc5c284459873f60fbef3aeedd8e7"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/audio/WavExportController.kt",
+      "sha256": "cd704aea7068dd986e6cc333f5dca418e06ecc9d38ed527b09d7d7d66586d8ef"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/data/Storage.kt",
+      "sha256": "414087513a8e673935fecdd0243ad649a9635913cf887e34e3da0a3c85c5e22e"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/gl/FrameDeliveryMeter.kt",
+      "sha256": "24e8a3ea21eb283720a83b6c0b7db3a89b2d8e6247d3aac6a3df7dcedb36428c"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/gl/KineticGlScene.kt",
+      "sha256": "4e21d8365de4974d61cca67c54556a09671be3e06f0a5953e6a12b45bf527fd8"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/gl/PendulumSurface.kt",
+      "sha256": "2de760454e19422ed0ee0aae2a671885b6eb38537932b6ac5cb3e88cbbc7c2bf"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/hand/HandRecordingMux.kt",
+      "sha256": "746c7c335ed0e7ec15171d11988194e73c43846fc7b97d68e6018d66b8601fea"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/AnimationFrameRateControl.kt",
+      "sha256": "c06723ac243e5dacbd39dd49908d0cb82dca5c2faf0afdb72a78fb47e3800c01"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/ArrangementScreen.kt",
+      "sha256": "3d20a8f2483a5227595ce2ab802678ca9caeb0c0ac399283b6514dec5c915c31"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/AudioExportFlow.kt",
+      "sha256": "bff2347c95f70e20392c8691e27db0b7da130bb52434e31ed9808e2d84c81397"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/ExportFormatChoice.kt",
+      "sha256": "2f59ea773dba62216e88d2daa8deb65e5b0a3c9abfb48c78b956816a4a7833dd"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/ExportMotionHero.kt",
+      "sha256": "809561cd4ca8b98dd3eb2938fc4d719c1325eafc36da7bddb3b9ebe4bd06bee4"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/ExportPremiumComponents.kt",
+      "sha256": "29cebe4c9505fd26f17110c7656439f33c688acd78cb44c4759104f9d388dd5f"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/KineticConfiguration.kt",
+      "sha256": "c9fbd1ee73ffd6ae6a8dec7b474074366e6af890af626df5c15e34d0d8f5fa6f"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/MixerControl.kt",
+      "sha256": "776c2584ff1b56dc106bee53bbf1e2f2937d5fe4bd8dda96e4927343469b9164"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt",
+      "sha256": "f210a40dcbe7629387f702f15cb607ae5fa4a6abee95dc20b7678fb2026817b3"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumViewModel.kt",
+      "sha256": "1e196c58a0e211a6c1f4946d8b495904ea2df03d0c2dc281ed18bca6555b4b05"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/PremiumComponents.kt",
+      "sha256": "f4da5c2a84420c09fa442da2f5bef5b713d423654aabb18e81e67745f104282a"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/SettingsScreen.kt",
+      "sha256": "7e70006aca4b3ae4f71f327dbd2e35ffc3f7dbafa05631cc357664fbb72d09db"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/SongsScreen.kt",
+      "sha256": "e69a8c8d976cd7f00f5ecf4837b952ee4a8bdd259e112c448d77fea9c6b81d75"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/StudioButtons.kt",
+      "sha256": "7d4b6c5d8d192ad6e566f1e2f6d9448da7ace565a2f6d57f533e1a9445f3e7b2"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/StudioIcons.kt",
+      "sha256": "8a7af28d9b58a3b8ee78edf33d6d5d1f44921d8f1adcef5a2f58a589222fbeae"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/StudioTypography.kt",
+      "sha256": "085c78bffd41e16dcce82cfde5a86e7152599f216a65ea5eacf06d9318ae43ac"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/VideoExportFlow.kt",
+      "sha256": "8693e5a0ffbcbd1084294d1c05bf695f850092cc7caa1b4355970354cb853248"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/video/EncoderEglSurface.kt",
+      "sha256": "eefd51a92735e1dae4edb06eef5f04b17185aa240963eb33d64b773758b770f1"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/video/Mp4ExportController.kt",
+      "sha256": "633b67aff77c3fa36aff4315baff07951bb02f3a8b8914c7d45d2f64d10a7fd6"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/video/Mp4Inspection.kt",
+      "sha256": "d241756c45c1b70ebcea8580faf1e6e0fea6e9924fa80fbc6655d1152918d5b2"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_composer_premium.webp",
+      "sha256": "f17ebcfebfeb5a5736f3033ab62b0d9023e15d1c116f17bb03c8d96fac4aa340"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_hear_motion.webp",
+      "sha256": "6110647f1c4cf10f14f624aec5fccc20692ab46af0b968068fe9d96fa87b98ad"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_home_cyberfunk_full.webp",
+      "sha256": "9bb6f4bfad48d948df2190c900e6e5a70eb1e77b674352b0c4317e2f7ec46c52"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_home_premium.webp",
+      "sha256": "7eee90cbf2a6703d9dcab89ae252be2be8b8717f57240750de9b6550c023c059"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_settings_premium.webp",
+      "sha256": "779a0ae97050de7cd1126783b56ef52ced6a231093dbaf0ec3adb62a0c1beec4"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_shape_sound.webp",
+      "sha256": "d575e303cbac296122d43f0f82143091fc1f844cf71435117a8bc95bab204b62"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_share_creation.webp",
+      "sha256": "4ed572a4e9ccac6e66b59654f769ba63fcb482974eb75c6aad4b19bd9a7bed8b"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/bg_songs_premium.webp",
+      "sha256": "8f04d203684871da38e68f78583d24a72ce00719ed2136b583755b861010b641"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/brand_mark.png",
+      "sha256": "dd16e6b75cd512e9e69827bce74355b021f85c783f0eeecdb3c00f463c7d4e2e"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/export_loading_art.webp",
+      "sha256": "a16fdc874465d36c57184b8172c7eaca74672de8f8977957d8306fcc8bf9e7f3"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/export_success_art.webp",
+      "sha256": "4ae1c31e86047c07e4e9d73b1de4ee553c0a0020737889fa2bff8a09dd629560"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/home_atmosphere.webp",
+      "sha256": "5c84fce4ce3cbd6bb43305c674d9fdeff6e463cf0a76f200844570b0c88c563f"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/home_creations.webp",
+      "sha256": "97eb13563ef212dfcf7d5e2a6776931a303080a2aea5d671916a1c523d73a155"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/home_hero.webp",
+      "sha256": "200c62463b8fc90bbcf47becf98407183b64ee68af29aba6c6af7a16c7bc2b1d"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/home_templates.webp",
+      "sha256": "a6560acfd42355e7a59b455cfacfd30eeebf95e0281414bbab05e1f3dfc645c6"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/onboard_hear.webp",
+      "sha256": "d26b0e106ba7e768f8bfe60a21513bdeb6c86d265c833325e6f91bd37e650e36"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/onboard_shape.webp",
+      "sha256": "6276376bfd35a18ea8d41ce2a815b708ec85d3d5bcc1eac3f41c28c765f1057a"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/onboard_share.webp",
+      "sha256": "d048343f07fe8b2d3d63a705f8ed11583e8a69adceead482642cb9ec0fc07a71"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/r3_home_hero.webp",
+      "sha256": "e5f89220e2fbf72ca4ce093ccbfa3927e818a5b357a2a93f57f9a726f01bc953"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/r3_library_atmosphere.webp",
+      "sha256": "62436ba9aa47cc1ecd7cba4d75e54d2a383dadd3260e42ee8528df49b043d174"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/r3_settings_atmosphere.webp",
+      "sha256": "9b55d2302b77b6f128cff1af6274ba0e964d9f6af4b9202b51887cf02d043920"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_about.xml",
+      "sha256": "7b2a6a9efbe5014a54523ead44d4922afa959ed01e9448db343a58860e391484"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_audio.xml",
+      "sha256": "57ce2f3a6a4e448b1120dd59b64051df955fed2004c19329847c0b562ba33641"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_back.xml",
+      "sha256": "36a96e955b71aee294aecb0405830dc0c885381203b18332d33ab8bb5c0f8fc3"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_close.xml",
+      "sha256": "443ec59d36986a5bf4c535079243802b1e0b011b521850abce5c62ac5f5a68f5"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_creations.xml",
+      "sha256": "2d0bceba2c910bb6fc816d6ec10f87e81efdd38cefdd0031ca5967ab4b3d5137"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_duplicate.xml",
+      "sha256": "07c362330550b731aea42475e7df7dd4745cdba2c0b154fba8975060a294e34d"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_export.xml",
+      "sha256": "46424d9e946dbade7d115ea729e97a1636f4dcaf8294d61513c2b7034f513b9f"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_face_camera.xml",
+      "sha256": "0c8795946e8edb31b455a258e7d2842a6b5688e072d3b358645bb731ed506861"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_favorite.xml",
+      "sha256": "e64f9371f0c2180f5475dc122c50b7271b29ef764dfc7c117b4cdfb1461606f4"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_hand_camera.xml",
+      "sha256": "006edde25314b0fadc75ee121af44aa1dd39a740186f0a5b145a3d5beae1d9f8"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_home.xml",
+      "sha256": "b7eaf7069b004d4ba163c5bb8524b1000515561231b4dbdb23f40366372bcedc"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_instrument.xml",
+      "sha256": "760f65a2ecbcda63e382105605a63e6f51866a37177c62f0a24b188a6e973494"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_language.xml",
+      "sha256": "1809ec1ef5ade4b5331cd6a24c2d4a8af5d139c4d0bbafd8bab4c96af3aa4a20"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_note.xml",
+      "sha256": "ee55091903ad11e795e144fd6a6b0d3975428f2b3a6e14ebd1a23dfb28138b50"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_palette.xml",
+      "sha256": "7d3ef15b1e2d4d033e026ecc89ccd7f20b235a32d57923bb16b7b4ea10878793"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_pause.xml",
+      "sha256": "c838d4dabd0cd48fbfed7c3c7606740ba7ee8660b6d14e864b05da866ec15000"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_phrase.xml",
+      "sha256": "5b92c6c8ea0fc0ead5f0b1e613c9d236af48341f4c792154ad64ad9437e1fcb2"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_play.xml",
+      "sha256": "865db886f08974eb4c1807708a1d889144dec09c383533bddf2a1e9c5b2ac6ba"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_privacy.xml",
+      "sha256": "c6bd3dccf2b8a0723168df42d89d1e302f3af82a05ea4bc864b1ca025ca8342b"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_redo.xml",
+      "sha256": "4886e9cfd45bbf4c91e0c9c1a8dd108067ec35a0df97f4b0159f4913d26c78ca"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_reset.xml",
+      "sha256": "e50ec9707236bfb34c2beadc390bc55521583d377370f840e18d638960fc8df7"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_save.xml",
+      "sha256": "d5523f2d69c1204943e16e6302551ed3198efa033c9113dd1f8b19e59ed9313a"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_search.xml",
+      "sha256": "b9e16b4b68bc86634e63978cf0561cedeac323edcd7077df1a45a5cfc2fea845"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_section.xml",
+      "sha256": "4d2b7291f1f3d261bb21c80a7854246b6ae9179b233ab2bd05c8234ca84873ae"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_settings.xml",
+      "sha256": "3e6c7dac99f67b20c0d78cf882cc3d618695673cfad8bdc630b0c14d80a35395"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_share.xml",
+      "sha256": "ce6238af06d8b490b52c4acec91742efdc3ed7ad9ce4ca91d6e5b669734a7a0b"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_songs.xml",
+      "sha256": "f776e4c9e6fe6ee5563d4a046ddd6c4e26f5bdf9c1691589a07583cd97c44a16"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_templates.xml",
+      "sha256": "faca25b951591864e0f96d2a797c4d8ac06620f3e15ab1335f6a0a74405900aa"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_terms.xml",
+      "sha256": "4920f3eca3832e11fd973c4b5b6034365ade6bd27c396c482537bc44a38f602d"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_undo.xml",
+      "sha256": "6ca1bc972017ed3c922caffdf06f9ad9856d7920f6d9f98951b07c5bcc9989d3"
+    },
+    {
+      "path": "app/src/main/res/drawable/studio_visual.xml",
+      "sha256": "147d96b443eb09303d121a416a6136fdf4b6701df4beacf21a18f31020277663"
+    },
+    {
+      "path": "app/src/main/res/raw/export_loading_premium.json",
+      "sha256": "f09aecd5a9e6cf0244181ce49a2adfd1efeeabced438149bfc97dc76e565735b"
+    },
+    {
+      "path": "app/src/main/res/raw/export_success_premium.json",
+      "sha256": "c0b2fc7def3922a95cb1db85ccbc4d6d1e1bd5a0faed19b3fbc547827f69dc76"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/animation_fps_strings.xml",
+      "sha256": "0a6ab783b5ca5765ffd5f2876b10d6fdb939740a0c2762e9baadb87c1ebc75e6"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/strings.xml",
+      "sha256": "61da32f2034c82cc8e50ca0af2e54cde73a0a0f6c5d0ecbcdf3b8c3f5691242e"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/strings_export.xml",
+      "sha256": "4db4cdd03405beb949481f8474e7907296c42ae000c8b9cc5b5d802e0dc44f8b"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/strings_hand_music.xml",
+      "sha256": "6b1365d4a652691986a136c38f139e2efadb9637018c7f4ea0c99e53a8b22ce2"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/strings_hand_r2.xml",
+      "sha256": "3ec3db205cc717c7e16f757099435d7aeb26a2511d5f9adbf29b66aca58ac22a"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/strings_mixer.xml",
+      "sha256": "aa4792f6ff94229ee041dee37b1c3ac45ded595c08efd297d84051532c41e15d"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/strings_r3.xml",
+      "sha256": "d4f670e39fd56833e30c1114a7d3c7512c1e24b4d99b3668354b15a7cea118c7"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/strings_r3r1.xml",
+      "sha256": "6412389ff6d468fa44dbe8792a8932f924c025d9f2ef3e4ce469d0387c334673"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/strings_songs.xml",
+      "sha256": "7097bf8e73d6560ee74315038a7dfba54398cd3a13dde8f0b3141ba401e681bc"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/video_export_strings.xml",
+      "sha256": "be94edc2dd591fee2c082d241f8e3e9f5e8fe9c6072ddaf30afeb95bce69e231"
+    },
+    {
+      "path": "app/src/main/res/values-de-rDE/animation_fps_strings.xml",
+      "sha256": "79f545c5b71e47ac882a46936b02496a21ed8ef851cc35418016df366715b7bf"
+    },
+    {
+      "path": "app/src/main/res/values-de-rDE/strings.xml",
+      "sha256": "8a9eb7f98dfce7ace0dd914db01bc68427361a95b9cf5365b3a7aa83ec090119"
+    },
+    {
+      "path": "app/src/main/res/values-de-rDE/strings_export.xml",
+      "sha256": "3adbb3b639cf54554d30a8ff9ad6a8d01ff540e1746a9d4b3b6d591ba7a387f3"
+    },
+    {
+      "path": "app/src/main/res/values-de-rDE/strings_mixer.xml",
+      "sha256": "b825b1e8cec6a714b902b96c4df3f91fa43b8a12a7e8decae03de30af7a9d8bb"
+    },
+    {
+      "path": "app/src/main/res/values-de-rDE/strings_r3.xml",
+      "sha256": "810b922b7b4f3c7b98012a0b63e23b3bd6e3761942cdf22356d6272a47b4c520"
+    },
+    {
+      "path": "app/src/main/res/values-de-rDE/strings_r3r1.xml",
+      "sha256": "58d24ab677ef88da1d8b879ba0dad194b44388094daa8eb3e9a3a98c94f22ee0"
+    },
+    {
+      "path": "app/src/main/res/values-de-rDE/strings_songs.xml",
+      "sha256": "bed1034b40c7136fe65d622c06ebf74bef066fe62d8ae3a0228f86e6baa26749"
+    },
+    {
+      "path": "app/src/main/res/values-de-rDE/video_export_strings.xml",
+      "sha256": "4da2b8bd5f6126daee085d55828c1ce768da646ec788349826db5974ce467d41"
+    },
+    {
+      "path": "app/src/main/res/values-de/strings_hand_music.xml",
+      "sha256": "87457be61dad3daf40f314c812226a559a1f02ba14842872c5b932a00a8dc656"
+    },
+    {
+      "path": "app/src/main/res/values-de/strings_hand_r2.xml",
+      "sha256": "e4c0def510633338244cfdbb79d558f8181b0ee1db16beb62b643a4c31d71c81"
+    },
+    {
+      "path": "app/src/main/res/values-es-rES/animation_fps_strings.xml",
+      "sha256": "c35f869b00c949a3add9623946f95a85eedcc6e2ddd742e61506b74a419e15f8"
+    },
+    {
+      "path": "app/src/main/res/values-es-rES/strings.xml",
+      "sha256": "e83881e69b849d020e9b0f13c5ec5ae01b42aadff73b52d98717c24ce5721e27"
+    },
+    {
+      "path": "app/src/main/res/values-es-rES/strings_export.xml",
+      "sha256": "b77af7b4b6cf8278b8017da3394d842967556866832ae747e16869d8fb6d1f8a"
+    },
+    {
+      "path": "app/src/main/res/values-es-rES/strings_mixer.xml",
+      "sha256": "9b4566c267ea542842c81a39adbf0f75b934666c955dc665ee0e9d5296e9927a"
+    },
+    {
+      "path": "app/src/main/res/values-es-rES/strings_r3.xml",
+      "sha256": "66f305c77e37fa180269456976259c3ec66b7b6dce9afccda7b86d1ac1596d0c"
+    },
+    {
+      "path": "app/src/main/res/values-es-rES/strings_r3r1.xml",
+      "sha256": "cb2d30905c2619edc5e6daa90ea24f2960e13a2503470e95b648fc0b3b220a27"
+    },
+    {
+      "path": "app/src/main/res/values-es-rES/strings_songs.xml",
+      "sha256": "ada96e96edded735cd3d494c0bd026b71f7ba105075599bec172a99cd50175e3"
+    },
+    {
+      "path": "app/src/main/res/values-es-rES/video_export_strings.xml",
+      "sha256": "3fa49e5c41097a00de586bc650b7b1e87c628790e7e4481878cf64f1495b27ad"
+    },
+    {
+      "path": "app/src/main/res/values-es/strings_hand_music.xml",
+      "sha256": "2ed3bff8bdade77a0c3bee051d44ec964dad77cafead0c46154d1b62ce730aeb"
+    },
+    {
+      "path": "app/src/main/res/values-es/strings_hand_r2.xml",
+      "sha256": "c3026f72b1be7c295e72ea7db15a9d47baf04d8597bf7bfbc692004f8c36a1c2"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rFR/animation_fps_strings.xml",
+      "sha256": "67591805299f8c6ee50aa3dd7d185ab622703eef8ba11a5eb0739dd57a2593ee"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rFR/strings.xml",
+      "sha256": "0f33e0538398795fc44a8599d640d20b3bda732a341d272154d380b0a85fdc0b"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rFR/strings_export.xml",
+      "sha256": "cc21573234c60e4c9002ed414439fe8f11d162589cee3225767b46dd760cbc7e"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rFR/strings_mixer.xml",
+      "sha256": "c051cf9db984e37b5ab1ff201d05de9e7604bb77c864b3b2523faaa24ef92fd8"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rFR/strings_r3.xml",
+      "sha256": "c6f42d42f28d036aaa64e7357bb849f25388e9fb37372ff6f38e841fa92bc216"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rFR/strings_r3r1.xml",
+      "sha256": "2c8d555691f1fa4f7cc59df1720c43d9e1b1df40c322fcb020e07b9d6a56985f"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rFR/strings_songs.xml",
+      "sha256": "a78025a2bb74daccc29e768dee158eacda570c18363964065fb7c869f222905b"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rFR/video_export_strings.xml",
+      "sha256": "f6bcb20a7612d27cb986969b88329844f6834c12560e6dbf0e7ed2a9234a35b9"
+    },
+    {
+      "path": "app/src/main/res/values-fr/strings_hand_music.xml",
+      "sha256": "3c7676f9f502ee40900445a10957298b38068fd0ca3c956d9cffbedd311d1b6f"
+    },
+    {
+      "path": "app/src/main/res/values-fr/strings_hand_r2.xml",
+      "sha256": "11fb604d600f01d3f3fb5ce1c5ffc931eff508c2eb2408708301d606a8827913"
+    },
+    {
+      "path": "app/src/main/res/values-ja-rJP/animation_fps_strings.xml",
+      "sha256": "5f1abd9bb23b5750f001a4034ad46d7b0b8af0209dc3dd6748b6402b7e12817e"
+    },
+    {
+      "path": "app/src/main/res/values-ja-rJP/strings.xml",
+      "sha256": "308fcf755117f8e4c18b4b030bf7d94212ce0f9e0cd9b3591ee81f9d8a5a9292"
+    },
+    {
+      "path": "app/src/main/res/values-ja-rJP/strings_export.xml",
+      "sha256": "22d4f202262783fc5d34a167d8cf4ddf8ddd7a679754daf1012a77ae6f40f91f"
+    },
+    {
+      "path": "app/src/main/res/values-ja-rJP/strings_mixer.xml",
+      "sha256": "0218a887f13b5d879529a989ae3c0d256497eeb8331a899a2adf77dfa7ca7b89"
+    },
+    {
+      "path": "app/src/main/res/values-ja-rJP/strings_r3.xml",
+      "sha256": "682a6945ab02a469138524c16604fbd3f5a2a40e0f0918c1fab2dca3e737d871"
+    },
+    {
+      "path": "app/src/main/res/values-ja-rJP/strings_r3r1.xml",
+      "sha256": "5139844f8574cda16bc6707e8e4f50f7b66b20e647fa5414ef4aac5d43667be7"
+    },
+    {
+      "path": "app/src/main/res/values-ja-rJP/strings_songs.xml",
+      "sha256": "2a39b0dcd983c5e11ca255950f8c503d4877a4862cb193a3d4b6c2d0f3718173"
+    },
+    {
+      "path": "app/src/main/res/values-ja-rJP/video_export_strings.xml",
+      "sha256": "bd3975a2e215a010d56a9145b7414a4558c723a50adaa8929d9c1ef008bef736"
+    },
+    {
+      "path": "app/src/main/res/values-ja/strings_hand_music.xml",
+      "sha256": "39613abd3ad4e602a0b6f97f678d315a7661b6b96c1c40726dff40a969532f0e"
+    },
+    {
+      "path": "app/src/main/res/values-ja/strings_hand_r2.xml",
+      "sha256": "5c02edc7ae9d1e6f4559ea43c8bbc3b1e4c98f5fe0f8ba4374a9e1afd2f20b0d"
+    },
+    {
+      "path": "app/src/main/res/values-ko-rKR/animation_fps_strings.xml",
+      "sha256": "b2193e4a8ea5a552c9542238485885b61a537746c6a75473cc80f210491e9be6"
+    },
+    {
+      "path": "app/src/main/res/values-ko-rKR/strings.xml",
+      "sha256": "5e1e3aa3f4f162d999cb2e166c99b25dbfd1e7dce20e9977f3ed60ee8e4d9b38"
+    },
+    {
+      "path": "app/src/main/res/values-ko-rKR/strings_export.xml",
+      "sha256": "d46a1ee021cae0eb4511dbe1bac8dbda9dbcc867e5ec8020ea405516d6207500"
+    },
+    {
+      "path": "app/src/main/res/values-ko-rKR/strings_mixer.xml",
+      "sha256": "400084cd8d6569ea533aa0b4c2f5aac42d3758d6ce1d439e23f8e016a7207d7e"
+    },
+    {
+      "path": "app/src/main/res/values-ko-rKR/strings_r3.xml",
+      "sha256": "5aea7b58bcfd272c82e03cef4268b31a328cb9447a7f3226f4d81d34e9ce6010"
+    },
+    {
+      "path": "app/src/main/res/values-ko-rKR/strings_r3r1.xml",
+      "sha256": "4391b2f5a60f23a016eb3f3f382024873e4ceb61e7da76ecdaeb15556bcaa993"
+    },
+    {
+      "path": "app/src/main/res/values-ko-rKR/strings_songs.xml",
+      "sha256": "2106a5aa7ff4256febf2ca6946e63dcac7503d8f1f1294434f6688a68e1e12c2"
+    },
+    {
+      "path": "app/src/main/res/values-ko-rKR/video_export_strings.xml",
+      "sha256": "696928ce206ecfa07d4f5a63fc1497e4daa20ec3a089db1966e28bfee952c3e8"
+    },
+    {
+      "path": "app/src/main/res/values-ko/strings_hand_music.xml",
+      "sha256": "7a7bfc0577aca3c9f4465ff2cc84f89983169e2484c236dfe3c9bde4a1e827a3"
+    },
+    {
+      "path": "app/src/main/res/values-ko/strings_hand_r2.xml",
+      "sha256": "a21e1bd96eba69f06223e27f2146cf4e4b8d4de85f04b94de625483823d504de"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/animation_fps_strings.xml",
+      "sha256": "b2ed117625e2d46d088013a98b3419d8a4a0d748a0d9ba90b383306ac1277a6c"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings.xml",
+      "sha256": "3e2ec482a36a5e3687956f01616b87b1d07d6cd5255b09b35f48027ea4c89a43"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings_export.xml",
+      "sha256": "50cfe0b80dd32326d7e4e049697db4f3aeece2660879abf47b81c4ca760a6eda"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings_hand_music.xml",
+      "sha256": "aa30781eb2e395b35557ad017622c077af85ce43773610d50322d85cf028f157"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings_hand_r2.xml",
+      "sha256": "2360387b9d78531368c71b4d6942adb410d11effcb39513b39e23051453c538b"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings_mixer.xml",
+      "sha256": "150d0ea8c58c0eb9b1e0a633b5ce83ce47b66204692cd4291074fa770320b7a3"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings_r3.xml",
+      "sha256": "77d9cf5595aee69c6c1002c14e8c1208e5dffb3d297f8c85848ebf1be8de26d9"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings_r3r1.xml",
+      "sha256": "f36bcac1beee137bf6818987348f9b87b2c38560de47b86cb96a968d153c3171"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings_songs.xml",
+      "sha256": "3240f6e7fcd31807f7414d9fe2225a02523249c2845b5f2e872c0d971a0889f8"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/video_export_strings.xml",
+      "sha256": "4221d615f90bca5816a2ccf7ccd5fdc42c0b850c0e0e92be60d0ec009b074f18"
+    },
+    {
+      "path": "app/src/main/res/values/animation_fps_strings.xml",
+      "sha256": "85bea386d8374e963c39746295ba717d2f553ccb2e3aba0985387f4db2eae469"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "sha256": "a5ea47618f80b964d27d32ac00ac4271a95e91691c88382f720e962f87ed152e"
+    },
+    {
+      "path": "app/src/main/res/values/strings_editor.xml",
+      "sha256": "22709006a84abb96aa9e376c7c186682b7d378b4d8b1a5a753acad2c086c8c81"
+    },
+    {
+      "path": "app/src/main/res/values/strings_export.xml",
+      "sha256": "7fb0f3ce73fa6e9f63a97fdbd134218e5b8626811f57a28271a996fd6cbde4cc"
+    },
+    {
+      "path": "app/src/main/res/values/strings_hand_music.xml",
+      "sha256": "378d833d639d51d594e1d47e50666413b01dbc496cda7190705caed9cc5c0d54"
+    },
+    {
+      "path": "app/src/main/res/values/strings_hand_r2.xml",
+      "sha256": "aa23c6759a50cd90c68e6809e20757d8ed25388d9bc367e8cca20ee4ddfa25ea"
+    },
+    {
+      "path": "app/src/main/res/values/strings_mixer.xml",
+      "sha256": "9abd4ce85de9d1b48f5857b1358bb4f6b2714287bb29dc46bd9cccbe0de23880"
+    },
+    {
+      "path": "app/src/main/res/values/strings_r3.xml",
+      "sha256": "47f8f37d8e6948199f6b471a1a6fb328b002adf1d7a54ea052215affc56b7888"
+    },
+    {
+      "path": "app/src/main/res/values/strings_r3r1.xml",
+      "sha256": "1795fd56f8aee0041a78e299e33bb0dd477fc342c78b571e3446b06ebbab9128"
+    },
+    {
+      "path": "app/src/main/res/values/strings_songs.xml",
+      "sha256": "3ce03bb2291644f527a9e97df5cd7ed4076ab0ada265097cf60dad3db2312031"
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "sha256": "1747615cff5c74723db8d8b9684cadcd55c6c01d2c3864ae0739c8de47c7606e"
+    },
+    {
+      "path": "app/src/main/res/values/video_export_strings.xml",
+      "sha256": "b798f10a970eb6580b70ad8b4b14cc9a3b0d839a2a44bceafcc6046cfd758b59"
+    },
+    {
+      "path": "app/src/main/res/xml/locales_config.xml",
+      "sha256": "215d2b05feb14fd914e88abdcc467aeff963275791257ecd234809768b9cd942"
+    },
+    {
+      "path": "build.gradle.kts",
+      "sha256": "ad2c5857c680bbc3e1ea7536678a044e4c677779ae4e3ff7e65b0255a2bef9da"
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00A_R4_SYSTEM_DESIGN.md",
+      "sha256": "b66b1a925537eb4c2927eb3b745540822ccc1b969a13a16d9493ec10922c8c81"
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00A_R4_True_Black_Prototype.html",
+      "sha256": "377b534ead5178fc457837c079f0359e0383742bb39335b37614814cc06eacdc"
+    },
+    {
+      "path": "design/authority/Kinetic_Music_Pendulum_PHASE_00B_ASSET_PRODUCTION_SPEC.md",
+      "sha256": "df27abda2ca8d7d8da9631d52433d918bcf250bc1e43aac5d158f947ea6f965c"
+    },
+    {
+      "path": "docs/authority/00_PROJECT_CHARTER.md",
+      "sha256": "d776eb5a4a9ee33ea434201d5bfa40e3e63680ac2ea0e5f7ad6381d07b11804a"
+    },
+    {
+      "path": "docs/authority/01_OWNER_DECISIONS.md",
+      "sha256": "51c22084f52606e3b5cf007fcd0c3a18eb759be020d22fce217ed9f0699b75b7"
+    },
+    {
+      "path": "docs/authority/02_DOCUMENT_AUTHORITY.md",
+      "sha256": "7ef89ef46c66611f48c260188575109169c48562ef052851994d257f700ad75d"
+    },
+    {
+      "path": "docs/authority/03_DELTA_REPORT_UAT_PROTOCOL.md",
+      "sha256": "de6ef6bdecfe775e0ea08c1956b79607a5fb6967d6759d4422734935403ff94a"
+    },
+    {
+      "path": "docs/authority/04_PHASE_GATES.md",
+      "sha256": "328ab364d85c429515901e388bb1a88e5b164284ed081a40f8eb6594bcbe3925"
+    },
+    {
+      "path": "docs/authority/05_PENDING_DECISIONS.md",
+      "sha256": "a65545417f7c44e4eefd9cee31a989bffabb45f75a288c12c847bed8161dee90"
+    },
+    {
+      "path": "docs/reports/phase_06_r1/01_IMPLEMENTATION_REPORT.md",
+      "sha256": "5c6ddbbbccc8c744d3941cac6cc3dc57ab585902d63cbe09080ae63beb8ffc4d"
+    },
+    {
+      "path": "docs/reports/phase_06_r1/02_CHORD_GESTURE_CAMERA_AUDIO_RECORDING_ADR.md",
+      "sha256": "d4ab42acb2d02a0bed4bffb128ddee477468a5a9220daa3c56da0beea306785b"
+    },
+    {
+      "path": "docs/reports/phase_06_r1/03_BUILD_JVM_NATIVE_QA_EVIDENCE.md",
+      "sha256": "8fa362efb264f0459021c007b9a0645918906a7902c77677f9bee80f18020ead"
+    },
+    {
+      "path": "docs/reports/phase_06_r1/04_OWNER_HAND_MUSIC_UAT_ID.md",
+      "sha256": "65968991cf7c1da451c969c2a12b01dd94c9fe29015b4fbd966679c43d30d781"
+    },
+    {
+      "path": "docs/reports/phase_06_r1/05_PRIVACY_ASSET_DEPENDENCIES.md",
+      "sha256": "3a8091ae2df64682157936a36c403d18a12fb6b63ae8b559f0ef7636ee7d8d65"
+    },
+    {
+      "path": "docs/reports/phase_06_r1/06_NEXT_PHASE_07_HANDOFF.md",
+      "sha256": "bc6eb8f77aa301f812cedb93daf4047263ff58737a169b26087bd16c819f0806"
+    },
+    {
+      "path": "docs/reports/phase_06_r1/DELTA_MANIFEST.csv",
+      "sha256": "977c793e3ca53de3f9860bf46a5586f9ce0139b83e61094e696721d7bec72b65"
+    },
+    {
+      "path": "docs/reports/phase_06_r2/01_IMPLEMENTATION_AND_OWNER_DEFECT_RESOLUTION.md",
+      "sha256": "7ffa4393cee52c0bd8991fe20f278f427451fe5459d31b3f81082b3e0272db61"
+    },
+    {
+      "path": "docs/reports/phase_06_r2/02_ROOT_CAUSE_AND_ARCHITECTURE.md",
+      "sha256": "49594ccc40c45f6015a529c987ce025b469053e6bf797511e4b3f8dbde74b666"
+    },
+    {
+      "path": "docs/reports/phase_06_r2/03_BUILD_NATIVE_AND_PHYSICAL_QA.md",
+      "sha256": "1188453985aec90e642eb1983e1d3e6c6369df6266eb23172da7172b779d0d61"
+    },
+    {
+      "path": "docs/reports/phase_06_r2/04_OWNER_POCO_UAT_CHECKLIST_ID.md",
+      "sha256": "234a6a6eb8781ff12b074284c1b54bf0fddae8c4ae36f625382d5b03f0fd6c91"
+    },
+    {
+      "path": "docs/reports/phase_06_r2/05_EXPORT_STORAGE_PRIVACY_AND_ASSET_REUSE.md",
+      "sha256": "29de9770994025dbc946da9f9741ae9a5d8c22c59022d904c995f3c4c7194519"
+    },
+    {
+      "path": "docs/reports/phase_06_r2/06_REGRESSION_AND_OPEN_ITEMS.md",
+      "sha256": "eb9dfed1da890d9ba93be09fa2fa1c158f8daa3b9549ad0eb47afc5184f02f0c"
+    },
+    {
+      "path": "docs/reports/phase_06_r2/DELTA_MANIFEST.csv",
+      "sha256": "2ab1e61bc29b4ce2687b524be8bd72853acb7ebe729f4559a8e8e6734ca0b113"
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "ace829ab535237ab59b420bd318229757cb666dd68182912e950c438ccfbe500"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "6d60ea7be11e3126648fa4c91dbbea132594db77a36b7e3720751f7ee74db08d"
+    },
+    {
+      "path": "music/build.gradle.kts",
+      "sha256": "9b76d20392ffb23bce7e3a72eae25da1c6bd2a5bad8dcffccf36b2e86d68d7a3"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/InstrumentPrograms.kt",
+      "sha256": "6fd55d479bcf20ea99eaf2cb8364cb6aec54151ac9d5d179cd1794ac5100955a"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/KineticCatalog.kt",
+      "sha256": "105739124baaa7ebca33dde63429c49bf413fe976c57f19b35e7b7eb80b0cbec"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/LayerMixer.kt",
+      "sha256": "d411f68cca7a0104f79789bb90fc3f83c095b1fac7ccb32d87b6ff137302430a"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/Music.kt",
+      "sha256": "9e976f2c1d30ec81fe0a036e5c5cad78aabbb96ced2abc05a3eede5f31a80be5"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/OfflineWavRenderer.kt",
+      "sha256": "f76bcd367de47bab190d31f25f19f220d2608a753fe6612264cbdfcbc7731236"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/ScoreEditor.kt",
+      "sha256": "cf00b782bca4c9f7a5cc0e8e77274b4b88c8930581a1e2e70677ac6e2e91362b"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/SongArrangement.kt",
+      "sha256": "c1fcfe89ca6c20586abeb3a91236a01d561c1ae38d39ccf7fd8d365ea7ec0790"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/SongCatalog.kt",
+      "sha256": "39d5031fc670bc2292b7ffa81575407fa1b4c2aa1f364d16a1b4c0871aaebf45"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/VideoTimeline.kt",
+      "sha256": "cee3cdb12a97fb1980e8dc5f9096f0251d3bea5a1c06a6ba68e28cbe0addda55"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/visual/VisualFramePacing.kt",
+      "sha256": "c661f3b47d9ea476b615cc4d76bd89d917000b704550c8897f34e9a2cadacb37"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/music/FullCatalogTest.kt",
+      "sha256": "b54dee661b28e69e11e215b3a86eba1cf9fe2785479a5ad83486d008bd079fab"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/music/LayerMixerTest.kt",
+      "sha256": "7a1993fabd614d1eda945cb1c5531bdaa388f30cc7c73e3d9d87de6c6703e453"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/music/OfflineWavTest.kt",
+      "sha256": "3c7d153673b4d613779779ae270e692d7ac3f301dbdbb15c53499e6b3f16ad5c"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/music/RealtimeAudioTest.kt",
+      "sha256": "7b3b0a31f5c79a995b4863bcc70bc82e720bc291893617baddfc291049e420e0"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/music/RemediationTest.kt",
+      "sha256": "18370cbb301b1573cf5f8151806d64789dab6c1583971ef236232d1dce9724d8"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/music/ScoreEditorTest.kt",
+      "sha256": "e59368a3a6e67c6fafa3506877287fe16972c0ed280e9f91fa3d4d78feb427ad"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/music/SongArrangementTest.kt",
+      "sha256": "fc7fd5bce7175439aca32dc3d60eceddec70cbfb713c037f61cc1e48ed8aa558"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/music/TimelineTest.kt",
+      "sha256": "11502f1dc5a1ef7f0c4a7c3b560929e5debd531835dfaedd68532a6d0c743f48"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/music/VideoTimelineTest.kt",
+      "sha256": "edcdd36c7890c6bfc0ec5938d4026973872d24c2171fff2845c45324343b89e8"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/visual/VisualFramePacingTest.kt",
+      "sha256": "7370106165b0e79a19a0b0031ff399e5f2ee3a1c6ceb51eeff89870dad85f916"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "sha256": "5f9dabba8c2a23c9da97e000ca662ddc49615e13e4464f24b3197c73fe6507f3"
+    }
+  ],
+  "manifest": {
+    "bytes": 7729,
+    "sha256": "497332751b00316209bae52f247557c300cca9d43c926efca8b6b03b274bd7d0",
+    "crc32": "b7152fce"
+  },
+  "payload": [
+    {
+      "path": "app/build.gradle.kts",
+      "action": "MODIFY",
+      "classification": "BUILD",
+      "bytes": 2396,
+      "sha256": "7efdec74249e3098e3b1e4125e18b49ac07b005f5594648da2f0d071e395115a",
+      "crc32": "3adc9446",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/androidTest/AndroidManifest.xml",
+      "action": "MODIFY",
+      "classification": "TEST",
+      "bytes": 874,
+      "sha256": "4f0e9fc01caf87b1ad322828f6ab02590bb73d825fb886459153894a5ff42aa6",
+      "crc32": "447cc6b0",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/HandMusicVerification.kt",
+      "action": "MODIFY",
+      "classification": "TEST",
+      "bytes": 36653,
+      "sha256": "de45f8e26731706521a68581f1761a25ea5743d15e71a69097c11d4904d70447",
+      "crc32": "2b91f55a",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/androidTest/java/com/kineticmusic/pendulum/HandR3Verification.kt",
+      "action": "ADD",
+      "classification": "TEST",
+      "bytes": 25706,
+      "sha256": "1ffe3baf54f415261d4262c47ad11aeeb5d73943d9517c781c5086f15d83ed81",
+      "crc32": "889cf864",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/audio/AudioEngine.kt",
+      "action": "MODIFY",
+      "classification": "SOURCE",
+      "bytes": 25405,
+      "sha256": "b273f71cc9a9988a679b01392931082073e7ba2317286905fa17db20d5e23a10",
+      "crc32": "a4ed796f",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/hand/HandCameraOverlay.kt",
+      "action": "MODIFY",
+      "classification": "SOURCE",
+      "bytes": 9498,
+      "sha256": "60fd9e26ccd6d0a8b61fda0eff11f1d2f969891c9e76d6ffb90189f1b22b9c7b",
+      "crc32": "08f934b6",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/hand/HandCameraSession.kt",
+      "action": "MODIFY",
+      "classification": "SOURCE",
+      "bytes": 15675,
+      "sha256": "ae22823714dced6fb23b6a788405213b455f3af43a828fc25602e4e664a286a4",
+      "crc32": "3785e8bf",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/hand/HandStudioController.kt",
+      "action": "MODIFY",
+      "classification": "SOURCE",
+      "bytes": 23584,
+      "sha256": "f814cfbf6de432206b040d933f56fa0a30c202b93ff433e29266296eda76591f",
+      "crc32": "e02ae102",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/HandMusicScreen.kt",
+      "action": "MODIFY",
+      "classification": "SOURCE",
+      "bytes": 31015,
+      "sha256": "fe2b92ea19aaed7cc34907d1f276b2d6a7a7b0eda4161a7eda99bdd4ba88309d",
+      "crc32": "e4119c17",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/video/ExportSignature.kt",
+      "action": "ADD",
+      "classification": "SOURCE",
+      "bytes": 5719,
+      "sha256": "ff8023e34bdfc8997cac07425596729ef7367f229251adca191b156325596883",
+      "crc32": "6217105e",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/video/NativeMp4Renderer.kt",
+      "action": "MODIFY",
+      "classification": "SOURCE",
+      "bytes": 12885,
+      "sha256": "d36b7f2040d894b9425f9b6c42056cb93e923426bcac58c9724252cd835cc26e",
+      "crc32": "e88f1613",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/strings_hand_strum.xml",
+      "action": "ADD",
+      "classification": "RESOURCE",
+      "bytes": 3061,
+      "sha256": "99de8e02bb528054673c61ff04a5a1bbf48adbb825a66ae9dde32386b1209cef",
+      "crc32": "bce0a15e",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/res/values-de/strings_hand_strum.xml",
+      "action": "ADD",
+      "classification": "RESOURCE",
+      "bytes": 3180,
+      "sha256": "70f108f13bf95b362649ab57ed32e476665e4ba85a15827fd8518f344018f443",
+      "crc32": "a7f91ac8",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/res/values-es/strings_hand_strum.xml",
+      "action": "ADD",
+      "classification": "RESOURCE",
+      "bytes": 3146,
+      "sha256": "9d3c522f4d1f032201d8d3233551795e2920af089a5357aa7aa2aa186749bdf5",
+      "crc32": "69344f21",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/res/values-fr/strings_hand_strum.xml",
+      "action": "ADD",
+      "classification": "RESOURCE",
+      "bytes": 3200,
+      "sha256": "106ef67ee73af41953d426736bc00c676b31ab13147f8878323afa83f61c307e",
+      "crc32": "acddde53",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/res/values-ja/strings_hand_strum.xml",
+      "action": "ADD",
+      "classification": "RESOURCE",
+      "bytes": 3461,
+      "sha256": "579d425ff0f6c0c40ddac87b1839199cb1fc309e4cd27b4b859ad91c21ca7e17",
+      "crc32": "2e9fb343",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/res/values-ko/strings_hand_strum.xml",
+      "action": "ADD",
+      "classification": "RESOURCE",
+      "bytes": 3394,
+      "sha256": "ba49a1c75997b4adac8c17d3ca82f3ae39e05377a7dd5608676457715fd2aa19",
+      "crc32": "ec89fdfc",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings_hand_strum.xml",
+      "action": "ADD",
+      "classification": "RESOURCE",
+      "bytes": 3087,
+      "sha256": "69066e17a0bf24fdd2dd3433605a51166e1da09f8d452b5216ce00bde576708d",
+      "crc32": "e7cc41c8",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "app/src/main/res/values/strings_hand_strum.xml",
+      "action": "ADD",
+      "classification": "RESOURCE",
+      "bytes": 3096,
+      "sha256": "c279271e81766e1bbaad22d3c2222b326ca8fb59e4eca08aaa95ca4f5619220a",
+      "crc32": "52d51334",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "docs/reports/phase_06_r3/01_PHASE_06_R3_IMPLEMENTATION_REPORT.md",
+      "action": "ADD",
+      "classification": "REPORT",
+      "bytes": 7139,
+      "sha256": "34a75ed96622f148394344d851c525f3736c2ea7aacaa4ed592a6cd31eadc20c",
+      "crc32": "543c5a0b",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "docs/reports/phase_06_r3/02_INTENTIONAL_STRUM_STATE_MACHINE_AND_TWO_HAND_ADR.md",
+      "action": "ADD",
+      "classification": "REPORT",
+      "bytes": 9421,
+      "sha256": "57c93acbc661ac96236a063c9cba45b8e58ba414a8dc7af3ab55990a7efa4df2",
+      "crc32": "3b57f69a",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "docs/reports/phase_06_r3/03_AUDIO_LATENCY_GLITCH_DIAGNOSTICS.md",
+      "action": "ADD",
+      "classification": "REPORT",
+      "bytes": 6074,
+      "sha256": "0fb52d0cbe6d64cea657d0834815d06cf71ba16bfe346ccc53871465861f15c1",
+      "crc32": "a151c148",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "docs/reports/phase_06_r3/04_WATERMARK_DESIGN_AND_EXPORT_PIPELINE.md",
+      "action": "ADD",
+      "classification": "REPORT",
+      "bytes": 3616,
+      "sha256": "c25d6db785d89fe1eea63c9793b0d7a4cf5e9eec00f06e6bed48d07a14061221",
+      "crc32": "2edaa3d8",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "docs/reports/phase_06_r3/05_BUILD_TEST_NATIVE_EVIDENCE.md",
+      "action": "ADD",
+      "classification": "REPORT",
+      "bytes": 7630,
+      "sha256": "8749f2bc7af26dc2d383d4596d289d29ff871df85a27c035926ce05c251dbcbb",
+      "crc32": "2df04ff5",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "docs/reports/phase_06_r3/06_OWNER_POCO_UAT_CHECKLIST_ID.md",
+      "action": "ADD",
+      "classification": "REPORT",
+      "bytes": 4679,
+      "sha256": "076020334c99e634cf4cf65e2dd933d6eea845c46e9a8affd5eee650ac08466d",
+      "crc32": "fdfe06c0",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "docs/reports/phase_06_r3/DATA_PROTECTION.json",
+      "action": "ADD",
+      "classification": "REPORT",
+      "bytes": 4110,
+      "sha256": "2d88058c89d0ea5c31cdbbaeb5a8944849eff4fffc5e58abb18404f81ad62fc8",
+      "crc32": "e5f9cc00",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/hand/HandAccompaniment.kt",
+      "action": "ADD",
+      "classification": "SOURCE",
+      "bytes": 2032,
+      "sha256": "ed2bad45812e6e2724f33d62960256fa6ba9d425d131d65ff8c317a819e2c1d6",
+      "crc32": "9b83d996",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/hand/HandMusic.kt",
+      "action": "MODIFY",
+      "classification": "SOURCE",
+      "bytes": 27960,
+      "sha256": "da72b375429f790d336636210dd1d211bb73b0f4b661e74abdab63de4182db37",
+      "crc32": "5121c84c",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/HandPcmSynth.kt",
+      "action": "MODIFY",
+      "classification": "SOURCE",
+      "bytes": 7578,
+      "sha256": "e2d6bd80d9d90ad16537791bbac1360ffd45241b4be39ea4d12c1c3b9baf06c9",
+      "crc32": "4ec0cd01",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/hand/HandAccompanimentTest.kt",
+      "action": "ADD",
+      "classification": "TEST",
+      "bytes": 6937,
+      "sha256": "6e88fb3060a71ebb982ff3ce79a632762fe8cb26fd498e47c65cd95bd570d16b",
+      "crc32": "ea77df73",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/hand/HandMusicTest.kt",
+      "action": "MODIFY",
+      "classification": "TEST",
+      "bytes": 13193,
+      "sha256": "4e711c34edc017adc471a77b4a90ad3e2c291fc6700d74004382388bb1ad5fa3",
+      "crc32": "deb6735a",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/hand/HandR2Test.kt",
+      "action": "MODIFY",
+      "classification": "TEST",
+      "bytes": 5663,
+      "sha256": "6fe01f48f948325e5fe105a11b39a3703e06f4947fcaccb7b925c7163f754a27",
+      "crc32": "57bbe46e",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/hand/HandStrumR3Test.kt",
+      "action": "ADD",
+      "classification": "TEST",
+      "bytes": 14119,
+      "sha256": "561687627c2c745abd69677714d732454b1a2bc227650c3c40076a5fb6e86379",
+      "crc32": "91e9dd11",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    },
+    {
+      "path": "scripts/phase_06_r3/package_delta.py",
+      "action": "ADD",
+      "classification": "PACKAGING_TOOL",
+      "bytes": 6351,
+      "sha256": "a30d5043ede99768fb09fc9d5a3a87af483eabe89ffa6b68cc61cf71f59b38de",
+      "crc32": "64543eed",
+      "reason": "PHASE 06-R3 and direct owner gesture/fullscreen/accompaniment additions"
+    }
+  ],
+  "metadataRule": "CSV describes payload. CSV and this JSON are additional members with hashes verified by external DELIVERY_INTEGRITY.json; no recursive self-hash.",
+  "exclusions": [
+    "APK",
+    "raw/private QA evidence",
+    "unchanged source/assets/native libraries/models",
+    "build/cache/SDK",
+    "secrets/user databases"
+  ]
+}

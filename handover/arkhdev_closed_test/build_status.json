@@ -1,0 +1,11 @@
+﻿{
+    "r6_preserved":  true,
+    "path":  "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_closed_test\\Kinetic_ARKHDEV_CLOSED_TEST_DEMO_ADS_SIGNED.aab",
+    "play_upload":  false,
+    "package":  "com.arkhdev.kineticpendulum",
+    "sha256":  "20A9B1750487CDB5090FD5E5B91FF42E1F133BDCEE91CB091B62804299ECE390",
+    "versionName":  "0.1.1-closed",
+    "bytes":  56372314,
+    "versionCode":  3,
+    "status":  "BUILD_SUCCESS"
+}

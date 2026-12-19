@@ -1,0 +1,5 @@
+package: name='com.kineticmusic.pendulum.debug' versionCode='1' versionName='0.1.0-01A-R3R1' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'29'
+targetSdkVersion:'36'
+uses-permission: name='com.kineticmusic.pendulum.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'Kinetic Music: Pendulum'

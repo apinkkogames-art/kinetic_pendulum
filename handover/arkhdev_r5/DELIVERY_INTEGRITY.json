@@ -1,0 +1,55 @@
+{
+  "zip": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r5\\Kinetic_ARKHDEV_R5_LEAN_DELTA.zip",
+  "bytes": 802741,
+  "sha256": "78b2db8925a2b60082bb50c73ff3321c3115cd90ee85dcde1c3375d1e2466b6b",
+  "crc": "PASS",
+  "duplicates": "PASS",
+  "path_traversal": "PASS",
+  "manifest_membership": "PASS",
+  "per_payload_size_sha256": "PASS",
+  "manifest_self_hash_external": "9191c3e833468dc8671be3d43c80d5fee85b50027ea7fd99c4f68f4a8b5bb54c",
+  "entries": 61,
+  "actions": {
+    "MODIFY": 20,
+    "ADD": 40
+  },
+  "removals": [],
+  "protected_baseline": {
+    "protected_root": "D:\\PROJECT\\KINETIC_PENDULUM",
+    "source_files": 3086,
+    "all_before_after_sizes_and_sha256_equal": true,
+    "source_before_inventory_sha256": "1294a22150e7d955c1d9dee6f1ebd01ec43cc8d01af6c1393f23bf833e4d6ff2",
+    "creations_before": 1,
+    "creations_after": 1,
+    "creations_digest_unchanged": true,
+    "nonlanguage_preferences_identical_proven": true,
+    "language_note": "Baseline stored zh-Hant; framework locale is system default []. Existing API33+ MainActivity mirrors framework locale to stored empty tag. Read-only full-message hash proof verifies every nonlanguage preference unchanged.",
+    "privacy_filter_metadata_unchanged": true,
+    "privacy_filter_source_key_install_data_listing_operations": false,
+    "git": "NO_GIT_REPO; read-only git status failed as expected; no init/commit/push/reset/clean"
+  },
+  "artifacts": {
+    "aab": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r5\\Kinetic_ARKHDEV_R5_SIGNED_RELEASE_OWNER_REVIEW.aab",
+      "bytes": 56372403,
+      "sha256": "610b51efd7932d295a5c262705a6fc009a3c621c6b1d46d75301f530159c4b32"
+    },
+    "release_apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r5\\evidence_optional\\Kinetic_ARKHDEV_R5_RELEASE_STATIC_ONLY.apk",
+      "bytes": 94284029,
+      "sha256": "c65f4ca0a9ed7ea8625a5470942df01f906ded703287a1c41a4d8d30a6da687e"
+    },
+    "qa_apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r5\\Kinetic_ARKHDEV_R5_DEMO_QA.apk",
+      "bytes": 147600319,
+      "sha256": "df53fcfd9dba9748712c37b93f1659bc84394568b92483799313c0df0f3e1e64"
+    }
+  },
+  "play_icon": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r5\\icon\\Kinetic_ARKHDEV_PLAY_ICON_512.png",
+    "bytes": 94379,
+    "sha256": "67c368751fa0bbd5a1e880b753f2520f2881738638ac7bb42fb0af4e25fc4d26"
+  },
+  "owner_gate": "PENDING",
+  "git": "NO_GIT_REPO; NO UNAUTHORIZED GIT OPERATIONS"
+}

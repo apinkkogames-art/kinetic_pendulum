@@ -1,0 +1,31 @@
+{
+  "FR": {
+    "count": 46,
+    "added": [],
+    "removed": [],
+    "renamed": [],
+    "changed_rows": [
+      "FR-001",
+      "FR-104"
+    ]
+  },
+  "NFR": {
+    "count": 16,
+    "added": [],
+    "removed": [],
+    "renamed": [],
+    "changed_rows": [
+      "NFR-16"
+    ]
+  },
+  "UX": {
+    "count": 19,
+    "added": [],
+    "removed": [],
+    "renamed": [],
+    "changed_rows": [
+      "UX-01",
+      "UX-12"
+    ]
+  }
+}

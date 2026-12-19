@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "method": "Final offline save then SQLite read of run-as copies after force-stop; DB binaries kept outside project",
+  "rows": [
+    {
+      "id": "05121096-3a59-4166-9675-f77090832d9c",
+      "title": "Precision_01A",
+      "schemaVersion": 1,
+      "createdAt": 1794470601091,
+      "updatedAt": 1794472410579,
+      "compositionJson": "{\"schemaVersion\":1,\"balls\":10,\"bpm\":119,\"delta\":30,\"root\":0,\"scale\":\"MAJOR\",\"timbre\":\"CRYSTAL_BELL\",\"intensity\":91}"
+    }
+  ],
+  "database_version": 1
+}

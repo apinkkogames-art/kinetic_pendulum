@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- English authority. -->
+    <string name="animation_fps_title">Animation Frame Rate (FPS)</string>
+    <string name="animation_fps_auto">Auto</string>
+    <string name="animation_fps_30">30 FPS</string>
+    <string name="animation_fps_60">60 FPS</string>
+    <string name="animation_fps_auto_description">Auto (Recommended)</string>
+    <string name="animation_fps_30_description">30 FPS (Smooth/Battery)</string>
+    <string name="animation_fps_60_description">60 FPS (High)</string>
+    <string name="animation_fps_hint">Smooth playback adapts to your device. Video export remains 30 FPS.</string>
+    <string name="animation_fps_target">Target ~%1$.0f FPS</string>
+    <string name="animation_fps_auto_target">Auto (Recommended) · Target ~%1$.0f FPS</string>
+    <string name="animation_fps_measured">Display %1$.0f Hz · GL rendering ~%2$.0f FPS</string>
+    <string name="animation_fps_measuring_display">Display %1$.0f Hz · Measuring…</string>
+    <string name="animation_fps_measuring">Measuring…</string>
+    <string name="animation_fps_reduced">60 FPS is not sustained; adapting to ~%1$.0f FPS.</string>
+    <string name="animation_fps_limited">Frame delivery is limited on this device.</string>
+</resources>

@@ -1,0 +1,11 @@
+{"widthDp": 360, "fontScale": "1.0", "status": "EXECUTED", "noteUndoRedoDurationAndPhraseValidation": true}
+Traceback (most recent call last):
+  File "D:\PROJECT\KINETIC_PENDULUM\docs\reports\phase_03b_r1\layout_qa.py", line 56, in <module>
+    if __name__=='__main__':run()
+                            ~~~^^
+  File "D:\PROJECT\KINETIC_PENDULUM\docs\reports\phase_03b_r1\layout_qa.py", line 31, in run
+    u.click('Edit arrangement');shot(prefix+'_editor');u.reach('Add note');shot(prefix+'_note_added')
+                                                       ~~~~~~~^^^^^^^^^^^^
+  File "D:\PROJECT\KINETIC_PENDULUM\docs\reports\phase_03a\native_ui.py", line 37, in reach
+    raise AssertionError(('Unreachable',text,texts()))
+AssertionError: ('Unreachable', 'Add note', ['Back', 'Magenta Current', 'Export', 'Save', 'Settings', 'Composer', 'Balls: 8 · 84 BPM · Δ 1/16', 'Unsaved changes', 'Expand canvas', 'Edit arrangement', 'Pause', 'Reset', 'Simple', 'Sound', 'Visual', 'Root key', 'A', '⌄', 'Scale', 'Minor pentatonic', '⌄', 'Changes play live. Release to finish your edit.'])

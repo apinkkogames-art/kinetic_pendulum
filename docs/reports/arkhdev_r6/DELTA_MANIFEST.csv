@@ -1,0 +1,17 @@
+path,action,bytes,sha256,reason
+app/src/androidTest/java/com/kineticmusic/pendulum/FinalMonetizationVerification.kt,MODIFY,10842,8e5aa4ae5b70abe6e4ecb38f365846d66838d77ea4570f5900f2869a47b853a3,R6 bounded ads diagnostics or targeted QA
+app/src/main/java/com/kineticmusic/pendulum/ads/AdsOrchestrator.kt,MODIFY,27457,ccd7c8cd40c34024f84940df2ba43d33af50030f66017e37b07ddb11a642c5c9,R6 bounded ads diagnostics or targeted QA
+app/src/main/java/com/kineticmusic/pendulum/ads/GoogleDemoAds.kt,MODIFY,3018,52f9001c97728c5e60b39c5180147363989064975a15488e6d62d67adf8fc40c,R6 bounded ads diagnostics or targeted QA
+app/src/test/java/com/kineticmusic/pendulum/ads/AdPolicyTest.kt,MODIFY,14987,4abf6a867aafa77cbb812bb890ce3db851ddb731c5f81d5b3b5493100ac3ecff,R6 bounded ads diagnostics or targeted QA
+docs/reports/arkhdev_r6/00_SCOPED_AUTHORIZATION_ADR.md,ADD,1534,47ae88f8e35ade41adbd51a17356540442ecb697b1040d1942b8147a3337a82e,"R6 QA, diagnosis, handover"
+docs/reports/arkhdev_r6/07_OWNER_UAT_CHECKLIST_ID.md,ADD,2277,5ba02e087c1629b35e4a84a286f57516bd212ff7c1f17a2abfa4e6e9ab725ff8,"R6 QA, diagnosis, handover"
+docs/reports/arkhdev_r6/R6_ADS_FIX_SUMMARY.md,ADD,9635,2bc3ed6a290b256c43b2f4cb488b3cc5cb2eda92d4aca6505142fcd58d1d5d09,"R6 QA, diagnosis, handover"
+handover/arkhdev_r6_fast_ads/AAB_VERIFICATION.json,ADD,2551,59c18ab8c05c3aa56b63dd1c7956847499650d7dbb5c82abc20fef8b242b586e,R6 concise delivery metadata
+handover/arkhdev_r6_fast_ads/R6_ADS_EVENT_MATRIX.csv,ADD,17589,dcc56d194ba7b3cd45232ea7eb98db56f21a09c9f43360cf51ddab034de2842c,R6 concise delivery metadata
+handover/arkhdev_r6_fast_ads/R6_ADS_FIX_SUMMARY.md,ADD,9635,2bc3ed6a290b256c43b2f4cb488b3cc5cb2eda92d4aca6505142fcd58d1d5d09,R6 concise delivery metadata
+handover/arkhdev_r6_fast_ads/SHA256SUMS.txt,ADD,379,b4d7f879ca860e0e1d6685ac235780920403c0757b26308e614e6e7265dfedac,R6 concise delivery metadata
+scripts/arkhdev_r6/Owner-Sign-R6.ps1,ADD,3503,80747482be7f5c96d12ec8bd4d1992b77b2664667b36655a99d12405d30362f9,"R6 QA, diagnosis, handover"
+scripts/arkhdev_r6/finalize.py,ADD,17991,992eeaa7893a3deb0756524943bf16c0d74bbd213f4466ec57d0ed3c8405db2a,"R6 QA, diagnosis, handover"
+scripts/arkhdev_r6/physical_qa.py,ADD,8368,48fdb7d76f1bfab0cf78fe52c935f8e40235a787ac4957a90a837160a1eb43d1,"R6 QA, diagnosis, handover"
+scripts/arkhdev_r6/preflight.py,ADD,1933,b259cfa56d6f093704c0527c962bd5d5c667f5149c3122a507070c076e716898,"R6 QA, diagnosis, handover"
+scripts/arkhdev_r6/verify_release.py,ADD,5588,b21f4b37177dbca645111c109f5202a185bf9a0be3eb2780115e8f810c64b3bf,"R6 QA, diagnosis, handover"

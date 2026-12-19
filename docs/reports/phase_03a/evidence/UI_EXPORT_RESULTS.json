@@ -1,0 +1,18 @@
+{
+  "wav": {
+    "file": "handover\\phase_03a\\evidence\\03A_UI_Neon_WAV_b34fa1a3.wav",
+    "bytes": 5760044,
+    "sha256": "f922de1aafd5e1823dc5b631ad3eaae870a9db290ae6d35a6395d97d6377b15d",
+    "uri": "content://media/external_primary/audio/media/158"
+  },
+  "mp4": {
+    "file": "handover\\phase_03a\\evidence\\03A_UI_Neon_MP4_9011a0e2.mp4",
+    "bytes": 6754498,
+    "sha256": "b2da89775424cbc00261d9776c62f1959e80a2990a2d66f4fbda47fc5f9af879",
+    "uri": "content://media/external_primary/video/media/159"
+  },
+  "wavExactNativePcmSha": true,
+  "externalOpenBoth": true,
+  "shareChooserBoth": true,
+  "status": "PASS_EXECUTED_UI_ASSERTIONS"
+}

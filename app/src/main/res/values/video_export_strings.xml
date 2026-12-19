@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="video_choice">Video (MP4)</string>
+    <string name="audio_choice">Audio (WAV)</string>
+    <string name="video_badge">OFFLINE VIDEO + AUDIO</string>
+    <string name="video_success">MP4 SAVED</string>
+    <string name="video_intro">Turn your motion into a film</string>
+    <string name="video_extension">.mp4</string>
+    <string name="video_profile">Portrait • 9:16 • 720×1280 • 30 fps • AVC / MP4</string>
+    <string name="video_audio">AAC-LC • 48 kHz • 2 channels • audio included</string>
+    <string name="video_location">Movies/Kinetic Music/</string>
+    <string name="video_start">Export MP4</string>
+    <string name="video_estimate">Estimated size: %1$s MB</string>
+    <string name="video_rendering">Rendering video + encoding audio</string>
+    <string name="video_finalizing">Finalizing MP4</string>
+    <string name="video_progress">%1$d%% • Video %2$d / %3$d frames • Audio %4$d sample frames</string>
+    <string name="video_write_error">Video export failed. Check free space and AVC/AAC encoder support, then retry.</string>
+    <string name="video_actual_size">Actual file size: %1$s MB</string>
+    <string name="video_rate">AVC target bitrate: %1$d kb/s</string>
+    <string name="video_actual_duration">Measured duration: %1$s s</string>
+</resources>

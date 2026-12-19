@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_ready_quiet">준비 · 손가락 모양 변경</string>
+    <string name="hand_strum_attack">연주 중</string>
+    <string name="hand_released">해제됨</string>
+    <string name="hand_play_chord">코드 연주</string>
+    <string name="hand_release_chord">소리 해제</string>
+    <string name="hand_one_role_r3">어느 손이든 자동 코드 연주</string>
+    <string name="hand_two_roles_r3">왼손 · 코드 / 오른손 · 표현</string>
+    <string name="hand_motion_hint">손가락 1–4개: 연주 / 코드 변경\n주먹: 코드 5 · 다섯 손가락 펴기: 정지\n버튼이나 아래로 내리기 불필요</string>
+    <string name="hand_guide_r3">손가락 1–4개를 잠시 유지하면 자동으로 연주합니다. 모양을 유지하면 소리가 지속되고 손가락 수를 바꾸면 코드가 부드럽게 바뀝니다. Play Chord나 아래로 내리는 동작은 필요 없습니다.\n\n다섯 손가락을 펴면 정지합니다. 손을 편 뒤 주먹을 쥐면 코드 5를 연주합니다. 처음부터 쥔 주먹은 다시 펴고 쥘 때까지 소리가 나지 않습니다.\n\n한 손 모드는 어느 손이든 사용할 수 있습니다. 두 손 모드에서는 왼손이 코드, 오른손이 음량과 밝기를 조절합니다. 왼손만으로 연주할 수 있으며 오른손만으로 코드를 연주하지 않습니다.\n\nPlay Chord는 보조 버튼입니다. Release 후 손가락 모양을 바꾸면 다시 연주합니다. 녹화는 카메라, 골격, 합성음을 사용하며 마이크를 사용하지 않습니다.</string>
+    <string name="hand_open_stop">손바닥 펴기 · 정지</string>
+    <string name="hand_fist_five">주먹 · 5</string>
+    <string name="hand_touch_hint">제스처로 자동 연주합니다. Play Chord는 보조입니다. Release 후 손가락 모양을 바꾸세요.</string>
+    <string name="hand_chord_row">%1$s → %2$s · %3$s</string>
+    <string name="hand_full_stage">전체 화면</string>
+    <string name="hand_show_controls">컨트롤 표시</string>
+    <string name="hand_backing_title">화성 반주</string>
+    <string name="hand_backing_hint">선택 기능이며 다음 연주 코드부터 시작합니다. 같은 조성과 화음을 따르며 손을 펴거나 해제하면 둘 다 멈춥니다. 음량은 제스처 소리에 대한 비율입니다. 미리 듣기는 믹스를 재생합니다.</string>
+    <string name="hand_backing_pad">패드</string>
+    <string name="hand_backing_pulse">펄스</string>
+    <string name="hand_backing_arp">아르페지오</string>
+    <string name="hand_backing_level">반주 · 제스처의 %1$d%%</string>
+    <string name="hand_backing_volume">반주 음량</string>
+    <string name="hand_backing_bpm">템포 · %1$d BPM</string>
+    <string name="hand_backing_tempo">반주 템포</string>
+    <string name="hand_backing_register">음역</string>
+    <string name="hand_backing_low">낮음 −2</string>
+    <string name="hand_backing_warm">따뜻함 −1</string>
+    <string name="hand_backing_same">동일</string>
+    <string name="hand_backing_brightness">반주 밝기</string>
+    <string name="hand_backing_instrument">반주 악기</string>
+    <string name="hand_gallery_open">내 녹화</string>
+    <string name="hand_gallery_actions">녹화 옵션</string>
+    <string name="hand_delete_title">녹화를 삭제할까요?</string>
+    <string name="hand_delete_body">이 기기에서 %1$s을(를) 삭제할까요? 되돌릴 수 없습니다.</string>
+    <string name="hand_delete_failed">녹화를 삭제할 수 없습니다. 저장 위치에서 삭제를 허용하지 않을 수 있습니다.</string>
+</resources>

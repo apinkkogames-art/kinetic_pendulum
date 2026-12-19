@@ -1,0 +1,76 @@
+{
+  "protectedCore": {
+    "AGENTS.md": true,
+    "README.md": true,
+    "RUN_POCO_F5_PRO_KINETIC.ps1": true,
+    "settings.gradle.kts": true,
+    "build.gradle.kts": true,
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/Music.kt": true,
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/InstrumentPrograms.kt": true,
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/KineticCatalog.kt": true,
+    "app/src/main/java/com/kineticmusic/pendulum/audio/AudioEngine.kt": true,
+    "app/src/main/java/com/kineticmusic/pendulum/data/Storage.kt": true,
+    "app/src/main/java/com/kineticmusic/pendulum/gl/PendulumSurface.kt": true,
+    "app/src/main/AndroidManifest.xml": true
+  },
+  "historicalAuthoritiesReferencesDesignAndDeliveriesUnchanged": true,
+  "locales": {
+    "catalogs": 8,
+    "keysEach": 42,
+    "placeholdersMatch": true,
+    "humanReview": "PENDING / UNVERIFIED_TRANSLATION"
+  },
+  "jvm": {
+    "suites": [
+      {
+        "name": "com.kineticmusic.pendulum.music.FullCatalogTest",
+        "tests": "5",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "2.926"
+      },
+      {
+        "name": "com.kineticmusic.pendulum.music.OfflineWavTest",
+        "tests": "8",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "83.042"
+      },
+      {
+        "name": "com.kineticmusic.pendulum.music.RemediationTest",
+        "tests": "4",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "4.049"
+      },
+      {
+        "name": "com.kineticmusic.pendulum.music.TimelineTest",
+        "tests": "3",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.514"
+      }
+    ],
+    "total": 20,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Error": 0,
+    "Fatal": 0,
+    "Warning": 41,
+    "Information": 0
+  },
+  "hostAndNativePcmByteIdentical": true,
+  "apk": {
+    "bytes": 36958084,
+    "sha256": "b6edb8e11b502d34ccb6c915c5e7723b334139ed54a3a6a2038106608963fa7b"
+  },
+  "git": "NO_GIT_REPO",
+  "ownerUat": "PENDING"
+}

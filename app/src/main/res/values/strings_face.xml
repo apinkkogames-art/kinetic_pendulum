@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_title">Face Music Studio</string>
+    <string name="face_tagline">Your face. Your music.</string>
+    <string name="face_expression_dj">EXPRESSION DJ</string>
+    <string name="face_ready">Choose your arrangement</string>
+    <string name="face_guide_short">Relax face = silent · Smile = play
+Head = harmony · Brows = lift · Mouth = energy
+Close both eyes deliberately = one fill</string>
+    <string name="face_howto">Relax and look at the camera for calibration. A deliberate smile starts the complete arrangement. Keep smiling to sustain it. Turn your head left / center / right for musical harmony branches at the next bar. Raise your eyebrows for an upper harmony; open your mouth for richer energy and scored density. A normal blink does nothing. Close both eyes for about one second for one fill; reopen before another. Return to a relaxed neutral face to fade to silence. STOP pauses until you relax again. You can disable gestures in a custom preset; Fill is also available by touch.</string>
+    <string name="face_privacy">Camera and face measurements stay on this device. No microphone, identity recognition, emotion prediction or upload. Only when you press Record does the saved video contain your face. Expression controls are not stored as a biometric profile.</string>
+    <string name="face_permission">Face Music needs the camera only after you choose Start camera. Allow Camera, or open app settings if it was blocked. No microphone is needed.</string>
+    <string name="face_calibrate">Look at the camera · Relax your face</string>
+    <string name="face_silent">NEUTRAL · SILENT · Smile to play</string>
+    <string name="face_start_pending">Hold your deliberate smile…</string>
+    <string name="face_playing">PLAYING · Expression DJ</string>
+    <string name="face_lost">Face unavailable · Silent</string>
+    <string name="face_stopped">STOPPED · Relax face before smiling again</string>
+    <string name="face_model_failed">Face model could not load. Return and retry.</string>
+    <string name="face_no_music">No musical performance recorded. The silent video was not saved.</string>
+    <string name="face_customize">Customize preset</string>
+    <string name="face_my_presets">My presets</string>
+    <string name="face_my_recordings">My Face recordings</string>
+    <string name="face_export_wav">Export audio (WAV)</string>
+    <string name="face_custom_error">Custom preset could not be read or saved. Existing data was retained.</string>
+    <string name="face_custom_empty">Save your first custom copy from Customize preset.</string>
+    <string name="face_wav_saved">WAV saved</string>
+    <string name="face_save_copy">Save a copy</string>
+    <string name="face_stop_music">STOP music</string>
+    <string name="face_fill">Fill / transition</string>
+    <string name="face_name">Custom preset name</string>
+    <string name="face_tempo">Tempo (BPM)</string>
+    <string name="face_key">Key offset (semitones)</string>
+    <string name="face_low">Low</string>
+    <string name="face_normal">Normal</string>
+    <string name="face_high">High</string>
+    <string name="face_melody">Melody</string>
+    <string name="face_harmony">Harmony</string>
+    <string name="face_bass">Bass &amp; rhythm</string>
+    <string name="face_mute">Mute</string>
+    <string name="face_max_energy">Maximum energy</string>
+    <string name="face_variation">Variation intensity</string>
+    <string name="face_easy">Easy</string>
+    <string name="face_standard">Standard</string>
+    <string name="face_precise">Precise</string>
+    <string name="face_head">Head harmony</string>
+    <string name="face_brows">Brow lift</string>
+    <string name="face_mouth">Mouth energy</string>
+    <string name="face_eyes">Deliberate eye closure</string>
+    <string name="face_save_custom">Save as custom preset</string>
+    <string name="face_update_custom">Update my copy</string>
+    <string name="face_delete_custom">Delete only this custom preset? Factory arrangements are retained.</string>
+    <string name="face_delete_recording">Delete only this selected Face recording? This cannot be undone.</string>
+    <string name="face_select">Select</string>
+    <string name="face_edit">Edit</string>
+    <string name="face_theme_0">Floating arpeggios and warm responses</string>
+    <string name="face_theme_1">Four pulse dance groove and fill/drop</string>
+    <string name="face_theme_2">Bouncing hook and bright chorus</string>
+    <string name="face_theme_3">Falling piano phrases and space</string>
+    <string name="face_theme_4">Syncopated bass and offbeat riff</string>
+    <string name="face_theme_5">Rising ostinato and dramatic release</string>
+    <string name="face_theme_6">Soft offbeats and mellow fragments</string>
+    <string name="face_theme_7">Fast sixteenths and arcade stops</string>
+    <string name="face_theme_8">Three-beat sway and suspended answer</string>
+    <string name="face_theme_9">Quiet chimes and a spacious orbit</string>
+</resources>

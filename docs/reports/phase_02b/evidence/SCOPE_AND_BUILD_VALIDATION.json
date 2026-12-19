@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "jvm": {
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 46
+  },
+  "eightLocaleCatalogs18KeysEach": true,
+  "noNewPermissions": true,
+  "protectedCriticalFiles": [
+    "AGENTS.md",
+    "README.md",
+    "app/src/main/AndroidManifest.xml",
+    "app/src/main/java/com/kineticmusic/pendulum/data/Storage.kt",
+    "app/src/main/java/com/kineticmusic/pendulum/audio/AudioEngine.kt",
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/Music.kt",
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/KineticCatalog.kt",
+    "music/src/main/kotlin/com/kineticmusic/pendulum/music/InstrumentPrograms.kt",
+    "RUN_POCO_F5_PRO_KINETIC.ps1",
+    "build.gradle.kts",
+    "settings.gradle.kts",
+    "gradle.properties"
+  ],
+  "installedApkMatchesDeliveredSha256": "b5600fa94996a6fc8313929358891c6b3e3d988e4e484aaf6be719db1f0fe3e6",
+  "git": "NO_GIT_REPO"
+}

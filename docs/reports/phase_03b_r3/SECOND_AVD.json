@@ -1,0 +1,8 @@
+{
+  "avd": "EMULATOR_APINK",
+  "status": "WAIVED_BY_OWNER",
+  "ownerInstruction": "tidak usah 2 perbandingan avd kalau memang di poco sudah oke yaudah jangan terlalu strict begini",
+  "scope": "Stop second-AVD comparison; POCO results are the delivery acceptance evidence. Prior collected attempt retained outside DELTA only. Agent-started second AVD shut down without wiping data.",
+  "physicalDevice": "NOT_RUN_NOT_ATTACHED",
+  "highRefreshNative": "NOT_RUN_NO_HIGH_REFRESH_AVD"
+}

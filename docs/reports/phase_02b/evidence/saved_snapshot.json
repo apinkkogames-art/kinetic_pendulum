@@ -1,0 +1,54 @@
+{
+  "mode": "saved",
+  "renders": [],
+  "capabilities": {
+    "video": "c2.android.avc.encoder",
+    "audio": "c2.android.aac.encoder",
+    "bitrate": 3500000,
+    "mode": 1
+  },
+  "invalidFdFailureUnwindsCodecAndEgl": "IllegalArgumentException",
+  "wavCancelRetryAndReverseGate": true,
+  "result": {
+    "uri": "content:\/\/media\/external_primary\/video\/media\/141",
+    "bytes": 6791650,
+    "sha256": "2967841a6ba608ca02da69e590d5c3bda7a07bf9a4a342aeff4d7fe1d7ff369c",
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "trackCount": 2,
+    "selectedSeconds": 15,
+    "durationToleranceUs": 80000,
+    "tracks": [
+      {
+        "mime": "audio\/mp4a-latm",
+        "format": "{max-bitrate=192000, sample-rate=48000, track-id=1, durationUs=15021300, mime=audio\/mp4a-latm, profile=2, channel-count=2, bitrate=192000, language=```, aac-profile=2, max-input-size=690, csd-0=java.nio.HeapByteBuffer[pos=0 lim=2 cap=2]}",
+        "samples": 704,
+        "firstPtsUs": 0,
+        "lastPtsUs": 15000000,
+        "durationUs": 15021300,
+        "maxVideoCadenceErrorUs": null
+      },
+      {
+        "mime": "video\/avc",
+        "format": "{track-id=2, level=4096, mime=video\/avc, frame-count=450, profile=65536, language=```, color-standard=1, display-width=720, csd-1=java.nio.HeapByteBuffer[pos=0 lim=10 cap=10], color-transfer=3, durationUs=15000000, display-height=1280, width=720, color-range=2, max-input-size=29965, frame-rate=30, height=1280, csd-0=java.nio.HeapByteBuffer[pos=0 lim=22 cap=22]}",
+        "samples": 450,
+        "firstPtsUs": 0,
+        "lastPtsUs": 14966666,
+        "durationUs": 15000000,
+        "maxVideoCadenceErrorUs": 0
+      }
+    ],
+    "measuredDurationUs": 15021300,
+    "videoEncoder": "c2.android.avc.encoder",
+    "audioEncoder": "c2.android.aac.encoder",
+    "bitrate": 3500000,
+    "bitrateMode": 1,
+    "skippedPrimingPackets": 2,
+    "primingCompensationFrames": 2048,
+    "pcmPeak": 0.83587646484375,
+    "pcmRms": 0.24383175807499305
+  },
+  "sourceSavedIdSha256": "a19a120a7a4fc548d77379e9211a0df262b0f21ed0092d3f2f86ca6dc1100803",
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

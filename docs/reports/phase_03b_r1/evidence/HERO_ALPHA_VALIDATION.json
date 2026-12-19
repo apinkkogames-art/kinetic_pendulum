@@ -1,0 +1,17 @@
+{
+  "status": "PASS_REAL_ALPHA",
+  "mode": "RGBA",
+  "width": 1440,
+  "height": 960,
+  "alphaRange": [
+    0,
+    255
+  ],
+  "cornerAlpha": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "bytes": 163038
+}

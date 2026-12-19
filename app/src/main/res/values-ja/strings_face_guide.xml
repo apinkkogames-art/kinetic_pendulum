@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_guide_title_0">表情をリラックス</string>
+    <string name="face_guide_title_1">笑顔</string>
+    <string name="face_guide_title_2">頭を左・右へ</string>
+    <string name="face_guide_title_3">眉を上げる</string>
+    <string name="face_guide_title_4">口を開く</string>
+    <string name="face_guide_title_5">両目を閉じる</string>
+    <string name="face_guide_caption_0">無音。カメラを見て調整します。</string>
+    <string name="face_guide_caption_1">笑顔を保つとアレンジが始まり続きます。</string>
+    <string name="face_guide_caption_2">笑顔のまま。次の小節で和声が変わります。</string>
+    <string name="face_guide_caption_3">演奏中に高音の和声を加えます。</string>
+    <string name="face_guide_caption_4">エネルギーと音数を増やします。</string>
+    <string name="face_guide_caption_5">約1秒閉じるとフィル1回。その後開けます。</string>
+    <string name="face_blink_note">通常のまばたきでは変化しません。3回のまばたきは確認テストで、演奏操作ではありません。</string>
+    <string name="face_detailed_guide">詳しいガイド</string>
+</resources>

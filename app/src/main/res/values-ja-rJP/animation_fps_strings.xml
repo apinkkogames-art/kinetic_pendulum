@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Draft translation; native-language owner review pending. -->
+    <string name="animation_fps_title">アニメーションのフレームレート (FPS)</string>
+    <string name="animation_fps_auto">自動</string>
+    <string name="animation_fps_30">30 FPS</string>
+    <string name="animation_fps_60">60 FPS</string>
+    <string name="animation_fps_auto_description">自動（推奨）</string>
+    <string name="animation_fps_30_description">30 FPS（滑らかさ・省電力）</string>
+    <string name="animation_fps_60_description">60 FPS（高）</string>
+    <string name="animation_fps_hint">端末に合わせて滑らかさを調整します。動画出力は30 FPSのままです。</string>
+    <string name="animation_fps_target">目標 ~%1$.0f FPS</string>
+    <string name="animation_fps_auto_target">自動（推奨）· 目標 ~%1$.0f FPS</string>
+    <string name="animation_fps_measured">画面 %1$.0f Hz · GL描画 ~%2$.0f FPS</string>
+    <string name="animation_fps_measuring_display">画面 %1$.0f Hz · 測定中…</string>
+    <string name="animation_fps_measuring">測定中…</string>
+    <string name="animation_fps_reduced">60 FPSを維持できないため、~%1$.0f FPSに調整しています。</string>
+    <string name="animation_fps_limited">この端末ではフレーム出力が制限されています。</string>
+</resources>

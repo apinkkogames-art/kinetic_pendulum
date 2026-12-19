@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- R3: draft translations; native-speaker review pending. -->
+<resources>
+    <string name="audio_preferences">Audioeinstellungen</string>
+    <string name="privacy_policy">Datenschutzerklärung</string>
+    <string name="terms_service">Nutzungsbedingungen</string>
+    <string name="open_source_licenses">Open-Source-Lizenzen</string>
+    <string name="about_app">Über die App</string>
+    <string name="make_it_yours">Ganz nach dir.</string>
+    <string name="settings_intro">Ein Raum für deinen Klang.</string>
+    <string name="personalize">PERSONALISIEREN</string>
+    <string name="preferences_section">Einstellungen</string>
+    <string name="audio_section">Audio</string>
+    <string name="audio_preferences_summary">Klang und Lautstärke deiner Melodie</string>
+    <string name="support_community">Support &amp; Community</string>
+    <string name="share_friends">Mit Freunden teilen</string>
+    <string name="share_app_text">Ich mache mit Kinetic: Pendulum Music Musik aus Bewegung. Die Pendel-Musik-App funktioniert offline.</string>
+    <string name="rate_app">Bewerte uns</string>
+    <string name="store_unavailable">Verfügbar nach dem Start bei Google Play</string>
+    <string name="legal_information">Rechtliches &amp; Informationen</string>
+    <string name="share_unavailable">Auf diesem Gerät ist keine App zum Teilen verfügbar.</string>
+    <string name="current_melody">Aktuelle Melodie</string>
+    <string name="audio_open_melody">Öffne eine Melodie und gehe zu den Einstellungen, um ihre Lautstärke anzupassen. Klang, Grundton und Tonleiter findest du im Composer.</string>
+    <string name="app_version">Version %1$s</string>
+    <string name="alpha_info">Musik mit 20 modellierten Instrumenten, 19 Bewegungsmustern, bearbeitbaren Partituren und WAV- oder MP4-Export. Hand Music und Face Music verarbeiten Kamerabilder auf dem Gerät.</string>
+    <string name="expanded_player">ERWEITERTER PLAYER</string>
+    <string name="show_controls">Regler anzeigen</string>
+    <string name="expand_canvas">Ansicht erweitern</string>
+    <string name="home_hero_note">Finde den Rhythmus. Folge dem Licht.</string>
+    <string name="start_something">FINDE DEINEN ANFANG</string>
+    <string name="your_collection">DEINE SAMMLUNG</string>
+    <string name="rate_unavailable">Keine App zum Öffnen der Store-Seite verfügbar.</string>
+</resources>

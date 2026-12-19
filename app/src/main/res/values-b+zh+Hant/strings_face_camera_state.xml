@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_camera_ready">已就緒 · 微笑開始</string>
+    <string name="face_camera_preparing">正在準備相機…</string>
+</resources>

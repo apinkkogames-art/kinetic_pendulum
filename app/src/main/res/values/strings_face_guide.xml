@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_guide_title_0">Relaxed face</string>
+    <string name="face_guide_title_1">Smile</string>
+    <string name="face_guide_title_2">Head left / right</string>
+    <string name="face_guide_title_3">Raise eyebrows</string>
+    <string name="face_guide_title_4">Open mouth</string>
+    <string name="face_guide_title_5">Close both eyes</string>
+    <string name="face_guide_caption_0">Silent. Look at the camera to calibrate.</string>
+    <string name="face_guide_caption_1">Hold a smile to start and sustain the arrangement.</string>
+    <string name="face_guide_caption_2">Keep smiling. Harmony changes at the next bar.</string>
+    <string name="face_guide_caption_3">Add an upper harmony while music plays.</string>
+    <string name="face_guide_caption_4">Increase musical energy and note density.</string>
+    <string name="face_guide_caption_5">Hold about 1 second for one fill, then reopen.</string>
+    <string name="face_blink_note">Normal blinking does nothing. Three ordinary blinks are only a test, not a performance gesture.</string>
+    <string name="face_detailed_guide">Detailed guide</string>
+</resources>

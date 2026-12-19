@@ -1,0 +1,33 @@
+[
+  {
+    "widthDp": 360,
+    "fontScale": "1.0",
+    "status": "EXECUTED",
+    "noteUndoRedoDurationAndPhraseValidation": true,
+    "apkSha256": "e793004d964b201c40eecaba85d7e4578307ef2addd79e18df01d5fe94774f4e",
+    "resumedFinalNavigation": true,
+    "editorExecutionProof": "LAYOUT_DISCARD_TRANSITION_RETRY.log",
+    "scope": "Editor assertions and frames executed before retry; Settings/language/library completed on resume. Discard is checked in remaining cases."
+  },
+  {
+    "widthDp": 360,
+    "fontScale": "1.3",
+    "status": "EXECUTED",
+    "noteUndoRedoDurationAndPhraseValidation": true,
+    "apkSha256": "e793004d964b201c40eecaba85d7e4578307ef2addd79e18df01d5fe94774f4e"
+  },
+  {
+    "widthDp": 393,
+    "fontScale": "1.0",
+    "status": "EXECUTED",
+    "noteUndoRedoDurationAndPhraseValidation": true,
+    "apkSha256": "e793004d964b201c40eecaba85d7e4578307ef2addd79e18df01d5fe94774f4e"
+  },
+  {
+    "widthDp": 393,
+    "fontScale": "1.3",
+    "status": "EXECUTED",
+    "noteUndoRedoDurationAndPhraseValidation": true,
+    "apkSha256": "e793004d964b201c40eecaba85d7e4578307ef2addd79e18df01d5fe94774f4e"
+  }
+]

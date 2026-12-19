@@ -1,0 +1,24 @@
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.jks
+*.keystore
+**/google-services.json
+
+# Local build and QA outputs; keep source, production assets, and docs tracked.
+*.apk
+*.aab
+*.apks
+**/evidence_optional/
+__pycache__/
+*.pyc
+*.db
+
+# Machine-specific configuration and credentials.
+.env
+.env.*
+*.p12
+*.pfx
+*.pem

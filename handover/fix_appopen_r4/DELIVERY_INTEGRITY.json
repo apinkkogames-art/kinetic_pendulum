@@ -1,0 +1,52 @@
+{
+  "status": "PASS_DELIVERY_INTEGRITY",
+  "technical_aab": "PASS",
+  "runtime": "PARTIAL",
+  "owner_gate": "INTERNAL_TESTING_PENDING",
+  "artifacts": {
+    "aab": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\fix_appopen_r4\\Kinetic_Pendulum_Melody_2.4.8_40_RELEASE.aab",
+      "bytes": 54618020,
+      "sha256": "8f0465b7a2fd2d9076b652f693079b510ba5814d3c5bbca2940c8c5c45d40486"
+    },
+    "apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\fix_appopen_r4\\Kinetic_Pendulum_Melody_2.4.8_40_RELEASE.apk",
+      "bytes": 92783037,
+      "sha256": "af2a86da5d80fd92d7ef60ed38e86663a165a474bc1b537b3b3602467549bd77"
+    },
+    "qa_debug_apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\fix_appopen_r4\\Kinetic_Pendulum_Melody_2.4.8_40_QA.apk",
+      "bytes": 143131999,
+      "sha256": "d262f9de613b93371e263bba5a5d6f53c70d99f86c27db10c2641f9035cda99a"
+    },
+    "actual_aab_derived_apk": {
+      "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\fix_appopen_r4\\evidence_optional\\release40_from_aab.apk",
+      "bytes": 87992896,
+      "sha256": "301e09a6bf3b5ad11f98c2ee7dc9bc846309938b305c82521ed7722500e13a5e"
+    }
+  },
+  "delta": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\fix_appopen_r4\\Kinetic_2.4.8_40_LEAN_DELTA.zip",
+    "bytes": 106378,
+    "sha256": "45484c87f02cac23370bd120f022515dc8b26690696f565fb27c4e0c9e7bbac1"
+  },
+  "manifest": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\docs\\reports\\fix_appopen_r4\\DELTA_MANIFEST.csv",
+    "bytes": 4099,
+    "sha256": "fb8aad3b246ea11143789eec5359ad11389bfcabef0acc8ca029ab7e54b227bc"
+  },
+  "changes": {
+    "ADD": 14,
+    "MODIFY": 16,
+    "DELETE": 0
+  },
+  "zip_crc": "PASS",
+  "duplicate_and_traversal": "PASS",
+  "manifest_membership_and_hashes": "PASS",
+  "preserved_baseline_files": 3207,
+  "external_inputs_unchanged": true,
+  "previous_handovers_unchanged": true,
+  "git": "NO_GIT_REPO",
+  "git_operations": "NONE",
+  "play_uploaded": false
+}

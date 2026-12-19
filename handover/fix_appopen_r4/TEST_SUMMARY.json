@@ -1,0 +1,139 @@
+{
+  "app_Debug_jvm": {
+    "tests": 103,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "app_Release_jvm": {
+    "tests": 103,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "music_Debug_jvm": {
+    "tests": 137,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "actual_aab_api30_songs.txt": {
+    "mode": "release_smoke",
+    "run_label": "release_smoke_1795158714580",
+    "cases": [
+      {
+        "case": "actual_aab_android11_songs_detail",
+        "api": 30
+      }
+    ],
+    "installed_apk_sha256": "301e09a6bf3b5ad11f98c2ee7dc9bc846309938b305c82521ed7722500e13a5e",
+    "status": "PASS_EXECUTED_UI_ASSERTIONS"
+  },
+  "actual_aab_api30_hand.txt": {
+    "mode": "hand_only",
+    "run_label": "hand_only_1795158731261",
+    "cases": [
+      {
+        "case": "hand_camera",
+        "start_epoch_ms": 1795158746652,
+        "end_epoch_ms": 1795158777347,
+        "inference_status_observed": false,
+        "camera_frames_saved": false
+      }
+    ],
+    "installed_apk_sha256": "301e09a6bf3b5ad11f98c2ee7dc9bc846309938b305c82521ed7722500e13a5e",
+    "status": "FAIL",
+    "error": "java.lang.AssertionError: Camera/model readiness hand",
+    "visible_text": [
+      "Hand Music Studio",
+      "1 Hand \u00b7 C \u00b7 Major",
+      "How to play",
+      "Loading offline hand model\u2026",
+      "No chord \u00b7 silence",
+      "Either hand \u00b7 automatic chords",
+      "0 hands \u00b7 label confidence 0%",
+      "Sound & mode",
+      "Fullscreen",
+      "Switch camera",
+      "Play Chord",
+      "Release",
+      "Bank A \u00b7 I\u2013V",
+      "Bank B \u00b7 VI / VII / I / IV / V",
+      "Record",
+      "Music volume 70%"
+    ]
+  },
+  "optimized_appopen_lifecycle_retry.txt": {
+    "mode": "appopen_r4",
+    "run_label": "appopen_r4_1795156188683",
+    "cases": [
+      {
+        "case": "closed_reopened_entry_1",
+        "same_pid": 4476,
+        "entry": 7,
+        "sdk_impression": 1795156203025
+      },
+      {
+        "case": "closed_reopened_entry_2",
+        "same_pid": 4476,
+        "entry": 8,
+        "sdk_impression": 1795156213454
+      },
+      {
+        "case": "closed_reopened_entry_3",
+        "same_pid": 4476,
+        "entry": 9,
+        "sdk_impression": 1795156222735
+      },
+      {
+        "case": "background_return_no_ad",
+        "entry": 9
+      },
+      {
+        "case": "recreation_no_ad"
+      },
+      {
+        "case": "interrupted_loading_no_late_ad"
+      }
+    ],
+    "installed_apk_sha256": "811d0c00e09b205e5a3cb6f763ce7a87a4f7dec34718f1f7c1c71a54b8c32bbc",
+    "status": "PASS_EXECUTED_APP_OPEN_LIFECYCLE"
+  },
+  "final_api30_core.txt": {
+    "mode": "core",
+    "run_label": "core_1795157606636",
+    "cases": [],
+    "installed_apk_sha256": "608f8958af09570f25e76679704322c5c7c58d14768ad323bd8a612ac09e9ade",
+    "status": "FAIL",
+    "error": "java.lang.AssertionError: Pause"
+  },
+  "api30_songs_preview_retry.txt": {
+    "mode": "fix_compact",
+    "run_label": "fix_compact_1795157894730",
+    "cases": [],
+    "installed_apk_sha256": "608f8958af09570f25e76679704322c5c7c58d14768ad323bd8a612ac09e9ade",
+    "status": "FAIL",
+    "error": "java.lang.AssertionError: Pause song preview without Android API errors",
+    "visible_text": [
+      "Songs",
+      "Preview",
+      "Open",
+      "Lumen Garden",
+      "Ambient",
+      "Celesta",
+      "66 BPM \u00b7 4/4 \u00b7 0:43",
+      "Sparse celesta calls receive a distant, ringing answer.",
+      "Preview",
+      "Open",
+      "Paper Comet",
+      "Classic",
+      "Pizzicato Strings",
+      "108 BPM \u00b7 4/4 \u00b7 0:26",
+      "Clipped string phrases close with a decisive rhythmic cadence.",
+      "Preview",
+      "Open"
+    ]
+  },
+  "overall": "PARTIAL_LEGACY_HAND_AND_PLAYBACK_DEVICE_UAT_PENDING",
+  "owner_gate": "INTERNAL_TESTING_PENDING"
+}

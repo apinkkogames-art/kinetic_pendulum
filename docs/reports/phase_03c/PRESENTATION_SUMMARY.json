@@ -1,0 +1,176 @@
+{
+  "30": {
+    "traceSlices": {
+      "queueBuffer": {
+        "n": 242,
+        "p50Ms": 0.12100000003556488,
+        "p95Ms": 0.2540000000408327,
+        "p99Ms": 0.6089999999403517,
+        "maxMs": 1.5330000001085864
+      },
+      "dequeueBuffer": {
+        "n": 240,
+        "p50Ms": 30.060000000048603,
+        "p95Ms": 35.106000000041604,
+        "p99Ms": 36.632999999937965,
+        "maxMs": 36.730000000034124
+      },
+      "eglSwapBuffers": {
+        "n": 120,
+        "p50Ms": 30.72999999994863,
+        "p95Ms": 35.51900000002206,
+        "p99Ms": 37.09300000014082,
+        "maxMs": 39.43099999992228
+      },
+      "compositor present call wait": {
+        "n": 158,
+        "p50Ms": 2.2030000000086147,
+        "p95Ms": 6.116999999903783,
+        "p99Ms": 14.713000000028842,
+        "maxMs": 41.30399999985457
+      },
+      "onDrawFrame": {
+        "n": 120,
+        "p50Ms": 2.632000000176049,
+        "p95Ms": 4.363000000012107,
+        "p99Ms": 5.293000000165193,
+        "maxMs": 5.5370000000039
+      }
+    },
+    "surfacePresentationHistories": [
+      {
+        "file": "handover/phase_03c/evidence_optional/sf_30_latency_after_0.txt",
+        "validActualPresentTimestamps": 127,
+        "fps": 29.76353810073693,
+        "intervals": {
+          "n": 126,
+          "p50Ms": 33.180003,
+          "p95Ms": 39.504983,
+          "p99Ms": 45.644612,
+          "maxMs": 72.396051
+        }
+      },
+      {
+        "file": "handover/phase_03c/evidence_optional/sf_30_latency_after_1.txt",
+        "validActualPresentTimestamps": 0,
+        "fps": null,
+        "intervals": {
+          "n": 0,
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null
+        }
+      }
+    ]
+  },
+  "60": {
+    "traceSlices": {
+      "compositor present call wait": {
+        "n": 275,
+        "p50Ms": 2.058000000033644,
+        "p95Ms": 3.469999999879292,
+        "p99Ms": 26.66699999986122,
+        "maxMs": 49.41600000006474
+      },
+      "onDrawFrame": {
+        "n": 236,
+        "p50Ms": 2.146000000038839,
+        "p95Ms": 3.2559999999648426,
+        "p99Ms": 5.25300000003881,
+        "maxMs": 5.490000000008877
+      },
+      "queueBuffer": {
+        "n": 472,
+        "p50Ms": 0.1059999999597494,
+        "p95Ms": 0.2399999998488056,
+        "p99Ms": 0.41499999997540726,
+        "maxMs": 1.1299999998755084
+      },
+      "dequeueBuffer": {
+        "n": 470,
+        "p50Ms": 13.960999999881096,
+        "p95Ms": 16.664000000218948,
+        "p99Ms": 20.989000000099622,
+        "maxMs": 51.04099999994105
+      },
+      "eglSwapBuffers": {
+        "n": 235,
+        "p50Ms": 14.323000000104003,
+        "p95Ms": 17.092999999931635,
+        "p99Ms": 21.71900000007554,
+        "maxMs": 51.72400000014932
+      }
+    },
+    "surfacePresentationHistories": [
+      {
+        "file": "handover/phase_03c/evidence_optional/sf_60_latency_after_0.txt",
+        "validActualPresentTimestamps": 127,
+        "fps": 59.57930223419314,
+        "intervals": {
+          "n": 126,
+          "p50Ms": 16.628117,
+          "p95Ms": 20.341571,
+          "p99Ms": 22.717356,
+          "maxMs": 45.571904
+        }
+      },
+      {
+        "file": "handover/phase_03c/evidence_optional/sf_60_latency_after_1.txt",
+        "validActualPresentTimestamps": 0,
+        "fps": null,
+        "intervals": {
+          "n": 0,
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null
+        }
+      }
+    ]
+  },
+  "idle": {
+    "traceSlices": {
+      "compositor present call wait": {
+        "n": 2,
+        "p50Ms": 0.5329999999048596,
+        "p95Ms": 2.639000000044689,
+        "p99Ms": 2.639000000044689,
+        "maxMs": 2.639000000044689
+      }
+    },
+    "surfacePresentationHistories": [
+      {
+        "file": "handover/phase_03c/evidence_optional/sf_idle_latency_after_0.txt",
+        "validActualPresentTimestamps": 127,
+        "fps": null,
+        "intervals": {
+          "n": 126,
+          "p50Ms": 16.577903,
+          "p95Ms": 19.158358,
+          "p99Ms": 20.008241,
+          "maxMs": 20.940232
+        },
+        "retainedHistoryOnly": true,
+        "newActualPresentsDuringIdle": 0,
+        "note": "Intervals belong to retained playback history, not idle delivery; fps intentionally null."
+      },
+      {
+        "file": "handover/phase_03c/evidence_optional/sf_idle_latency_after_1.txt",
+        "validActualPresentTimestamps": 0,
+        "fps": null,
+        "intervals": {
+          "n": 0,
+          "p50Ms": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null
+        },
+        "retainedHistoryOnly": true,
+        "newActualPresentsDuringIdle": 0,
+        "note": "Intervals belong to retained playback history, not idle delivery; fps intentionally null."
+      }
+    ]
+  },
+  "semantics": "atrace sections are perturbed wall waits, not GPU execution time; SF second-column actualPresentTime only where supported, not photons. Empty histories are NOT MEASURED."
+}

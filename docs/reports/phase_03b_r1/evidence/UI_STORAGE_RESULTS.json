@@ -1,0 +1,20 @@
+{
+  "savedEditedEvent": [
+    0,
+    120,
+    72,
+    88,
+    0
+  ],
+  "savedAppRestartReopen": true,
+  "uiSaveAsNewUnique": true,
+  "scoreAndSettingsExact": true,
+  "createdIds": [
+    "c934e1f9-f6bf-4616-8906-9a5bf055a2c1",
+    "320ca786-a650-45d2-8c07-cd2ecd8ae24b"
+  ],
+  "ownedScoreSha256": "4bee99a1dddc60034582da663fe4b0971bf2c8a55ec791bae2b16586aae92af9",
+  "status": "PASS_EXECUTED_UI_STORAGE_OWNER_UAT_PENDING",
+  "isolatedQaRowsRemoved": 2,
+  "noOwnedQaRowsRemain": true
+}

@@ -1,0 +1,10 @@
+{
+  "signal": "1kHz sine, peak input0.75, 48kHz, 4800 samples, harmonics2..9; output-stage only",
+  "baselineThdPercent": 4.118825483271457,
+  "postIdealDoubleThdPercent": 4.592596493409511e-13,
+  "postFloatTestLimitPercent": 0.0001,
+  "baselineFundamentalPeak": 0.6081529243920918,
+  "postFundamentalPeak": 0.600000000000001,
+  "intentionalDifference": "Linear 0.80 gain up to output0.80; soft guard above that, ceiling0.92. Not a transparent lookahead limiter; overload distortion remains possible.",
+  "timing": "No added lookahead/delay/state; same stage used in live/WAV/MP4"
+}

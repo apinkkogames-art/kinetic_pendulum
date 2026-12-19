@@ -1,0 +1,7 @@
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell input tap 1206 156
+adb -s emulator-5554 shell uiautomator dump /sdcard/kinetic_03a_window.xml
+adb -s emulator-5554 shell cat /sdcard/kinetic_03a_window.xml

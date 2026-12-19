@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mixer_mode">楽器モード</string>
+    <string name="mixer_single">単一</string>
+    <string name="mixer_layered">レイヤー</string>
+    <string name="mixer_single_hint">1つの楽器ですべての音符と和音を演奏します。</string>
+    <string name="mixer_melody">メロディー</string>
+    <string name="mixer_harmony">ハーモニー</string>
+    <string name="mixer_atmosphere">アンビエンス</string>
+    <string name="mixer_layer_name">%1$d · %2$s</string>
+    <string name="mixer_program_description">%1$sの楽器</string>
+    <string name="mixer_layer_volume">レイヤー音量</string>
+    <string name="mixer_volume_description">%1$sの音量</string>
+    <string name="mixer_mute">ミュート</string>
+    <string name="mixer_solo">ソロ</string>
+    <string name="mixer_mute_description">%1$sをミュート</string>
+    <string name="mixer_solo_description">%1$sをソロ</string>
+    <string name="mixer_silent">すべてのレイヤーが無音です。ミュート、ソロ、音量を確認してください。</string>
+    <string name="mixer_solo_hint">ソロのレイヤーだけを演奏します。ミュートが優先されます。</string>
+    <string name="mixer_procedural_hint">ボールの割り当て：(1, 4, 7, 10)、(2, 5, 8, 11)、(3, 6, 9, 12)。</string>
+    <string name="mixer_score_hint">楽譜のレイヤー1〜3は対応するミキサーの楽器を使います。</string>
+    <string name="mixer_editor_layer">レイヤー%1$d · %2$s · %3$s</string>
+</resources>

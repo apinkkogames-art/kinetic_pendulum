@@ -1,0 +1,96 @@
+{
+  "specs": [
+    {
+      "slug": "make_motion_musical",
+      "headline": [
+        "Make motion",
+        "musical."
+      ],
+      "category": "MUSIC IN MOTION",
+      "support": "Create a melody. Watch it come alive.",
+      "capture": "composer"
+    },
+    {
+      "slug": "explore_motion_styles",
+      "headline": [
+        "See every",
+        "rhythm."
+      ],
+      "category": "19 ORIGINAL MOTION PATTERNS",
+      "support": "Pendulums, spirals, orbits. Find your flow.",
+      "capture": "motion_styles"
+    },
+    {
+      "slug": "find_your_sound",
+      "headline": [
+        "Find your",
+        "sound."
+      ],
+      "category": "20 MODELED INSTRUMENTS",
+      "support": "From delicate keys to resonant strings.",
+      "capture": "instruments"
+    },
+    {
+      "slug": "layer_your_melody",
+      "headline": [
+        "Give melodies",
+        "more depth."
+      ],
+      "category": "THREE MUSICAL LAYERS",
+      "support": "Melody, Harmony & Atmosphere.",
+      "capture": "layer_mixer",
+      "size": 91
+    },
+    {
+      "slug": "play_with_hand_gestures",
+      "headline": [
+        "Your hands.",
+        "Your music."
+      ],
+      "category": "HAND MUSIC",
+      "support": "Explore camera-based gesture control.",
+      "capture": "hand_fullscreen",
+      "camera": "hand"
+    },
+    {
+      "slug": "play_through_expression",
+      "headline": [
+        "Play through",
+        "expression."
+      ],
+      "category": "FACE MUSIC",
+      "support": "Turn facial movements into musical ideas.",
+      "capture": "face_fullscreen",
+      "camera": "face",
+      "size": 96
+    },
+    {
+      "slug": "export_audio_and_video",
+      "headline": [
+        "Create it.",
+        "Share it."
+      ],
+      "category": "WAV AUDIO & MP4 VIDEO",
+      "support": "Take your sound and motion further.",
+      "capture": "export"
+    },
+    {
+      "slug": "save_every_spark",
+      "headline": [
+        "Keep every",
+        "spark."
+      ],
+      "category": "YOUR PERSONAL COLLECTION",
+      "support": "Save. Reopen. Create again.",
+      "capture": "saved_creations"
+    }
+  ],
+  "viewport": [
+    0,
+    124,
+    1220,
+    2570
+  ],
+  "numbering": "No slide counters or 01/08\u201308/08",
+  "camera": "Synthetic subjects with real native controls; preview suppressed for privacy"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS for content/resources/evidence consistency; owner UAT pending",
+  "newStrings": 30,
+  "catalogs": 8,
+  "runtimeWebpBytes": 43258,
+  "runtimeArtifactLicenseRecords": 101,
+  "mainNativePasses": 20,
+  "layoutMatrixCaptures": 18,
+  "jvmTestsExecuted": 7,
+  "requiredEvidence": [
+    "home_393",
+    "templates_393",
+    "creations_393",
+    "settings_top_393",
+    "composer_normal_393",
+    "composer_expanded_393",
+    "save_dialog_393"
+  ],
+  "actualAudioSeconds": 6.007770833333334,
+  "actualAudioRmsDbfs": -12.52959487801869,
+  "actualAudioPeakDbfs": -2.6682974448157513,
+  "audioClippingSamples": 0
+}

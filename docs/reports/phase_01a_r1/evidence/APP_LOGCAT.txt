@@ -1,0 +1,15 @@
+--------- beginning of main
+11-12 15:03:28.141  5486  5538 I PendulumAudio: PCM started sampleRate=48000 buffer=4800 base=0
+11-12 15:04:31.709  5486  5538 I PendulumAudio: PCM started sampleRate=48000 buffer=4800 base=2716735
+11-12 15:10:35.381  6998  7071 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=0
+11-12 15:10:50.914  6998  7071 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=408000
+11-12 15:14:19.848  7687  7736 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=0
+11-12 15:14:40.945  7687  7736 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=0
+11-12 15:15:04.458  7687  7736 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=0
+11-12 15:15:28.003  7687  7736 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=0
+11-12 15:15:51.152  9122  9150 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=0
+11-12 15:20:03.532  9122  9150 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=0
+11-12 15:27:00.258 10704 10729 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=0
+11-12 15:29:59.438 11131 11191 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=0
+11-12 15:30:06.866 11131 11191 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=134912
+11-12 15:30:16.397 11131 11191 I PendulumAudio: PCM started sampleRate=48000 buffer=9600 base=262208

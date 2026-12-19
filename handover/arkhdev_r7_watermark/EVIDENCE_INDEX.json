@@ -1,0 +1,107 @@
+[
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/apk_certificate.txt",
+    "bytes": 624,
+    "sha256": "df9695377f3415885440871d9d689d4af05afddb87928b59cc86b6c16fbfde65"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/before_watermark_native.png",
+    "bytes": 22197,
+    "sha256": "1c0ec09d3de6e5760c74a091b2d75b4c0571ade487677d1a4f98fa16ae5bf2c5"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/build.log",
+    "bytes": 15576,
+    "sha256": "cafcd69ee607db33adae0a970436b3cfcececf1e1a1059099218e290873c0a7e"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/build_final.log",
+    "bytes": 17014,
+    "sha256": "a25b7e5beef2e8ea520115f24233fada48458eed193b22881a76297dd66a9e17"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native_after.txt",
+    "bytes": 4888,
+    "sha256": "15c737c69550d0e915aa397874d455395d5074342a694be1c042352696960e04"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native_before.txt",
+    "bytes": 326,
+    "sha256": "b66bc5c47f94bd0c6d605a4a01eb012147eb8cfdd6e00c9ba8abec78b4014435"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/R7_WATERMARK_BEFORE_AFTER.png",
+    "bytes": 45585,
+    "sha256": "5844c06f4f5d659db73d05d8d73a5ab585ead61216e054321024f35a70540354"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/source_before.json",
+    "bytes": 118163,
+    "sha256": "f810102914a88675a5286566b656fbdc43a9f3a341632f78960ae9653501a9a6"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/after_watermark_native.png",
+    "bytes": 29769,
+    "sha256": "65f3a31b1c56a6e300fece3b31f2c6cfa5ba7f415b155940fc9b1662fe7f727f"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/before_result.json",
+    "bytes": 130,
+    "sha256": "dadee6c7fbf7466b75d188e75e1bb06a536463703bcb073bd86354ef1f571755"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/before_watermark_native.png",
+    "bytes": 22197,
+    "sha256": "1c0ec09d3de6e5760c74a091b2d75b4c0571ade487677d1a4f98fa16ae5bf2c5"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/canvas_black_720.png",
+    "bytes": 12241,
+    "sha256": "1370f6a86b546b61940ac867c602ca1c49e0f4c343c990512af5d305a30ae49b"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/canvas_bright_720.png",
+    "bytes": 12939,
+    "sha256": "7dceaf2a4aa97bb18a25aea9a6a24b9c6a5b4e51bc5a0af69ce6920ab0b04938"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/composer_watermark_3s.mp4",
+    "bytes": 1360702,
+    "sha256": "c18f1130c44b89e90345499131bedd564b7df5c7bca7241e193d22bc49b6ff48"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/encoded_frame_0.png",
+    "bytes": 114947,
+    "sha256": "3c6b678084e9070c192827546a6e16d6521146ee608ee914f0b5e0a0807c707e"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/encoded_frame_1.png",
+    "bytes": 205492,
+    "sha256": "4ce8e416790fe0a10a180b04738d7a2a9ccaa65cbb869e04fca1469b64e27cb7"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/encoded_frame_2.png",
+    "bytes": 202149,
+    "sha256": "f81df91b19adf59b4b638216cd5f86baba6f2b5e542c2f9b849c72e3cae9f24d"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/encoded_watermark_0.png",
+    "bytes": 9489,
+    "sha256": "123f8e70b13bdbbc6009b80aea8d02090cfca9d292fac81bcf7c26812faa95a3"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/encoded_watermark_1.png",
+    "bytes": 9594,
+    "sha256": "a08379bb27d04ebf9d2c50e6654bd66952e8095e9c00eeed2519172a20deae7c"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/encoded_watermark_2.png",
+    "bytes": 9707,
+    "sha256": "c1be156690698148cdf33c5b6e1c4325372da203c019b478302695084a1562c4"
+  },
+  {
+    "path": "handover/arkhdev_r7_watermark/evidence_optional/native/result.json",
+    "bytes": 3635,
+    "sha256": "61fbe3f42ef9e7cf597cd7df9832b30034c767d7478e5a6e975454507f17026f"
+  }
+]

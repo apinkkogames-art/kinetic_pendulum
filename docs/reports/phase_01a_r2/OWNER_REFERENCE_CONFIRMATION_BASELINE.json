@@ -1,0 +1,138 @@
+{
+  "phase": "01A-R2 documentation follow-up",
+  "ownerDecision": "Ya, perubahan saya; pertahankan",
+  "date": "2026-11-12 Asia/Jakarta",
+  "git": "NO_GIT_REPO",
+  "before": [
+    {
+      "path": "docs/reports/phase_01a_r2/CONCURRENT_REFERENCE_CHANGES.json",
+      "bytes": 9062,
+      "sha256": "9b5a5f9e1b4b6e17d19af251404c881b489cac250655b2e4edfda672745633bc"
+    },
+    {
+      "path": "docs/reports/phase_01a_r2/01_PHASE_01A_R2_OWNER_UAT_REMEDIATION_REPORT.md",
+      "bytes": 10222,
+      "sha256": "22e616629a1064039dc4d244d81cfa3d739cee4d25b2d1c2460762bbe12a2a54"
+    },
+    {
+      "path": "docs/reports/phase_01a_r2/03_BUILD_AND_NATIVE_SMOKE_RESULTS.md",
+      "bytes": 10246,
+      "sha256": "5095add5f3defefe44eb2030bcfb257ab7620a28824e974c2161c91ded80432f"
+    },
+    {
+      "path": "docs/reports/phase_01a_r2/05_NEXT_PHASE_GATE.md",
+      "bytes": 2724,
+      "sha256": "3573e6308b63cdeaa86de3effe93f255fd02b4e8a9c6d30fb64bfa9e725193c1"
+    },
+    {
+      "path": "docs/reports/phase_01a_r2/package_delta.py",
+      "bytes": 7414,
+      "sha256": "23750a1c61be5c5773996739be6036074be0528182855261d3964ddbdeac6950"
+    },
+    {
+      "path": "docs/reports/phase_01a_r2/DELTA_MANIFEST.csv",
+      "bytes": 36506,
+      "sha256": "f4344989e06153f9118d55c376269fbf28347dc7b66ef7f3d121e3538a34ad55"
+    },
+    {
+      "path": "docs/reports/phase_01a_r2/PROTECTED_HASH_COMPARISON.csv",
+      "bytes": 91273,
+      "sha256": "cd83097a8558253cef8a06a234a6a047642c44b9fa8351d25f20399208c53cc5"
+    },
+    {
+      "path": "handover/phase_01a_r2/DELIVERY_INTEGRITY.json",
+      "bytes": 1544,
+      "sha256": "8132be3ef9fdbd78e80c1f3de76befd718823d29840e5d315b5faed771b8df63"
+    },
+    {
+      "path": "handover/phase_01a_r2/PHASE_01A_R2_LIVE_AUDIO_PREMIUM_UX_DELTA.zip",
+      "bytes": 18395423,
+      "sha256": "4424f793543ce98608cd0e09e2732f21b45bf04f8b8bf13bc9ec15fb6b9c6ce9"
+    },
+    {
+      "path": "handover/phase_01a_r2/Kinetic_Music_Pendulum_01A_R2_debug.apk",
+      "bytes": 35976201,
+      "sha256": "4a9f39b1134170dd6b6c35566f3ec65599ae7e7f49576ce12a10ba3e613ff034"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "bytes": 1650,
+      "sha256": "f628c554b0b1f6dd790995bc344525d32a9c3e84cd9e6fbb4779c9b748ffc983"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/audio/AudioEngine.kt",
+      "bytes": 9286,
+      "sha256": "0a0793b69a19f175861e6eb275650aa84cabae5ce4f14798383623a11fc30bc6"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/data/Storage.kt",
+      "bytes": 3598,
+      "sha256": "6bc7c69152faca1f993bd5bc70389699cc0609a8e4b7a5abf1a810ac07a3c95f"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/gl/PendulumSurface.kt",
+      "bytes": 5143,
+      "sha256": "25d9264e7936a587dc2a5e6bf709dcb0e96506cf7095111b6e58acce5e9cacb6"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt",
+      "bytes": 33495,
+      "sha256": "75efb34fd9f222f303cafbb84f38f9050a2cbaa67df66854ba6a91a4e623a41c"
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/ui/PendulumViewModel.kt",
+      "bytes": 6478,
+      "sha256": "3caaaea2bbb4c2d98432bc46b2b1f1e977b26cf4a77a49cbaa10a22bd6595d02"
+    },
+    {
+      "path": "app/src/main/res/values-b+zh+Hant/strings.xml",
+      "bytes": 5959,
+      "sha256": "61da32f2034c82cc8e50ca0af2e54cde73a0a0f6c5d0ecbcdf3b8c3f5691242e"
+    },
+    {
+      "path": "app/src/main/res/values-de-rDE/strings.xml",
+      "bytes": 6515,
+      "sha256": "8a9eb7f98dfce7ace0dd914db01bc68427361a95b9cf5365b3a7aa83ec090119"
+    },
+    {
+      "path": "app/src/main/res/values-es-rES/strings.xml",
+      "bytes": 6475,
+      "sha256": "e83881e69b849d020e9b0f13c5ec5ae01b42aadff73b52d98717c24ce5721e27"
+    },
+    {
+      "path": "app/src/main/res/values-fr-rFR/strings.xml",
+      "bytes": 6664,
+      "sha256": "0f33e0538398795fc44a8599d640d20b3bda732a341d272154d380b0a85fdc0b"
+    },
+    {
+      "path": "app/src/main/res/values-ja-rJP/strings.xml",
+      "bytes": 6939,
+      "sha256": "308fcf755117f8e4c18b4b030bf7d94212ce0f9e0cd9b3591ee81f9d8a5a9292"
+    },
+    {
+      "path": "app/src/main/res/values-ko-rKR/strings.xml",
+      "bytes": 6645,
+      "sha256": "5e1e3aa3f4f162d999cb2e166c99b25dbfd1e7dce20e9977f3ed60ee8e4d9b38"
+    },
+    {
+      "path": "app/src/main/res/values-pt-rBR/strings.xml",
+      "bytes": 6511,
+      "sha256": "3e2ec482a36a5e3687956f01616b87b1d07d6cd5255b09b35f48027ea4c89a43"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "bytes": 8121,
+      "sha256": "a5ea47618f80b964d27d32ac00ac4271a95e91691c88382f720e962f87ed152e"
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/Music.kt",
+      "bytes": 13170,
+      "sha256": "1b0715a759a61ad7bcc6531af24a0f0fce4502941fc4cc88cee2ea573b971a71"
+    },
+    {
+      "path": "music/src/test/kotlin/com/kineticmusic/pendulum/music/RemediationTest.kt",
+      "bytes": 4912,
+      "sha256": "18370cbb301b1573cf5f8151806d64789dab6c1583971ef236232d1dce9724d8"
+    }
+  ]
+}

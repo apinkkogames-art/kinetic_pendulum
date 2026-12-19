@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kineticmusic.pendulum.music.VideoTimelineTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-12T22:52:33.689Z" hostname="APINKKO" time="2.207">
+  <properties/>
+  <testcase name="sharedGateRejectsOtherFormatWithoutReleasingOwner" classname="com.kineticmusic.pendulum.music.VideoTimelineTest" time="0.0"/>
+  <testcase name="allDurationsHaveExactCadenceAndCommonOrigin" classname="com.kineticmusic.pendulum.music.VideoTimelineTest" time="0.001"/>
+  <testcase name="developmentPcmPathPreservesProductionWavPayload" classname="com.kineticmusic.pendulum.music.VideoTimelineTest" time="2.206"/>
+  <testcase name="snapshotAndAllPatternsShareTheSameEventOrigin" classname="com.kineticmusic.pendulum.music.VideoTimelineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

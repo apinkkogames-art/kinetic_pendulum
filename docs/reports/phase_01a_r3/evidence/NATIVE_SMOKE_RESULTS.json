@@ -1,0 +1,34 @@
+{
+  "Home opens": "PASS",
+  "Templates opens": "PASS",
+  "Composer starts playback": "PASS",
+  "Expanded retains playback and hides tabs": "PASS",
+  "Back restores controls before leaving": "PASS",
+  "Sound selector selects": "PASS",
+  "Save produces library row": "PASS",
+  "Reopen preserves sound and audio setting": "PASS",
+  "Rename writes real Room row": "PASS",
+  "Delete cancellation retains row": "PASS",
+  "German recreation retains composition": "PASS",
+  "Japanese recreation retains composition": "PASS",
+  "Onboarding replay returns to Settings": "PASS",
+  "Android sharesheet opens": "PASS",
+  "Privacy is clearly a draft": "PASS",
+  "Real packaged notices open": "PASS",
+  "Current build version displayed": "PASS",
+  "Unsaved keep editing works": "PASS",
+  "Save survives process restart": "PASS",
+  "All prior Room rows unchanged": "PASS",
+  "retainedR3TestRows": [
+    [
+      "d4e27365-ccf1-4b6c-83c1-74d1cc64d6c4",
+      "R3_Premium_UX_Reviewed",
+      1,
+      1794482848825,
+      1794482878416,
+      "{\"schemaVersion\":1,\"balls\":8,\"bpm\":84,\"delta\":16,\"root\":9,\"scale\":\"MINOR_PENTATONIC\",\"timbre\":\"KALIMBA\",\"intensity\":70,\"masterVolume\":71}"
+    ]
+  ],
+  "baselineRowCount": 3,
+  "afterRowCount": 4
+}

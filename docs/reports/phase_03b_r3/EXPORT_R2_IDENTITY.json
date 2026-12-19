@@ -1,0 +1,90 @@
+{
+  "edited_30s.wav": {
+    "beforeSha256": "3a062b5e57c805c2fe3ffa24944156ab371b7f6a5109d34c13becc0077d627a4",
+    "afterSha256": "3a062b5e57c805c2fe3ffa24944156ab371b7f6a5109d34c13becc0077d627a4",
+    "byteIdentical": true
+  },
+  "edited_15s.mp4": {
+    "beforeSha256": "b5d541a1ed1099254cb7196f3b104f374b198d2f77fc97789c955c6781c195f9",
+    "afterSha256": "ec55fcd0d24f64c543275c42c53d53776a795657c59ea8d1c49350a7396eea6e",
+    "byteIdentical": false,
+    "topLevelAtoms": {
+      "before": [
+        {
+          "type": "ftyp",
+          "bytes": 24,
+          "sha256": "6987be2e9eb266583c68d96d9da7d368e9b2f1bda0eb1a4b0cf74d8becd1db9b"
+        },
+        {
+          "type": "free",
+          "bytes": 3192,
+          "sha256": "66cef12769154f40deccbf51b813c4f0edf9778d408f41a188b1c4f1881eedc9"
+        },
+        {
+          "type": "mdat",
+          "bytes": 6759727,
+          "sha256": "ed3800f0e50ed75263509d28cceb4760198de5cd3a6bbecfc20da0d25b08a1b2"
+        },
+        {
+          "type": "moov",
+          "bytes": 6169,
+          "sha256": "29d3ccacf7cf6d2e370c56c9240ab33db01e9d725ec9baa66bd657d6c0fa6809"
+        }
+      ],
+      "after": [
+        {
+          "type": "ftyp",
+          "bytes": 24,
+          "sha256": "6987be2e9eb266583c68d96d9da7d368e9b2f1bda0eb1a4b0cf74d8becd1db9b"
+        },
+        {
+          "type": "free",
+          "bytes": 3192,
+          "sha256": "66cef12769154f40deccbf51b813c4f0edf9778d408f41a188b1c4f1881eedc9"
+        },
+        {
+          "type": "mdat",
+          "bytes": 6759727,
+          "sha256": "0ae82962da2bd63038c339ef7666f848d5b86f73541838e98785e59c7c16428b"
+        },
+        {
+          "type": "moov",
+          "bytes": 6169,
+          "sha256": "359330c538d6ea2e74c8f5bedb360b66f1fab0697695a48ddba7ac940f181522"
+        }
+      ]
+    },
+    "mdatIdentical": false,
+    "differentBytes": 193586,
+    "interpretation": "Whole-container identity is checked separately from encoded media payload. No export/DSP source change was made.",
+    "tracksBefore": {
+      "soun": {
+        "samples": 704,
+        "bytes": 360448,
+        "orderedEncodedSamplesSha256": "dd4d471b82d16a357ec21afb32da91c93587edb54ad037ab32bffe7acddf11f9",
+        "sampleTimingSha256": "7eec9daa6188c5615c6e3a23699d49ef6b75303c3dced7cc02b9f2bbab89f81e"
+      },
+      "vide": {
+        "samples": 450,
+        "bytes": 6399263,
+        "orderedEncodedSamplesSha256": "2695a378a325883151951d3d9c72a11dc29fd6aa2ab4b30c6e6277841ae26682",
+        "sampleTimingSha256": "a125353f6b4f16a740d32e3d5034a68196a6ce99b2151372997153b8ed840245"
+      }
+    },
+    "tracksAfter": {
+      "soun": {
+        "samples": 704,
+        "bytes": 360448,
+        "orderedEncodedSamplesSha256": "dd4d471b82d16a357ec21afb32da91c93587edb54ad037ab32bffe7acddf11f9",
+        "sampleTimingSha256": "7eec9daa6188c5615c6e3a23699d49ef6b75303c3dced7cc02b9f2bbab89f81e"
+      },
+      "vide": {
+        "samples": 450,
+        "bytes": 6399263,
+        "orderedEncodedSamplesSha256": "2695a378a325883151951d3d9c72a11dc29fd6aa2ab4b30c6e6277841ae26682",
+        "sampleTimingSha256": "a125353f6b4f16a740d32e3d5034a68196a6ce99b2151372997153b8ed840245"
+      }
+    },
+    "orderedTrackPayloadsAndTimingsEqual": true
+  }
+}

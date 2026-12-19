@@ -1,0 +1,37 @@
+{
+  "result": "PASS for automated smoke; owner UAT PENDING",
+  "checks": [
+    "four actual emulator PCM captures",
+    "three slow held drags",
+    "eight rapid BPM drags",
+    "paused Balls drag",
+    "pause/resume",
+    "background pauses",
+    "three alternate templates"
+  ],
+  "appPid": "9984",
+  "finalTexts": [
+    "Back",
+    "Cyan Constellation",
+    "Save",
+    "Settings",
+    "Balls: 12 \u00b7 96 BPM \u00b7 \u0394 1/8",
+    "Unsaved changes",
+    "Resume",
+    "Reset",
+    "Simple",
+    "Sound",
+    "Visual",
+    "Balls",
+    "12",
+    "Balls",
+    "BPM",
+    "96",
+    "BPM",
+    "Tempo delta (1/X)",
+    "1/8",
+    "Tempo delta (1/X)",
+    "Root key",
+    "\u2304"
+  ]
+}

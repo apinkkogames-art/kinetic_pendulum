@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kineticmusic.pendulum.music.RemediationTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-12T22:52:31.112Z" hostname="APINKKO" time="2.28">
+  <properties/>
+  <testcase name="legacyFieldsRemainReadable" classname="com.kineticmusic.pendulum.music.RemediationTest" time="0.003"/>
+  <testcase name="livePcmRemainsFiniteAcrossRapidEditsAndResume" classname="com.kineticmusic.pendulum.music.RemediationTest" time="0.094"/>
+  <testcase name="continuousPhaseAndHalfOpenLiveBoundary" classname="com.kineticmusic.pendulum.music.RemediationTest" time="0.001"/>
+  <testcase name="fourTemplatesHaveAudibleHeadroomAndDistinctPrograms" classname="com.kineticmusic.pendulum.music.RemediationTest" time="2.182"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

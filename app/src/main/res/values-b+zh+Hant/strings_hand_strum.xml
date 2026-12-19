@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_ready_quiet">就緒 · 更換手勢</string>
+    <string name="hand_strum_attack">演奏中</string>
+    <string name="hand_released">已釋放</string>
+    <string name="hand_play_chord">播放和弦</string>
+    <string name="hand_release_chord">停止發聲</string>
+    <string name="hand_one_role_r3">任一隻手 · 自動和弦</string>
+    <string name="hand_two_roles_r3">左手 · 和弦 / 右手 · 表情控制</string>
+    <string name="hand_motion_hint">1–4 根手指：演奏／切換和弦\n握拳：和弦 5 · 張開五指：停止\n不需按鈕或向下揮動</string>
+    <string name="hand_guide_r3">短暫保持 1–4 根手指即可自動演奏。保持手勢可延音，改變手指數量即可順暢切換和弦，不需 Play Chord 或向下揮動。\n\n張開五指即停止。先張開手掌再握拳可演奏和弦 5。進入畫面時已握拳會保持靜音，直到重新張開再握拳。\n\n單手模式可用任一隻手。雙手模式由左手演奏和弦，右手控制音量與明亮度。左手單獨可演奏，右手單獨不會觸發和弦。\n\nPlay Chord 是輔助按鈕。Release 後更換手勢即可恢復。錄影包含相機、骨架與合成音，不使用麥克風。</string>
+    <string name="hand_open_stop">張開手掌・停止</string>
+    <string name="hand_fist_five">握拳・5</string>
+    <string name="hand_touch_hint">手勢會自動演奏。Play Chord 為輔助按鈕。Release 後請更換手勢。</string>
+    <string name="hand_chord_row">%1$s → %2$s · %3$s</string>
+    <string name="hand_full_stage">全螢幕</string>
+    <string name="hand_show_controls">顯示控制項</string>
+    <string name="hand_backing_title">和聲伴奏</string>
+    <string name="hand_backing_hint">可選功能，從下一個實際演奏的和弦開始。跟隨相同調性與和聲；張開手掌或停止會同時停止兩者。音量為手勢主音的比例。預覽會試聽混音。</string>
+    <string name="hand_backing_pad">襯底</string>
+    <string name="hand_backing_pulse">脈衝</string>
+    <string name="hand_backing_arp">琶音</string>
+    <string name="hand_backing_level">伴奏・手勢音量的 %1$d%%</string>
+    <string name="hand_backing_volume">伴奏音量</string>
+    <string name="hand_backing_bpm">速度・%1$d BPM</string>
+    <string name="hand_backing_tempo">伴奏速度</string>
+    <string name="hand_backing_register">音域</string>
+    <string name="hand_backing_low">低音 −2</string>
+    <string name="hand_backing_warm">溫暖 −1</string>
+    <string name="hand_backing_same">相同</string>
+    <string name="hand_backing_brightness">伴奏明亮度</string>
+    <string name="hand_backing_instrument">伴奏樂器</string>
+    <string name="hand_gallery_open">我的錄影</string>
+    <string name="hand_gallery_actions">錄影選項</string>
+    <string name="hand_delete_title">刪除錄影？</string>
+    <string name="hand_delete_body">要從此裝置刪除 %1$s 嗎？此操作無法復原。</string>
+    <string name="hand_delete_failed">無法刪除此錄影。所選位置可能不允許刪除。</string>
+</resources>

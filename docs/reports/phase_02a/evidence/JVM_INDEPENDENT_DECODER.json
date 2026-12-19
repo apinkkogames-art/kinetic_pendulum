@@ -1,0 +1,190 @@
+{
+  "durations": [
+    {
+      "file": "silent_120s.wav",
+      "bytes": 23040044,
+      "sha256": "3847c20f84388056b5808edea7167bc8e95e365954d44e4e245c2e316df4c71e",
+      "durationSeconds": 120.0,
+      "frames": 5760000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.0,
+      "rms": 0.0,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.0
+        },
+        "middle": {
+          "frame": 2880000,
+          "rms": 0.0
+        },
+        "end": {
+          "frame": 5712000,
+          "rms": 0.0
+        }
+      },
+      "decoder": "Python wave + struct + array"
+    },
+    {
+      "file": "silent_15s.wav",
+      "bytes": 2880044,
+      "sha256": "26bc0f4f3e8cb306f89fbc4d201baf9cb49f929c7b5ae0c0e164587dda07e81b",
+      "durationSeconds": 15.0,
+      "frames": 720000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.0,
+      "rms": 0.0,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.0
+        },
+        "middle": {
+          "frame": 360000,
+          "rms": 0.0
+        },
+        "end": {
+          "frame": 672000,
+          "rms": 0.0
+        }
+      },
+      "decoder": "Python wave + struct + array"
+    },
+    {
+      "file": "silent_30s.wav",
+      "bytes": 5760044,
+      "sha256": "17e181b8c513a37f62fadcaa1dd973b02769d1a2d0ed999a5317bdf34076b8b3",
+      "durationSeconds": 30.0,
+      "frames": 1440000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.0,
+      "rms": 0.0,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.0
+        },
+        "middle": {
+          "frame": 720000,
+          "rms": 0.0
+        },
+        "end": {
+          "frame": 1392000,
+          "rms": 0.0
+        }
+      },
+      "decoder": "Python wave + struct + array"
+    },
+    {
+      "file": "silent_60s.wav",
+      "bytes": 11520044,
+      "sha256": "92369fd1d9420602d066e79cec9b717752999222eaf0f1324151df7528c81492",
+      "durationSeconds": 60.0,
+      "frames": 2880000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "encoding": "PCM16_LE format tag 1",
+      "byteRate": 192000,
+      "blockAlign": 4,
+      "peak": 0.0,
+      "rms": 0.0,
+      "fullScaleSamples": 0,
+      "dualMonoIdentical": true,
+      "lastFrame": [
+        0,
+        0
+      ],
+      "decodeSegments": {
+        "start": {
+          "frame": 0,
+          "rms": 0.0
+        },
+        "middle": {
+          "frame": 1440000,
+          "rms": 0.0
+        },
+        "end": {
+          "frame": 2832000,
+          "rms": 0.0
+        }
+      },
+      "decoder": "Python wave + struct + array"
+    }
+  ],
+  "tests": [
+    {
+      "file": "TEST-com.kineticmusic.pendulum.music.FullCatalogTest.xml",
+      "name": "com.kineticmusic.pendulum.music.FullCatalogTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "timestamp": "2026-11-12T14:45:16.617Z",
+      "hostname": "APINKKO",
+      "time": "4.413"
+    },
+    {
+      "file": "TEST-com.kineticmusic.pendulum.music.OfflineWavTest.xml",
+      "name": "com.kineticmusic.pendulum.music.OfflineWavTest",
+      "tests": "8",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "timestamp": "2026-11-12T14:45:21.036Z",
+      "hostname": "APINKKO",
+      "time": "80.197"
+    },
+    {
+      "file": "TEST-com.kineticmusic.pendulum.music.RemediationTest.xml",
+      "name": "com.kineticmusic.pendulum.music.RemediationTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "timestamp": "2026-11-12T14:46:41.236Z",
+      "hostname": "APINKKO",
+      "time": "3.958"
+    },
+    {
+      "file": "TEST-com.kineticmusic.pendulum.music.TimelineTest.xml",
+      "name": "com.kineticmusic.pendulum.music.TimelineTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "timestamp": "2026-11-12T14:46:45.199Z",
+      "hostname": "APINKKO",
+      "time": "0.511"
+    }
+  ]
+}

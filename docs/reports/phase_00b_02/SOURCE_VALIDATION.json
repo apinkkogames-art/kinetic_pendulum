@@ -1,0 +1,135 @@
+[
+  {
+    "path": "design/source/backgrounds/home_plasma_atmosphere.svg",
+    "width": 1080,
+    "height": 1400,
+    "bytes": 3363,
+    "sha256": "a57ca88571b52ca165f59f17a5e83f78cbdae7129a84a5ea367dbc2dbf28444d",
+    "alpha_extrema": [
+      0,
+      178
+    ],
+    "alpha_bbox": [
+      56,
+      209,
+      991,
+      841
+    ],
+    "max_edge_alpha": 0,
+    "status": "PASS"
+  },
+  {
+    "path": "design/source/backgrounds/onboarding_plasma_atmosphere.svg",
+    "width": 1080,
+    "height": 1600,
+    "bytes": 3443,
+    "sha256": "328d8035b54a23b81d27e5fb8858cc20477a7f68297ff33c8ab4a7de516188d4",
+    "alpha_extrema": [
+      0,
+      178
+    ],
+    "alpha_bbox": [
+      56,
+      344,
+      991,
+      976
+    ],
+    "max_edge_alpha": 0,
+    "status": "PASS"
+  },
+  {
+    "path": "design/source/home/home_create_hero.svg",
+    "width": 1024,
+    "height": 640,
+    "bytes": 3538,
+    "sha256": "6e06f871345591eefdb3ba158fa761ee06945dc0cfe312b23ab8a478890dbc36",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bbox": [
+      193,
+      99,
+      886,
+      580
+    ],
+    "max_edge_alpha": 0,
+    "status": "PASS"
+  },
+  {
+    "path": "design/source/home/home_creations.svg",
+    "width": 1024,
+    "height": 640,
+    "bytes": 3322,
+    "sha256": "cc329498e8dcf2219878f66fa0d3e8c5a770f79a3979a225bd9113527ec9d4d7",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bbox": [
+      262,
+      114,
+      792,
+      554
+    ],
+    "max_edge_alpha": 0,
+    "status": "PASS"
+  },
+  {
+    "path": "design/source/onboarding/onboard_shape_sound.svg",
+    "width": 1080,
+    "height": 1270,
+    "bytes": 3101,
+    "sha256": "9fce9ad333dc7d337a46540ef2f438a0c3c5380c9fdb302783e0c099e9714493",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bbox": [
+      202,
+      228,
+      878,
+      899
+    ],
+    "max_edge_alpha": 0,
+    "status": "PASS"
+  },
+  {
+    "path": "design/source/onboarding/onboard_share_creation.svg",
+    "width": 1080,
+    "height": 1270,
+    "bytes": 3411,
+    "sha256": "00254790c4fa3f71d1fc42f303066448fabafd9d2c800dd64532614f17cbdbe2",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bbox": [
+      204,
+      243,
+      864,
+      878
+    ],
+    "max_edge_alpha": 0,
+    "status": "PASS"
+  },
+  {
+    "path": "design/source/onboarding/onboard_hear_motion_cinematic_proposal.svg",
+    "width": 1080,
+    "height": 1270,
+    "bytes": 3630,
+    "sha256": "635845884682924fb2883931659f35260cf696125a09b68032694e8a0ffec062",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bbox": [
+      206,
+      243,
+      874,
+      1002
+    ],
+    "max_edge_alpha": 0,
+    "status": "PASS"
+  }
+]

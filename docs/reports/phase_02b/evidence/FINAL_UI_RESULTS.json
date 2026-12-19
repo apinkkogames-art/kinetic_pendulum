@@ -1,0 +1,101 @@
+{
+  "matrix": [
+    {
+      "state": "setup",
+      "widthDp": 360,
+      "fontScale": "1.0"
+    },
+    {
+      "state": "setup",
+      "widthDp": 360,
+      "fontScale": "1.3"
+    },
+    {
+      "state": "setup",
+      "widthDp": 393,
+      "fontScale": "1.0"
+    },
+    {
+      "state": "setup",
+      "widthDp": 393,
+      "fontScale": "1.3"
+    },
+    {
+      "state": "success",
+      "widthDp": 360,
+      "fontScale": "1.0"
+    },
+    {
+      "state": "success",
+      "widthDp": 360,
+      "fontScale": "1.3"
+    },
+    {
+      "state": "success",
+      "widthDp": 393,
+      "fontScale": "1.0"
+    },
+    {
+      "state": "success",
+      "widthDp": 393,
+      "fontScale": "1.3"
+    },
+    {
+      "state": "progress",
+      "widthDp": 360,
+      "fontScale": "1.0"
+    },
+    {
+      "state": "progress",
+      "widthDp": 360,
+      "fontScale": "1.3"
+    },
+    {
+      "state": "progress",
+      "widthDp": 393,
+      "fontScale": "1.0"
+    },
+    {
+      "state": "progress",
+      "widthDp": 393,
+      "fontScale": "1.3"
+    }
+  ],
+  "installedApkSha256": "b5600fa94996a6fc8313929358891c6b3e3d988e4e484aaf6be719db1f0fe3e6",
+  "composerTexts": [
+    "Back",
+    "Magenta Current",
+    "Export",
+    "Save",
+    "Settings",
+    "Composer",
+    "Balls: 8 \u00b7 125 BPM \u00b7 \u0394 1/16",
+    "Unsaved changes",
+    "Expand canvas",
+    "Play",
+    "Reset",
+    "Simple",
+    "Sound",
+    "Visual",
+    "Balls",
+    "8",
+    "Balls",
+    "BPM",
+    "125",
+    "BPM",
+    "Tempo delta (1/X)",
+    "1/16",
+    "Tempo delta (1/X)",
+    "Root key",
+    "\u2304"
+  ],
+  "publishedRows": [
+    "Row: 15 _id=139, _display_name=02B_UI_FINAL_Long_filename_123456789012345678901234567890_1580ee33.mp4, is_pending=0, owner_package_name=com.kineticmusic.pendulum.debug"
+  ],
+  "displayRestored": true,
+  "rotationSamePendingJob": [
+    "content://media/external_primary/video/media/140"
+  ],
+  "cancelRetry": true,
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

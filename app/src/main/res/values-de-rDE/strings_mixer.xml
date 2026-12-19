@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mixer_mode">Instrumentenmodus</string>
+    <string name="mixer_single">Einzeln</string>
+    <string name="mixer_layered">Ebenen</string>
+    <string name="mixer_single_hint">Ein Instrument spielt alle Noten, auch Akkorde.</string>
+    <string name="mixer_melody">Melodie</string>
+    <string name="mixer_harmony">Harmonie</string>
+    <string name="mixer_atmosphere">Atmosphäre</string>
+    <string name="mixer_layer_name">%1$d · %2$s</string>
+    <string name="mixer_program_description">Instrument: %1$s</string>
+    <string name="mixer_layer_volume">Ebenenlautstärke</string>
+    <string name="mixer_volume_description">Lautstärke: %1$s</string>
+    <string name="mixer_mute">Stumm</string>
+    <string name="mixer_solo">Solo</string>
+    <string name="mixer_mute_description">%1$s stummschalten</string>
+    <string name="mixer_solo_description">%1$s solo</string>
+    <string name="mixer_silent">Alle Ebenen sind stumm. Stumm, Solo und Pegel prüfen.</string>
+    <string name="mixer_solo_hint">Nur Solo-Ebenen spielen. Stumm hat Vorrang.</string>
+    <string name="mixer_procedural_hint">Kugeln: (1, 4, 7, 10), (2, 5, 8, 11), (3, 6, 9, 12).</string>
+    <string name="mixer_score_hint">Notenebenen 1–3 verwenden die jeweiligen Mixer-Instrumente.</string>
+    <string name="mixer_editor_layer">Ebene %1$d · %2$s · %3$s</string>
+</resources>

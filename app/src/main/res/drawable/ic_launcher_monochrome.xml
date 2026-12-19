@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original R7 Pendulum Gate geometry, single alpha silhouette for themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.16015625" android:scaleY="0.16015625" android:translateX="13" android:translateY="13">
+        <path android:pathData="M136,368 L212,148 Q224,114 256,114 Q288,114 300,148 L376,368"
+            android:strokeColor="#FFFFFF" android:strokeWidth="28" android:strokeLineCap="round" android:fillColor="@android:color/transparent" />
+        <path android:pathData="M164,390 H348 M182,309 Q224,373 305,350"
+            android:strokeColor="#FFFFFF" android:strokeWidth="8" android:strokeLineCap="round" android:fillColor="@android:color/transparent" />
+        <path android:pathData="M256,166 L310,292" android:strokeColor="#FFFFFF" android:strokeWidth="14" android:strokeLineCap="round" />
+        <path android:pathData="M240,166 a16,16 0,1 0,32 0 a16,16 0,1 0,-32 0 M272,292 a38,38 0,1 0,76 0 a38,38 0,1 0,-76 0"
+            android:fillColor="#FFFFFF" />
+    </group>
+</vector>

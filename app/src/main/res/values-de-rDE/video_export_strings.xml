@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="video_choice">Video (MP4)</string>
+    <string name="audio_choice">Audio (WAV)</string>
+    <string name="video_badge">OFFLINE-VIDEO MIT AUDIO</string>
+    <string name="video_success">MP4 GESPEICHERT</string>
+    <string name="video_intro">Deine Bewegung als Film</string>
+    <string name="video_extension">.mp4</string>
+    <string name="video_profile">Hochformat • 9:16 • 720×1280 • 30 fps • AVC / MP4</string>
+    <string name="video_audio">AAC-LC • 48 kHz • 2 Kanäle • mit Audio</string>
+    <string name="video_location">Movies/Kinetic Music/</string>
+    <string name="video_start">MP4 exportieren</string>
+    <string name="video_estimate">Geschätzte Größe: %1$s MB</string>
+    <string name="video_rendering">Video rendern und Audio kodieren</string>
+    <string name="video_finalizing">MP4 abschließen</string>
+    <string name="video_progress">%1$d%% • Video %2$d / %3$d Bilder • Audio %4$d Abtastframes</string>
+    <string name="video_write_error">Videoexport fehlgeschlagen. Speicher und AVC/AAC-Unterstützung prüfen und erneut versuchen.</string>
+    <string name="video_actual_size">Dateigröße: %1$s MB</string>
+    <string name="video_rate">AVC-Zielbitrate: %1$d kb/s</string>
+    <string name="video_actual_duration">Gemessene Dauer: %1$s s</string>
+</resources>

@@ -1,0 +1,162 @@
+{
+  "mode": "assets",
+  "node": "v24.20.0",
+  "profile": "C:\\Users\\apinkkoo\\AppData\\Local\\Temp\\kinetic-00b02-browser-XHBHwq",
+  "browser": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "results": [
+    {
+      "destination": "design/export/previews/phase_00b_02/home_plasma_atmosphere_render.png",
+      "width": 1080,
+      "height": 1400,
+      "metrics": {
+        "viewport": [
+          1080,
+          1400
+        ],
+        "page": [
+          1080,
+          1400
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/phase_00b_02/onboarding_plasma_atmosphere_render.png",
+      "width": 1080,
+      "height": 1600,
+      "metrics": {
+        "viewport": [
+          1080,
+          1600
+        ],
+        "page": [
+          1080,
+          1600
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/phase_00b_02/home_create_hero_render.png",
+      "width": 1024,
+      "height": 640,
+      "metrics": {
+        "viewport": [
+          1024,
+          640
+        ],
+        "page": [
+          1024,
+          640
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/phase_00b_02/home_creations_render.png",
+      "width": 1024,
+      "height": 640,
+      "metrics": {
+        "viewport": [
+          1024,
+          640
+        ],
+        "page": [
+          1024,
+          640
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/phase_00b_02/onboard_shape_sound_render.png",
+      "width": 1080,
+      "height": 1270,
+      "metrics": {
+        "viewport": [
+          1080,
+          1270
+        ],
+        "page": [
+          1080,
+          1270
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/phase_00b_02/onboard_share_creation_render.png",
+      "width": 1080,
+      "height": 1270,
+      "metrics": {
+        "viewport": [
+          1080,
+          1270
+        ],
+        "page": [
+          1080,
+          1270
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/phase_00b_02/onboard_hear_motion_cinematic_proposal_render.png",
+      "width": 1080,
+      "height": 1270,
+      "metrics": {
+        "viewport": [
+          1080,
+          1270
+        ],
+        "page": [
+          1080,
+          1270
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    }
+  ],
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "Edg/157.0.4341.46",
+    "revision": "@a0c6bd61d7884b3c402a34c67d05100107a9e5e4",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+    "jsVersion": "15.7.11.4"
+  }
+}

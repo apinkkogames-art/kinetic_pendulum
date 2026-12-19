@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "owner_visual_review": "PENDING",
+  "strategy": "native HTML/SVG redesign; original phone composites clipped without scaling or repainting",
+  "new_icon_source": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\arkhdev_r5\\icon\\Kinetic_ARKHDEV_PLAY_ICON_512.png",
+  "icon_byte_identical_to_R5": true,
+  "phone_checks": [
+    {
+      "file": "01_make_motion_musical.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "protected_phone_pixels_identical": true,
+      "protected_pixel_count": 889176
+    },
+    {
+      "file": "02_explore_motion_styles.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "protected_phone_pixels_identical": true,
+      "protected_pixel_count": 889176
+    },
+    {
+      "file": "03_shape_your_own_sound.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "protected_phone_pixels_identical": true,
+      "protected_pixel_count": 889176
+    },
+    {
+      "file": "04_mix_three_musical_layers.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "protected_phone_pixels_identical": true,
+      "protected_pixel_count": 889176
+    },
+    {
+      "file": "05_play_with_hand_gestures.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "protected_phone_pixels_identical": true,
+      "protected_pixel_count": 889176
+    },
+    {
+      "file": "06_turn_expressions_into_music.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "protected_phone_pixels_identical": true,
+      "protected_pixel_count": 889176
+    },
+    {
+      "file": "07_record_export_your_creations.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "protected_phone_pixels_identical": true,
+      "protected_pixel_count": 889176
+    },
+    {
+      "file": "08_save_replay_create_again.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "protected_phone_pixels_identical": true,
+      "protected_pixel_count": 889176
+    },
+    {
+      "file": "feature_graphic_1024x500.png",
+      "size": [
+        1024,
+        500
+      ],
+      "protected_phone_pixels_identical": true
+    }
+  ],
+  "original_input_sha256_unchanged": {
+    "D:\\KINEKTIC MUSIC PENDULUM\\store_listing\\assets\\screenshots\\01_make_motion_musical.png": "246c5cf82198fbdd893a6c847421c9017b80a0696e8320fdcb23661533bced98",
+    "D:\\KINEKTIC MUSIC PENDULUM\\store_listing\\assets\\screenshots\\02_explore_motion_styles.png": "6cee77056899b29b73d0290dec2af745326344fd292423a9a909cb4091de3620",
+    "D:\\KINEKTIC MUSIC PENDULUM\\store_listing\\assets\\screenshots\\03_shape_your_own_sound.png": "7dd3d2a5822301ada485ba2d4c4ab42303fa7886bcbf37ed0787fc9989c8df33",
+    "D:\\KINEKTIC MUSIC PENDULUM\\store_listing\\assets\\screenshots\\04_mix_three_musical_layers.png": "c74e72c039e08208b63f7a233c4daa0978132d65df13a7333e1a8b7273a39737",
+    "D:\\KINEKTIC MUSIC PENDULUM\\store_listing\\assets\\screenshots\\05_play_with_hand_gestures.png": "b9ee3b797579a37499548cc559dbceb2469229fd36e402642fc3d69e66dc95eb",
+    "D:\\KINEKTIC MUSIC PENDULUM\\store_listing\\assets\\screenshots\\06_turn_expressions_into_music.png": "bd28a2b3c9c3b4632b3ea69da6f4a490998b55a89eecca561cfffdfc901a3bf6",
+    "D:\\KINEKTIC MUSIC PENDULUM\\store_listing\\assets\\screenshots\\07_record_export_your_creations.png": "a338552f38bc1d2f625b21ef755579c4ada913232b6d42b9039a3a504ecbf5fb",
+    "D:\\KINEKTIC MUSIC PENDULUM\\store_listing\\assets\\screenshots\\08_save_replay_create_again.png": "1f538da2252d475fdeb4a693970b7627139611fc0dc962e4cf40a40abfcc4005",
+    "D:\\KINEKTIC MUSIC PENDULUM\\store_listing\\assets\\feature_graphic_1024x500.png": "a15a66e69ea2dbfd9e8ff826457c47cb33dc07584c5448cdec21e4947acd1ff2"
+  },
+  "camera_watermarks_inside_phone": "Preserved exactly as requested, including logos already baked into screenshot pixels. Only exterior branding is refreshed.",
+  "app_code_build_release_or_device_tests_performed": false,
+  "google_play_upload_performed": false
+}

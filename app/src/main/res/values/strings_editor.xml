@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="edit_arrangement">Edit arrangement</string>
+    <string name="my_version">MY VERSION · SCORE STUDIO</string>
+    <string name="editor_undo">Undo</string><string name="editor_redo">Redo</string>
+    <string name="editor_audition">Audition</string><string name="editor_snap">SNAP 1/16</string>
+    <string name="editor_section_time">Beats %1$s–%2$s</string>
+    <string name="editor_rest">Rest</string><string name="editor_note">Note</string>
+    <string name="editor_phrase">Phrase</string><string name="editor_section">Section</string>
+    <string name="editor_intro">Intro</string><string name="editor_main">Main A</string>
+    <string name="editor_variation">Variation B</string><string name="editor_outro">Outro</string>
+    <string name="editor_insert">Insert at · beats</string>
+    <string name="editor_add_note">Add note</string><string name="editor_add_rest">Add rest</string>
+    <string name="editor_selected">Selected · %1$s</string>
+    <string name="editor_pitch">Pitch · semitone</string><string name="editor_position">Position · beats</string>
+    <string name="editor_length">Duration · beats</string><string name="editor_velocity">Velocity</string>
+    <string name="editor_layer">Voice layer</string><string name="editor_delete">Delete event</string>
+    <string name="editor_select_hint">Tap a note in the score or choose an event above. Use ± to make precise edits.</string>
+    <string name="editor_range">Current bar · beats %1$s–%2$s</string>
+    <string name="editor_copy_bar">Copy bar</string><string name="editor_duplicate_bar">Duplicate into next bar</string>
+    <string name="editor_clear_bar">Clear bar</string><string name="editor_transpose_down">Transpose −1</string>
+    <string name="editor_transpose_up">Transpose +1</string><string name="editor_copy_section">Copy section</string>
+    <string name="editor_fixed_sections">Intro, Main A, Variation B and Outro keep their order and length. Copy a section, select its destination, then paste at the first beat. Transpose changes every note in the section.</string>
+    <string name="editor_clipboard_empty">Copy a bar or section to begin.</string>
+    <string name="editor_clipboard_ready">Phrase copied · choose a destination beat or section.</string>
+    <string name="editor_paste">Paste here</string><string name="editor_replace">Replace range</string>
+    <string name="editor_replace_confirm">Replace events in the destination range with the copied phrase? Undo restores the previous score.</string>
+    <string name="editor_invalid">This edit could not be applied.</string>
+    <string name="editor_rules">Your copy preserves the original song. Positions snap to 1/16. Notes span C1–C7 with three polyphonic layers. Each section needs 8 events and one sounding note; the score limit is 384 events. Notes must fit their section. Replacing identical events needs confirmation. Edits stop audition. Up to 64 changes can be undone in this session.</string>
+    <string name="editor_roll_description">Scrollable piano roll. Select notes or a grid position. Event buttons below also allow selection.</string>
+    <string name="editor_score">SCORE / PIANO ROLL</string>
+    <string name="editor_create">Create editable score</string>
+    <string name="editor_create_body">Create a four-bar score? This replaces the motion-generated melody in your version. Your saved original stays unchanged until you save.</string>
+    <string name="studio_home_kicker">YOUR PERSONAL SOUND STUDIO</string>
+    <string name="studio_home_title">Make music\nthat moves.</string>
+    <string name="studio_home_body">A little motion.\nSomething extraordinary.</string>
+    <string name="studio_explore">Your creative toolkit</string>
+    <string name="studio_songs_note">12 originals. Your next starting point.</string>
+    <string name="studio_motion_library">19 motion presets</string>
+    <string name="studio_saved_locally">Your collection</string>
+    <string name="home_next_features">Play with movement</string>
+    <string name="home_planned" translatable="false">PLANNED</string>
+    <string name="home_hand_camera">Hand Music\nCamera</string>
+    <string name="home_face_camera">Face Music\nCamera</string>
+    <string name="home_hand_camera_body">Play with hand gestures.</string>
+    <string name="home_face_camera_body">Play through expression.</string>
+    <string name="home_planned_description" translatable="false">%1$s. Planned feature, not available in this version.</string>
+    <string name="editor_footer">Your version preserves the original. Edits stop audition. The Composer root transposes score pitches.</string>
+    <string name="editor_composer_boundary">Root transposes the score; balls and delta shape motion. The authored scale stays fixed. Open Edit arrangement to change notes, phrases or sections in your version.</string>
+    <string name="studio_catalog">ORIGINALS / VOL. 01</string>
+    <string name="studio_source">Original score · editable copy</string>
+    <string name="studio_edited">My version · edited score</string>
+    <string name="studio_library">SAVED / ON THIS DEVICE</string>
+    <string name="studio_song_sections">THE ARRANGEMENT</string>
+</resources>

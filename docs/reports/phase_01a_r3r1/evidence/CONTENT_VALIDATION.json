@@ -1,0 +1,12 @@
+{
+  "localeCatalogs": 8,
+  "newStringsPerCatalog": 98,
+  "allSameKeys": true,
+  "nonEnglishDraftMarkers": true,
+  "finalGeometryMatchesNativeCatalogCandidate": true,
+  "noCompetitorOrCalibrationAudioInProductApk": true,
+  "jvmTests": 12,
+  "lint": {
+    "Warning": 36
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "status": "OWNER_CONFIRMED_REFERENCE_REPLACEMENT; PRESERVE_CURRENT_REFERENCES; EXCLUDE_FROM_R2_DELTA",
+  "missingBaselineFiles": [
+    {
+      "path": "design/reference/competitor/KINET DEISNG COMPOTITOR.zip",
+      "bytes": 884626,
+      "sha256": "615624fdd7b94615830f6f9fc73a454403b06cea89ed4b5428b6a3b4362e4689"
+    }
+  ],
+  "newExternalReferenceFiles": [
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.29.36 AM.jpeg",
+      "bytes": 56060,
+      "sha256": "d6e80f37f4447c16547f5eb8a42645600860133ecafd14527e7030e12d80fa0d"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.29.39 AM.jpeg",
+      "bytes": 50901,
+      "sha256": "714be146ce041eaf746dea50c24d036e2eb55199549a2d5329dac6f4231c6c7c"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.30.11 AM.jpeg",
+      "bytes": 80077,
+      "sha256": "b5e5a8456dbdbc3589ba9e79ee780cf0a38654b1d9cec2815ac52843a39f22ba"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.30.12 AM (1).jpeg",
+      "bytes": 67803,
+      "sha256": "4c9e3971b89207e347a1224bff069ac9ce615c3ffad5dd78d329278e0884df32"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.30.12 AM.jpeg",
+      "bytes": 76172,
+      "sha256": "992a86e55a396e5ccbe96c562456fd62cc7fc42c2c78ac287f7ae1f9aac5f72b"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.32.41 AM (1).jpeg",
+      "bytes": 28739,
+      "sha256": "c5f283c041cf70504f2af0caee4488cb5bfa2b12f0edd9f07ea04afa2e908340"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.32.41 AM (2).jpeg",
+      "bytes": 81002,
+      "sha256": "c8a7a0225598c6af24be190eb7ac7cd1a682fb3b5851891165d1f9a53e1fa6b7"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.32.41 AM.jpeg",
+      "bytes": 79639,
+      "sha256": "9bae8436fe871839ce0961c2da8be5800674ae89f20aadab68375a38f3732c3c"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.32.42 AM.jpeg",
+      "bytes": 76486,
+      "sha256": "60152d2c504c90e8cdae25aa495f604ebdef99b84702cab3e20eb5f2057fc6b5"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.37.15 AM.jpeg",
+      "bytes": 32833,
+      "sha256": "fd473c5eccefc4f42b5901434e04f8933086a87cd559ff71593a20333afdaca7"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.37.16 AM.jpeg",
+      "bytes": 42368,
+      "sha256": "11aae5efe10e5c451fef7d0719747ae1cafad1bb9f942e478fbc8594f1bc0bd7"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.37.17 AM.jpeg",
+      "bytes": 34759,
+      "sha256": "260a4a7be7f4def3211e4163560ff7a446e1f8959bd8a0c30a3f3f61a71ca3c1"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.37.18 AM (1).jpeg",
+      "bytes": 33233,
+      "sha256": "3624d477b141770f683585dae2507f4fbd9c12a6dac832d92b4c8334f13fcf8b"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.37.18 AM (2).jpeg",
+      "bytes": 59205,
+      "sha256": "bc42869d13f8fda0101288c358168b5996523df3948b11b7c052991e940d7753"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.37.18 AM.jpeg",
+      "bytes": 51189,
+      "sha256": "ac457e585b284f369816c569d922e0046656bc3948b0cd6680d0572c1ec8e67b"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.37.19 AM (1).jpeg",
+      "bytes": 52577,
+      "sha256": "b8bd9b5eeb3ea073a36b68745ef0c73c6681e141fd0d214e94fe53a9b17f9778"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 10.37.19 AM.jpeg",
+      "bytes": 41723,
+      "sha256": "39dcd76821b247dd895a93ef114be942b2e0f3debb4b6ed6ce992876544a6593"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.20.12 PM (1).jpeg",
+      "bytes": 43638,
+      "sha256": "c4097aeee8a4d99211ef0b2ea8059c4cfa4726c1e5021db3a9168c2a7e4175ba"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.20.12 PM.jpeg",
+      "bytes": 37355,
+      "sha256": "b831912e7dfe2e7cbb5e9a6cf08fa18214ab180f525c1e1e8e2b7be21eaaba72"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.20.13 PM (1).jpeg",
+      "bytes": 196002,
+      "sha256": "27a001f54f1fca75886d94909fafa5f4046ece40f2c47f6ddc0a37822697db1c"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.20.13 PM (2).jpeg",
+      "bytes": 192822,
+      "sha256": "be2236954f8e5d37f2a77a58904c22aa9d2172dceecbfa76de9b1258f00f1d1b"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.20.13 PM (3).jpeg",
+      "bytes": 33142,
+      "sha256": "12b384e0ba49da6ead730562c7c36f16788802889b036bdd89ac374c759f472c"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.20.13 PM.jpeg",
+      "bytes": 41144,
+      "sha256": "ad314818a78c92bad9f584cbfb7e2c34de4b7885cfc31cafb5190c03812446bc"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.20.14 PM (1).jpeg",
+      "bytes": 107281,
+      "sha256": "fc22b876fc76a48849ff4ba9021293b25acbe5a2ed16eb5303f1377371ac5d93"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.20.14 PM.jpeg",
+      "bytes": 36733,
+      "sha256": "c0b9e18b34960019e2fae631225431528da6e7fef0b27fab784506f3b35ff587"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.44 PM (1).jpeg",
+      "bytes": 53108,
+      "sha256": "20e4f47e29d60571ac76039df8b96c2e5dcc2c14a664172c253a20b9c8b2657a"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.44 PM.jpeg",
+      "bytes": 46745,
+      "sha256": "68d827f6bb006cdf58d214bf1b84503c99f75b67d9019c684e3f5cae76320fd9"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.45 PM.jpeg",
+      "bytes": 51788,
+      "sha256": "077591084f6c1185a7de0957372ff675e5369bc6432efd12540c8c50b4e56bd4"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.47 PM (1).jpeg",
+      "bytes": 54331,
+      "sha256": "180ebe79be3a3dfb76373870124ffbd405edc353b9dda652e296b69295b0ed2c"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.47 PM.jpeg",
+      "bytes": 50704,
+      "sha256": "c23492e69ce81dee1a05602c9a24c923bf636519ecd1ef80249abf45f621ed21"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.48 PM (1).jpeg",
+      "bytes": 37355,
+      "sha256": "b831912e7dfe2e7cbb5e9a6cf08fa18214ab180f525c1e1e8e2b7be21eaaba72"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.48 PM (2).jpeg",
+      "bytes": 43638,
+      "sha256": "c4097aeee8a4d99211ef0b2ea8059c4cfa4726c1e5021db3a9168c2a7e4175ba"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.48 PM (3).jpeg",
+      "bytes": 41144,
+      "sha256": "ad314818a78c92bad9f584cbfb7e2c34de4b7885cfc31cafb5190c03812446bc"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.48 PM.jpeg",
+      "bytes": 51799,
+      "sha256": "de6b98e12b9308485de50c7d93ded899d941dffdf3e46ebac5c1b8b44ddc1697"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.49 PM (1).jpeg",
+      "bytes": 192822,
+      "sha256": "be2236954f8e5d37f2a77a58904c22aa9d2172dceecbfa76de9b1258f00f1d1b"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.49 PM (2).jpeg",
+      "bytes": 33142,
+      "sha256": "12b384e0ba49da6ead730562c7c36f16788802889b036bdd89ac374c759f472c"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.49 PM.jpeg",
+      "bytes": 196002,
+      "sha256": "27a001f54f1fca75886d94909fafa5f4046ece40f2c47f6ddc0a37822697db1c"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.50 PM (1).jpeg",
+      "bytes": 107281,
+      "sha256": "fc22b876fc76a48849ff4ba9021293b25acbe5a2ed16eb5303f1377371ac5d93"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.50 PM (2).jpeg",
+      "bytes": 56732,
+      "sha256": "f92e4e7a04d3aab6173e52ed013dbaac1b6970e25da4de1c3c161f5a8c383f85"
+    },
+    {
+      "path": "design/reference/competitor/WhatsApp Image 2026-11-12 at 4.21.50 PM.jpeg",
+      "bytes": 36733,
+      "sha256": "c0b9e18b34960019e2fae631225431528da6e7fef0b27fab784506f3b35ff587"
+    }
+  ],
+  "codexAction": "No reference file deleted, restored, added or bundled by R2.",
+  "ownerConfirmation": {
+    "date": "2026-11-12 Asia/Jakarta",
+    "answer": "Ya, perubahan saya; pertahankan",
+    "meaning": "Owner confirms the reference-folder changes were theirs and instructs preserving them. No restoration of the old ZIP."
+  }
+}

@@ -1,0 +1,42 @@
+path,action,sha256,bytes,reason
+app/build.gradle.kts,MODIFY,bcde6b440af145b8f0fa6c45caeb10c57881c0ec6287aa31990b372dc88fc439,1951,Adaptive FPS source/resource/test
+app/src/main/java/com/kineticmusic/pendulum/data/Storage.kt,MODIFY,26fb688ecac9c6149f88fdf9eae5ef04a70ee92d0aa6042416ddbd65ae386927,4677,Adaptive FPS source/resource/test
+app/src/main/java/com/kineticmusic/pendulum/gl/PendulumSurface.kt,MODIFY,2de760454e19422ed0ee0aae2a671885b6eb38537932b6ac5cb3e88cbbc7c2bf,9246,Adaptive FPS source/resource/test
+app/src/main/java/com/kineticmusic/pendulum/gl/FrameDeliveryMeter.kt,ADD,24e8a3ea21eb283720a83b6c0b7db3a89b2d8e6247d3aac6a3df7dcedb36428c,1915,Adaptive FPS source/resource/test
+app/src/main/java/com/kineticmusic/pendulum/ui/AnimationFrameRateControl.kt,ADD,c06723ac243e5dacbd39dd49908d0cb82dca5c2faf0afdb72a78fb47e3800c01,3818,Adaptive FPS source/resource/test
+app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt,MODIFY,a6bc3da4a6f4aad2ce847dfcd4535a2328e3617b1a5bc49db66e8361f8fabe7f,39957,Adaptive FPS source/resource/test
+app/src/main/java/com/kineticmusic/pendulum/ui/PendulumViewModel.kt,MODIFY,1e196c58a0e211a6c1f4946d8b495904ea2df03d0c2dc281ed18bca6555b4b05,10695,Adaptive FPS source/resource/test
+app/src/androidTest/java/com/kineticmusic/pendulum/AdaptiveFpsVerification.kt,ADD,eaf8a7cb0e969db5337e607aa392e6722ac91cfa941b64800b1ce5d5f01560d1,26372,Adaptive FPS source/resource/test
+music/src/main/kotlin/com/kineticmusic/pendulum/visual/VisualFramePacing.kt,ADD,c661f3b47d9ea476b615cc4d76bd89d917000b704550c8897f34e9a2cadacb37,4499,Adaptive FPS source/resource/test
+music/src/test/kotlin/com/kineticmusic/pendulum/visual/VisualFramePacingTest.kt,ADD,7370106165b0e79a19a0b0031ff399e5f2ee3a1c6ceb51eeff89870dad85f916,4148,Adaptive FPS source/resource/test
+docs/drafts/v1_1/ADR_03B_R3_ADAPTIVE_FRAME_RATE.md,ADD,6fa7979d09bf30df12df4939a3188585646c6c71b219275b6c9b13ced9f48378,3760,Scoped decision / concise phase proof
+app/src/main/res/values/animation_fps_strings.xml,ADD,85bea386d8374e963c39746295ba717d2f553ccb2e3aba0985387f4db2eae469,1302,Adaptive FPS source/resource/test
+app/src/main/res/values-de-rDE/animation_fps_strings.xml,ADD,79f545c5b71e47ac882a46936b02496a21ed8ef851cc35418016df366715b7bf,1348,Adaptive FPS source/resource/test
+app/src/main/res/values-es-rES/animation_fps_strings.xml,ADD,c35f869b00c949a3add9623946f95a85eedcc6e2ddd742e61506b74a419e15f8,1367,Adaptive FPS source/resource/test
+app/src/main/res/values-fr-rFR/animation_fps_strings.xml,ADD,67591805299f8c6ee50aa3dd7d185ab622703eef8ba11a5eb0739dd57a2593ee,1364,Adaptive FPS source/resource/test
+app/src/main/res/values-pt-rBR/animation_fps_strings.xml,ADD,b2ed117625e2d46d088013a98b3419d8a4a0d748a0d9ba90b383306ac1277a6c,1358,Adaptive FPS source/resource/test
+app/src/main/res/values-ja-rJP/animation_fps_strings.xml,ADD,5f1abd9bb23b5750f001a4034ad46d7b0b8af0209dc3dd6748b6402b7e12817e,1451,Adaptive FPS source/resource/test
+app/src/main/res/values-ko-rKR/animation_fps_strings.xml,ADD,b2193e4a8ea5a552c9542238485885b61a537746c6a75473cc80f210491e9be6,1418,Adaptive FPS source/resource/test
+app/src/main/res/values-b+zh+Hant/animation_fps_strings.xml,ADD,0a6ab783b5ca5765ffd5f2876b10d6fdb939740a0c2762e9baadb87c1ebc75e6,1323,Adaptive FPS source/resource/test
+docs/reports/phase_03b_r3/01_IMPLEMENTATION_REPORT.md,ADD,fb55a4521696925ffa6f59e4634bd8d6dde107a75f30e25ae0bb3a5aaeb83466,3596,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/02_FRAME_PACING_AND_PRESENT_METRICS.md,ADD,cbdb55fe64c14caa8a90c2bf4bdf49cc842a771d6c0e3dba54c9a2e70b786414,4477,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/03_BUILD_NATIVE_REGRESSION.md,ADD,5505a8524bf4577309f2d088d01e7b2465e9e3a2eacfe19225dc2bb38df3204a,4056,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/04_OWNER_POCO_UAT_CHECKLIST_ID.md,ADD,cda9ab5cc8df1095f3ef526b7f053042d50ff60c1690b23db282c28149d28f5a,2766,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/05_NEXT_PHASE_AND_OPEN_ITEMS.md,ADD,b94808aa5580be4134f84f49be4059c112cff2173f83c87da5d41a5a27c6731c,2117,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/PREFLIGHT.json,ADD,fd54ffda886b8a17e1c4e25dfcb4fe5b1b7454edb8a01faf68448e41c59b8cf4,713,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/CERTIFICATE_MATCH.json,ADD,0a163b5321b5c675866a8dec308c5132b8ed6371ff5a5a3779264f2c9fcbc4ad,147,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/MACHINE_VALIDATION.json,ADD,7069fe3412d62348ca61c90eecfdc37d8a90c9ea37663c91257b34b0748eea4b,1278,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/BASELINE_PRESERVATION.json,ADD,20e5b599457a114bc8e99c53fbab536362aa2d2c706a52c50b836e2e80c29ca3,396,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/METRICS_SUMMARY.json,ADD,4d2df423c6b635ef742ea40c377498751ac12217dc7455c7cff59fe46b2a7279,6609,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/POST_SMOKE.json,ADD,a8faec730de5e5374438343f6c129ecb0995c3b63d43c7ae8406dbe520116a94,4303,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/POST_LAYOUT.json,ADD,3dba305323f340b5ea89877a0ee256fa3a38c7215afc628adf8278965a0931a5,3134,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/POST_FALLBACK.json,ADD,1176cc0150f220cf6696ddee5b01e3bd515400a8f89ddb620d6cfb41ec2e1265,2606,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/POST_PERSIST_READ.json,ADD,6e8ebb9bbc6f2b41e4825d63f1b5f4125585f79d316c12e881b52bdc1a843a2a,215,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/POST_CATALOG_LIVE.json,ADD,753f6468d43d4fd9390333dc69fb18e8ac57c5c0a7216560678aa019e2009a86,19917,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/OWNER_DATA_PRESERVATION.json,ADD,e3850a7f3040fce9a628ca9ad7dc9b477d43af59314584c2dc4ef9eeb9c3ca73,281,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/NATIVE_EDITOR_VALIDATION.json,ADD,17b1cd94caadaffafb446e28a77f6e504e27c4c01c82c89085dccfcdbcdb25a9,3925,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/NATIVE_LEGACY_VALIDATION.json,ADD,b221f06acfd07f490a01f738de5d1ca6fa9b60597b3606fe68bfe389e4f2279e,3558,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/EXPORT_R2_IDENTITY.json,ADD,4fb28e7945d493fdcf2cdce72925815ae083ff60727480a1bfad85a80687edde,3316,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/PRESENTATION_SUMMARY.json,ADD,dc3d869772ee1c246cacf9fd5de38a5f3b568a49a918959fb14e0c6ca56d24ab,4964,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/SECOND_AVD.json,ADD,01170a4b245d0eb8b6ee39f30d801d614346cec5a88ffa8f82ddb47cd672f674,489,Scoped decision / concise phase proof
+docs/reports/phase_03b_r3/OPTIONAL_EVIDENCE_INDEX.csv,ADD,5995387015cccfa3188cbb8ee8176933fff9748a2b3043f42e81c1004de4b627,16508,Scoped decision / concise phase proof

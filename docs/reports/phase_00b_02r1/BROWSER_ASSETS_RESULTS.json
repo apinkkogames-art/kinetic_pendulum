@@ -1,0 +1,99 @@
+{
+  "mode": "assets",
+  "node": "v24.20.0",
+  "profile": "C:\\Users\\apinkkoo\\AppData\\Local\\Temp\\kinetic-00b02r1-browser-WG7b3B",
+  "browser": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "results": [
+    {
+      "destination": "design/export/previews/phase_00b_02r1/home_background_atmosphere_master_render.png",
+      "width": 1440,
+      "height": 1800,
+      "metrics": {
+        "viewport": [
+          1440,
+          1800
+        ],
+        "page": [
+          1440,
+          1800
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/phase_00b_02r1/onboarding_hear_motion_background_master_render.png",
+      "width": 1440,
+      "height": 1800,
+      "metrics": {
+        "viewport": [
+          1440,
+          1800
+        ],
+        "page": [
+          1440,
+          1800
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/phase_00b_02r1/onboarding_shape_sound_background_master_render.png",
+      "width": 1440,
+      "height": 1800,
+      "metrics": {
+        "viewport": [
+          1440,
+          1800
+        ],
+        "page": [
+          1440,
+          1800
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/phase_00b_02r1/onboarding_share_creation_background_master_render.png",
+      "width": 1440,
+      "height": 1800,
+      "metrics": {
+        "viewport": [
+          1440,
+          1800
+        ],
+        "page": [
+          1440,
+          1800
+        ],
+        "black": "rgba(0, 0, 0, 0)",
+        "images": [],
+        "controls": [],
+        "textBounds": [],
+        "scrollers": [],
+        "overflows": []
+      }
+    }
+  ],
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "Edg/157.0.4341.46",
+    "revision": "@a0c6bd61d7884b3c402a34c67d05100107a9e5e4",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+    "jsVersion": "15.7.11.4"
+  }
+}

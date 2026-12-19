@@ -1,0 +1,11 @@
+path,action,sha256,bytes,reason
+app/build.gradle.kts,MODIFY,e9f19c0fe86430f328fe994272cde387b724bbc144f52945aa66065581a5c0f0,12289,"Application ID, versioned variants, AdMob and Arkh Dev upload signing"
+app/src/androidTest/java/com/kineticmusic/pendulum/IdentityMigrationVerification.kt,MODIFY,df5b433bc1dd4bdd7d4fda3fcfbf3e777ed1f6e82260c6ac238f4c4fc9dcc5ac,6611,Synchronize test package and identity assertions
+app/src/androidTest/java/com/kineticmusic/pendulum/ListingVioletCapture.kt,MODIFY,821da8bee89682ed0f5a1d88a7c3951f01f65b99414cc2c11338077ca1c26c12,11065,Synchronize test package and identity assertions
+app/src/androidTest/java/com/kineticmusic/pendulum/OptimizedUiVerification.java,MODIFY,200a3cfa026eff47fdb2fbbec2f913a87b4dca98fbefd2627e46293a798df998,34081,Synchronize test package and identity assertions
+app/src/androidTest/java/com/kineticmusic/pendulum/RepackR2Verification.kt,MODIFY,7ce3c9a549e1ad8b87792c940784ac8e0ca47ccbad3c7d1947b04a9799a4d5f1,14327,Synchronize test package and identity assertions
+app/src/main/java/com/kineticmusic/pendulum/ui/AppRating.kt,MODIFY,0a40a3f750f2cfae8c03aa4f2e1a575207ea5f7b44609d459ab26adcf86e36a7,863,Use the canonical ARKHDEV Play listing
+app/src/test/java/com/kineticmusic/pendulum/ads/AdPolicyTest.kt,MODIFY,98367a27bd676441fbb3ffb8baa24debf63089807d663e476af2a356c45e50fb,15241,Synchronize identity and signing assertions
+docs/reports/arkhdev_production_v4/00_SCOPED_AUTHORIZATION_ADR.md,ADD,dd1a7279f66cb2ab82000ae9e74aed7da88c8a853862a730915aa56ccec47715,1568,"Record identity, signing and version authorization"
+docs/reports/arkhdev_production_v4/IMPLEMENTATION_REPORT.md,ADD,13dfb1f1049af18a16c4d81805c729cfd0db8ce919cd779093b42f28f71b72cd,6326,Summarize executed checks and remaining gates
+docs/reports/arkhdev_production_v4/OWNER_UAT_ID.md,ADD,7295ca56d7456576cbf7d2f73623ec5e9ca7e5a7da44cd26930d2258080d849b,1541,Checklist for owner validation on Google Play

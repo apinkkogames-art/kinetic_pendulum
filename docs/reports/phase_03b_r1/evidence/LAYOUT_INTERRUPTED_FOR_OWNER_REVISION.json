@@ -1,0 +1,10 @@
+{
+  "status": "INTERRUPTED_FOR_OWNER_DESIGN_FEEDBACK",
+  "reason": "Owner requests denser typography/components, clearer color hierarchy and future ad placement capacity",
+  "restored": {
+    "size": "physical",
+    "density": "physical",
+    "fontScale": 1.0,
+    "rotation": "free"
+  }
+}

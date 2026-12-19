@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_ready_quiet">PRÊT · changez le geste</string>
+    <string name="hand_strum_attack">LECTURE</string>
+    <string name="hand_released">RELÂCHÉ</string>
+    <string name="hand_play_chord">Jouer accord</string>
+    <string name="hand_release_chord">Relâcher</string>
+    <string name="hand_one_role_r3">Chaque main · accords automatiques</string>
+    <string name="hand_two_roles_r3">GAUCHE · accords / DROITE · expression</string>
+    <string name="hand_motion_hint">1–4 doigts : jouer / changer d’accord\nPOING : accord 5 · CINQ OUVERTS : STOP\nSans bouton ni mouvement vers le bas</string>
+    <string name="hand_guide_r3">Maintenez brièvement 1–4 doigts pour jouer automatiquement. Gardez le geste pour tenir l’accord ; changez le nombre de doigts pour une transition fluide. Aucun bouton ni mouvement vers le bas requis.\n\nCinq doigts ouverts arrêtent le son. Ouvrez la paume puis fermez le poing pour l’accord 5. Un poing déjà fermé reste silencieux jusqu’à une nouvelle ouverture et fermeture.\n\n1 main accepte chaque main. Avec 2 mains, la GAUCHE joue et la DROITE contrôle le volume et la brillance. La gauche fonctionne seule ; la droite seule ne joue pas d’accords.\n\nPlay Chord reste facultatif. Release arrête jusqu’au prochain geste. Enregistrement avec caméra, squelette et synthèse, sans microphone.</string>
+    <string name="hand_open_stop">PAUME OUVERTE · STOP</string>
+    <string name="hand_fist_five">Poing · 5</string>
+    <string name="hand_touch_hint">Les gestes jouent automatiquement. Play Chord est facultatif. Release arrête jusqu’au prochain geste.</string>
+    <string name="hand_chord_row">%1$s → %2$s · %3$s</string>
+    <string name="hand_full_stage">Plein écran</string>
+    <string name="hand_show_controls">Afficher les contrôles</string>
+    <string name="hand_backing_title">Accompagnement harmonique</string>
+    <string name="hand_backing_hint">Facultatif, commence au prochain accord joué. Même tonalité et harmonie ; paume ouverte ou Relâcher arrête les deux. Volume relatif au geste. L’aperçu joue le mixage.</string>
+    <string name="hand_backing_pad">Nappe</string>
+    <string name="hand_backing_pulse">Pulsation</string>
+    <string name="hand_backing_arp">Arpège</string>
+    <string name="hand_backing_level">Accompagnement · %1$d%% du geste</string>
+    <string name="hand_backing_volume">Volume de l’accompagnement</string>
+    <string name="hand_backing_bpm">Tempo · %1$d BPM</string>
+    <string name="hand_backing_tempo">Tempo de l’accompagnement</string>
+    <string name="hand_backing_register">Registre</string>
+    <string name="hand_backing_low">Grave −2</string>
+    <string name="hand_backing_warm">Chaud −1</string>
+    <string name="hand_backing_same">Identique</string>
+    <string name="hand_backing_brightness">Brillance de l’accompagnement</string>
+    <string name="hand_backing_instrument">Instrument de l’accompagnement</string>
+    <string name="hand_gallery_open">Mes enregistrements</string>
+    <string name="hand_gallery_actions">Options de la vidéo</string>
+    <string name="hand_delete_title">Supprimer la vidéo ?</string>
+    <string name="hand_delete_body">Supprimer %1$s de cet appareil ? Cette action est définitive.</string>
+    <string name="hand_delete_failed">Impossible de supprimer cette vidéo. Son emplacement peut interdire la suppression.</string>
+</resources>

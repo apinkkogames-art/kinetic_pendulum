@@ -1,0 +1,112 @@
+{
+  "mode": "fallback",
+  "label": "post",
+  "displayHz": 60.000004,
+  "applicationRefreshHz": 60.000004,
+  "supportedModes": [
+    60.000004
+  ],
+  "observations": [
+    {
+      "effective": 60,
+      "measured": 9.489736849597161,
+      "hz": 60.000003814697266,
+      "limited": true,
+      "p95Ms": 116.4886,
+      "sameSurface": true,
+      "wrappedCallbacks": 20
+    },
+    {
+      "effective": 60,
+      "measured": 8.990823965061258,
+      "hz": 60.000003814697266,
+      "limited": true,
+      "p95Ms": 112.8783,
+      "sameSurface": true,
+      "wrappedCallbacks": 38
+    },
+    {
+      "effective": 30,
+      "measured": 8.989109693606197,
+      "hz": 60.000003814697266,
+      "limited": true,
+      "p95Ms": 112.7832,
+      "sameSurface": true,
+      "wrappedCallbacks": 56
+    },
+    {
+      "effective": 30,
+      "measured": 9.484574761836088,
+      "hz": 60.000003814697266,
+      "limited": true,
+      "p95Ms": 112.1457,
+      "sameSurface": true,
+      "wrappedCallbacks": 75
+    },
+    {
+      "effective": 30,
+      "measured": 9.484574761836088,
+      "hz": 60.000003814697266,
+      "limited": true,
+      "p95Ms": 112.1457,
+      "sameSurface": true,
+      "wrappedCallbacks": 93
+    },
+    {
+      "effective": 30,
+      "measured": 8.991138334057954,
+      "hz": 60.000003814697266,
+      "limited": true,
+      "p95Ms": 112.42,
+      "sameSurface": true,
+      "wrappedCallbacks": 111
+    },
+    {
+      "effective": 30,
+      "measured": 8.987117416539263,
+      "hz": 60.000003814697266,
+      "limited": true,
+      "p95Ms": 114.0402,
+      "sameSurface": true,
+      "wrappedCallbacks": 130
+    }
+  ],
+  "syntheticGlStallMs": 100,
+  "selectionRetained": "AUTO",
+  "lowEffective": 30,
+  "lowMeasuredGlFps": 8.987117416539263,
+  "lowP95Ms": 114.0402,
+  "recoveredEffective": 60,
+  "recoveredGlFps": 59.95196348925423,
+  "worker": {
+    "sampleRate": 48000,
+    "blockFrames": 512,
+    "budgetMs": 10.666666666666666,
+    "blocks": 4784,
+    "render": {
+      "samples": 4096,
+      "p50Ms": 2.4576,
+      "p95Ms": 4.5403,
+      "p99Ms": 7.1945,
+      "overBlockBudgetPct": 0.0244140625
+    },
+    "write": {
+      "samples": 4096,
+      "p50Ms": 0.016,
+      "p95Ms": 81.3259,
+      "p99Ms": 85.4655,
+      "overBlockBudgetPct": 9.86328125
+    },
+    "renderCpuMs": 13082.019586,
+    "partialWrites": 0,
+    "writeErrors": 0,
+    "minimumFrames": 4360,
+    "capacityFrames": 12000,
+    "activeFrames": 9600,
+    "bufferGrowths": 0,
+    "underruns": 0,
+    "peak": 0.919998049736023,
+    "rms": 0.3510062046991183
+  },
+  "status": "PASS_EXECUTED_ASSERTIONS_OWNER_UAT_PENDING"
+}

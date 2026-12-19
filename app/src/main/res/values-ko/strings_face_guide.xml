@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="face_guide_title_0">편안한 표정</string>
+    <string name="face_guide_title_1">미소</string>
+    <string name="face_guide_title_2">머리 왼쪽 / 오른쪽</string>
+    <string name="face_guide_title_3">눈썹 올리기</string>
+    <string name="face_guide_title_4">입 벌리기</string>
+    <string name="face_guide_title_5">두 눈 감기</string>
+    <string name="face_guide_caption_0">무음. 카메라를 보고 보정하세요.</string>
+    <string name="face_guide_caption_1">미소를 유지하면 편곡이 시작되고 계속됩니다.</string>
+    <string name="face_guide_caption_2">미소를 유지하세요. 다음 마디에서 화음 변경.</string>
+    <string name="face_guide_caption_3">연주 중 높은 화음을 더합니다.</string>
+    <string name="face_guide_caption_4">에너지와 음표 밀도를 높입니다.</string>
+    <string name="face_guide_caption_5">약 1초 감으면 필 한 번. 이후 다시 뜨세요.</string>
+    <string name="face_blink_note">일반적인 눈 깜박임은 아무 동작도 하지 않습니다. 세 번 깜박이는 것은 확인용 테스트이며 연주 제스처가 아닙니다.</string>
+    <string name="face_detailed_guide">자세한 안내</string>
+</resources>

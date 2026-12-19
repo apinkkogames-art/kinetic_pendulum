@@ -1,0 +1,49 @@
+{
+  "checked": [
+    "design\\reference\\competitor\\Kinetic-Melody-Pendulum_1.0.9_apkcube.apks",
+    "C:\\Users\\apinkkoo\\Downloads\\Kinetic-Melody-Pendulum_1.0.9_apkcube.apks"
+  ],
+  "found": [
+    {
+      "path": "C:\\Users\\apinkkoo\\Downloads\\Kinetic-Melody-Pendulum_1.0.9_apkcube.apks",
+      "sha256": "b911d648a716e1afb91543eb0b69978d195bc522b48804efcff89be01837ed85",
+      "apksEntries": [
+        "APKCube.txt",
+        "base.apk",
+        "split_config.arm64_v8a.apk",
+        "split_config.ldpi.apk",
+        "split_config.mdpi.apk",
+        "split_config.tvdpi.apk",
+        "split_config.hdpi.apk",
+        "split_config.xhdpi.apk",
+        "split_config.xxhdpi.apk",
+        "split_config.xxxhdpi.apk"
+      ],
+      "mode": "read-only metadata; no extraction",
+      "instrumentDirectories": [
+        "celesta",
+        "electric_piano",
+        "flute",
+        "glockenspiel",
+        "guitar",
+        "harp",
+        "jal_tarang",
+        "kalimba",
+        "koto",
+        "marimba",
+        "music_box",
+        "piano",
+        "sitar",
+        "steel_drum",
+        "synth",
+        "tabla",
+        "tubular_bells",
+        "violin",
+        "xylophone"
+      ],
+      "oggCount": 160,
+      "oggUncompressedBytes": 1577170
+    }
+  ],
+  "fallback": "Use only supplied 19 directories/160 OGG metadata; no audio or media copied."
+}

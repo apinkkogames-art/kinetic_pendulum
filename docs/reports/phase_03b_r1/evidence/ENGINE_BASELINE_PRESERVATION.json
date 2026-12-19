@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "unchangedProtectedSourceFiles": 16,
+  "checks": [
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/audio/AudioEngine.kt",
+      "unchanged": true
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/audio/WavExportController.kt",
+      "unchanged": true
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/data/Storage.kt",
+      "unchanged": true
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/gl/KineticGlScene.kt",
+      "unchanged": true
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/gl/PendulumSurface.kt",
+      "unchanged": true
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/video/EncoderEglSurface.kt",
+      "unchanged": true
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/video/Mp4ExportController.kt",
+      "unchanged": true
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/video/Mp4Inspection.kt",
+      "unchanged": true
+    },
+    {
+      "path": "app/src/main/java/com/kineticmusic/pendulum/video/NativeMp4Renderer.kt",
+      "unchanged": true
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/InstrumentPrograms.kt",
+      "unchanged": true
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/KineticCatalog.kt",
+      "unchanged": true
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/Music.kt",
+      "unchanged": true
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/OfflineWavRenderer.kt",
+      "unchanged": true
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/SongArrangement.kt",
+      "unchanged": true
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/SongCatalog.kt",
+      "unchanged": true
+    },
+    {
+      "path": "music/src/main/kotlin/com/kineticmusic/pendulum/music/VideoTimeline.kt",
+      "unchanged": true
+    }
+  ]
+}

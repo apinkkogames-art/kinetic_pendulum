@@ -1,0 +1,54 @@
+{
+  "tests": [
+    {
+      "name": "com.kineticmusic.pendulum.music.FullCatalogTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.OfflineWavTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.RemediationTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.SongArrangementTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.TimelineTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.kineticmusic.pendulum.music.VideoTimelineTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ],
+  "totalTests": 32,
+  "lintErrors": 0,
+  "lintWarnings": 46,
+  "lintDelta": [],
+  "songCount": 12,
+  "uniqueTimingContours": 12,
+  "maxVoices": 18,
+  "maxAbsPcmPairCorrelation": 0.07621620023662566
+}

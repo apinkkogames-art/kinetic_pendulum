@@ -1,0 +1,6855 @@
+{
+  "scores": [
+    {
+      "id": "neon_nocturne",
+      "category": "ambient",
+      "bpm": 72,
+      "meter": 4,
+      "root": 9,
+      "scale": "NATURAL_MINOR",
+      "instrument": "WARM_GLASS",
+      "pattern": "orbit",
+      "palette": "hyper_magenta",
+      "totalTicks": 23040,
+      "frames": 1920000,
+      "peak": 0.257659912109375,
+      "rms": 0.053470965513667375,
+      "fingerprint": "1828bb383c3fa5910495726f42adb6759e2f26e0f52eeab0de0a0ed921fcf5d2",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 0,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 480,
+          "length": 921,
+          "midi": 69,
+          "velocity": 76,
+          "layer": 0
+        },
+        {
+          "tick": 1440,
+          "length": 460,
+          "midi": 76,
+          "velocity": 72,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 2400,
+          "length": 921,
+          "midi": 72,
+          "velocity": 80,
+          "layer": 0
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 691,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 4560,
+          "length": 230,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 921,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 1440,
+          "midi": 53,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 6240,
+          "length": 460,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 921,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 460,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 8160,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 460,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 460,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 691,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 1440,
+          "midi": 52,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 10320,
+          "length": 230,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 460,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11040,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 460,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 1440,
+          "midi": 53,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 12000,
+          "length": 460,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 921,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 14400,
+          "length": 460,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 460,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 921,
+          "midi": 81,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 1440,
+          "midi": 50,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 16320,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 16800,
+          "length": 460,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 460,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 1440,
+          "midi": 52,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 17760,
+          "length": 460,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18240,
+          "length": 460,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 460,
+          "midi": 72,
+          "velocity": 80,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 1440,
+          "midi": 52,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 19680,
+          "length": 460,
+          "midi": 71,
+          "velocity": 72,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 1382,
+          "midi": 69,
+          "velocity": 68,
+          "layer": 0
+        },
+        {
+          "tick": 21120,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 21600,
+          "length": 1440,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "3418a6ebaa03a7bba176b5516ec471587394f5e57eb8548dbd3f1369bb582004",
+      "durationSeconds": 40.0,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 320000,
+          "pitchedEvents": 5,
+          "midiRange": [
+            45,
+            76
+          ],
+          "rms": 0.04287510861967217
+        },
+        {
+          "name": "main",
+          "firstFrame": 320000,
+          "endFrame": 960000,
+          "pitchedEvents": 15,
+          "midiRange": [
+            45,
+            79
+          ],
+          "rms": 0.0591464690839975
+        },
+        {
+          "name": "variation",
+          "firstFrame": 960000,
+          "endFrame": 1600000,
+          "pitchedEvents": 14,
+          "midiRange": [
+            48,
+            81
+          ],
+          "rms": 0.05760255724106749
+        },
+        {
+          "name": "outro",
+          "firstFrame": 1600000,
+          "endFrame": 1920000,
+          "pitchedEvents": 5,
+          "midiRange": [
+            45,
+            72
+          ],
+          "rms": 0.041034999293343366
+        }
+      ],
+      "maxFourSecondVoices": 6,
+      "melodyTimingFingerprint": "225289352168a2af11adb568edc00607d221775e4cabfbbe1aa9ab62c9c56ab6"
+    },
+    {
+      "id": "glass_horizon",
+      "category": "relax",
+      "bpm": 78,
+      "meter": 4,
+      "root": 0,
+      "scale": "MAJOR",
+      "instrument": "MUSIC_BOX",
+      "pattern": "flower",
+      "palette": "laser_cyan",
+      "totalTicks": 23040,
+      "frames": 1772308,
+      "peak": 0.229156494140625,
+      "rms": 0.05213295664324911,
+      "fingerprint": "399899087a1e71c7c0e563d84ba18a68d6ae2c14bbbd0764d67ff2b329c148c6",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 422,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 480,
+          "length": 422,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 960,
+          "length": 422,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1440,
+          "length": 844,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2400,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 211,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3120,
+          "length": 211,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3360,
+          "length": 422,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 422,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4320,
+          "length": 211,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4560,
+          "length": 211,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 633,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5520,
+          "length": 211,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 422,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6240,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 422,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7200,
+          "length": 422,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 422,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8160,
+          "length": 422,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 422,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 9360,
+          "length": 211,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 422,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10080,
+          "length": 422,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 422,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11040,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 316,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11880,
+          "length": 105,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12000,
+          "length": 422,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 422,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12960,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 633,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14160,
+          "length": 211,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 422,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 422,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 211,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15600,
+          "length": 211,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15840,
+          "length": 422,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16320,
+          "length": 844,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 17760,
+          "length": 422,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18240,
+          "length": 422,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 422,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 422,
+          "midi": 65,
+          "velocity": 82,
+          "layer": 0
+        },
+        {
+          "tick": 19680,
+          "length": 422,
+          "midi": 64,
+          "velocity": 78,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 422,
+          "midi": 62,
+          "velocity": 74,
+          "layer": 0
+        },
+        {
+          "tick": 20640,
+          "length": 1267,
+          "midi": 60,
+          "velocity": 70,
+          "layer": 0
+        },
+        {
+          "tick": 22080,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "5dcafaf5bc6cc330f720ae694843548edf4dc62a16d9b46542dd46b5db9c8507",
+      "durationSeconds": 36.92308333333333,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 295385,
+          "pitchedEvents": 7,
+          "midiRange": [
+            60,
+            72
+          ],
+          "rms": 0.053660287534863134
+        },
+        {
+          "name": "main",
+          "firstFrame": 295385,
+          "endFrame": 886154,
+          "pitchedEvents": 15,
+          "midiRange": [
+            64,
+            76
+          ],
+          "rms": 0.05526697109038147
+        },
+        {
+          "name": "variation",
+          "firstFrame": 886154,
+          "endFrame": 1476923,
+          "pitchedEvents": 15,
+          "midiRange": [
+            67,
+            79
+          ],
+          "rms": 0.05489193949091312
+        },
+        {
+          "name": "outro",
+          "firstFrame": 1476923,
+          "endFrame": 1772308,
+          "pitchedEvents": 4,
+          "midiRange": [
+            60,
+            65
+          ],
+          "rms": 0.035951640600517094
+        }
+      ],
+      "maxFourSecondVoices": 7,
+      "melodyTimingFingerprint": "5a06993071ae78a612a38173499754b2c399879469853607afc0dc1beb11fb12"
+    },
+    {
+      "id": "electric_bloom",
+      "category": "groove",
+      "bpm": 116,
+      "meter": 4,
+      "root": 2,
+      "scale": "NATURAL_MINOR",
+      "instrument": "SYNTH",
+      "pattern": "lissajous_loom",
+      "palette": "ultraviolet",
+      "totalTicks": 23040,
+      "frames": 1191725,
+      "peak": 0.24261474609375,
+      "rms": 0.057950540210780284,
+      "fingerprint": "94001d03df96ea0f11082741d4ddcb112b5e9fdaaa7319de037d362328d1eead",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 0,
+          "length": 1440,
+          "midi": 38,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 240,
+          "length": 156,
+          "midi": 62,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 480,
+          "length": 156,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 720,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 960,
+          "length": 312,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1440,
+          "length": 156,
+          "midi": 62,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1680,
+          "length": 156,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 1440,
+          "midi": 38,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 2400,
+          "length": 156,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2640,
+          "length": 156,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 312,
+          "midi": 62,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 234,
+          "midi": 62,
+          "velocity": 112,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 1440,
+          "midi": 38,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 4200,
+          "length": 120,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 4320,
+          "length": 156,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4560,
+          "length": 156,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 5040,
+          "length": 156,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5280,
+          "length": 312,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 156,
+          "midi": 62,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 1440,
+          "midi": 46,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 6000,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 6240,
+          "length": 234,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6600,
+          "length": 78,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 312,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7200,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 156,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 1440,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 7920,
+          "length": 156,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8160,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 8400,
+          "length": 156,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 234,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9000,
+          "length": 120,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 312,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 156,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 9840,
+          "length": 156,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10080,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 468,
+          "midi": 62,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11280,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 156,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 1440,
+          "midi": 46,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 11760,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 12000,
+          "length": 156,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12240,
+          "length": 156,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 312,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12960,
+          "length": 312,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 234,
+          "midi": 70,
+          "velocity": 108,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 13800,
+          "length": 78,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13920,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 14160,
+          "length": 156,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 312,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 78,
+          "midi": 81,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 15480,
+          "length": 78,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15600,
+          "length": 156,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15840,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 16320,
+          "length": 468,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17040,
+          "length": 156,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 312,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 17760,
+          "length": 312,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18240,
+          "length": 156,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18480,
+          "length": 156,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 156,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 19440,
+          "length": 156,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19680,
+          "length": 312,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 312,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20640,
+          "length": 624,
+          "midi": 62,
+          "velocity": 110,
+          "layer": 0
+        },
+        {
+          "tick": 21120,
+          "length": 1440,
+          "midi": 38,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 21600,
+          "length": 1440,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "ba12c32e513a20181b6b9283e8d1a8d7613de01352826ffd174c9fafaa832fb3",
+      "durationSeconds": 24.827604166666667,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 198621,
+          "pitchedEvents": 10,
+          "midiRange": [
+            38,
+            72
+          ],
+          "rms": 0.057350087938827614
+        },
+        {
+          "name": "main",
+          "firstFrame": 198621,
+          "endFrame": 595862,
+          "pitchedEvents": 21,
+          "midiRange": [
+            38,
+            74
+          ],
+          "rms": 0.05966138173868521
+        },
+        {
+          "name": "variation",
+          "firstFrame": 595862,
+          "endFrame": 993103,
+          "pitchedEvents": 22,
+          "midiRange": [
+            43,
+            81
+          ],
+          "rms": 0.058167782313936545
+        },
+        {
+          "name": "outro",
+          "firstFrame": 993103,
+          "endFrame": 1191724,
+          "pitchedEvents": 7,
+          "midiRange": [
+            38,
+            70
+          ],
+          "rms": 0.05454019971660467
+        }
+      ],
+      "maxFourSecondVoices": 13,
+      "melodyTimingFingerprint": "4c423c21aa00debcadb85adc7a408ee30b8e7525c67c687ee75785922d750c0f"
+    },
+    {
+      "id": "moonlit_clock",
+      "category": "classic",
+      "bpm": 88,
+      "meter": 4,
+      "root": 7,
+      "scale": "MAJOR",
+      "instrument": "TUBULAR_BELLS",
+      "pattern": "disc",
+      "palette": "monochrome_glow",
+      "totalTicks": 23040,
+      "frames": 1570910,
+      "peak": 0.25152587890625,
+      "rms": 0.05499056631978163,
+      "fingerprint": "b13ca31f8bdce00cd1154ae32db1ba8553f8dab109cce262097ca89739b0e606",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 148,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 0,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 240,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 480,
+          "length": 148,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 720,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 960,
+          "length": 297,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1440,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 148,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 1440,
+          "midi": 50,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 2160,
+          "length": 148,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2400,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 297,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 148,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 4080,
+          "length": 148,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4320,
+          "length": 297,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 148,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5040,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 5280,
+          "length": 297,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 148,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 1440,
+          "midi": 47,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 6000,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 6240,
+          "length": 148,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6480,
+          "length": 148,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 297,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7200,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 148,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 7920,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 8160,
+          "length": 297,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 148,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8880,
+          "length": 148,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 148,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 1440,
+          "midi": 50,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 9840,
+          "length": 148,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10080,
+          "length": 297,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 297,
+          "midi": 66,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11040,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 297,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 1440,
+          "midi": 52,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 12000,
+          "length": 148,
+          "midi": 78,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12240,
+          "length": 148,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 12720,
+          "length": 148,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12960,
+          "length": 297,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 148,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 13680,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 13920,
+          "length": 297,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 297,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 223,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 15720,
+          "length": 74,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15840,
+          "length": 297,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16320,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 16800,
+          "length": 148,
+          "midi": 78,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17040,
+          "length": 148,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 297,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 1440,
+          "midi": 50,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 17760,
+          "length": 148,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18000,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 18240,
+          "length": 297,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 148,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 1440,
+          "midi": 50,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 19440,
+          "length": 148,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19680,
+          "length": 297,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 297,
+          "midi": 66,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20640,
+          "length": 595,
+          "midi": 67,
+          "velocity": 78,
+          "layer": 0
+        },
+        {
+          "tick": 21120,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 21600,
+          "length": 1440,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "fa1edf5d4eccd05366ddf4e30fdf2d61b658fc9d5234b3f354786cb461d50feb",
+      "durationSeconds": 32.727291666666666,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 261818,
+          "pitchedEvents": 8,
+          "midiRange": [
+            43,
+            74
+          ],
+          "rms": 0.05031926567296446
+        },
+        {
+          "name": "main",
+          "firstFrame": 261818,
+          "endFrame": 785455,
+          "pitchedEvents": 21,
+          "midiRange": [
+            43,
+            76
+          ],
+          "rms": 0.057900504903507816
+        },
+        {
+          "name": "variation",
+          "firstFrame": 785455,
+          "endFrame": 1309091,
+          "pitchedEvents": 20,
+          "midiRange": [
+            45,
+            79
+          ],
+          "rms": 0.057128786837422396
+        },
+        {
+          "name": "outro",
+          "firstFrame": 1309091,
+          "endFrame": 1570909,
+          "pitchedEvents": 7,
+          "midiRange": [
+            43,
+            72
+          ],
+          "rms": 0.048779325488516274
+        }
+      ],
+      "maxFourSecondVoices": 10,
+      "melodyTimingFingerprint": "e1491004709a5203a6350cd988e6d0e7924c56e0b36125a4435d3f411b788d45"
+    },
+    {
+      "id": "solar_waltz",
+      "category": "classic",
+      "bpm": 84,
+      "meter": 3,
+      "root": 0,
+      "scale": "MAJOR",
+      "instrument": "PIANO",
+      "pattern": "roundabout",
+      "palette": "gold_pulse",
+      "totalTicks": 17280,
+      "frames": 1234286,
+      "peak": 0.33319091796875,
+      "rms": 0.06825605491998245,
+      "fingerprint": "7aae28062ddc9687b7a941f8ef9121478c773590432dec7949b2ea2ebf477be5",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 403,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 0,
+          "length": 1080,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 480,
+          "length": 403,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 480,
+          "length": 290,
+          "midi": 64,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 480,
+          "length": 290,
+          "midi": 67,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 960,
+          "length": 403,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 960,
+          "length": 290,
+          "midi": 64,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 960,
+          "length": 290,
+          "midi": 67,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 1440,
+          "length": 403,
+          "midi": 62,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1440,
+          "length": 1080,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 1920,
+          "length": 403,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 290,
+          "midi": 59,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 1920,
+          "length": 290,
+          "midi": 62,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 2400,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 2400,
+          "length": 290,
+          "midi": 59,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 2400,
+          "length": 290,
+          "midi": 62,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 2880,
+          "length": 604,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 1080,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 3360,
+          "length": 290,
+          "midi": 64,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 3360,
+          "length": 290,
+          "midi": 67,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 3600,
+          "length": 201,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 403,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 290,
+          "midi": 64,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 3840,
+          "length": 290,
+          "midi": 67,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 4320,
+          "length": 403,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4320,
+          "length": 1080,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 4800,
+          "length": 403,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 290,
+          "midi": 60,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 4800,
+          "length": 290,
+          "midi": 64,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 5280,
+          "length": 403,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5280,
+          "length": 290,
+          "midi": 60,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 5280,
+          "length": 290,
+          "midi": 64,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 5760,
+          "length": 403,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 1080,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 6240,
+          "length": 403,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6240,
+          "length": 290,
+          "midi": 57,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 6240,
+          "length": 290,
+          "midi": 60,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 6720,
+          "length": 403,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 290,
+          "midi": 57,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 6720,
+          "length": 290,
+          "midi": 60,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 7200,
+          "length": 604,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7200,
+          "length": 1080,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 7680,
+          "length": 290,
+          "midi": 64,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 7680,
+          "length": 290,
+          "midi": 67,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 7920,
+          "length": 201,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8160,
+          "length": 403,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8160,
+          "length": 290,
+          "midi": 64,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 8160,
+          "length": 290,
+          "midi": 67,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 8640,
+          "length": 201,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 1080,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 8880,
+          "length": 201,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 201,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 290,
+          "midi": 60,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 9120,
+          "length": 290,
+          "midi": 64,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 9360,
+          "length": 201,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 806,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 290,
+          "midi": 60,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 9600,
+          "length": 290,
+          "midi": 64,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 10080,
+          "length": 1080,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 10560,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 290,
+          "midi": 57,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 10560,
+          "length": 290,
+          "midi": 60,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 11040,
+          "length": 403,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11040,
+          "length": 290,
+          "midi": 57,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 11040,
+          "length": 290,
+          "midi": 60,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 11520,
+          "length": 403,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 1080,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 12000,
+          "length": 403,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12000,
+          "length": 290,
+          "midi": 59,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 12000,
+          "length": 290,
+          "midi": 62,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 12480,
+          "length": 604,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 290,
+          "midi": 59,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 12480,
+          "length": 290,
+          "midi": 62,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 12960,
+          "length": 1080,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 13200,
+          "length": 201,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 403,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 290,
+          "midi": 59,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 13440,
+          "length": 290,
+          "midi": 62,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 13920,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 13920,
+          "length": 290,
+          "midi": 59,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 13920,
+          "length": 290,
+          "midi": 62,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 14400,
+          "length": 403,
+          "midi": 65,
+          "velocity": 82,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 1080,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 14880,
+          "length": 403,
+          "midi": 64,
+          "velocity": 80,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 290,
+          "midi": 59,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 14880,
+          "length": 290,
+          "midi": 62,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 15360,
+          "length": 403,
+          "midi": 62,
+          "velocity": 78,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 290,
+          "midi": 59,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 15360,
+          "length": 290,
+          "midi": 62,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 15840,
+          "length": 806,
+          "midi": 60,
+          "velocity": 72,
+          "layer": 0
+        },
+        {
+          "tick": 15840,
+          "length": 1080,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 16320,
+          "length": 290,
+          "midi": 64,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 16320,
+          "length": 290,
+          "midi": 67,
+          "velocity": 42,
+          "layer": 2
+        },
+        {
+          "tick": 16800,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 16800,
+          "length": 290,
+          "midi": 64,
+          "velocity": 45,
+          "layer": 2
+        },
+        {
+          "tick": 16800,
+          "length": 290,
+          "midi": 67,
+          "velocity": 42,
+          "layer": 2
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 2880
+        },
+        {
+          "name": "main",
+          "startTick": 2880,
+          "endTick": 8640
+        },
+        {
+          "name": "variation",
+          "startTick": 8640,
+          "endTick": 14400
+        },
+        {
+          "name": "outro",
+          "startTick": 14400,
+          "endTick": 17280
+        }
+      ],
+      "wavSha256": "41408d2ab07cd6951212112b8f594d67959e4ff4c9a798087c3075a50df76532",
+      "durationSeconds": 25.714291666666668,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 205714,
+          "pitchedEvents": 15,
+          "midiRange": [
+            43,
+            67
+          ],
+          "rms": 0.07378719703626642
+        },
+        {
+          "name": "main",
+          "firstFrame": 205714,
+          "endFrame": 617143,
+          "pitchedEvents": 32,
+          "midiRange": [
+            41,
+            74
+          ],
+          "rms": 0.07100922922074276
+        },
+        {
+          "name": "variation",
+          "firstFrame": 617143,
+          "endFrame": 1028571,
+          "pitchedEvents": 31,
+          "midiRange": [
+            41,
+            77
+          ],
+          "rms": 0.06582346816511932
+        },
+        {
+          "name": "outro",
+          "firstFrame": 1028571,
+          "endFrame": 1234286,
+          "pitchedEvents": 14,
+          "midiRange": [
+            43,
+            67
+          ],
+          "rms": 0.06130829530646927
+        }
+      ],
+      "maxFourSecondVoices": 18,
+      "melodyTimingFingerprint": "ce0a43c3eb5cf3a571f13f5409bca6c0048d6cd7d2d42d42956e960b296c8a88"
+    },
+    {
+      "id": "rain_ribbon",
+      "category": "relax",
+      "bpm": 76,
+      "meter": 4,
+      "root": 4,
+      "scale": "NATURAL_MINOR",
+      "instrument": "KALIMBA",
+      "pattern": "tidal_interference",
+      "palette": "aurora_gradient",
+      "totalTicks": 23040,
+      "frames": 1818948,
+      "peak": 0.168731689453125,
+      "rms": 0.03946745915167243,
+      "fingerprint": "12df7f5b1aa0ba1a9662e712334a475959175a0011e95dc9b16ca3f5169ca686",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 172,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 240,
+          "length": 172,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 480,
+          "length": 345,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 960,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 172,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2160,
+          "length": 518,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 172,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4080,
+          "length": 172,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4320,
+          "length": 172,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4560,
+          "length": 172,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 720,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 5520,
+          "length": 172,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 345,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6240,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 345,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7200,
+          "length": 345,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 345,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8160,
+          "length": 172,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8400,
+          "length": 172,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 345,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 10080,
+          "length": 172,
+          "midi": 66,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10320,
+          "length": 518,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11040,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 518,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12240,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 345,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12960,
+          "length": 345,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 13920,
+          "length": 172,
+          "midi": 78,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14160,
+          "length": 172,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 345,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 345,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15840,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 16320,
+          "length": 172,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16560,
+          "length": 172,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16800,
+          "length": 691,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17760,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 18240,
+          "length": 345,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 345,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 172,
+          "midi": 69,
+          "velocity": 82,
+          "layer": 0
+        },
+        {
+          "tick": 19440,
+          "length": 172,
+          "midi": 67,
+          "velocity": 80,
+          "layer": 0
+        },
+        {
+          "tick": 19680,
+          "length": 345,
+          "midi": 66,
+          "velocity": 76,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 1036,
+          "midi": 64,
+          "velocity": 72,
+          "layer": 0
+        },
+        {
+          "tick": 21600,
+          "length": 1440,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "2f6dbd76e3abe1443f7c86f42ca0b606d3beda576bd0721d4effa516368d6e93",
+      "durationSeconds": 37.89475,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 303158,
+          "pitchedEvents": 5,
+          "midiRange": [
+            64,
+            76
+          ],
+          "rms": 0.036712746521272786
+        },
+        {
+          "name": "main",
+          "firstFrame": 303158,
+          "endFrame": 909474,
+          "pitchedEvents": 14,
+          "midiRange": [
+            64,
+            76
+          ],
+          "rms": 0.04342101228947213
+        },
+        {
+          "name": "variation",
+          "firstFrame": 909474,
+          "endFrame": 1515789,
+          "pitchedEvents": 12,
+          "midiRange": [
+            67,
+            79
+          ],
+          "rms": 0.04128939710860122
+        },
+        {
+          "name": "outro",
+          "firstFrame": 1515789,
+          "endFrame": 1818947,
+          "pitchedEvents": 4,
+          "midiRange": [
+            64,
+            69
+          ],
+          "rms": 0.02859833236479595
+        }
+      ],
+      "maxFourSecondVoices": 6,
+      "melodyTimingFingerprint": "906ac4db887faa55a42238fe60bacd41de88a57d03bc9b7ba87c911ad76801e7"
+    },
+    {
+      "id": "violet_drift",
+      "category": "ambient",
+      "bpm": 60,
+      "meter": 4,
+      "root": 5,
+      "scale": "NATURAL_MINOR",
+      "instrument": "FLUTE",
+      "pattern": "infinity",
+      "palette": "pastel_dream",
+      "totalTicks": 23040,
+      "frames": 2304000,
+      "peak": 0.178253173828125,
+      "rms": 0.04165153686890628,
+      "fingerprint": "d44f1afe95f51186014e0bf40b2da1043b7563f47f8bed842f3e758c68808e1d",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 0,
+          "length": 1440,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 960,
+          "length": 1411,
+          "midi": 77,
+          "velocity": 70,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 1440,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 2400,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 470,
+          "midi": 72,
+          "velocity": 75,
+          "layer": 0
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 940,
+          "midi": 77,
+          "velocity": 84,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 1440,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 4800,
+          "length": 470,
+          "midi": 80,
+          "velocity": 88,
+          "layer": 0
+        },
+        {
+          "tick": 5280,
+          "length": 470,
+          "midi": 79,
+          "velocity": 80,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 1440,
+          "midi": 49,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 6720,
+          "length": 940,
+          "midi": 75,
+          "velocity": 78,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 705,
+          "midi": 72,
+          "velocity": 82,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 1440,
+          "midi": 44,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 8400,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 940,
+          "midi": 77,
+          "velocity": 92,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 470,
+          "midi": 75,
+          "velocity": 85,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 10080,
+          "length": 470,
+          "midi": 72,
+          "velocity": 76,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 470,
+          "midi": 84,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 1440,
+          "midi": 49,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 12000,
+          "length": 470,
+          "midi": 82,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 470,
+          "midi": 80,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12960,
+          "length": 940,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 1440,
+          "midi": 44,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 13920,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 470,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 470,
+          "midi": 80,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 940,
+          "midi": 82,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 1440,
+          "midi": 46,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 16320,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 16800,
+          "length": 470,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 940,
+          "midi": 75,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 18240,
+          "length": 470,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 470,
+          "midi": 75,
+          "velocity": 78,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 19680,
+          "length": 470,
+          "midi": 72,
+          "velocity": 72,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 1411,
+          "midi": 77,
+          "velocity": 68,
+          "layer": 0
+        },
+        {
+          "tick": 21120,
+          "length": 1440,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 21600,
+          "length": 1440,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "e6991298587294117b911fa52398ebd9f88de2934ee5c6ba344f86a678fd8f82",
+      "durationSeconds": 48.0,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 384000,
+          "pitchedEvents": 4,
+          "midiRange": [
+            41,
+            77
+          ],
+          "rms": 0.030720781754560573
+        },
+        {
+          "name": "main",
+          "firstFrame": 384000,
+          "endFrame": 1152000,
+          "pitchedEvents": 12,
+          "midiRange": [
+            41,
+            80
+          ],
+          "rms": 0.042336611508663094
+        },
+        {
+          "name": "variation",
+          "firstFrame": 1152000,
+          "endFrame": 1920000,
+          "pitchedEvents": 14,
+          "midiRange": [
+            44,
+            84
+          ],
+          "rms": 0.048489221243691163
+        },
+        {
+          "name": "outro",
+          "firstFrame": 1920000,
+          "endFrame": 2304000,
+          "pitchedEvents": 5,
+          "midiRange": [
+            41,
+            77
+          ],
+          "rms": 0.03432419274986119
+        }
+      ],
+      "maxFourSecondVoices": 5,
+      "melodyTimingFingerprint": "74ce0551b56d856924847277ae8a41c28a6fea44efb3629bcbd45ccc7db76b0b"
+    },
+    {
+      "id": "golden_tide",
+      "category": "relax",
+      "bpm": 82,
+      "meter": 4,
+      "root": 5,
+      "scale": "MAJOR",
+      "instrument": "HARP",
+      "pattern": "aurora_ribbon",
+      "palette": "gold_pulse",
+      "totalTicks": 23040,
+      "frames": 1685854,
+      "peak": 0.2247314453125,
+      "rms": 0.0626236722369806,
+      "fingerprint": "623134bdab83bdcdfc59f2ba9ea2b800c47c758d5f2d482e70a2e4c31ae610f1",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 218,
+          "midi": 53,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 0,
+          "length": 1440,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 240,
+          "length": 218,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 480,
+          "length": 218,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 720,
+          "length": 218,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 960,
+          "length": 436,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1440,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 218,
+          "midi": 55,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 2160,
+          "length": 218,
+          "midi": 62,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2400,
+          "length": 218,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2640,
+          "length": 218,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 436,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 218,
+          "midi": 57,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 4080,
+          "length": 218,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4320,
+          "length": 218,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4560,
+          "length": 218,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 218,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5040,
+          "length": 218,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5280,
+          "length": 218,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5520,
+          "length": 218,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 218,
+          "midi": 58,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 1440,
+          "midi": 46,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 6000,
+          "length": 218,
+          "midi": 62,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6240,
+          "length": 218,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6480,
+          "length": 218,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 436,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7200,
+          "length": 218,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7440,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 218,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 7920,
+          "length": 218,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8160,
+          "length": 218,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8400,
+          "length": 218,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 436,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 218,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9360,
+          "length": 218,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 218,
+          "midi": 53,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 1440,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 9840,
+          "length": 218,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10080,
+          "length": 218,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10320,
+          "length": 218,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 436,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11040,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 655,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 12240,
+          "length": 218,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 436,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12960,
+          "length": 436,
+          "midi": 62,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 436,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 13920,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 14160,
+          "length": 218,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 436,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 436,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 436,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 1440,
+          "midi": 46,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 15840,
+          "length": 436,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16320,
+          "length": 655,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17040,
+          "length": 218,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 17760,
+          "length": 436,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18240,
+          "length": 436,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 436,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 218,
+          "midi": 62,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 19440,
+          "length": 218,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19680,
+          "length": 436,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 436,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20640,
+          "length": 1310,
+          "midi": 65,
+          "velocity": 74,
+          "layer": 0
+        },
+        {
+          "tick": 21120,
+          "length": 1440,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 22080,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "6e3e928658bf0bc142c3bba67f8a86cd0923e518562b259f5ca99fd1950dd037",
+      "durationSeconds": 35.12195833333333,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 280976,
+          "pitchedEvents": 12,
+          "midiRange": [
+            41,
+            74
+          ],
+          "rms": 0.06282279598397375
+        },
+        {
+          "name": "main",
+          "firstFrame": 280976,
+          "endFrame": 842927,
+          "pitchedEvents": 30,
+          "midiRange": [
+            41,
+            76
+          ],
+          "rms": 0.06944526988974761
+        },
+        {
+          "name": "variation",
+          "firstFrame": 842927,
+          "endFrame": 1404878,
+          "pitchedEvents": 19,
+          "midiRange": [
+            43,
+            77
+          ],
+          "rms": 0.061319856943651066
+        },
+        {
+          "name": "outro",
+          "firstFrame": 1404878,
+          "endFrame": 1685854,
+          "pitchedEvents": 7,
+          "midiRange": [
+            41,
+            67
+          ],
+          "rms": 0.049174222427894994
+        }
+      ],
+      "maxFourSecondVoices": 13,
+      "melodyTimingFingerprint": "9f688009f5dfd0c1a909b1991f96c9e7d04fda2430466d1ae36d8b8527d859f9"
+    },
+    {
+      "id": "orbit_runner",
+      "category": "groove",
+      "bpm": 120,
+      "meter": 4,
+      "root": 0,
+      "scale": "MINOR_PENTATONIC",
+      "instrument": "MARIMBA",
+      "pattern": "spoke",
+      "palette": "rainbow_spectrum",
+      "totalTicks": 23040,
+      "frames": 1152000,
+      "peak": 0.32940673828125,
+      "rms": 0.0593664572143826,
+      "fingerprint": "54b0ad7fb91250557103a3b800176a8504500943e66e8d411af78f8e69662a3f",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 124,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 0,
+          "length": 1440,
+          "midi": 36,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 240,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 480,
+          "length": 124,
+          "midi": 63,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 720,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 960,
+          "length": 124,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1200,
+          "length": 124,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1440,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1680,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 124,
+          "midi": 63,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 2160,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2400,
+          "length": 249,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 3360,
+          "length": 124,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3600,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 124,
+          "midi": 60,
+          "velocity": 110,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 1440,
+          "midi": 36,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 4080,
+          "length": 124,
+          "midi": 63,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4320,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4560,
+          "length": 124,
+          "midi": 63,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 124,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5040,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 5280,
+          "length": 124,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5520,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 249,
+          "midi": 63,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 1440,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 6240,
+          "length": 124,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6480,
+          "length": 124,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6960,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 7200,
+          "length": 124,
+          "midi": 63,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7440,
+          "length": 124,
+          "midi": 60,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 124,
+          "midi": 65,
+          "velocity": 108,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 1440,
+          "midi": 44,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 7920,
+          "length": 124,
+          "midi": 68,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8160,
+          "length": 124,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8400,
+          "length": 124,
+          "midi": 68,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 124,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8880,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 124,
+          "midi": 75,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9360,
+          "length": 124,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 249,
+          "midi": 68,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 10080,
+          "length": 124,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10320,
+          "length": 124,
+          "midi": 75,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 124,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10800,
+          "length": 124,
+          "midi": 68,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11040,
+          "length": 124,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11280,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 187,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 1440,
+          "midi": 44,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 11880,
+          "length": 62,
+          "midi": 75,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12000,
+          "length": 249,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 249,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12960,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 187,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 1440,
+          "midi": 41,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 13800,
+          "length": 62,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13920,
+          "length": 249,
+          "midi": 68,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 249,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 124,
+          "midi": 75,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 1440,
+          "midi": 46,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 15600,
+          "length": 124,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15840,
+          "length": 249,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16320,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16560,
+          "length": 124,
+          "midi": 63,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16800,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 374,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 18000,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18240,
+          "length": 249,
+          "midi": 63,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 124,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 19440,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19680,
+          "length": 124,
+          "midi": 70,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19920,
+          "length": 124,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 249,
+          "midi": 63,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20640,
+          "length": 249,
+          "midi": 60,
+          "velocity": 114,
+          "layer": 0
+        },
+        {
+          "tick": 21120,
+          "length": 1920,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 21120,
+          "length": 1440,
+          "midi": 36,
+          "velocity": 58,
+          "layer": 1
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "21f3270424daa3e3c5ceae1a4fce3f6ad50555b6f10cd76ce085c2ad0cf6d6b5",
+      "durationSeconds": 24.0,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 192000,
+          "pitchedEvents": 13,
+          "midiRange": [
+            36,
+            72
+          ],
+          "rms": 0.06086460940046781
+        },
+        {
+          "name": "main",
+          "firstFrame": 192000,
+          "endFrame": 576000,
+          "pitchedEvents": 30,
+          "midiRange": [
+            36,
+            77
+          ],
+          "rms": 0.06607772122951405
+        },
+        {
+          "name": "variation",
+          "firstFrame": 576000,
+          "endFrame": 960000,
+          "pitchedEvents": 20,
+          "midiRange": [
+            41,
+            79
+          ],
+          "rms": 0.0554017858843785
+        },
+        {
+          "name": "outro",
+          "firstFrame": 960000,
+          "endFrame": 1152000,
+          "pitchedEvents": 8,
+          "midiRange": [
+            36,
+            70
+          ],
+          "rms": 0.050700202480102784
+        }
+      ],
+      "maxFourSecondVoices": 16,
+      "melodyTimingFingerprint": "5dfe7eec67b9f5883ea193e7369f712c1a2b8f15ebf63afbe05d7c989a0367c5"
+    },
+    {
+      "id": "midnight_arcade",
+      "category": "groove",
+      "bpm": 112,
+      "meter": 4,
+      "root": 4,
+      "scale": "NATURAL_MINOR",
+      "instrument": "ELECTRIC_PIANO",
+      "pattern": "tunnel",
+      "palette": "ultraviolet",
+      "totalTicks": 23040,
+      "frames": 1234286,
+      "peak": 0.235443115234375,
+      "rms": 0.0609399181176477,
+      "fingerprint": "d096ff769c6d10bb89087f2cec4e55f1d183b4dc27fd8a5adea219a8a5a4cb0d",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 0,
+          "length": 1440,
+          "midi": 40,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 480,
+          "length": 237,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 840,
+          "length": 79,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 960,
+          "length": 316,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1440,
+          "length": 158,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1680,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 316,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 1440,
+          "midi": 47,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 2400,
+          "length": 316,
+          "midi": 66,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 316,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 237,
+          "midi": 64,
+          "velocity": 110,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 1440,
+          "midi": 40,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 4200,
+          "length": 79,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4320,
+          "length": 316,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 5040,
+          "length": 158,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5280,
+          "length": 316,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 237,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 1440,
+          "midi": 43,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 6120,
+          "length": 120,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 6240,
+          "length": 158,
+          "midi": 66,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6480,
+          "length": 158,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 316,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7200,
+          "length": 316,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 158,
+          "midi": 66,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 7920,
+          "length": 158,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8160,
+          "length": 316,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 158,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9360,
+          "length": 158,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 475,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 1440,
+          "midi": 47,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 10320,
+          "length": 158,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 316,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11040,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 158,
+          "midi": 83,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 1440,
+          "midi": 48,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 11760,
+          "length": 158,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12000,
+          "length": 158,
+          "midi": 78,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12240,
+          "length": 158,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 12960,
+          "length": 316,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 475,
+          "midi": 81,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 1440,
+          "midi": 45,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 14160,
+          "length": 158,
+          "midi": 78,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 316,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 316,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 1440,
+          "midi": 42,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 15840,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 16080,
+          "length": 158,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16320,
+          "length": 316,
+          "midi": 83,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16800,
+          "length": 316,
+          "midi": 81,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 158,
+          "midi": 78,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 1440,
+          "midi": 47,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 17520,
+          "length": 158,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17760,
+          "length": 316,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18240,
+          "length": 316,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 158,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 1440,
+          "midi": 47,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 19440,
+          "length": 158,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19680,
+          "length": 316,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 316,
+          "midi": 66,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20640,
+          "length": 633,
+          "midi": 64,
+          "velocity": 106,
+          "layer": 0
+        },
+        {
+          "tick": 21120,
+          "length": 1440,
+          "midi": 40,
+          "velocity": 58,
+          "layer": 1
+        },
+        {
+          "tick": 21600,
+          "length": 1440,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "98f8763c153b432b306a29e8e3c9103a477c72cd0f99810c50715d8d5a623a1e",
+      "durationSeconds": 25.714291666666668,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 205714,
+          "pitchedEvents": 9,
+          "midiRange": [
+            40,
+            74
+          ],
+          "rms": 0.05831926873596465
+        },
+        {
+          "name": "main",
+          "firstFrame": 205714,
+          "endFrame": 617143,
+          "pitchedEvents": 22,
+          "midiRange": [
+            40,
+            76
+          ],
+          "rms": 0.06409786596217862
+        },
+        {
+          "name": "variation",
+          "firstFrame": 617143,
+          "endFrame": 1028571,
+          "pitchedEvents": 20,
+          "midiRange": [
+            42,
+            83
+          ],
+          "rms": 0.061483521807247844
+        },
+        {
+          "name": "outro",
+          "firstFrame": 1028571,
+          "endFrame": 1234286,
+          "pitchedEvents": 7,
+          "midiRange": [
+            40,
+            72
+          ],
+          "rms": 0.05570804172618494
+        }
+      ],
+      "maxFourSecondVoices": 12,
+      "melodyTimingFingerprint": "03bfb3972c567e95df31841204539a1064510a3503b176af2435a561db4c32ed"
+    },
+    {
+      "id": "lumen_garden",
+      "category": "ambient",
+      "bpm": 66,
+      "meter": 4,
+      "root": 2,
+      "scale": "MAJOR",
+      "instrument": "CELESTA",
+      "pattern": "star",
+      "palette": "laser_cyan",
+      "totalTicks": 23040,
+      "frames": 2094546,
+      "peak": 0.177642822265625,
+      "rms": 0.0322374136101255,
+      "fingerprint": "13ad242d6cf8237176b9b2aeefa77f178a021b08636062402c79fe51961c6852",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 480,
+          "length": 192,
+          "midi": 74,
+          "velocity": 78,
+          "layer": 0
+        },
+        {
+          "tick": 720,
+          "length": 720,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 1440,
+          "length": 384,
+          "midi": 81,
+          "velocity": 74,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 192,
+          "midi": 78,
+          "velocity": 80,
+          "layer": 0
+        },
+        {
+          "tick": 3120,
+          "length": 720,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 384,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4320,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 192,
+          "midi": 78,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5040,
+          "length": 192,
+          "midi": 81,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5280,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 6240,
+          "length": 384,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 7200,
+          "length": 384,
+          "midi": 73,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 192,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7920,
+          "length": 720,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 384,
+          "midi": 78,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 192,
+          "midi": 81,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9840,
+          "length": 192,
+          "midi": 83,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10080,
+          "length": 384,
+          "midi": 81,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 576,
+          "midi": 86,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12240,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 384,
+          "midi": 83,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12960,
+          "length": 384,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 13920,
+          "length": 192,
+          "midi": 81,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14160,
+          "length": 192,
+          "midi": 78,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 960,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 384,
+          "midi": 83,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15840,
+          "length": 384,
+          "midi": 81,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16320,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 16800,
+          "length": 384,
+          "midi": 78,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 192,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17520,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 17760,
+          "length": 384,
+          "midi": 73,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18240,
+          "length": 384,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 192,
+          "midi": 78,
+          "velocity": 80,
+          "layer": 0
+        },
+        {
+          "tick": 19440,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 19680,
+          "length": 384,
+          "midi": 76,
+          "velocity": 76,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 384,
+          "midi": 73,
+          "velocity": 72,
+          "layer": 0
+        },
+        {
+          "tick": 20640,
+          "length": 768,
+          "midi": 74,
+          "velocity": 68,
+          "layer": 0
+        },
+        {
+          "tick": 21600,
+          "length": 1440,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "955abbac619b9b0055638cc4be76463338812afc8c027a11d7e9f1646edd507d",
+      "durationSeconds": 43.636375,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 349091,
+          "pitchedEvents": 3,
+          "midiRange": [
+            74,
+            81
+          ],
+          "rms": 0.02240267453799909
+        },
+        {
+          "name": "main",
+          "firstFrame": 349091,
+          "endFrame": 1047273,
+          "pitchedEvents": 10,
+          "midiRange": [
+            71,
+            83
+          ],
+          "rms": 0.034274704722784356
+        },
+        {
+          "name": "variation",
+          "firstFrame": 1047273,
+          "endFrame": 1745455,
+          "pitchedEvents": 11,
+          "midiRange": [
+            73,
+            86
+          ],
+          "rms": 0.0368135363621262
+        },
+        {
+          "name": "outro",
+          "firstFrame": 1745455,
+          "endFrame": 2094545,
+          "pitchedEvents": 4,
+          "midiRange": [
+            73,
+            78
+          ],
+          "rms": 0.025954641862955426
+        }
+      ],
+      "maxFourSecondVoices": 4,
+      "melodyTimingFingerprint": "5663e3857e1fa82455919e8ce1050c6941a265e9150de0b96081b9a4d9a1eb18"
+    },
+    {
+      "id": "paper_comet",
+      "category": "classic",
+      "bpm": 108,
+      "meter": 4,
+      "root": 9,
+      "scale": "NATURAL_MINOR",
+      "instrument": "PIZZICATO_STRINGS",
+      "pattern": "helix_bloom",
+      "palette": "hyper_magenta",
+      "totalTicks": 23040,
+      "frames": 1280000,
+      "peak": 0.2928466796875,
+      "rms": 0.05097666235091341,
+      "fingerprint": "876a51c495b1fe651470e491b85bf191045e1dcf9e5fc1213c699822ccb281f7",
+      "notes": [
+        {
+          "tick": 0,
+          "length": 108,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 240,
+          "length": 108,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 480,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 960,
+          "length": 108,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1200,
+          "length": 108,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1440,
+          "length": 216,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 1920,
+          "length": 108,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2160,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 2400,
+          "length": 216,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 2880,
+          "length": 216,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 3360,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 3840,
+          "length": 108,
+          "midi": 69,
+          "velocity": 108,
+          "layer": 0
+        },
+        {
+          "tick": 4080,
+          "length": 108,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4320,
+          "length": 216,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 4800,
+          "length": 108,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5040,
+          "length": 108,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 5280,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 5760,
+          "length": 162,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6120,
+          "length": 54,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6240,
+          "length": 216,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6720,
+          "length": 108,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 6960,
+          "length": 108,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7200,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 7680,
+          "length": 108,
+          "midi": 65,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 7920,
+          "length": 108,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8160,
+          "length": 216,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 8640,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 8880,
+          "length": 108,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9120,
+          "length": 216,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9600,
+          "length": 108,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 9840,
+          "length": 108,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10080,
+          "length": 216,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 10560,
+          "length": 216,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 11040,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 11520,
+          "length": 216,
+          "midi": 81,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12000,
+          "length": 108,
+          "midi": 79,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12240,
+          "length": 108,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12480,
+          "length": 108,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 12720,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 12960,
+          "length": 216,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 13440,
+          "length": 324,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14160,
+          "length": 108,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14400,
+          "length": 216,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 14880,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 15360,
+          "length": 162,
+          "midi": 77,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15720,
+          "length": 54,
+          "midi": 76,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 15840,
+          "length": 108,
+          "midi": 74,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16080,
+          "length": 108,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 16320,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 16800,
+          "length": 216,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17280,
+          "length": 108,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17520,
+          "length": 108,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 17760,
+          "length": 216,
+          "midi": 72,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18240,
+          "length": 216,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 18720,
+          "length": 480,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 19200,
+          "length": 108,
+          "midi": 72,
+          "velocity": 108,
+          "layer": 0
+        },
+        {
+          "tick": 19440,
+          "length": 108,
+          "midi": 71,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19680,
+          "length": 108,
+          "midi": 69,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 19920,
+          "length": 240,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        },
+        {
+          "tick": 20160,
+          "length": 108,
+          "midi": 64,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20400,
+          "length": 108,
+          "midi": 67,
+          "velocity": 90,
+          "layer": 0
+        },
+        {
+          "tick": 20640,
+          "length": 216,
+          "midi": 68,
+          "velocity": 112,
+          "layer": 0
+        },
+        {
+          "tick": 21120,
+          "length": 216,
+          "midi": 69,
+          "velocity": 120,
+          "layer": 0
+        },
+        {
+          "tick": 21600,
+          "length": 1440,
+          "midi": -1,
+          "velocity": 0,
+          "layer": 0
+        }
+      ],
+      "sections": [
+        {
+          "name": "intro",
+          "startTick": 0,
+          "endTick": 3840
+        },
+        {
+          "name": "main",
+          "startTick": 3840,
+          "endTick": 11520
+        },
+        {
+          "name": "variation",
+          "startTick": 11520,
+          "endTick": 19200
+        },
+        {
+          "name": "outro",
+          "startTick": 19200,
+          "endTick": 23040
+        }
+      ],
+      "wavSha256": "88d5537e2057340674d36e00aaacc3d07adae3327c2b2448e2560330ea3111b7",
+      "durationSeconds": 26.666666666666668,
+      "clippedSamples": 0,
+      "sectionDiagnostics": [
+        {
+          "name": "intro",
+          "firstFrame": 0,
+          "endFrame": 213333,
+          "pitchedEvents": 8,
+          "midiRange": [
+            64,
+            76
+          ],
+          "rms": 0.048580824083089336
+        },
+        {
+          "name": "main",
+          "firstFrame": 213333,
+          "endFrame": 640000,
+          "pitchedEvents": 19,
+          "midiRange": [
+            64,
+            76
+          ],
+          "rms": 0.05291447591701426
+        },
+        {
+          "name": "variation",
+          "firstFrame": 640000,
+          "endFrame": 1066667,
+          "pitchedEvents": 17,
+          "midiRange": [
+            67,
+            81
+          ],
+          "rms": 0.050249825622784565
+        },
+        {
+          "name": "outro",
+          "firstFrame": 1066667,
+          "endFrame": 1280000,
+          "pitchedEvents": 7,
+          "midiRange": [
+            64,
+            72
+          ],
+          "rms": 0.050809940817169455
+        }
+      ],
+      "maxFourSecondVoices": 10,
+      "melodyTimingFingerprint": "fcaf32f71b6c0a26c192117a88640666b5e8ab7c5f71edc789b13a41fb9c97b8"
+    }
+  ],
+  "pairwisePcmComparisons": [
+    {
+      "a": "neon_nocturne",
+      "b": "glass_horizon",
+      "normalizedPcmCorrelationAtSameTime": 0.024587532055376265
+    },
+    {
+      "a": "neon_nocturne",
+      "b": "electric_bloom",
+      "normalizedPcmCorrelationAtSameTime": 0.006104262351324506
+    },
+    {
+      "a": "neon_nocturne",
+      "b": "moonlit_clock",
+      "normalizedPcmCorrelationAtSameTime": -0.01250662170296458
+    },
+    {
+      "a": "neon_nocturne",
+      "b": "solar_waltz",
+      "normalizedPcmCorrelationAtSameTime": -0.00372784010925005
+    },
+    {
+      "a": "neon_nocturne",
+      "b": "rain_ribbon",
+      "normalizedPcmCorrelationAtSameTime": -0.008628398621682435
+    },
+    {
+      "a": "neon_nocturne",
+      "b": "violet_drift",
+      "normalizedPcmCorrelationAtSameTime": 0.004324058430442426
+    },
+    {
+      "a": "neon_nocturne",
+      "b": "golden_tide",
+      "normalizedPcmCorrelationAtSameTime": -0.014560128125770459
+    },
+    {
+      "a": "neon_nocturne",
+      "b": "orbit_runner",
+      "normalizedPcmCorrelationAtSameTime": -0.008122888729379838
+    },
+    {
+      "a": "neon_nocturne",
+      "b": "midnight_arcade",
+      "normalizedPcmCorrelationAtSameTime": 0.003508114479586511
+    },
+    {
+      "a": "neon_nocturne",
+      "b": "lumen_garden",
+      "normalizedPcmCorrelationAtSameTime": -0.004018211433586787
+    },
+    {
+      "a": "neon_nocturne",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": -0.011713746809269255
+    },
+    {
+      "a": "glass_horizon",
+      "b": "electric_bloom",
+      "normalizedPcmCorrelationAtSameTime": 0.017896732425645268
+    },
+    {
+      "a": "glass_horizon",
+      "b": "moonlit_clock",
+      "normalizedPcmCorrelationAtSameTime": -0.008353693504119969
+    },
+    {
+      "a": "glass_horizon",
+      "b": "solar_waltz",
+      "normalizedPcmCorrelationAtSameTime": 0.07621620023662566
+    },
+    {
+      "a": "glass_horizon",
+      "b": "rain_ribbon",
+      "normalizedPcmCorrelationAtSameTime": -0.030401079451524014
+    },
+    {
+      "a": "glass_horizon",
+      "b": "violet_drift",
+      "normalizedPcmCorrelationAtSameTime": 0.008523397156969863
+    },
+    {
+      "a": "glass_horizon",
+      "b": "golden_tide",
+      "normalizedPcmCorrelationAtSameTime": 0.029701535410428928
+    },
+    {
+      "a": "glass_horizon",
+      "b": "orbit_runner",
+      "normalizedPcmCorrelationAtSameTime": 0.00974541672365121
+    },
+    {
+      "a": "glass_horizon",
+      "b": "midnight_arcade",
+      "normalizedPcmCorrelationAtSameTime": -0.00379111176363057
+    },
+    {
+      "a": "glass_horizon",
+      "b": "lumen_garden",
+      "normalizedPcmCorrelationAtSameTime": -0.0011429579237021616
+    },
+    {
+      "a": "glass_horizon",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": 0.005346458267715992
+    },
+    {
+      "a": "electric_bloom",
+      "b": "moonlit_clock",
+      "normalizedPcmCorrelationAtSameTime": -0.009528096159236952
+    },
+    {
+      "a": "electric_bloom",
+      "b": "solar_waltz",
+      "normalizedPcmCorrelationAtSameTime": -0.008175457186230157
+    },
+    {
+      "a": "electric_bloom",
+      "b": "rain_ribbon",
+      "normalizedPcmCorrelationAtSameTime": -0.0002444445706775205
+    },
+    {
+      "a": "electric_bloom",
+      "b": "violet_drift",
+      "normalizedPcmCorrelationAtSameTime": 0.008856895278300409
+    },
+    {
+      "a": "electric_bloom",
+      "b": "golden_tide",
+      "normalizedPcmCorrelationAtSameTime": -0.008797414858400977
+    },
+    {
+      "a": "electric_bloom",
+      "b": "orbit_runner",
+      "normalizedPcmCorrelationAtSameTime": 0.0013431397646312653
+    },
+    {
+      "a": "electric_bloom",
+      "b": "midnight_arcade",
+      "normalizedPcmCorrelationAtSameTime": -0.0058632872895506075
+    },
+    {
+      "a": "electric_bloom",
+      "b": "lumen_garden",
+      "normalizedPcmCorrelationAtSameTime": 0.004373333461685473
+    },
+    {
+      "a": "electric_bloom",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": -0.0024732473693728748
+    },
+    {
+      "a": "moonlit_clock",
+      "b": "solar_waltz",
+      "normalizedPcmCorrelationAtSameTime": 0.020578929893402476
+    },
+    {
+      "a": "moonlit_clock",
+      "b": "rain_ribbon",
+      "normalizedPcmCorrelationAtSameTime": -0.004719010296202968
+    },
+    {
+      "a": "moonlit_clock",
+      "b": "violet_drift",
+      "normalizedPcmCorrelationAtSameTime": 0.0013815113401350872
+    },
+    {
+      "a": "moonlit_clock",
+      "b": "golden_tide",
+      "normalizedPcmCorrelationAtSameTime": 0.00951536150859667
+    },
+    {
+      "a": "moonlit_clock",
+      "b": "orbit_runner",
+      "normalizedPcmCorrelationAtSameTime": 0.003059416853446066
+    },
+    {
+      "a": "moonlit_clock",
+      "b": "midnight_arcade",
+      "normalizedPcmCorrelationAtSameTime": -0.00025673687941941194
+    },
+    {
+      "a": "moonlit_clock",
+      "b": "lumen_garden",
+      "normalizedPcmCorrelationAtSameTime": -0.009685047042989201
+    },
+    {
+      "a": "moonlit_clock",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": -0.004833553594864065
+    },
+    {
+      "a": "solar_waltz",
+      "b": "rain_ribbon",
+      "normalizedPcmCorrelationAtSameTime": 0.01358703926801429
+    },
+    {
+      "a": "solar_waltz",
+      "b": "violet_drift",
+      "normalizedPcmCorrelationAtSameTime": 0.004979285619033319
+    },
+    {
+      "a": "solar_waltz",
+      "b": "golden_tide",
+      "normalizedPcmCorrelationAtSameTime": 0.035029239388398366
+    },
+    {
+      "a": "solar_waltz",
+      "b": "orbit_runner",
+      "normalizedPcmCorrelationAtSameTime": 0.047389433282633155
+    },
+    {
+      "a": "solar_waltz",
+      "b": "midnight_arcade",
+      "normalizedPcmCorrelationAtSameTime": 0.021678457295165043
+    },
+    {
+      "a": "solar_waltz",
+      "b": "lumen_garden",
+      "normalizedPcmCorrelationAtSameTime": 0.0049820127194722405
+    },
+    {
+      "a": "solar_waltz",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": 0.026087206373856576
+    },
+    {
+      "a": "rain_ribbon",
+      "b": "violet_drift",
+      "normalizedPcmCorrelationAtSameTime": 0.003662201101756392
+    },
+    {
+      "a": "rain_ribbon",
+      "b": "golden_tide",
+      "normalizedPcmCorrelationAtSameTime": 0.014387207522216934
+    },
+    {
+      "a": "rain_ribbon",
+      "b": "orbit_runner",
+      "normalizedPcmCorrelationAtSameTime": 0.0009434997467027892
+    },
+    {
+      "a": "rain_ribbon",
+      "b": "midnight_arcade",
+      "normalizedPcmCorrelationAtSameTime": -0.006692255056136905
+    },
+    {
+      "a": "rain_ribbon",
+      "b": "lumen_garden",
+      "normalizedPcmCorrelationAtSameTime": 0.0064580919184472705
+    },
+    {
+      "a": "rain_ribbon",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": 0.016195393789960308
+    },
+    {
+      "a": "violet_drift",
+      "b": "golden_tide",
+      "normalizedPcmCorrelationAtSameTime": 0.050831856096530265
+    },
+    {
+      "a": "violet_drift",
+      "b": "orbit_runner",
+      "normalizedPcmCorrelationAtSameTime": -0.008038472015648458
+    },
+    {
+      "a": "violet_drift",
+      "b": "midnight_arcade",
+      "normalizedPcmCorrelationAtSameTime": 0.0007459830707696525
+    },
+    {
+      "a": "violet_drift",
+      "b": "lumen_garden",
+      "normalizedPcmCorrelationAtSameTime": 0.006981540848611838
+    },
+    {
+      "a": "violet_drift",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": 0.007240979454308158
+    },
+    {
+      "a": "golden_tide",
+      "b": "orbit_runner",
+      "normalizedPcmCorrelationAtSameTime": 0.016387929635134107
+    },
+    {
+      "a": "golden_tide",
+      "b": "midnight_arcade",
+      "normalizedPcmCorrelationAtSameTime": 0.009036234698923298
+    },
+    {
+      "a": "golden_tide",
+      "b": "lumen_garden",
+      "normalizedPcmCorrelationAtSameTime": 0.0043723212731882274
+    },
+    {
+      "a": "golden_tide",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": 0.0292560421630279
+    },
+    {
+      "a": "orbit_runner",
+      "b": "midnight_arcade",
+      "normalizedPcmCorrelationAtSameTime": 0.010408658987778421
+    },
+    {
+      "a": "orbit_runner",
+      "b": "lumen_garden",
+      "normalizedPcmCorrelationAtSameTime": -0.0005500172174600228
+    },
+    {
+      "a": "orbit_runner",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": 0.005470502023213712
+    },
+    {
+      "a": "midnight_arcade",
+      "b": "lumen_garden",
+      "normalizedPcmCorrelationAtSameTime": -0.006884410374246425
+    },
+    {
+      "a": "midnight_arcade",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": 0.0052165150500460295
+    },
+    {
+      "a": "lumen_garden",
+      "b": "paper_comet",
+      "normalizedPcmCorrelationAtSameTime": -0.009691407525381855
+    }
+  ],
+  "originalProvenance": "First-party explicitly authored Kotlin score phrases; no imported music/audio/model/competitor material.",
+  "listeningApproval": "OWNER_PENDING; waveform/fingerprint diagnostics cannot approve musical quality."
+}

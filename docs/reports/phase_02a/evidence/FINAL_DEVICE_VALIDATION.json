@@ -1,0 +1,35 @@
+{
+  "installedApkEqualsFinalBuild": true,
+  "apkSha256": "b6edb8e11b502d34ccb6c915c5e7723b334139ed54a3a6a2038106608963fa7b",
+  "publishedQaWavCount": 1,
+  "deviceSettingsRestored": {
+    "size": "Physical size: 1440x3200\r\n",
+    "density": "Physical density: 480\r\n",
+    "fontScale": "1.0",
+    "appLocales": "Locales for com.kineticmusic.pendulum.debug for user 0 are []"
+  },
+  "preservation": {
+    "baselineCount": 4,
+    "currentCount": 1,
+    "allOriginalRowsUnchanged": false,
+    "sameRows": false,
+    "mediaVolumeBefore": {
+      "current": 15,
+      "max": 15
+    },
+    "mediaVolumeNow": {
+      "current": 5,
+      "max": 15
+    },
+    "resumedSnapshotBaselineCount": 1,
+    "allActiveSessionRowsUnchanged": true,
+    "snapshotDiffersFromEarlierSession": true,
+    "activeSessionVolumeBefore": {
+      "current": 5,
+      "max": 15
+    }
+  },
+  "native5vs12SystemVolumeAB": "NOT_RUN_NO_PERMISSION_TO_CHANGE_SYSTEM_VOLUME",
+  "ownerUat": "PENDING",
+  "phaseStatus": "PARTIAL"
+}

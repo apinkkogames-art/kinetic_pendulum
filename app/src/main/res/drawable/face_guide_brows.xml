@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original Kinetic Music face instruction illustration, Phase 07. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="120dp" android:height="120dp" android:viewportWidth="120" android:viewportHeight="120">
+    <path android:pathData="M60,14 C36,14 24,34 26,64 C28,90 44,106 60,108 C76,106 92,90 94,64 C96,34 84,14 60,14 Z" android:strokeColor="#8854FF" android:strokeWidth="3.0" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#190E24" />
+    <path android:pathData="M36,52 Q43,47 50,52 M70,52 Q77,47 84,52" android:strokeColor="#FCFAFF" android:strokeWidth="2.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="@android:color/transparent" />
+    <path android:pathData="M34,32 Q43,25 52,31 M68,31 Q77,25 86,32" android:strokeColor="#FCFAFF" android:strokeWidth="2.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="@android:color/transparent" />
+    <path android:pathData="M60,56 L56,70 L64,70" android:strokeColor="#FCFAFF" android:strokeWidth="2.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="@android:color/transparent" />
+    <path android:pathData="M44,84 Q60,86 76,84" android:strokeColor="#B779FF" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="@android:color/transparent" />
+    <path android:pathData="M43,24 L43,13 M38,18 L43,12 L48,18 M77,24 L77,13 M72,18 L77,12 L82,18" android:strokeColor="#B779FF" android:strokeWidth="2.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="@android:color/transparent" />
+</vector>

@@ -1,0 +1,9 @@
+{
+  "serial": "emulator-5554",
+  "avd": "POCO_F5_PRO",
+  "api": "36",
+  "installedApk": "/data/app/~~RjNyimEkEOpvcJxEi8pA0A==/com.kineticmusic.pendulum.debug-BcPFo4RVoAjC-P4aO7wgyA==/base.apk",
+  "installedSha256": "e793004d964b201c40eecaba85d7e4578307ef2addd79e18df01d5fe94774f4e",
+  "baselineFiles": 2632,
+  "ownerRows": 3
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS_DELIVERY_INTEGRITY",
+  "technical_status": "PARTIAL_NATIVE_SERVING_AND_DEVICE_UAT_PENDING",
+  "apk": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\fix_r3\\Kinetic_Pendulum_Melody_FIX_R3_DEBUG.apk",
+    "bytes": 142836691,
+    "sha256": "fdf066b6e27aaee73ba0dcb611a57bae72f9de724df2961e72c49360b7cdacaf"
+  },
+  "delta": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\fix_r3\\Kinetic_FIX_R3_LEAN_DELTA.zip",
+    "bytes": 87845,
+    "sha256": "5d2f574c08fda8913c329517ea3b7d8c68be22d5d28f0870effb1c7fd535fcdf"
+  },
+  "manifest": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\docs\\reports\\fix_r3\\DELTA_MANIFEST.csv",
+    "bytes": 3118,
+    "sha256": "cf2bb1e2603e0460f57be515c4f9e32f9f09e1b525ae64cbe7edce6e5ee0d8c2"
+  },
+  "changes": {
+    "ADD": 11,
+    "MODIFY": 13,
+    "DELETE": 0
+  },
+  "zip_crc": "PASS",
+  "duplicate_and_traversal": "PASS",
+  "manifest_membership_and_hashes": "PASS",
+  "preserved_baseline_files": 3198,
+  "external_inputs_unchanged": true,
+  "old_release_aab_unchanged": true,
+  "git": "NO_GIT_REPO"
+}

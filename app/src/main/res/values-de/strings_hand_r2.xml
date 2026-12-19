@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_right_only">Rechte Hand erkannt — zeige deine LINKE Hand für Akkorde</string>
+    <string name="hand_switching">Kamera wird gewechselt…</string>
+    <string name="hand_choose_destination">Dein Video ist fertig. Speicherort wählen.</string>
+    <string name="hand_destination_body">Galerie oder einen eigenen Speicherort wählen. Es wird nur eine Datei gespeichert.</string>
+    <string name="hand_save_gallery">In Galerie speichern</string>
+    <string name="hand_choose_location">Speicherort wählen</string>
+    <string name="hand_saving">Video wird gespeichert…</string>
+    <string name="hand_save_failed">Speichern fehlgeschlagen. Dein geprüftes Video bleibt für einen neuen Versuch verfügbar.</string>
+    <string name="hand_rendering_audio">Synth-Audio wird berechnet…</string>
+    <string name="hand_muxing">Kamerabild und Audio werden kombiniert…</string>
+    <string name="hand_verifying">Video und Audio werden geprüft…</string>
+    <string name="hand_live_roles">1 Hand: beide Seiten möglich. 2 Hände: LINKS Akkorde, RECHTS Lautstärke und Klanghelligkeit.</string>
+    <string name="hand_chord_legend">Fingerzahl → Stufe / Akkord. Bank B ergänzt VI und VII.</string>
+    <string name="hand_guide_r2">Eine Hand: 1–5 Finger einschließlich Daumen halten einen Akkord. Faust oder Handverlust beendet ihn. Beide Hände funktionieren. Zwei Hände: LINKS Akkorde, RECHTS Lautstärke über Höhe und Klanghelligkeit horizontal. Rechts allein: links zeigen. Bank A: I–V. Bank B: VI, VII, I, IV, V. Klang und Modus bleiben in der Kamera erreichbar. Aufnahme enthält Kamera, Skelett und Synth-Audio ohne Mikrofon. Selfie-Aufnahmen sind gespiegelt.</string>
+    <string name="hand_no_music">Keine hörbaren Akkorde aufgenommen. Spiele mit einer Lautstärke über null und nimm erneut auf. Kein stummes Video gespeichert.</string>
+</resources>

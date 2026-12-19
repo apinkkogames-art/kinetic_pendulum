@@ -1,0 +1,105 @@
+{
+  "mode": "assets",
+  "node": "v24.20.0",
+  "profile": "C:\\Users\\apinkkoo\\AppData\\Local\\Temp\\kinetic-00b01-browser-p5Cx7a",
+  "browser": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "results": [
+    {
+      "destination": "design/export/previews/kinetic_music_mark_512.png",
+      "width": 512,
+      "height": 512,
+      "metrics": {
+        "viewport": [
+          512,
+          512
+        ],
+        "page": [
+          512,
+          512
+        ],
+        "black": "rgb(0, 0, 0)",
+        "images": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/kinetic_music_mark_48.png",
+      "width": 48,
+      "height": 48,
+      "metrics": {
+        "viewport": [
+          48,
+          48
+        ],
+        "page": [
+          48,
+          48
+        ],
+        "black": "rgb(0, 0, 0)",
+        "images": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/kinetic_music_mark_24.png",
+      "width": 24,
+      "height": 24,
+      "metrics": {
+        "viewport": [
+          24,
+          24
+        ],
+        "page": [
+          24,
+          24
+        ],
+        "black": "rgb(0, 0, 0)",
+        "images": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/home_templates_render.png",
+      "width": 1024,
+      "height": 640,
+      "metrics": {
+        "viewport": [
+          1024,
+          640
+        ],
+        "page": [
+          1024,
+          640
+        ],
+        "black": "rgb(0, 0, 0)",
+        "images": [],
+        "overflows": []
+      }
+    },
+    {
+      "destination": "design/export/previews/onboard_hear_motion_render.png",
+      "width": 1080,
+      "height": 1270,
+      "metrics": {
+        "viewport": [
+          1080,
+          1270
+        ],
+        "page": [
+          1080,
+          1270
+        ],
+        "black": "rgb(0, 0, 0)",
+        "images": [],
+        "overflows": []
+      }
+    }
+  ],
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "Edg/157.0.4341.46",
+    "revision": "@a0c6bd61d7884b3c402a34c67d05100107a9e5e4",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+    "jsVersion": "15.7.11.4"
+  }
+}

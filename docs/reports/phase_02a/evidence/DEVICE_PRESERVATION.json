@@ -1,0 +1,21 @@
+{
+  "baselineCount": 4,
+  "currentCount": 1,
+  "allOriginalRowsUnchanged": false,
+  "sameRows": false,
+  "mediaVolumeBefore": {
+    "current": 15,
+    "max": 15
+  },
+  "mediaVolumeNow": {
+    "current": 5,
+    "max": 15
+  },
+  "resumedSnapshotBaselineCount": 1,
+  "allActiveSessionRowsUnchanged": true,
+  "snapshotDiffersFromEarlierSession": true,
+  "activeSessionVolumeBefore": {
+    "current": 5,
+    "max": 15
+  }
+}

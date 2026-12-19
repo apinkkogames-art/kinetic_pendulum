@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hand_ready_quiet">READY · change finger pose</string>
+    <string name="hand_strum_attack">PLAYING</string>
+    <string name="hand_released">RELEASED</string>
+    <string name="hand_play_chord">Play Chord</string>
+    <string name="hand_release_chord">Release</string>
+    <string name="hand_one_role_r3">Either hand · automatic chords</string>
+    <string name="hand_two_roles_r3">LEFT · automatic chords / RIGHT · expression</string>
+    <string name="hand_motion_hint">1–4 fingers: play / change chord\nFIST: chord 5 · OPEN FIVE: STOP\nNo button or downstroke required</string>
+    <string name="hand_guide_r3">Hold 1–4 fingers briefly to play automatically. Keep the pose to sustain; change the finger count to move smoothly to another chord. No Play Chord button or downstroke is required.\n\nFive OPEN fingers stop sound. Open the palm, then close a fist for chord 5. A fist already closed on entry stays silent until a fresh closure.\n\n1 Hand accepts either hand. In 2 Hands, LEFT plays chords and RIGHT controls volume and brightness. LEFT works without RIGHT; RIGHT alone cannot play chords.\n\nPlay Chord is an optional touch fallback. Release stops sound until a new finger pose or Play Chord. Recording uses the same synth events, camera, skeleton and branding; no microphone.</string>
+    <string name="hand_open_stop">OPEN PALM · STOP</string>
+    <string name="hand_fist_five">Fist · 5</string>
+    <string name="hand_touch_hint">Gestures play automatically. Play Chord is optional. Release stops until you change the finger pose.</string>
+    <string name="hand_chord_row">%1$s → %2$s · %3$s</string>
+    <string name="hand_full_stage">Fullscreen</string>
+    <string name="hand_show_controls">Show controls</string>
+    <string name="hand_backing_title">Harmonic accompaniment</string>
+    <string name="hand_backing_hint">Optional, starts with your next played chord. Same key and harmony; open palm or Release stops both. Volume is relative to your gesture. Preview auditions the mix.</string>
+    <string name="hand_backing_pad">Pad</string>
+    <string name="hand_backing_pulse">Pulse</string>
+    <string name="hand_backing_arp">Arpeggio</string>
+    <string name="hand_backing_level">Accompaniment · %1$d%% of gesture</string>
+    <string name="hand_backing_volume">Accompaniment volume</string>
+    <string name="hand_backing_bpm">Tempo · %1$d BPM</string>
+    <string name="hand_backing_tempo">Accompaniment tempo</string>
+    <string name="hand_backing_register">Register</string>
+    <string name="hand_backing_low">Low −2</string>
+    <string name="hand_backing_warm">Warm −1</string>
+    <string name="hand_backing_same">Same</string>
+    <string name="hand_backing_brightness">Accompaniment brightness</string>
+    <string name="hand_backing_instrument">Accompaniment instrument</string>
+    <string name="hand_gallery_open">My recordings</string>
+    <string name="hand_gallery_actions">Recording options</string>
+    <string name="hand_delete_title">Delete recording?</string>
+    <string name="hand_delete_body">Delete %1$s from this device? This cannot be undone.</string>
+    <string name="hand_delete_failed">Could not delete this recording. The selected location may not allow deletion.</string>
+</resources>

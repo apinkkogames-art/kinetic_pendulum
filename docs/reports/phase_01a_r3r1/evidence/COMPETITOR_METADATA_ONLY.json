@@ -1,0 +1,67 @@
+[
+  {
+    "apk": "base.apk",
+    "oggCount": 160,
+    "directories": [
+      "assets\\instruments\\celesta",
+      "assets\\instruments\\electric_piano",
+      "assets\\instruments\\flute",
+      "assets\\instruments\\glockenspiel",
+      "assets\\instruments\\guitar",
+      "assets\\instruments\\harp",
+      "assets\\instruments\\jal_tarang",
+      "assets\\instruments\\kalimba",
+      "assets\\instruments\\koto",
+      "assets\\instruments\\marimba",
+      "assets\\instruments\\music_box",
+      "assets\\instruments\\piano",
+      "assets\\instruments\\sitar",
+      "assets\\instruments\\steel_drum",
+      "assets\\instruments\\synth",
+      "assets\\instruments\\tabla",
+      "assets\\instruments\\tubular_bells",
+      "assets\\instruments\\violin",
+      "assets\\instruments\\xylophone"
+    ]
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "oggCount": 0,
+    "directories": []
+  },
+  {
+    "apk": "split_config.ldpi.apk",
+    "oggCount": 0,
+    "directories": []
+  },
+  {
+    "apk": "split_config.mdpi.apk",
+    "oggCount": 0,
+    "directories": []
+  },
+  {
+    "apk": "split_config.tvdpi.apk",
+    "oggCount": 0,
+    "directories": []
+  },
+  {
+    "apk": "split_config.hdpi.apk",
+    "oggCount": 0,
+    "directories": []
+  },
+  {
+    "apk": "split_config.xhdpi.apk",
+    "oggCount": 0,
+    "directories": []
+  },
+  {
+    "apk": "split_config.xxhdpi.apk",
+    "oggCount": 0,
+    "directories": []
+  },
+  {
+    "apk": "split_config.xxxhdpi.apk",
+    "oggCount": 0,
+    "directories": []
+  }
+]

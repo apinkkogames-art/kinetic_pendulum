@@ -1,0 +1,27 @@
+{
+  "protectedBaselineRowsIdentical": true,
+  "baselineRowCount": 2,
+  "afterRowCount": 3,
+  "r2UpdateRetainsIdAndCreatedAt": true,
+  "r2Before": [
+    "74be470b-41d0-4e72-a288-1f0ac6ef0f48",
+    "R2_Live_Audio_UAT",
+    1,
+    1794476016442,
+    1794476016442,
+    "{\"schemaVersion\":1,\"balls\":4,\"bpm\":161,\"delta\":8,\"root\":0,\"scale\":\"MAJOR\",\"timbre\":\"KALIMBA\",\"intensity\":70,\"masterVolume\":80}"
+  ],
+  "r2After": [
+    "74be470b-41d0-4e72-a288-1f0ac6ef0f48",
+    "R2_Live_Audio_UAT",
+    1,
+    1794476016442,
+    1794477138365,
+    "{\"schemaVersion\":1,\"balls\":4,\"bpm\":161,\"delta\":8,\"root\":0,\"scale\":\"MAJOR\",\"timbre\":\"KALIMBA\",\"intensity\":70,\"masterVolume\":74}"
+  ],
+  "legacyCrystalBellReopenAndPlay": "PASS",
+  "dirtyGermanAndJapaneseRecreation": "PASS",
+  "onboardingReplayReturn": "PASS",
+  "deviceVolumeChanged": false,
+  "dataCleared": false
+}

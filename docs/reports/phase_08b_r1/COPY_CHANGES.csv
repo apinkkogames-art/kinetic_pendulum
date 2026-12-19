@@ -1,0 +1,928 @@
+locale,screen,string_key_or_literal,before,after,resource_exists,placeholder_valid,visual_uat,evidence,exception_or_blocker
+en,translation,translation_notice,Alpha translations are drafts awaiting native speaker review.,Choose the language used in the app.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,legal,legal_unavailable,,Terms are not available yet.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,face,face_center_branch,,BASE,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,editor,editor_fixed_sections,"Intro, Main A, Variation B and Outro keep their order and length. Copy a section, choose a destination and paste at its first beat. Transpose changes every note here.","Intro, Main A, Variation B and Outro keep their order and length. Copy a section, select its destination, then paste at the first beat. Transpose changes every note in the section.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,editor,editor_replace_confirm,Replace all events starting in the destination range with the copied phrase? Undo can restore the exact previous score.,Replace events in the destination range with the copied phrase? Undo restores the previous score.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,editor,editor_invalid,Edit not applied. %1$s,This edit could not be applied.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,editor,editor_rules,Your version leaves the original song untouched. Positions snap to 1/16; duration steps retain original articulation. Notes use pitches C1–C7 and three polyphonic layers. Keep at least 8 events and one sounding note in each section; maximum 384 events. Notes must fit their section. Identical events require explicit replacement. Every score change stops audition; tap Audition to hear from the start. Up to 64 changes can be undone during this session.,Your copy preserves the original song. Positions snap to 1/16. Notes span C1–C7 with three polyphonic layers. Each section needs 8 events and one sounding note; the score limit is 384 events. Notes must fit their section. Replacing identical events needs confirmation. Edits stop audition. Up to 64 changes can be undone in this session.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,editor,editor_roll_description,Scrollable piano roll. Select notes or a grid position. The event buttons below provide accessible selection.,Scrollable piano roll. Select notes or a grid position. Event buttons below also allow selection.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,editor,editor_create_body,Create a four-bar score in this draft? It replaces the motion-generated melody in your version. Your saved original stays untouched until you save.,Create a four-bar score? This replaces the motion-generated melody in your version. Your saved original stays unchanged until you save.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,home,home_next_features,Next in your studio,Play with movement,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,editor,editor_footer,Your version keeps the original safe. Changes stop audition. Composer root transposes score pitches.,Your version preserves the original. Edits stop audition. The Composer root transposes score pitches.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,editor,editor_composer_boundary,"Root transposes the score; balls and delta shape motion. The authored scale stays fixed. Open Edit arrangement to change notes, phrases or sections in My Version.","Root transposes the score; balls and delta shape motion. The authored scale stays fixed. Open Edit arrangement to change notes, phrases or sections in your version.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,privacy,privacy_local,"Camera, face and hand inputs, compositions and media stay on this device. Music works offline.",Camera inputs are processed on your device. Projects and recordings are saved locally; sharing sends only the files you choose. Music works offline.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,privacy,privacy_google,"Google UMP manages ad privacy. Eligible QA builds may request Google test ads. Ad services may use device and network data and local storage for ad delivery and invalid-traffic protection, subject to applicable choices and settings. Optional Firebase reporting is separate.","Google UMP manages advertising privacy choices. Google AdMob may use device and network data and local storage to deliver ads and prevent invalid traffic, subject to your choices and applicable settings. Optional Firebase reporting is separate.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,privacy,privacy_config_missing,Reporting is unavailable until the owner configures Firebase. No usage analytics or diagnostics are sent.,Optional reporting is currently unavailable. Usage analytics and diagnostics are not sent.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,alpha,alpha_info,Premium alpha. Four original synthesized instruments and local melody storage. Audio/video export is planned for a later version.,"Create music with 20 modeled instruments, 19 motion patterns, editable scores, and WAV or MP4 export. Hand Music and Face Music use on-device camera processing.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,r3r1,r3r1_audition_note,"Choose a modeled voice, then audition a short phrase. During playback the phrase joins the melody.",Choose an instrument and listen to a short phrase. During playback the phrase joins the melody.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,r3r1,r3r1_tabla_note,Tabla is a tuned membrane and noise model; score notes select a narrow drum register.,Tabla uses a tuned drum model with a narrow pitch range.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+en,r3r1,r3r1_visual_note,Kinetic music animation · colors stay assigned to each ball.,Kinetic music animation · each ball keeps its color.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,
+de-DE,translation,translation_notice,Die Alpha-Übersetzungen sind Entwürfe und noch nicht von Muttersprachlern geprüft.,Wählen Sie die Sprache der App.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,legal,legal_unavailable,,Nutzungsbedingungen sind noch nicht verfügbar.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,face,face_center_branch,,BASIS,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,edit,edit_arrangement,Edit arrangement,Arrangement bearbeiten,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,my,my_version,MY VERSION · SCORE STUDIO,MEINE VERSION · PARTITURSTUDIO,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_undo,Undo,Rückgängig,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_redo,Redo,Wiederholen,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_audition,Audition,Anhören,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_snap,SNAP 1/16,RASTER 1/16,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_section_time,Beats %1$s–%2$s,Schläge %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_rest,Rest,Pause,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_section,Section,Abschnitt,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_intro,Intro,Einleitung,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_main,Main A,Hauptteil A,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_outro,Outro,Schluss,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_insert,Insert at · beats,Einfügen bei · Schläge,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_add_note,Add note,Note hinzufügen,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_add_rest,Add rest,Pause hinzufügen,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_selected,Selected · %1$s,Ausgewählt · %1$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_pitch,Pitch · semitone,Tonhöhe · Halbton,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_position,Position · beats,Position · Schläge,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_length,Duration · beats,Dauer · Schläge,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_velocity,Velocity,Anschlagstärke,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_layer,Voice layer,Stimmenebene,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_delete,Delete event,Ereignis löschen,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_select_hint,Tap a note in the score or choose an event above. Use ± to make precise edits.,Tippen Sie auf eine Note oder wählen Sie oben ein Ereignis. Mit ± bearbeiten Sie präzise.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_range,Current bar · beats %1$s–%2$s,Aktueller Takt · Schläge %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_copy_bar,Copy bar,Takt kopieren,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_duplicate_bar,Duplicate into next bar,In nächsten Takt duplizieren,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_clear_bar,Clear bar,Takt leeren,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_transpose_down,Transpose −1,Transponieren −1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_transpose_up,Transpose +1,Transponieren +1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_copy_section,Copy section,Abschnitt kopieren,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_fixed_sections,"Intro, Main A, Variation B and Outro keep their order and length. Copy a section, choose a destination and paste at its first beat. Transpose changes every note here.","Einleitung, Hauptteil A, Variation B und Schluss behalten Reihenfolge und Länge. Abschnitt kopieren, Ziel wählen und am ersten Schlag einfügen. Transponieren ändert alle Noten im Abschnitt.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_clipboard_empty,Copy a bar or section to begin.,Kopieren Sie zuerst einen Takt oder Abschnitt.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_clipboard_ready,Phrase copied · choose a destination beat or section.,Phrase kopiert · Zielschlag oder Abschnitt wählen.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_paste,Paste here,Hier einfügen,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_replace,Replace range,Bereich ersetzen,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_replace_confirm,Replace all events starting in the destination range with the copied phrase? Undo can restore the exact previous score.,Ereignisse im Zielbereich durch die kopierte Phrase ersetzen? Rückgängig stellt die vorherige Partitur wieder her.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_invalid,Edit not applied. %1$s,Diese Änderung konnte nicht angewendet werden.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_rules,Your version leaves the original song untouched. Positions snap to 1/16; duration steps retain original articulation. Notes use pitches C1–C7 and three polyphonic layers. Keep at least 8 events and one sounding note in each section; maximum 384 events. Notes must fit their section. Identical events require explicit replacement. Every score change stops audition; tap Audition to hear from the start. Up to 64 changes can be undone during this session.,"Ihre Kopie bewahrt das Original. Positionen rasten auf 1/16 ein. Noten: C1–C7, drei polyphone Ebenen. Jeder Abschnitt braucht 8 Ereignisse und eine klingende Note; maximal 384 Ereignisse pro Partitur. Noten müssen in den Abschnitt passen. Identische Ereignisse werden nur nach Bestätigung ersetzt. Änderungen stoppen die Wiedergabe. Bis zu 64 Änderungen sind rückgängig machbar.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_roll_description,Scrollable piano roll. Select notes or a grid position. The event buttons below provide accessible selection.,Scrollbare Pianorolle. Noten oder Rasterposition wählen. Die Ereignistasten unten erlauben ebenfalls die Auswahl.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_score,SCORE / PIANO ROLL,PARTITUR / PIANOROLLE,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_create,Create editable score,Bearbeitbare Partitur erstellen,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_create_body,Create a four-bar score in this draft? It replaces the motion-generated melody in your version. Your saved original stays untouched until you save.,Partitur mit vier Takten erstellen? Sie ersetzt die bewegungsgenerierte Melodie Ihrer Version. Das gespeicherte Original bleibt bis zum Speichern unverändert.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_home_kicker,YOUR PERSONAL SOUND STUDIO,IHR PERSÖNLICHES MUSIKSTUDIO,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_home_title,Make music\nthat moves.,"Musik machen,\ndie bewegt.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_home_body,A little motion.\nSomething extraordinary.,Eine kleine Bewegung.\nEtwas Besonderes.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_explore,Your creative toolkit,Ihre kreativen Werkzeuge,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_songs_note,12 originals. Your next starting point.,12 Originale. Ihr nächster Ausgangspunkt.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_motion_library,19 motion presets,19 Bewegungsvorlagen,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_saved_locally,Your collection,Ihre Sammlung,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,home,home_next_features,Next in your studio,Mit Bewegung spielen,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,home,home_hand_camera,Hand Music\nCamera,Hand Music\nKamera,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,home,home_face_camera,Face Music\nCamera,Face Music\nKamera,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,home,home_hand_camera_body,Play with hand gestures.,Mit Handgesten spielen.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,home,home_face_camera_body,Play through expression.,Mit Mimik spielen.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_footer,Your version keeps the original safe. Changes stop audition. Composer root transposes score pitches.,Ihre Version bewahrt das Original. Änderungen stoppen die Wiedergabe. Der Grundton im Composer transponiert die Partitur.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,editor,editor_composer_boundary,"Root transposes the score; balls and delta shape motion. The authored scale stays fixed. Open Edit arrangement to change notes, phrases or sections in My Version.","Der Grundton transponiert die Partitur; Kugeln und Delta formen die Bewegung. Die ursprüngliche Tonleiter bleibt fest. Mit Arrangement bearbeiten ändern Sie Noten, Phrasen oder Abschnitte Ihrer Version.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_catalog,ORIGINALS / VOL. 01,ORIGINALE / BAND 01,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_source,Original score · editable copy,Originalpartitur · bearbeitbare Kopie,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_edited,My version · edited score,Meine Version · bearbeitete Partitur,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_library,SAVED / ON THIS DEVICE,GESPEICHERT / AUF DIESEM GERÄT,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,studio,studio_song_sections,THE ARRANGEMENT,DAS ARRANGEMENT,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,privacy,privacy_local,"Kamera-, Gesichts- und Handeingaben, Kompositionen und Medien bleiben auf diesem Gerät. Musik funktioniert offline.",Kameraeingaben werden auf Ihrem Gerät verarbeitet. Projekte und Aufnahmen werden lokal gespeichert; beim Teilen werden nur die gewählten Dateien gesendet. Musik funktioniert offline.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,privacy,privacy_google,"Google UMP verwaltet den Datenschutz für Werbung. Berechtigte QA-Versionen können Google-Testanzeigen anfordern. Werbedienste können Geräte- und Netzwerkdaten sowie lokalen Speicher für die Auslieferung und den Schutz vor ungültigem Traffic nutzen, abhängig von den geltenden Entscheidungen und Einstellungen. Optionale Firebase-Berichte sind davon getrennt.",Google UMP verwaltet Ihre Datenschutzauswahl für Werbung. Google AdMob kann abhängig von Ihrer Auswahl und den geltenden Einstellungen Geräte- und Netzwerkdaten sowie lokalen Speicher für Werbung und den Schutz vor ungültigen Zugriffen verwenden. Optionale Firebase-Berichte sind davon getrennt.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,privacy,privacy_config_missing,Berichte sind ohne Firebase-Konfiguration nicht verfügbar. Keine Nutzungsanalysen oder Diagnosen werden gesendet.,Optionale Berichte sind derzeit nicht verfügbar. Nutzungsanalysen und Diagnosedaten werden nicht gesendet.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,alpha,alpha_info,Premium-Alpha. Vier eigene synthetische Instrumente und lokale Melodiespeicherung. Audio- und Videoexport sind für eine spätere Version geplant.,"Musik mit 20 modellierten Instrumenten, 19 Bewegungsmustern, bearbeitbaren Partituren und WAV- oder MP4-Export. Hand Music und Face Music verarbeiten Kamerabilder auf dem Gerät.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_synthetic_note,20 original modeled instruments,20 originale modellierte Instrumente,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_library_note,19 original presets. Make every pattern your own.,19 originale Vorlagen. Gestalten Sie jedes Muster nach Ihren Wünschen.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_media_level,Android media volume: %1$d / %2$d,Android-Medienlautstärke: %1$d / %2$d,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_media_hint,"If playback is quiet, check Android media volume and your output device.",Prüfen Sie bei leiser Wiedergabe die Android-Medienlautstärke und das Ausgabegerät.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_audition_note,"Choose a modeled voice, then audition a short phrase. During playback the phrase joins the melody.",Wählen Sie ein Instrument und hören Sie eine kurze Phrase. Während der Wiedergabe ergänzt sie die Melodie.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_tabla_note,Tabla is a tuned membrane and noise model; score notes select a narrow drum register.,Tabla verwendet ein gestimmtes Trommelmodell mit engem Tonumfang.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_visual_note,Kinetic music animation · colors stay assigned to each ball.,Kinetische Musikanimation · jede Kugel behält ihre Farbe.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_pendulum,Pendulum,Pendel,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_half_disc,Half Disc,Halbscheibe,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_disc,Disc,Scheibe,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_bounding,Bounding,Sprünge,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_wave,Wave,Welle,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_spiral,Spiral,Spirale,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_roundabout,Roundabout,Kreisverkehr,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_orbit,Orbit,Umlaufbahn,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_flower,Flower,Blume,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_star,Star,Stern,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_heart,Heart,Herz,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_infinity,Infinity,Unendlichkeit,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_spoke,Spoke,Speichen,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_fan,Fan,Fächer,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_aurora_ribbon,Aurora Ribbon,Auroraband,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_lissajous_loom,Lissajous Loom,Lissajous-Gewebe,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_tidal_interference,Tidal Interference,Gezeiteninterferenz,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_pattern_helix_bloom,Helix Bloom,Helixblüte,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_piano,Piano,Klavier,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_electric_piano,Electric Piano,E-Piano,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_music_box,Music Box,Spieluhr,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_xylophone,Xylophone,Xylophon,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_tubular_bells,Tubular Bells,Röhrenglocken,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_steel_drum,Steel Drum,Steelpan,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_harp,Harp,Harfe,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_guitar,Guitar,Gitarre,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_pizzicato_strings,Pizzicato Strings,Pizzicato-Streicher,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_flute,Flute,Flöte,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_synth,Synth,Synthesizer,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_program_warm_glass,Warm Glass,Warmes Glas,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_0,A harmonic fan with resonant piano.,Harmonischer Fächer mit resonantem Klavier.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_1,Pastel petals with delicate music-box notes.,Pastellblüten mit zarten Spieluhrnoten.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_2,Flowing purple waves and warm thumb-piano plucks.,Fließende violette Wellen und warme Kalimbaklänge.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_3,Cyan orbital arcs with low glass resonance.,Cyanfarbene Umlaufbögen mit tiefem Glasklang.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_4,Golden half-circle sweeps and electric keys.,Goldene Halbkreisbögen und elektrische Tasten.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_5,A silver dial with shimmering celesta.,Silbernes Zifferblatt mit schimmernder Celesta.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_6,Reflected copper paths with rounded wooden bars.,Gespiegelte Kupferbahnen mit runden Marimbatönen.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_7,Water-bright resonances tracing a slow spiral.,Wasserhelle Klänge auf einer langsamen Spirale.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_8,Counter-rotating rings with crisp wooden notes.,Gegenläufige Ringe mit klaren Holzklängen.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_9,Layers of violet depth with a warm synth.,Violette Tiefenschichten mit warmem Synthesizer.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_10,A radial star with bright metal chimes.,Radialer Stern mit hellen Metallglocken.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_11,Flowing heart paths and gentle harp strings.,Fließende Herzbahnen und sanfte Harfensaiten.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_12,A breathing figure eight with a soft flute.,Atmende Acht mit sanfter Flöte.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_13,Silver spokes with long bell resonance.,Silberne Speichen mit langem Glockennachhall.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_14,Twin fans and a bright steel-pan groove.,Doppelfächer mit hellem Steelpan-Rhythmus.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_15,Parallel aurora ribbons with guitar plucks.,Parallele Aurorabänder mit Gitarrenklängen.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_16,Woven crossings with a sharp koto attack.,Verwobene Kreuzungen mit scharfem Koto-Anschlag.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_17,Crossing wavefronts with buzzing string resonance.,Sich kreuzende Wellen mit sirrenden Saiten.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+de-DE,r3r1,r3r1_desc_18,Layered helices with short string plucks.,Geschichtete Spiralen mit kurzen Zupfklängen.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,translation,translation_notice,Les traductions alpha sont des brouillons en attente de révision par des locuteurs natifs.,Choisissez la langue de l’application.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,legal,legal_unavailable,,Les conditions ne sont pas encore disponibles.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,face,face_center_branch,,BASE,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,REVIEW_IDENTICAL_OR_MUSICAL_TERM
+fr-FR,edit,edit_arrangement,Edit arrangement,Modifier l’arrangement,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,my,my_version,MY VERSION · SCORE STUDIO,MA VERSION · STUDIO DE PARTITION,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_undo,Undo,Annuler,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_redo,Redo,Rétablir,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_audition,Audition,Écouter,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_snap,SNAP 1/16,GRILLE 1/16,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_section_time,Beats %1$s–%2$s,Temps %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_rest,Rest,Silence,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_intro,Intro,Introduction,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_main,Main A,Partie A,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_outro,Outro,Conclusion,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_insert,Insert at · beats,Insérer au temps,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_add_note,Add note,Ajouter une note,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_add_rest,Add rest,Ajouter un silence,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_selected,Selected · %1$s,Sélection · %1$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_pitch,Pitch · semitone,Hauteur · demi-ton,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_position,Position · beats,Position · temps,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_length,Duration · beats,Durée · temps,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_velocity,Velocity,Vélocité,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_layer,Voice layer,Couche de voix,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_delete,Delete event,Supprimer l’événement,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_select_hint,Tap a note in the score or choose an event above. Use ± to make precise edits.,Touchez une note ou choisissez un événement ci-dessus. Utilisez ± pour un réglage précis.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_range,Current bar · beats %1$s–%2$s,Mesure actuelle · temps %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_copy_bar,Copy bar,Copier la mesure,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_duplicate_bar,Duplicate into next bar,Dupliquer dans la mesure suivante,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_clear_bar,Clear bar,Vider la mesure,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_transpose_down,Transpose −1,Transposer −1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_transpose_up,Transpose +1,Transposer +1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_copy_section,Copy section,Copier la section,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_fixed_sections,"Intro, Main A, Variation B and Outro keep their order and length. Copy a section, choose a destination and paste at its first beat. Transpose changes every note here.","L’introduction, la partie A, la variation B et la conclusion gardent leur ordre et leur durée. Copiez une section, choisissez la destination, puis collez au premier temps. La transposition touche toutes les notes de la section.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_clipboard_empty,Copy a bar or section to begin.,Copiez une mesure ou une section pour commencer.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_clipboard_ready,Phrase copied · choose a destination beat or section.,Phrase copiée · choisissez un temps ou une section de destination.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_paste,Paste here,Coller ici,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_replace,Replace range,Remplacer la plage,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_replace_confirm,Replace all events starting in the destination range with the copied phrase? Undo can restore the exact previous score.,Remplacer les événements de destination par la phrase copiée ? Annuler restaure la partition précédente.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_invalid,Edit not applied. %1$s,Cette modification n’a pas pu être appliquée.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_rules,Your version leaves the original song untouched. Positions snap to 1/16; duration steps retain original articulation. Notes use pitches C1–C7 and three polyphonic layers. Keep at least 8 events and one sounding note in each section; maximum 384 events. Notes must fit their section. Identical events require explicit replacement. Every score change stops audition; tap Audition to hear from the start. Up to 64 changes can be undone during this session.,"Votre copie préserve l’original. Positions sur une grille de 1/16. Notes de C1 à C7, trois couches polyphoniques. Chaque section exige 8 événements et une note sonore ; limite de 384 événements. Les notes doivent tenir dans leur section. Le remplacement d’événements identiques demande confirmation. Les modifications arrêtent l’écoute. Jusqu’à 64 modifications peuvent être annulées pendant la session.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_roll_description,Scrollable piano roll. Select notes or a grid position. The event buttons below provide accessible selection.,Piano roll défilant. Sélectionnez des notes ou une position. Les boutons ci-dessous permettent aussi la sélection.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_score,SCORE / PIANO ROLL,PARTITION / PIANO ROLL,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_create,Create editable score,Créer une partition modifiable,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_create_body,Create a four-bar score in this draft? It replaces the motion-generated melody in your version. Your saved original stays untouched until you save.,Créer une partition de quatre mesures ? Elle remplace la mélodie générée dans votre version. L’original enregistré reste inchangé jusqu’à l’enregistrement.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_home_kicker,YOUR PERSONAL SOUND STUDIO,VOTRE STUDIO MUSICAL PERSONNEL,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_home_title,Make music\nthat moves.,Créez une musique\nqui bouge.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_home_body,A little motion.\nSomething extraordinary.,Un petit mouvement.\nUn résultat extraordinaire.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_explore,Your creative toolkit,Vos outils créatifs,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_songs_note,12 originals. Your next starting point.,12 créations originales. Votre prochain point de départ.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_motion_library,19 motion presets,19 mouvements prédéfinis,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_saved_locally,Your collection,Votre collection,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,home,home_next_features,Next in your studio,Jouez en mouvement,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,home,home_hand_camera,Hand Music\nCamera,Caméra\nHand Music,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,home,home_face_camera,Face Music\nCamera,Caméra\nFace Music,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,home,home_hand_camera_body,Play with hand gestures.,Jouez avec les mains.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,home,home_face_camera_body,Play through expression.,Jouez avec vos expressions.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_footer,Your version keeps the original safe. Changes stop audition. Composer root transposes score pitches.,Votre version préserve l’original. Les modifications arrêtent l’écoute. La fondamentale du compositeur transpose la partition.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,editor,editor_composer_boundary,"Root transposes the score; balls and delta shape motion. The authored scale stays fixed. Open Edit arrangement to change notes, phrases or sections in My Version.","La fondamentale transpose la partition ; les billes et le delta règlent le mouvement. La gamme d’origine reste fixe. Modifier l’arrangement permet de changer notes, phrases ou sections de votre version.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_catalog,ORIGINALS / VOL. 01,ORIGINAUX / VOL. 01,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_source,Original score · editable copy,Partition originale · copie modifiable,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_edited,My version · edited score,Ma version · partition modifiée,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_library,SAVED / ON THIS DEVICE,ENREGISTRÉ / SUR CET APPAREIL,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,studio,studio_song_sections,THE ARRANGEMENT,L’ARRANGEMENT,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,privacy,privacy_local,"Les données caméra, visage et mains, les compositions et les médias restent sur cet appareil. La musique fonctionne hors ligne.",Les images de la caméra sont traitées sur votre appareil. Projets et enregistrements sont stockés localement ; le partage envoie uniquement les fichiers choisis. La musique fonctionne hors ligne.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,privacy,privacy_google,"Google UMP gère la confidentialité publicitaire. Les versions QA éligibles peuvent demander des annonces de test Google. Les services publicitaires peuvent utiliser des données appareil et réseau et le stockage local pour diffuser les annonces et prévenir le trafic incorrect, selon les choix et paramètres applicables. Les rapports Firebase facultatifs sont distincts.","Google UMP gère vos choix de confidentialité publicitaire. Selon vos choix et les paramètres applicables, Google AdMob peut utiliser les données de l’appareil, du réseau et le stockage local pour diffuser des annonces et prévenir le trafic incorrect. Les rapports Firebase facultatifs sont distincts.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,privacy,privacy_config_missing,Les rapports nécessitent une configuration Firebase. Aucune analyse ni diagnostic ne sont envoyés.,Les rapports facultatifs sont indisponibles. Aucune donnée d’analyse d’utilisation ou de diagnostic n’est envoyée.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,alpha,alpha_info,Version alpha premium. Quatre instruments synthétisés originaux et stockage local des mélodies. L’export audio et vidéo est prévu ultérieurement.,"Créez avec 20 instruments modélisés, 19 mouvements, des partitions modifiables et l’export WAV ou MP4. Hand Music et Face Music traitent les images sur l’appareil.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_synthetic_note,20 original modeled instruments,20 instruments modélisés originaux,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_library_note,19 original presets. Make every pattern your own.,19 préréglages originaux. Personnalisez chaque mouvement.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_media_level,Android media volume: %1$d / %2$d,Volume multimédia Android : %1$d / %2$d,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_media_hint,"If playback is quiet, check Android media volume and your output device.","Si le son est faible, vérifiez le volume multimédia Android et votre sortie audio.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_audition_note,"Choose a modeled voice, then audition a short phrase. During playback the phrase joins the melody.","Choisissez un instrument et écoutez une courte phrase. Pendant la lecture, elle rejoint la mélodie.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_tabla_note,Tabla is a tuned membrane and noise model; score notes select a narrow drum register.,Le tabla utilise un modèle de tambour accordé à tessiture réduite.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_visual_note,Kinetic music animation · colors stay assigned to each ball.,Animation musicale cinétique · chaque bille conserve sa couleur.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_pendulum,Pendulum,Pendule,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_half_disc,Half Disc,Demi-disque,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_disc,Disc,Disque,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_bounding,Bounding,Rebond,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_wave,Wave,Vague,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_spiral,Spiral,Spirale,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_roundabout,Roundabout,Rond-point,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_orbit,Orbit,Orbite,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_flower,Flower,Fleur,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_star,Star,Étoile,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_heart,Heart,Cœur,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_infinity,Infinity,Infini,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_spoke,Spoke,Rayons,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_fan,Fan,Éventail,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_aurora_ribbon,Aurora Ribbon,Ruban boréal,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_lissajous_loom,Lissajous Loom,Tissage de Lissajous,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_tidal_interference,Tidal Interference,Interférence des marées,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_pattern_helix_bloom,Helix Bloom,Floraison hélicoïdale,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_electric_piano,Electric Piano,Piano électrique,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_music_box,Music Box,Boîte à musique,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_celesta,Celesta,Célesta,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_tubular_bells,Tubular Bells,Cloches tubulaires,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_steel_drum,Steel Drum,Steelpan,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_harp,Harp,Harpe,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_guitar,Guitar,Guitare,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_pizzicato_strings,Pizzicato Strings,Cordes pizzicato,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_flute,Flute,Flûte,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_synth,Synth,Synthétiseur,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_program_warm_glass,Warm Glass,Verre chaleureux,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_0,A harmonic fan with resonant piano.,Éventail harmonique au piano résonnant.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_1,Pastel petals with delicate music-box notes.,Pétales pastel et notes délicates de boîte à musique.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_2,Flowing purple waves and warm thumb-piano plucks.,Vagues violettes et pincements chauds de kalimba.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_3,Cyan orbital arcs with low glass resonance.,Arcs orbitaux cyan et résonance grave du verre.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_4,Golden half-circle sweeps and electric keys.,Demi-cercles dorés et clavier électrique.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_5,A silver dial with shimmering celesta.,Cadran argenté au célesta scintillant.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_6,Reflected copper paths with rounded wooden bars.,Trajectoires cuivrées et notes boisées arrondies.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_7,Water-bright resonances tracing a slow spiral.,Résonances limpides sur une spirale lente.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_8,Counter-rotating rings with crisp wooden notes.,Anneaux contrarotatifs et notes boisées nettes.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_9,Layers of violet depth with a warm synth.,Profondeurs violettes au synthétiseur chaleureux.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_10,A radial star with bright metal chimes.,Étoile radiale et carillons métalliques brillants.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_11,Flowing heart paths and gentle harp strings.,Cœurs fluides et douces cordes de harpe.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_12,A breathing figure eight with a soft flute.,Huit respirant au son doux de la flûte.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_13,Silver spokes with long bell resonance.,Rayons argentés et longue résonance de cloche.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_14,Twin fans and a bright steel-pan groove.,Éventails jumeaux et rythme lumineux de steelpan.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_15,Parallel aurora ribbons with guitar plucks.,Rubans boréaux parallèles et guitare pincée.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_16,Woven crossings with a sharp koto attack.,Croisements tissés et attaque vive du koto.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_17,Crossing wavefronts with buzzing string resonance.,Vagues croisées et résonance vibrante des cordes.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+fr-FR,r3r1,r3r1_desc_18,Layered helices with short string plucks.,Hélices superposées et cordes pincées brèves.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,translation,translation_notice,Las traducciones alfa son borradores pendientes de revisión por hablantes nativos.,Elige el idioma de la aplicación.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,legal,legal_unavailable,,Las condiciones aún no están disponibles.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,face,face_center_branch,,BASE,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,REVIEW_IDENTICAL_OR_MUSICAL_TERM
+es-ES,edit,edit_arrangement,Edit arrangement,Editar arreglo,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,my,my_version,MY VERSION · SCORE STUDIO,MI VERSIÓN · ESTUDIO DE PARTITURAS,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_undo,Undo,Deshacer,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_redo,Redo,Rehacer,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_audition,Audition,Escuchar,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_snap,SNAP 1/16,AJUSTE 1/16,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_section_time,Beats %1$s–%2$s,Tiempos %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_rest,Rest,Silencio,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_note,Note,Nota,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_phrase,Phrase,Frase,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_section,Section,Sección,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_intro,Intro,Introducción,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_main,Main A,Parte A,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_variation,Variation B,Variación B,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_outro,Outro,Final,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_insert,Insert at · beats,Insertar en · tiempos,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_add_note,Add note,Añadir nota,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_add_rest,Add rest,Añadir silencio,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_selected,Selected · %1$s,Selección · %1$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_pitch,Pitch · semitone,Altura · semitono,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_position,Position · beats,Posición · tiempos,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_length,Duration · beats,Duración · tiempos,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_velocity,Velocity,Velocidad,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_layer,Voice layer,Capa de voz,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_delete,Delete event,Eliminar evento,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_select_hint,Tap a note in the score or choose an event above. Use ± to make precise edits.,Toca una nota o elige un evento arriba. Usa ± para ajustar con precisión.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_range,Current bar · beats %1$s–%2$s,Compás actual · tiempos %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_copy_bar,Copy bar,Copiar compás,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_duplicate_bar,Duplicate into next bar,Duplicar en el siguiente compás,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_clear_bar,Clear bar,Vaciar compás,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_transpose_down,Transpose −1,Transportar −1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_transpose_up,Transpose +1,Transportar +1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_copy_section,Copy section,Copiar sección,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_fixed_sections,"Intro, Main A, Variation B and Outro keep their order and length. Copy a section, choose a destination and paste at its first beat. Transpose changes every note here.","Introducción, parte A, variación B y final conservan su orden y duración. Copia una sección, elige el destino y pega en el primer tiempo. Transportar cambia todas sus notas.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_clipboard_empty,Copy a bar or section to begin.,Copia un compás o una sección para empezar.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_clipboard_ready,Phrase copied · choose a destination beat or section.,Frase copiada · elige el tiempo o la sección de destino.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_paste,Paste here,Pegar aquí,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_replace,Replace range,Reemplazar rango,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_replace_confirm,Replace all events starting in the destination range with the copied phrase? Undo can restore the exact previous score.,¿Reemplazar los eventos del rango por la frase copiada? Deshacer restaura la partitura anterior.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_invalid,Edit not applied. %1$s,No se pudo aplicar la edición.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_rules,Your version leaves the original song untouched. Positions snap to 1/16; duration steps retain original articulation. Notes use pitches C1–C7 and three polyphonic layers. Keep at least 8 events and one sounding note in each section; maximum 384 events. Notes must fit their section. Identical events require explicit replacement. Every score change stops audition; tap Audition to hear from the start. Up to 64 changes can be undone during this session.,Tu copia conserva la canción original. Posiciones ajustadas a 1/16. Notas C1–C7 y tres capas polifónicas. Cada sección necesita 8 eventos y una nota sonora; máximo 384 eventos por partitura. Las notas deben caber en su sección. Reemplazar eventos idénticos requiere confirmación. Los cambios detienen la escucha. Puedes deshacer hasta 64 cambios en esta sesión.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_roll_description,Scrollable piano roll. Select notes or a grid position. The event buttons below provide accessible selection.,Piano roll desplazable. Selecciona notas o una posición. También puedes usar los botones de eventos.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_score,SCORE / PIANO ROLL,PARTITURA / PIANO ROLL,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_create,Create editable score,Crear partitura editable,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_create_body,Create a four-bar score in this draft? It replaces the motion-generated melody in your version. Your saved original stays untouched until you save.,¿Crear una partitura de cuatro compases? Sustituye la melodía generada en tu versión. El original guardado no cambia hasta que guardes.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_home_kicker,YOUR PERSONAL SOUND STUDIO,TU ESTUDIO MUSICAL PERSONAL,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_home_title,Make music\nthat moves.,Crea música\nque se mueve.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_home_body,A little motion.\nSomething extraordinary.,Un pequeño movimiento.\nAlgo extraordinario.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_explore,Your creative toolkit,Tus herramientas creativas,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_songs_note,12 originals. Your next starting point.,12 originales. Tu próximo punto de partida.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_motion_library,19 motion presets,19 patrones de movimiento,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_saved_locally,Your collection,Tu colección,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,home,home_next_features,Next in your studio,Toca con movimiento,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,home,home_hand_camera,Hand Music\nCamera,Cámara\nHand Music,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,home,home_face_camera,Face Music\nCamera,Cámara\nFace Music,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,home,home_hand_camera_body,Play with hand gestures.,Toca con gestos de las manos.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,home,home_face_camera_body,Play through expression.,Toca con tus expresiones.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_footer,Your version keeps the original safe. Changes stop audition. Composer root transposes score pitches.,Tu versión conserva el original. Los cambios detienen la escucha. La nota raíz del compositor transporta la partitura.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,editor,editor_composer_boundary,"Root transposes the score; balls and delta shape motion. The authored scale stays fixed. Open Edit arrangement to change notes, phrases or sections in My Version.","La nota raíz transporta la partitura; las bolas y delta dan forma al movimiento. La escala original se mantiene. Abre Editar arreglo para cambiar notas, frases o secciones de tu versión.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_catalog,ORIGINALS / VOL. 01,ORIGINALES / VOL. 01,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_source,Original score · editable copy,Partitura original · copia editable,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_edited,My version · edited score,Mi versión · partitura editada,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_library,SAVED / ON THIS DEVICE,GUARDADO / EN ESTE DISPOSITIVO,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,studio,studio_song_sections,THE ARRANGEMENT,EL ARREGLO,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,privacy,privacy_local,"Los datos de cámara, rostro y manos, las composiciones y los medios permanecen en este dispositivo. La música funciona sin conexión.",La cámara se procesa en tu dispositivo. Los proyectos y grabaciones se guardan localmente; al compartir se envían solo los archivos que elijas. La música funciona sin conexión.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,privacy,privacy_google,"Google UMP gestiona la privacidad publicitaria. Las versiones QA aptas pueden solicitar anuncios de prueba de Google. Los servicios publicitarios pueden usar datos del dispositivo y de red y almacenamiento local para mostrar anuncios y prevenir tráfico no válido, según las opciones y ajustes aplicables. Los informes opcionales de Firebase son independientes.","Google UMP gestiona tus opciones de privacidad publicitaria. Según tus opciones y los ajustes aplicables, Google AdMob puede usar datos del dispositivo, de red y almacenamiento local para mostrar anuncios y evitar tráfico no válido. Los informes opcionales de Firebase son independientes.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,privacy,privacy_config_missing,Los informes requieren configurar Firebase. No se envían análisis ni diagnósticos.,Los informes opcionales no están disponibles. No se envían análisis de uso ni diagnósticos.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,alpha,alpha_info,Alfa premium. Cuatro instrumentos sintetizados originales y almacenamiento local de melodías. La exportación de audio y vídeo llegará en una versión posterior.,"Crea con 20 instrumentos modelados, 19 patrones, partituras editables y exportación WAV o MP4. Hand Music y Face Music procesan la cámara en el dispositivo.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_synthetic_note,20 original modeled instruments,20 instrumentos modelados originales,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_library_note,19 original presets. Make every pattern your own.,19 patrones originales. Haz tuyo cada movimiento.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_media_level,Android media volume: %1$d / %2$d,Volumen multimedia de Android: %1$d / %2$d,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_media_hint,"If playback is quiet, check Android media volume and your output device.","Si el sonido es bajo, revisa el volumen multimedia de Android y la salida de audio.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_audition_note,"Choose a modeled voice, then audition a short phrase. During playback the phrase joins the melody.",Elige un instrumento y escucha una frase corta. Durante la reproducción se une a la melodía.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_tabla_note,Tabla is a tuned membrane and noise model; score notes select a narrow drum register.,La tabla usa un modelo de tambor afinado con un rango reducido.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_visual_note,Kinetic music animation · colors stay assigned to each ball.,Animación musical cinética · cada bola conserva su color.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_pendulum,Pendulum,Péndulo,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_half_disc,Half Disc,Semidisco,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_disc,Disc,Disco,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_bounding,Bounding,Rebote,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_wave,Wave,Onda,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_spiral,Spiral,Espiral,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_roundabout,Roundabout,Rotonda,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_tunnel,Tunnel,Túnel,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_orbit,Orbit,Órbita,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_flower,Flower,Flor,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_star,Star,Estrella,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_heart,Heart,Corazón,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_infinity,Infinity,Infinito,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_spoke,Spoke,Radios,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_fan,Fan,Abanico,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_aurora_ribbon,Aurora Ribbon,Cinta de aurora,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_lissajous_loom,Lissajous Loom,Tejido de Lissajous,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_tidal_interference,Tidal Interference,Interferencia de mareas,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_pattern_helix_bloom,Helix Bloom,Floración helicoidal,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_electric_piano,Electric Piano,Piano eléctrico,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_music_box,Music Box,Caja de música,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_xylophone,Xylophone,Xilófono,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_tubular_bells,Tubular Bells,Campanas tubulares,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_steel_drum,Steel Drum,Tambor metálico,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_harp,Harp,Arpa,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_guitar,Guitar,Guitarra,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_pizzicato_strings,Pizzicato Strings,Cuerdas pizzicato,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_flute,Flute,Flauta,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_synth,Synth,Sintetizador,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_program_warm_glass,Warm Glass,Cristal cálido,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_0,A harmonic fan with resonant piano.,Abanico armónico con piano resonante.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_1,Pastel petals with delicate music-box notes.,Pétalos pastel y notas delicadas de caja de música.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_2,Flowing purple waves and warm thumb-piano plucks.,Ondas violetas y cálidos sonidos de kalimba.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_3,Cyan orbital arcs with low glass resonance.,Arcos orbitales cian con resonancia grave de cristal.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_4,Golden half-circle sweeps and electric keys.,Semicírculos dorados y teclas eléctricas.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_5,A silver dial with shimmering celesta.,Esfera plateada con celesta brillante.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_6,Reflected copper paths with rounded wooden bars.,Trayectorias cobrizas y notas de madera redondas.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_7,Water-bright resonances tracing a slow spiral.,Resonancias cristalinas en una espiral lenta.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_8,Counter-rotating rings with crisp wooden notes.,Anillos opuestos y notas de madera nítidas.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_9,Layers of violet depth with a warm synth.,Capas violetas con sintetizador cálido.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_10,A radial star with bright metal chimes.,Estrella radial con campanas metálicas brillantes.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_11,Flowing heart paths and gentle harp strings.,Corazones fluidos y suaves cuerdas de arpa.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_12,A breathing figure eight with a soft flute.,Un ocho que respira con flauta suave.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_13,Silver spokes with long bell resonance.,Radios plateados y larga resonancia de campana.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_14,Twin fans and a bright steel-pan groove.,Abanicos gemelos y ritmo de tambor metálico.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_15,Parallel aurora ribbons with guitar plucks.,Cintas de aurora paralelas con guitarra.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_16,Woven crossings with a sharp koto attack.,Cruces tejidos con ataque nítido de koto.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_17,Crossing wavefronts with buzzing string resonance.,Ondas cruzadas con cuerdas vibrantes.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+es-ES,r3r1,r3r1_desc_18,Layered helices with short string plucks.,Hélices superpuestas con cuerdas pulsadas breves.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,translation,translation_notice,As traduções alfa são rascunhos aguardando revisão de falantes nativos.,Escolha o idioma do aplicativo.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,legal,legal_unavailable,,Os termos ainda não estão disponíveis.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,face,face_center_branch,,BASE,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,REVIEW_IDENTICAL_OR_MUSICAL_TERM
+pt-BR,edit,edit_arrangement,Edit arrangement,Editar arranjo,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,my,my_version,MY VERSION · SCORE STUDIO,MINHA VERSÃO · ESTÚDIO DE PARTITURA,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_undo,Undo,Desfazer,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_redo,Redo,Refazer,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_audition,Audition,Ouvir,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_snap,SNAP 1/16,GRADE 1/16,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_section_time,Beats %1$s–%2$s,Tempos %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_rest,Rest,Pausa,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_note,Note,Nota,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_phrase,Phrase,Frase,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_section,Section,Seção,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_intro,Intro,Introdução,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_main,Main A,Parte A,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_variation,Variation B,Variação B,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_outro,Outro,Final,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_insert,Insert at · beats,Inserir em · tempos,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_add_note,Add note,Adicionar nota,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_add_rest,Add rest,Adicionar pausa,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_selected,Selected · %1$s,Selecionado · %1$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_pitch,Pitch · semitone,Altura · semitom,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_position,Position · beats,Posição · tempos,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_length,Duration · beats,Duração · tempos,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_velocity,Velocity,Intensidade,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_layer,Voice layer,Camada de voz,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_delete,Delete event,Excluir evento,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_select_hint,Tap a note in the score or choose an event above. Use ± to make precise edits.,Toque em uma nota ou escolha um evento acima. Use ± para ajustar com precisão.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_range,Current bar · beats %1$s–%2$s,Compasso atual · tempos %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_copy_bar,Copy bar,Copiar compasso,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_duplicate_bar,Duplicate into next bar,Duplicar no próximo compasso,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_clear_bar,Clear bar,Limpar compasso,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_transpose_down,Transpose −1,Transpor −1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_transpose_up,Transpose +1,Transpor +1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_copy_section,Copy section,Copiar seção,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_fixed_sections,"Intro, Main A, Variation B and Outro keep their order and length. Copy a section, choose a destination and paste at its first beat. Transpose changes every note here.","Introdução, parte A, variação B e final mantêm a ordem e a duração. Copie uma seção, escolha o destino e cole no primeiro tempo. Transpor altera todas as notas da seção.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_clipboard_empty,Copy a bar or section to begin.,Copie um compasso ou uma seção para começar.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_clipboard_ready,Phrase copied · choose a destination beat or section.,Frase copiada · escolha o tempo ou a seção de destino.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_paste,Paste here,Colar aqui,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_replace,Replace range,Substituir intervalo,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_replace_confirm,Replace all events starting in the destination range with the copied phrase? Undo can restore the exact previous score.,Substituir os eventos do intervalo pela frase copiada? Desfazer restaura a partitura anterior.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_invalid,Edit not applied. %1$s,Não foi possível aplicar a edição.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_rules,Your version leaves the original song untouched. Positions snap to 1/16; duration steps retain original articulation. Notes use pitches C1–C7 and three polyphonic layers. Keep at least 8 events and one sounding note in each section; maximum 384 events. Notes must fit their section. Identical events require explicit replacement. Every score change stops audition; tap Audition to hear from the start. Up to 64 changes can be undone during this session.,Sua cópia preserva a música original. Posições ajustadas a 1/16. Notas C1–C7 e três camadas polifônicas. Cada seção precisa de 8 eventos e uma nota sonora; máximo de 384 eventos na partitura. As notas devem caber na seção. Substituir eventos idênticos exige confirmação. As edições param a audição. Até 64 alterações podem ser desfeitas nesta sessão.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_roll_description,Scrollable piano roll. Select notes or a grid position. The event buttons below provide accessible selection.,Piano roll rolável. Selecione notas ou uma posição. Os botões abaixo também permitem selecionar.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_score,SCORE / PIANO ROLL,PARTITURA / PIANO ROLL,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_create,Create editable score,Criar partitura editável,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_create_body,Create a four-bar score in this draft? It replaces the motion-generated melody in your version. Your saved original stays untouched until you save.,Criar uma partitura de quatro compassos? Ela substitui a melodia gerada na sua versão. O original salvo só muda quando você salvar.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_home_kicker,YOUR PERSONAL SOUND STUDIO,SEU ESTÚDIO MUSICAL PESSOAL,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_home_title,Make music\nthat moves.,Crie música\nque se move.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_home_body,A little motion.\nSomething extraordinary.,Um pequeno movimento.\nAlgo extraordinário.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_explore,Your creative toolkit,Suas ferramentas criativas,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_songs_note,12 originals. Your next starting point.,12 originais. Seu próximo ponto de partida.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_motion_library,19 motion presets,19 padrões de movimento,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_saved_locally,Your collection,Sua coleção,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,home,home_next_features,Next in your studio,Toque com movimentos,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,home,home_hand_camera,Hand Music\nCamera,Câmera\nHand Music,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,home,home_face_camera,Face Music\nCamera,Câmera\nFace Music,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,home,home_hand_camera_body,Play with hand gestures.,Toque com gestos das mãos.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,home,home_face_camera_body,Play through expression.,Toque com suas expressões.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_footer,Your version keeps the original safe. Changes stop audition. Composer root transposes score pitches.,Sua versão preserva o original. As edições param a audição. A tônica do compositor transpõe a partitura.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,editor,editor_composer_boundary,"Root transposes the score; balls and delta shape motion. The authored scale stays fixed. Open Edit arrangement to change notes, phrases or sections in My Version.","A tônica transpõe a partitura; bolas e delta definem o movimento. A escala original é mantida. Abra Editar arranjo para alterar notas, frases ou seções da sua versão.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_catalog,ORIGINALS / VOL. 01,ORIGINAIS / VOL. 01,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_source,Original score · editable copy,Partitura original · cópia editável,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_edited,My version · edited score,Minha versão · partitura editada,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_library,SAVED / ON THIS DEVICE,SALVO / NESTE DISPOSITIVO,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,studio,studio_song_sections,THE ARRANGEMENT,O ARRANJO,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,privacy,privacy_local,"Entradas de câmera, rosto e mãos, composições e mídia ficam neste aparelho. A música funciona offline.",A câmera é processada no dispositivo. Projetos e gravações são salvos localmente; o compartilhamento envia apenas os arquivos escolhidos. A música funciona offline.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,privacy,privacy_google,"O Google UMP gerencia a privacidade de anúncios. Versões QA elegíveis podem solicitar anúncios de teste do Google. Serviços de anúncios podem usar dados do dispositivo e da rede e armazenamento local para exibição e proteção contra tráfego inválido, conforme as escolhas e configurações aplicáveis. Os relatórios opcionais do Firebase são separados.","O Google UMP gerencia suas escolhas de privacidade de anúncios. Conforme suas escolhas e configurações aplicáveis, o Google AdMob pode usar dados do dispositivo, da rede e armazenamento local para exibir anúncios e evitar tráfego inválido. Os relatórios opcionais do Firebase são separados.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,privacy,privacy_config_missing,Relatórios exigem configuração do Firebase. Nenhuma análise ou diagnóstico é enviado.,Os relatórios opcionais estão indisponíveis. Nenhum dado de análise de uso ou diagnóstico é enviado.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,alpha,alpha_info,Alfa premium. Quatro instrumentos sintetizados originais e armazenamento local de melodias. A exportação de áudio e vídeo está prevista para uma versão futura.,"Crie com 20 instrumentos modelados, 19 padrões, partituras editáveis e exportação WAV ou MP4. Hand Music e Face Music processam a câmera no dispositivo.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_synthetic_note,20 original modeled instruments,20 instrumentos modelados originais,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_library_note,19 original presets. Make every pattern your own.,19 padrões originais. Personalize cada movimento.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_media_level,Android media volume: %1$d / %2$d,Volume de mídia do Android: %1$d / %2$d,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_media_hint,"If playback is quiet, check Android media volume and your output device.","Se o som estiver baixo, confira o volume de mídia do Android e a saída de áudio.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_audition_note,"Choose a modeled voice, then audition a short phrase. During playback the phrase joins the melody.",Escolha um instrumento e ouça uma frase curta. Durante a reprodução ela se junta à melodia.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_tabla_note,Tabla is a tuned membrane and noise model; score notes select a narrow drum register.,A tabla usa um modelo de tambor afinado com extensão reduzida.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_visual_note,Kinetic music animation · colors stay assigned to each ball.,Animação musical cinética · cada bola mantém sua cor.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_pendulum,Pendulum,Pêndulo,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_half_disc,Half Disc,Meio disco,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_disc,Disc,Disco,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_bounding,Bounding,Salto,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_wave,Wave,Onda,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_spiral,Spiral,Espiral,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_roundabout,Roundabout,Rotatória,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_tunnel,Tunnel,Túnel,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_orbit,Orbit,Órbita,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_flower,Flower,Flor,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_star,Star,Estrela,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_heart,Heart,Coração,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_infinity,Infinity,Infinito,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_spoke,Spoke,Raios,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_fan,Fan,Leque,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_aurora_ribbon,Aurora Ribbon,Faixa de aurora,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_lissajous_loom,Lissajous Loom,Trama de Lissajous,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_tidal_interference,Tidal Interference,Interferência de marés,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_pattern_helix_bloom,Helix Bloom,Flor helicoidal,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_electric_piano,Electric Piano,Piano elétrico,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_music_box,Music Box,Caixa de música,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_xylophone,Xylophone,Xilofone,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_tubular_bells,Tubular Bells,Sinos tubulares,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_steel_drum,Steel Drum,Tambor de aço,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_harp,Harp,Harpa,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_guitar,Guitar,Violão,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_pizzicato_strings,Pizzicato Strings,Cordas pizzicato,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_flute,Flute,Flauta,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_synth,Synth,Sintetizador,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_program_warm_glass,Warm Glass,Vidro quente,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_0,A harmonic fan with resonant piano.,Leque harmônico com piano ressonante.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_1,Pastel petals with delicate music-box notes.,Pétalas em tons pastel e notas de caixa de música.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_2,Flowing purple waves and warm thumb-piano plucks.,Ondas violetas e sons quentes de kalimba.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_3,Cyan orbital arcs with low glass resonance.,Arcos orbitais ciano e ressonância grave de vidro.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_4,Golden half-circle sweeps and electric keys.,Semicírculos dourados e teclas elétricas.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_5,A silver dial with shimmering celesta.,Mostrador prateado com celesta brilhante.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_6,Reflected copper paths with rounded wooden bars.,Trajetórias de cobre e notas de madeira arredondadas.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_7,Water-bright resonances tracing a slow spiral.,Ressonâncias cristalinas em uma espiral lenta.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_8,Counter-rotating rings with crisp wooden notes.,Anéis opostos e notas de madeira nítidas.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_9,Layers of violet depth with a warm synth.,Camadas violetas com sintetizador quente.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_10,A radial star with bright metal chimes.,Estrela radial com sinos metálicos brilhantes.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_11,Flowing heart paths and gentle harp strings.,Corações fluidos e cordas suaves de harpa.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_12,A breathing figure eight with a soft flute.,Um oito que respira com flauta suave.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_13,Silver spokes with long bell resonance.,Raios prateados e longa ressonância de sino.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_14,Twin fans and a bright steel-pan groove.,Leques gêmeos e ritmo de tambor de aço.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_15,Parallel aurora ribbons with guitar plucks.,Faixas de aurora paralelas com violão.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_16,Woven crossings with a sharp koto attack.,Cruzamentos tecidos com ataque nítido de koto.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_17,Crossing wavefronts with buzzing string resonance.,Ondas cruzadas com cordas vibrantes.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+pt-BR,r3r1,r3r1_desc_18,Layered helices with short string plucks.,Hélices sobrepostas com cordas dedilhadas curtas.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,translation,translation_notice,アルファ版の翻訳は草案です。ネイティブによる確認は未実施です。,アプリで使用する言語を選択します。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,legal,legal_unavailable,,利用規約はまだ公開されていません。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,face,face_center_branch,,基本,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,edit,edit_arrangement,Edit arrangement,アレンジを編集,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,my,my_version,MY VERSION · SCORE STUDIO,マイバージョン · 楽譜スタジオ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_undo,Undo,元に戻す,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_redo,Redo,やり直す,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_audition,Audition,試聴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_snap,SNAP 1/16,スナップ 1/16,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_section_time,Beats %1$s–%2$s,拍 %1$s～%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_rest,Rest,休符,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_note,Note,音符,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_phrase,Phrase,フレーズ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_section,Section,セクション,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_intro,Intro,イントロ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_main,Main A,メインA,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_variation,Variation B,バリエーションB,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_outro,Outro,アウトロ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_insert,Insert at · beats,挿入位置 · 拍,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_add_note,Add note,音符を追加,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_add_rest,Add rest,休符を追加,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_selected,Selected · %1$s,選択中 · %1$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_pitch,Pitch · semitone,音高 · 半音,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_position,Position · beats,位置 · 拍,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_length,Duration · beats,長さ · 拍,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_velocity,Velocity,ベロシティ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_layer,Voice layer,ボイスレイヤー,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_delete,Delete event,イベントを削除,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_select_hint,Tap a note in the score or choose an event above. Use ± to make precise edits.,楽譜の音符をタップするか、上のイベントを選びます。±で細かく調整できます。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_range,Current bar · beats %1$s–%2$s,現在の小節 · 拍 %1$s～%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_copy_bar,Copy bar,小節をコピー,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_duplicate_bar,Duplicate into next bar,次の小節に複製,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_clear_bar,Clear bar,小節を消去,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_transpose_down,Transpose −1,移調 −1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_transpose_up,Transpose +1,移調 +1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_copy_section,Copy section,セクションをコピー,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_fixed_sections,"Intro, Main A, Variation B and Outro keep their order and length. Copy a section, choose a destination and paste at its first beat. Transpose changes every note here.",イントロ、メインA、バリエーションB、アウトロの順序と長さは固定です。コピーしたセクションは貼り付け先の最初の拍に挿入します。移調はそのセクションの全音符に適用されます。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_clipboard_empty,Copy a bar or section to begin.,まず小節かセクションをコピーしてください。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_clipboard_ready,Phrase copied · choose a destination beat or section.,コピーしました · 貼り付け先の拍かセクションを選んでください。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_paste,Paste here,ここに貼り付け,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_replace,Replace range,範囲を置換,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_replace_confirm,Replace all events starting in the destination range with the copied phrase? Undo can restore the exact previous score.,指定範囲のイベントをコピーしたフレーズで置き換えますか？「元に戻す」で前の楽譜に戻せます。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_invalid,Edit not applied. %1$s,編集を適用できませんでした。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_rules,Your version leaves the original song untouched. Positions snap to 1/16; duration steps retain original articulation. Notes use pitches C1–C7 and three polyphonic layers. Keep at least 8 events and one sounding note in each section; maximum 384 events. Notes must fit their section. Identical events require explicit replacement. Every score change stops audition; tap Audition to hear from the start. Up to 64 changes can be undone during this session.,コピーでは原曲が保護されます。位置は1/16単位、音域はC1～C7、同時発音は3レイヤーです。各セクションには8イベントと1つ以上の発音する音符が必要です。楽譜全体で最大384イベントです。音符はセクション内に収めてください。同一イベントの置換には確認が必要です。編集で試聴は停止します。このセッションでは最大64回元に戻せます。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_roll_description,Scrollable piano roll. Select notes or a grid position. The event buttons below provide accessible selection.,スクロール可能なピアノロールです。音符か位置を選択してください。下のイベントボタンでも選べます。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_score,SCORE / PIANO ROLL,楽譜 / ピアノロール,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_create,Create editable score,編集可能な楽譜を作成,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_create_body,Create a four-bar score in this draft? It replaces the motion-generated melody in your version. Your saved original stays untouched until you save.,4小節の楽譜を作成しますか？このバージョンの動きから生成されたメロディーを置き換えます。保存するまで保存済みの原曲は変わりません。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_home_kicker,YOUR PERSONAL SOUND STUDIO,あなただけの音楽スタジオ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_home_title,Make music\nthat moves.,動きから\n音楽を。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_home_body,A little motion.\nSomething extraordinary.,小さな動きから、\n特別な音楽へ。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_explore,Your creative toolkit,創作ツール,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_songs_note,12 originals. Your next starting point.,12曲のオリジナル。次の創作の出発点に。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_motion_library,19 motion presets,19種類の動きプリセット,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_saved_locally,Your collection,コレクション,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,home,home_next_features,Next in your studio,動きで演奏,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,home,home_hand_camera,Hand Music\nCamera,Hand Music\nカメラ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,home,home_face_camera,Face Music\nCamera,Face Music\nカメラ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,home,home_hand_camera_body,Play with hand gestures.,手のジェスチャーで演奏。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,home,home_face_camera_body,Play through expression.,表情で演奏。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_footer,Your version keeps the original safe. Changes stop audition. Composer root transposes score pitches.,原曲は保護されます。編集すると試聴は停止します。Composerのルート音で楽譜の音高を移調します。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,editor,editor_composer_boundary,"Root transposes the score; balls and delta shape motion. The authored scale stays fixed. Open Edit arrangement to change notes, phrases or sections in My Version.",ルート音で楽譜を移調し、ボールとデルタで動きを調整します。元の音階は固定です。「アレンジを編集」で自分のバージョンの音符、フレーズ、セクションを変更できます。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_catalog,ORIGINALS / VOL. 01,オリジナル / VOL. 01,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_source,Original score · editable copy,オリジナル楽譜 · 編集可能なコピー,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_edited,My version · edited score,マイバージョン · 編集済み楽譜,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_library,SAVED / ON THIS DEVICE,保存済み / この端末内,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,studio,studio_song_sections,THE ARRANGEMENT,アレンジ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,privacy,privacy_local,カメラ、顔、手の入力、楽曲、メディアは端末内に保存されます。音楽はオフラインで利用できます。,カメラ入力は端末内で処理されます。プロジェクトと録画は端末に保存され、共有時は選んだファイルだけが送信されます。音楽機能はオフラインで使えます。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,privacy,privacy_google,Google UMP が広告のプライバシーを管理します。条件を満たす QA ビルドでは Google のテスト広告をリクエストする場合があります。広告サービスは、適用される選択と設定に従い、広告配信と無効なトラフィックの防止のために端末・ネットワーク情報とローカルストレージを使用する場合があります。任意の Firebase レポートは別に管理されます。,Google UMPで広告のプライバシー設定を管理します。Google AdMobは、選択内容と適用される設定に応じて、広告配信や無効なトラフィックの防止に端末・ネットワーク情報とローカルストレージを使用する場合があります。任意のFirebaseレポートは別の設定です。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,privacy,privacy_config_missing,Firebase が未設定のためレポートを利用できません。利用状況や診断情報は送信されません。,任意のレポートは現在利用できません。使用状況の分析や診断データは送信されません。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,alpha,alpha_info,プレミアムアルファ版。独自の合成楽器4種類とメロディのローカル保存に対応。音声と動画の書き出しは今後のバージョンで提供予定です。,20種類のモデル音源、19種類の動き、編集可能な楽譜、WAV・MP4書き出しで音楽を作れます。Hand MusicとFace Musicのカメラ処理は端末内で行います。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_synthetic_note,20 original modeled instruments,20種類のオリジナルモデル音源,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_library_note,19 original presets. Make every pattern your own.,19種類のオリジナルプリセット。自分だけの動きに。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_media_level,Android media volume: %1$d / %2$d,Androidのメディア音量：%1$d / %2$d,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_media_hint,"If playback is quiet, check Android media volume and your output device.",音が小さい場合はAndroidのメディア音量と出力機器を確認してください。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_audition_note,"Choose a modeled voice, then audition a short phrase. During playback the phrase joins the melody.",音源を選んで短いフレーズを試聴できます。再生中はメロディーに重なります。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_tabla_note,Tabla is a tuned membrane and noise model; score notes select a narrow drum register.,タブラは音域の狭い調律された打楽器モデルです。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_visual_note,Kinetic music animation · colors stay assigned to each ball.,音楽と連動する動き · ボールの色は固定です。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_pendulum,Pendulum,振り子,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_half_disc,Half Disc,半円盤,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_disc,Disc,円盤,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_bounding,Bounding,バウンド,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_wave,Wave,波,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_spiral,Spiral,らせん,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_roundabout,Roundabout,回転交差,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_tunnel,Tunnel,トンネル,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_orbit,Orbit,軌道,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_flower,Flower,花,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_star,Star,星,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_heart,Heart,ハート,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_infinity,Infinity,無限,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_spoke,Spoke,スポーク,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_fan,Fan,扇,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_aurora_ribbon,Aurora Ribbon,オーロラリボン,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_lissajous_loom,Lissajous Loom,リサージュ織り,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_tidal_interference,Tidal Interference,潮の干渉,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_pattern_helix_bloom,Helix Bloom,らせんの花,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_piano,Piano,ピアノ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_electric_piano,Electric Piano,エレクトリックピアノ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_music_box,Music Box,オルゴール,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_celesta,Celesta,チェレスタ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_jal_tarang,Jal Tarang,ジャルタラング,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_kalimba,Kalimba,カリンバ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_marimba,Marimba,マリンバ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_xylophone,Xylophone,シロフォン,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_glockenspiel,Glockenspiel,グロッケンシュピール,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_tubular_bells,Tubular Bells,チューブラーベル,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_steel_drum,Steel Drum,スチールドラム,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_harp,Harp,ハープ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_guitar,Guitar,ギター,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_koto,Koto,琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_sitar,Sitar,シタール,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_pizzicato_strings,Pizzicato Strings,ピッツィカート弦,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_flute,Flute,フルート,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_tabla,Tabla,タブラ,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_synth,Synth,シンセサイザー,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_program_warm_glass,Warm Glass,温かなガラス,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_0,A harmonic fan with resonant piano.,響き豊かなピアノと調和する扇。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_1,Pastel petals with delicate music-box notes.,パステルの花びらと繊細なオルゴール。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_2,Flowing purple waves and warm thumb-piano plucks.,紫の波と温かなカリンバ。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_3,Cyan orbital arcs with low glass resonance.,シアンの軌道と低く響くガラス。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_4,Golden half-circle sweeps and electric keys.,金色の半円とエレクトリックピアノ。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_5,A silver dial with shimmering celesta.,銀の文字盤ときらめくチェレスタ。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_6,Reflected copper paths with rounded wooden bars.,銅色の反射軌道と丸みのある木の音。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_7,Water-bright resonances tracing a slow spiral.,ゆっくりしたらせんと澄んだ水の響き。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_8,Counter-rotating rings with crisp wooden notes.,逆回転する輪と歯切れのよい木の音。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_9,Layers of violet depth with a warm synth.,紫の奥行きと温かなシンセ。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_10,A radial star with bright metal chimes.,放射状の星と明るい金属の鐘。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_11,Flowing heart paths and gentle harp strings.,流れるハートと優しいハープ。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_12,A breathing figure eight with a soft flute.,呼吸する八の字と柔らかなフルート。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_13,Silver spokes with long bell resonance.,銀のスポークと長く響く鐘。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_14,Twin fans and a bright steel-pan groove.,二つの扇と軽快なスチールドラム。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_15,Parallel aurora ribbons with guitar plucks.,並ぶオーロラリボンとギター。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_16,Woven crossings with a sharp koto attack.,織り重なる交差と鋭い琴の音。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_17,Crossing wavefronts with buzzing string resonance.,交差する波面と弦のうなり。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ja-JP,r3r1,r3r1_desc_18,Layered helices with short string plucks.,重なるらせんと短い弦の響き。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,translation,translation_notice,알파 번역은 초안이며 원어민 검토를 기다리고 있습니다.,앱에서 사용할 언어를 선택하세요.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,legal,legal_unavailable,,이용약관이 아직 제공되지 않습니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,face,face_center_branch,,기본,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,edit,edit_arrangement,Edit arrangement,편곡 편집,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,my,my_version,MY VERSION · SCORE STUDIO,내 버전 · 악보 스튜디오,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_undo,Undo,실행 취소,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_redo,Redo,다시 실행,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_audition,Audition,미리 듣기,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_snap,SNAP 1/16,스냅 1/16,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_section_time,Beats %1$s–%2$s,박자 %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_rest,Rest,쉼표,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_note,Note,음표,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_phrase,Phrase,프레이즈,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_section,Section,구간,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_intro,Intro,인트로,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_main,Main A,메인 A,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_variation,Variation B,변주 B,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_outro,Outro,아웃트로,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_insert,Insert at · beats,삽입 위치 · 박자,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_add_note,Add note,음표 추가,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_add_rest,Add rest,쉼표 추가,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_selected,Selected · %1$s,선택됨 · %1$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_pitch,Pitch · semitone,음높이 · 반음,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_position,Position · beats,위치 · 박자,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_length,Duration · beats,길이 · 박자,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_velocity,Velocity,세기,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_layer,Voice layer,보이스 레이어,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_delete,Delete event,이벤트 삭제,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_select_hint,Tap a note in the score or choose an event above. Use ± to make precise edits.,악보의 음표를 누르거나 위에서 이벤트를 선택하세요. ±로 정밀하게 조정하세요.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_range,Current bar · beats %1$s–%2$s,현재 마디 · 박자 %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_copy_bar,Copy bar,마디 복사,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_duplicate_bar,Duplicate into next bar,다음 마디에 복제,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_clear_bar,Clear bar,마디 비우기,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_transpose_down,Transpose −1,조옮김 −1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_transpose_up,Transpose +1,조옮김 +1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_copy_section,Copy section,구간 복사,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_fixed_sections,"Intro, Main A, Variation B and Outro keep their order and length. Copy a section, choose a destination and paste at its first beat. Transpose changes every note here.","인트로, 메인 A, 변주 B, 아웃트로의 순서와 길이는 고정됩니다. 구간을 복사하고 대상 구간의 첫 박자에 붙여넣으세요. 조옮김은 해당 구간의 모든 음표에 적용됩니다.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_clipboard_empty,Copy a bar or section to begin.,먼저 마디나 구간을 복사하세요.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_clipboard_ready,Phrase copied · choose a destination beat or section.,프레이즈 복사됨 · 대상 박자나 구간을 선택하세요.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_paste,Paste here,여기에 붙여넣기,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_replace,Replace range,범위 바꾸기,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_replace_confirm,Replace all events starting in the destination range with the copied phrase? Undo can restore the exact previous score.,대상 범위의 이벤트를 복사한 프레이즈로 바꿀까요? 실행 취소로 이전 악보를 복원할 수 있습니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_invalid,Edit not applied. %1$s,편집을 적용할 수 없습니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_rules,Your version leaves the original song untouched. Positions snap to 1/16; duration steps retain original articulation. Notes use pitches C1–C7 and three polyphonic layers. Keep at least 8 events and one sounding note in each section; maximum 384 events. Notes must fit their section. Identical events require explicit replacement. Every score change stops audition; tap Audition to hear from the start. Up to 64 changes can be undone during this session.,"사본은 원곡을 보존합니다. 위치는 1/16 단위이며 음역은 C1–C7, 다성 레이어는 3개입니다. 각 구간에는 이벤트 8개와 소리 나는 음표가 1개 이상 필요하며 악보 한도는 384개입니다. 음표는 구간 안에 있어야 합니다. 동일 이벤트 교체에는 확인이 필요합니다. 편집하면 미리 듣기가 멈춥니다. 세션에서 최대 64회 실행 취소할 수 있습니다.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_roll_description,Scrollable piano roll. Select notes or a grid position. The event buttons below provide accessible selection.,스크롤 가능한 피아노 롤입니다. 음표나 위치를 선택하세요. 아래 이벤트 버튼으로도 선택할 수 있습니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_score,SCORE / PIANO ROLL,악보 / 피아노 롤,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_create,Create editable score,편집 가능한 악보 만들기,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_create_body,Create a four-bar score in this draft? It replaces the motion-generated melody in your version. Your saved original stays untouched until you save.,4마디 악보를 만들까요? 현재 버전의 움직임 기반 멜로디를 바꿉니다. 저장하기 전까지 저장된 원본은 유지됩니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_home_kicker,YOUR PERSONAL SOUND STUDIO,나만의 음악 스튜디오,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_home_title,Make music\nthat moves.,움직이는\n음악을 만드세요.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_home_body,A little motion.\nSomething extraordinary.,작은 움직임에서\n특별한 음악으로.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_explore,Your creative toolkit,창작 도구,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_songs_note,12 originals. Your next starting point.,12곡의 오리지널. 다음 창작의 시작점.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_motion_library,19 motion presets,19가지 움직임 프리셋,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_saved_locally,Your collection,내 컬렉션,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,home,home_next_features,Next in your studio,움직임으로 연주,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,home,home_hand_camera,Hand Music\nCamera,Hand Music\n카메라,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,home,home_face_camera,Face Music\nCamera,Face Music\n카메라,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,home,home_hand_camera_body,Play with hand gestures.,손동작으로 연주하세요.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,home,home_face_camera_body,Play through expression.,표정으로 연주하세요.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_footer,Your version keeps the original safe. Changes stop audition. Composer root transposes score pitches.,내 버전은 원본을 보존합니다. 편집하면 미리 듣기가 멈춥니다. 작곡 화면의 근음은 악보 음높이를 조옮김합니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,editor,editor_composer_boundary,"Root transposes the score; balls and delta shape motion. The authored scale stays fixed. Open Edit arrangement to change notes, phrases or sections in My Version.","근음은 악보를 조옮김하고 공과 델타는 움직임을 조정합니다. 원래 음계는 고정됩니다. 편곡 편집에서 내 버전의 음표, 프레이즈, 구간을 바꿀 수 있습니다.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_catalog,ORIGINALS / VOL. 01,오리지널 / VOL. 01,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_source,Original score · editable copy,원본 악보 · 편집 가능한 사본,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_edited,My version · edited score,내 버전 · 편집된 악보,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_library,SAVED / ON THIS DEVICE,저장됨 / 이 기기,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,studio,studio_song_sections,THE ARRANGEMENT,편곡 구성,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,privacy,privacy_local,"카메라, 얼굴, 손 입력과 작품, 미디어는 기기에 남습니다. 음악은 오프라인으로 작동합니다.",카메라 입력은 기기에서 처리됩니다. 프로젝트와 녹화는 기기에 저장되며 공유 시 선택한 파일만 전송됩니다. 음악 기능은 오프라인으로 사용할 수 있습니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,privacy,privacy_google,Google UMP가 광고 개인정보 보호를 관리합니다. 조건을 충족하는 QA 빌드는 Google 테스트 광고를 요청할 수 있습니다. 광고 서비스는 적용되는 선택과 설정에 따라 광고 게재 및 무효 트래픽 방지를 위해 기기·네트워크 데이터와 로컬 저장소를 사용할 수 있습니다. 선택적 Firebase 보고는 별도로 관리됩니다.,Google UMP에서 광고 개인정보 선택을 관리합니다. Google AdMob은 선택 사항과 적용되는 설정에 따라 광고 게재와 무효 트래픽 방지를 위해 기기 및 네트워크 데이터와 로컬 저장소를 사용할 수 있습니다. 선택적 Firebase 보고는 별도로 관리됩니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,privacy,privacy_config_missing,Firebase 설정 전에는 보고를 사용할 수 없습니다. 사용 분석이나 진단을 전송하지 않습니다.,선택적 보고를 현재 사용할 수 없습니다. 사용 분석 및 진단 데이터는 전송되지 않습니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,alpha,alpha_info,프리미엄 알파. 독자적인 합성 악기 4종과 로컬 멜로디 저장 기능을 제공합니다. 오디오 및 동영상 내보내기는 추후 버전에 제공될 예정입니다.,"20가지 모델 악기, 19가지 움직임, 악보 편집과 WAV·MP4 내보내기로 음악을 만드세요. Hand Music과 Face Music의 카메라 처리는 기기에서 이루어집니다.",True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_synthetic_note,20 original modeled instruments,20가지 오리지널 모델 악기,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_library_note,19 original presets. Make every pattern your own.,19가지 오리지널 프리셋. 나만의 움직임을 만드세요.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_media_level,Android media volume: %1$d / %2$d,Android 미디어 음량: %1$d / %2$d,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_media_hint,"If playback is quiet, check Android media volume and your output device.",소리가 작으면 Android 미디어 음량과 출력 기기를 확인하세요.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_audition_note,"Choose a modeled voice, then audition a short phrase. During playback the phrase joins the melody.",악기를 선택해 짧은 프레이즈를 들어보세요. 재생 중에는 멜로디에 함께 연주됩니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_tabla_note,Tabla is a tuned membrane and noise model; score notes select a narrow drum register.,타블라는 좁은 음역의 조율된 북 모델을 사용합니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_visual_note,Kinetic music animation · colors stay assigned to each ball.,음악과 함께하는 움직임 · 공마다 색상이 유지됩니다.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_pendulum,Pendulum,진자,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_half_disc,Half Disc,반원판,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_disc,Disc,원판,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_bounding,Bounding,바운드,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_wave,Wave,물결,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_spiral,Spiral,나선,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_roundabout,Roundabout,회전 교차,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_tunnel,Tunnel,터널,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_orbit,Orbit,궤도,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_flower,Flower,꽃,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_star,Star,별,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_heart,Heart,하트,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_infinity,Infinity,무한,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_spoke,Spoke,바퀴살,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_fan,Fan,부채,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_aurora_ribbon,Aurora Ribbon,오로라 리본,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_lissajous_loom,Lissajous Loom,리사주 직조,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_tidal_interference,Tidal Interference,조수 간섭,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_pattern_helix_bloom,Helix Bloom,나선 꽃,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_piano,Piano,피아노,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_electric_piano,Electric Piano,일렉트릭 피아노,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_music_box,Music Box,오르골,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_celesta,Celesta,첼레스타,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_jal_tarang,Jal Tarang,잘 타랑,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_kalimba,Kalimba,칼림바,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_marimba,Marimba,마림바,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_xylophone,Xylophone,실로폰,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_glockenspiel,Glockenspiel,글로켄슈필,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_tubular_bells,Tubular Bells,튜블러 벨,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_steel_drum,Steel Drum,스틸 드럼,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_harp,Harp,하프,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_guitar,Guitar,기타,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_koto,Koto,고토,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_sitar,Sitar,시타르,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_pizzicato_strings,Pizzicato Strings,피치카토 현악,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_flute,Flute,플루트,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_tabla,Tabla,타블라,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_synth,Synth,신시사이저,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_program_warm_glass,Warm Glass,따뜻한 유리,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_0,A harmonic fan with resonant piano.,풍부한 피아노와 조화로운 부채.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_1,Pastel petals with delicate music-box notes.,파스텔 꽃잎과 섬세한 오르골 음색.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_2,Flowing purple waves and warm thumb-piano plucks.,보라색 물결과 따뜻한 칼림바.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_3,Cyan orbital arcs with low glass resonance.,청록색 궤도와 낮게 울리는 유리 소리.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_4,Golden half-circle sweeps and electric keys.,황금빛 반원과 전자 건반.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_5,A silver dial with shimmering celesta.,은빛 다이얼과 반짝이는 첼레스타.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_6,Reflected copper paths with rounded wooden bars.,구리빛 반사 경로와 부드러운 나무 음색.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_7,Water-bright resonances tracing a slow spiral.,느린 나선과 맑은 물빛 울림.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_8,Counter-rotating rings with crisp wooden notes.,반대로 도는 고리와 선명한 나무 음색.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_9,Layers of violet depth with a warm synth.,보라색 깊이와 따뜻한 신시사이저.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_10,A radial star with bright metal chimes.,방사형 별과 밝은 금속 종소리.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_11,Flowing heart paths and gentle harp strings.,흐르는 하트와 부드러운 하프.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_12,A breathing figure eight with a soft flute.,숨 쉬는 팔자와 부드러운 플루트.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_13,Silver spokes with long bell resonance.,은빛 바퀴살과 긴 종소리.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_14,Twin fans and a bright steel-pan groove.,쌍둥이 부채와 밝은 스틸 드럼 리듬.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_15,Parallel aurora ribbons with guitar plucks.,나란한 오로라 리본과 기타.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_16,Woven crossings with a sharp koto attack.,직조된 교차와 선명한 고토 소리.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_17,Crossing wavefronts with buzzing string resonance.,교차하는 파면과 진동하는 현.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+ko-KR,r3r1,r3r1_desc_18,Layered helices with short string plucks.,겹쳐진 나선과 짧은 현악 소리.,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,translation,translation_notice,Alpha 版翻譯為草稿，尚待母語使用者審閱。,選擇應用程式使用的語言。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,legal,legal_unavailable,,使用條款尚未提供。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,face,face_center_branch,,基本,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,edit,edit_arrangement,Edit arrangement,編輯編曲,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,my,my_version,MY VERSION · SCORE STUDIO,我的版本 · 樂譜工作室,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_undo,Undo,復原,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_redo,Redo,重做,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_audition,Audition,試聽,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_snap,SNAP 1/16,吸附 1/16,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_section_time,Beats %1$s–%2$s,拍數 %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_rest,Rest,休止符,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_note,Note,音符,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_phrase,Phrase,樂句,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_section,Section,段落,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_intro,Intro,前奏,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_main,Main A,主段 A,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_variation,Variation B,變奏 B,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_outro,Outro,尾奏,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_insert,Insert at · beats,插入位置 · 拍,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_add_note,Add note,新增音符,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_add_rest,Add rest,新增休止符,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_selected,Selected · %1$s,已選取 · %1$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_pitch,Pitch · semitone,音高 · 半音,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_position,Position · beats,位置 · 拍,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_length,Duration · beats,長度 · 拍,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_velocity,Velocity,力度,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_layer,Voice layer,聲部層,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_delete,Delete event,刪除事件,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_select_hint,Tap a note in the score or choose an event above. Use ± to make precise edits.,輕觸樂譜音符或選取上方事件，使用 ± 精確調整。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_range,Current bar · beats %1$s–%2$s,目前小節 · 拍數 %1$s–%2$s,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_copy_bar,Copy bar,複製小節,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_duplicate_bar,Duplicate into next bar,複製到下一小節,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_clear_bar,Clear bar,清空小節,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_transpose_down,Transpose −1,移調 −1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_transpose_up,Transpose +1,移調 +1,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_copy_section,Copy section,複製段落,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_fixed_sections,"Intro, Main A, Variation B and Outro keep their order and length. Copy a section, choose a destination and paste at its first beat. Transpose changes every note here.",前奏、主段 A、變奏 B 與尾奏的順序及長度固定。複製段落後，選取目標並貼至第一拍。移調會變更該段落的所有音符。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_clipboard_empty,Copy a bar or section to begin.,請先複製小節或段落。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_clipboard_ready,Phrase copied · choose a destination beat or section.,已複製樂句 · 請選擇目標拍點或段落。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_paste,Paste here,貼到此處,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_replace,Replace range,取代範圍,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_replace_confirm,Replace all events starting in the destination range with the copied phrase? Undo can restore the exact previous score.,要以複製的樂句取代目標範圍事件嗎？可用「復原」恢復原本樂譜。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_invalid,Edit not applied. %1$s,無法套用此編輯。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_rules,Your version leaves the original song untouched. Positions snap to 1/16; duration steps retain original articulation. Notes use pitches C1–C7 and three polyphonic layers. Keep at least 8 events and one sounding note in each section; maximum 384 events. Notes must fit their section. Identical events require explicit replacement. Every score change stops audition; tap Audition to hear from the start. Up to 64 changes can be undone during this session.,副本會保留原曲。位置吸附至 1/16，音域為 C1–C7，支援三個複音層。每段至少需 8 個事件及一個發聲音符，整份樂譜上限為 384 個事件。音符必須位於所屬段落內。取代相同事件需確認。編輯會停止試聽，本次操作最多可復原 64 次。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_roll_description,Scrollable piano roll. Select notes or a grid position. The event buttons below provide accessible selection.,可捲動的鋼琴捲軸。選取音符或格線位置，也可使用下方事件按鈕選取。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_score,SCORE / PIANO ROLL,樂譜 / 鋼琴捲軸,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_create,Create editable score,建立可編輯樂譜,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_create_body,Create a four-bar score in this draft? It replaces the motion-generated melody in your version. Your saved original stays untouched until you save.,要建立四小節樂譜嗎？這會取代目前版本由動態產生的旋律，儲存前不會變更已儲存的原作。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_home_kicker,YOUR PERSONAL SOUND STUDIO,您的專屬音樂工作室,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_home_title,Make music\nthat moves.,創作會\n舞動的音樂。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_home_body,A little motion.\nSomething extraordinary.,一點小動作。\n創造不凡。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_explore,Your creative toolkit,您的創作工具,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_songs_note,12 originals. Your next starting point.,12 首原創，開啟下一段創作。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_motion_library,19 motion presets,19 種動態預設,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_saved_locally,Your collection,您的收藏,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,home,home_next_features,Next in your studio,用動作演奏,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,home,home_hand_camera,Hand Music\nCamera,Hand Music\n相機,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,home,home_face_camera,Face Music\nCamera,Face Music\n相機,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,home,home_hand_camera_body,Play with hand gestures.,以手勢演奏。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,home,home_face_camera_body,Play through expression.,以表情演奏。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_footer,Your version keeps the original safe. Changes stop audition. Composer root transposes score pitches.,您的版本會保留原作。編輯會停止試聽，作曲器的根音會移調樂譜音高。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,editor,editor_composer_boundary,"Root transposes the score; balls and delta shape motion. The authored scale stays fixed. Open Edit arrangement to change notes, phrases or sections in My Version.",根音會移調樂譜，球數與 delta 控制動態，原始音階保持固定。開啟「編輯編曲」即可變更您版本中的音符、樂句或段落。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_catalog,ORIGINALS / VOL. 01,原創 / 第 01 輯,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_source,Original score · editable copy,原始樂譜 · 可編輯副本,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_edited,My version · edited score,我的版本 · 已編輯樂譜,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_library,SAVED / ON THIS DEVICE,已儲存 / 此裝置,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,studio,studio_song_sections,THE ARRANGEMENT,編曲結構,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,privacy,privacy_local,相機、臉部及手部輸入、作品和媒體都保留在本機。音樂可離線使用。,相機輸入在裝置上處理。專案與錄影儲存於本機，分享時只會傳送您選擇的檔案。音樂功能可離線使用。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,privacy,privacy_google,Google UMP 管理廣告隱私。符合條件的 QA 版本可能請求 Google 測試廣告。廣告服務可能依適用的選擇與設定，使用裝置和網路資料及本機儲存空間來投放廣告與防範無效流量。選用的 Firebase 回報另行管理。,Google UMP 管理廣告隱私選項。Google AdMob 可能依您的選擇及適用設定，使用裝置、網路資料與本機儲存空間來放送廣告及防範無效流量。選用的 Firebase 回報另行管理。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,privacy,privacy_config_missing,Firebase 尚未設定，無法使用回報。不會傳送使用分析或診斷。,選用回報目前無法使用。不會傳送使用情形分析或診斷資料。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,alpha,alpha_info,進階 Alpha 版，提供四種原創合成樂器及本機旋律儲存。音訊與影片匯出預計於後續版本提供。,使用 20 種建模樂器、19 種動態、可編輯樂譜及 WAV 或 MP4 匯出創作音樂。Hand Music 與 Face Music 在裝置上處理相機影像。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_synthetic_note,20 original modeled instruments,20 種原創建模樂器,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_library_note,19 original presets. Make every pattern your own.,19 種原創預設，打造專屬動態。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_media_level,Android media volume: %1$d / %2$d,Android 媒體音量：%1$d / %2$d,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_media_hint,"If playback is quiet, check Android media volume and your output device.",若音量過低，請檢查 Android 媒體音量與音訊輸出裝置。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_audition_note,"Choose a modeled voice, then audition a short phrase. During playback the phrase joins the melody.",選擇樂器並試聽短樂句。播放時，樂句會加入旋律。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_tabla_note,Tabla is a tuned membrane and noise model; score notes select a narrow drum register.,塔布拉鼓使用音域較窄的調音鼓模型。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_visual_note,Kinetic music animation · colors stay assigned to each ball.,動態音樂動畫 · 每顆球保留自己的顏色。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_pendulum,Pendulum,鐘擺,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_half_disc,Half Disc,半圓盤,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_disc,Disc,圓盤,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_bounding,Bounding,彈跳,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_wave,Wave,波浪,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_spiral,Spiral,螺旋,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_roundabout,Roundabout,環繞,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_tunnel,Tunnel,隧道,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_orbit,Orbit,軌道,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_flower,Flower,花朵,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_star,Star,星形,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_heart,Heart,愛心,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_infinity,Infinity,無限,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_spoke,Spoke,輻條,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_fan,Fan,扇形,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_aurora_ribbon,Aurora Ribbon,極光緞帶,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_lissajous_loom,Lissajous Loom,李薩如織紋,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_tidal_interference,Tidal Interference,潮汐干涉,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_pattern_helix_bloom,Helix Bloom,螺旋綻放,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_piano,Piano,鋼琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_electric_piano,Electric Piano,電鋼琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_music_box,Music Box,音樂盒,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_celesta,Celesta,鋼片琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_jal_tarang,Jal Tarang,水碗琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_kalimba,Kalimba,卡林巴琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_marimba,Marimba,馬林巴琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_xylophone,Xylophone,木琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_glockenspiel,Glockenspiel,鐘琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_tubular_bells,Tubular Bells,管鐘,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_steel_drum,Steel Drum,鋼鼓,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_harp,Harp,豎琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_guitar,Guitar,吉他,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_koto,Koto,日本箏,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_sitar,Sitar,西塔琴,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_pizzicato_strings,Pizzicato Strings,撥弦樂,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_flute,Flute,長笛,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_tabla,Tabla,塔布拉鼓,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_synth,Synth,合成器,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_program_warm_glass,Warm Glass,暖玻璃,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_0,A harmonic fan with resonant piano.,和諧扇形搭配共鳴鋼琴。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_1,Pastel petals with delicate music-box notes.,柔彩花瓣搭配細膩音樂盒。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_2,Flowing purple waves and warm thumb-piano plucks.,流動紫浪與溫暖卡林巴琴。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_3,Cyan orbital arcs with low glass resonance.,青色軌道弧線與低沉玻璃共鳴。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_4,Golden half-circle sweeps and electric keys.,金色半圓軌跡與電子琴鍵。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_5,A silver dial with shimmering celesta.,銀色錶盤搭配閃亮鋼片琴。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_6,Reflected copper paths with rounded wooden bars.,銅色反射軌跡與圓潤木質音色。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_7,Water-bright resonances tracing a slow spiral.,緩慢螺旋中的清澈水光共鳴。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_8,Counter-rotating rings with crisp wooden notes.,反向旋轉圓環與清脆木質音符。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_9,Layers of violet depth with a warm synth.,紫色層次搭配溫暖合成器。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_10,A radial star with bright metal chimes.,放射星形與明亮金屬鐘聲。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_11,Flowing heart paths and gentle harp strings.,流動愛心與柔和豎琴弦。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_12,A breathing figure eight with a soft flute.,呼吸般的八字形與輕柔長笛。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_13,Silver spokes with long bell resonance.,銀色輻條與悠長鐘聲。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_14,Twin fans and a bright steel-pan groove.,雙扇形與明亮鋼鼓節奏。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_15,Parallel aurora ribbons with guitar plucks.,平行極光緞帶與吉他撥弦。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_16,Woven crossings with a sharp koto attack.,編織交叉與清晰日本箏音。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_17,Crossing wavefronts with buzzing string resonance.,交錯波面與弦樂共鳴。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD
+zh-Hant,r3r1,r3r1_desc_18,Layered helices with short string plucks.,層疊螺旋與短促撥弦。,True,True,PENDING_PHYSICAL_SAMPLE,static XML inventory,ENGINEERING_TRANSLATION_NOT_NATIVE_PROOFREAD

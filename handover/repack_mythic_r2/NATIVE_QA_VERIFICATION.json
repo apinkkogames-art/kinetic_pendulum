@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "results": {
+    "ump": {
+      "mode": "ump",
+      "official_debug_geography": "EEA",
+      "official_test_device_registered": true,
+      "form_visible_labels": [],
+      "qa_refusal_clicked": true,
+      "privacy_options_reopened_from_settings": true,
+      "official_form_observed": true,
+      "form_show_calls": 2,
+      "stage": "RESOLVED_CAN_REQUEST_ADS",
+      "can_request_ads": true,
+      "privacy_options_required": true,
+      "update_error_code": null,
+      "update_error_message": null,
+      "driver_timeout": false,
+      "ad_requests": 0,
+      "status": "PASS_OFFICIAL_UMP_FORM",
+      "package": "com.akrh.mlb_guide.consentqa",
+      "model": "24069PC21G",
+      "api": 36
+    },
+    "ui": {
+      "mode": "ui",
+      "rating_locales": {
+        "en": "Rate us",
+        "de-DE": "Bewerte uns",
+        "fr-FR": "Évaluez-nous",
+        "es-ES": "Valóranos",
+        "ja-JP": "アプリを評価",
+        "ko-KR": "평가하기",
+        "pt-BR": "Avalie-nos",
+        "zh-Hant": "為我們評分"
+      },
+      "ui_cases": [
+        {
+          "width_dp": 360,
+          "font_scale": 1
+        },
+        {
+          "width_dp": 360,
+          "font_scale": 1.3
+        },
+        {
+          "width_dp": 393,
+          "font_scale": 1
+        },
+        {
+          "width_dp": 393,
+          "font_scale": 1.3
+        }
+      ],
+      "market_intent": "market://details?id=com.akrh.mlb_guide",
+      "browser_fallback": "https://play.google.com/store/apps/details?id=com.akrh.mlb_guide",
+      "no_handler_returns_false": true,
+      "status": "PASS_UI_RATE_AND_LOCALES",
+      "package": "com.akrh.mlb_guide.consentqa",
+      "model": "24069PC21G",
+      "api": 36
+    }
+  },
+  "owner_install_unchanged": true,
+  "owner_uat": "PENDING",
+  "no_uninstall_clear_reset_or_production_ad_requests": true,
+  "qa_package": "com.akrh.mlb_guide.consentqa",
+  "apk": {
+    "path": "D:\\PROJECT\\KINETIC_PENDULUM_ARKHDEV_NEW_APP\\handover\\repack_mythic_r2\\Kinetic_Pendulum_Melody_2.4.7_39_CONSENT_DEMO_QA.apk",
+    "bytes": 142820295,
+    "sha256": "f80251cfb77f624595deb45924e7b972407ac058e5ba1352dac17f59bd66b044"
+  }
+}

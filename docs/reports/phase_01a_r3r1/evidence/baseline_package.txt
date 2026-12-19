@@ -1,0 +1,138 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        6262d6 com.kineticmusic.pendulum.debug/com.kineticmusic.pendulum.MainActivity filter b857957
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        3175c44 com.kineticmusic.pendulum.debug/androidx.profileinstaller.ProfileInstallReceiver filter b7e53f3
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        3175c44 com.kineticmusic.pendulum.debug/androidx.profileinstaller.ProfileInstallReceiver filter fa7312d
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        3175c44 com.kineticmusic.pendulum.debug/androidx.profileinstaller.ProfileInstallReceiver filter f9d662
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        3175c44 com.kineticmusic.pendulum.debug/androidx.profileinstaller.ProfileInstallReceiver filter 34ff8b0
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.kineticmusic.pendulum.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (743af30):
+    sourcePackage=com.kineticmusic.pendulum.debug
+    uid=10217 gids=[] type=0 prot=signature
+    perm=PermissionInfo{65267a9 com.kineticmusic.pendulum.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  com.kineticmusic.pendulum.debug/androidx.startup.InitializationProvider:
+    Provider{261d12e com.kineticmusic.pendulum.debug/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [com.kineticmusic.pendulum.debug.androidx-startup]:
+    Provider{261d12e com.kineticmusic.pendulum.debug/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{8f644cf com.kineticmusic.pendulum.debug}
+
+Key Set Manager:
+  [com.kineticmusic.pendulum.debug]
+      Signing KeySets: 61
+
+Packages:
+  Package [com.kineticmusic.pendulum.debug] (a14296f):
+    appId=10217
+    pkg=Package{ec8e5c com.kineticmusic.pendulum.debug}
+    codePath=/data/app/~~UrgFCrT5C1xF2OPgJZuKSw==/com.kineticmusic.pendulum.debug-7qycWvjly606QbgxJmJWMw==
+    resourcePath=/data/app/~~UrgFCrT5C1xF2OPgJZuKSw==/com.kineticmusic.pendulum.debug-7qycWvjly606QbgxJmJWMw==
+    legacyNativeLibraryDir=/data/app/~~UrgFCrT5C1xF2OPgJZuKSw==/com.kineticmusic.pendulum.debug-7qycWvjly606QbgxJmJWMw==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=x86_64
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=29 targetSdk=36
+    minExtensionVersions=[]
+    versionName=0.1.0-01A-R3
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system_ext/framework/androidx.window.extensions.jar
+      /system_ext/framework/androidx.window.sidecar.jar
+    timeStamp=2026-11-12 19:38:54
+    lastUpdateTime=2026-11-12 19:38:54
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{f40d565 version:2, signatures:[3a386c41], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    declared permissions:
+      com.kineticmusic.pendulum.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      com.kineticmusic.pendulum.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    install permissions:
+      com.kineticmusic.pendulum.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+    User 0: ceDataInode=599123 deDataInode=401995 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/com.kineticmusic.pendulum.debug
+      firstInstallTime=2026-11-12 19:38:54
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+        /data/resource-cache/com.android.systemui-neutral-JvO9.frro
+        /data/resource-cache/com.android.systemui-accent-GHgG.frro
+        /data/resource-cache/com.android.systemui-dynamic-fyB0.frro
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.google.android.settings.intelligence:
+      com.kineticmusic.pendulum.debug
+    com.google.android.as:
+      com.kineticmusic.pendulum.debug
+    com.google.android.apps.accessibility.voiceaccess:
+      com.kineticmusic.pendulum.debug
+  queryable via interaction:
+    User 0:
+      [com.android.keychain,com.android.server.telecom,android,com.android.location.fused,com.android.providers.settings,com.android.dynsystem,com.android.inputdevices,com.android.settings,com.android.emulator.multidisplay,com.android.localtransport,com.android.DeviceAsWebcam]:
+        com.kineticmusic.pendulum.debug
+      com.google.android.gms:
+        com.kineticmusic.pendulum.debug
+      com.google.android.inputmethod.latin:
+        com.kineticmusic.pendulum.debug
+  queryable via uses-library:
+
+Dexopt state:
+  [com.kineticmusic.pendulum.debug]
+    path: /data/app/~~UrgFCrT5C1xF2OPgJZuKSw==/com.kineticmusic.pendulum.debug-7qycWvjly606QbgxJmJWMw==/base.apk
+      x86_64: [status=run-from-apk] [reason=unknown] [primary-abi]
+        [location is error]
+
+Compiler stats:
+  [com.kineticmusic.pendulum.debug]
+    (No recorded stats)

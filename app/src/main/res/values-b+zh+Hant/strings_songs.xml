@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="songs">歌曲</string>
+    <string name="songs_subtitle">四段式原創音樂</string>
+    <string name="song_ambient">氛圍</string>
+    <string name="song_search">搜尋歌曲</string>
+    <string name="song_clear">清除</string>
+    <string name="song_favorites">收藏</string>
+    <string name="song_favorite">收藏 %1$s</string>
+    <string name="song_unfavorite">取消收藏 %1$s</string>
+    <string name="song_preview">試聽</string>
+    <string name="song_open">開啟</string>
+    <string name="song_stop">停止</string>
+    <string name="song_use">使用這首歌</string>
+    <string name="song_empty_favorites">收藏的歌曲會顯示在這裡。</string>
+    <string name="song_no_results">沒有符合的歌曲。請更改搜尋或分類。</string>
+    <string name="song_art">%1$s 的圖像</string>
+    <string name="song_meta">%1$d BPM · %2$s · %3$s</string>
+    <string name="song_form">編曲結構</string>
+    <string name="song_intro">前奏 · 開場</string>
+    <string name="song_main">主題 A · 反覆動機</string>
+    <string name="song_variation">變奏 B · 對比回應</string>
+    <string name="song_outro">尾奏 · 終止</string>
+    <string name="song_section_time">%1$s  %2$s–%3$s</string>
+    <string name="song_progress">%1$s / %2$s</string>
+    <string name="song_loop_policy">試聽播放一次。作曲畫面會連同結尾休止重複整首編曲。WAV 與 MP4 也從頭重複同一樂譜，並在指定時長內的最後 200 毫秒淡出。</string>
+    <string name="song_edit_boundary">根音用於移調，球數與差值控制動作。原作音階固定。音符與樂句編輯將於後續加入。</string>
+    <string name="song_restore_error">無法還原此草稿。原始資料已保留；請開啟已儲存作品或建立新副本。</string>
+    <string name="song_neon_nocturne">Neon Nocturne</string>
+    <string name="song_glass_horizon">Glass Horizon</string>
+    <string name="song_electric_bloom">Electric Bloom</string>
+    <string name="song_moonlit_clock">Moonlit Clock</string>
+    <string name="song_solar_waltz">Solar Waltz</string>
+    <string name="song_rain_ribbon">Rain Ribbon</string>
+    <string name="song_violet_drift">Violet Drift</string>
+    <string name="song_golden_tide">Golden Tide</string>
+    <string name="song_orbit_runner">Orbit Runner</string>
+    <string name="song_midnight_arcade">Midnight Arcade</string>
+    <string name="song_lumen_garden">Lumen Garden</string>
+    <string name="song_paper_comet">Paper Comet</string>
+    <string name="song_desc_neon_nocturne">寬鬆的玻璃音色展開高而持續的回應。</string>
+    <string name="song_desc_glass_horizon">溫柔上行旋律遇上節奏多變的音樂盒回應。</string>
+    <string name="song_desc_electric_bloom">切分合成器動機交織變化的低音。</string>
+    <string name="song_desc_moonlit_clock">鐘聲呼喚穿越夜間時鐘的穩定脈動。</string>
+    <string name="song_desc_solar_waltz">三拍鋼琴華爾滋轉向上行回應。</string>
+    <string name="song_desc_rain_ribbon">下降卡林巴音滴為延遲回應留下空間。</string>
+    <string name="song_desc_violet_drift">如呼吸般的長笛樂句漂過長長的靜默。</string>
+    <string name="song_desc_golden_tide">豎琴分解和弦跟隨變化的和弦根音。</string>
+    <string name="song_desc_orbit_runner">短小木琴動機推動對比反覆音型。</string>
+    <string name="song_desc_midnight_arcade">電鋼琴動機躍入明亮的高音域。</string>
+    <string name="song_desc_lumen_garden">稀疏的鋼片琴呼喚得到遙遠的回響。</string>
+    <string name="song_desc_paper_comet">短促弦樂句以明確的節奏終止收束。</string>
+    <plurals name="song_count">
+        <item quantity="other">%1$d 首歌曲</item>
+    </plurals>
+</resources>
