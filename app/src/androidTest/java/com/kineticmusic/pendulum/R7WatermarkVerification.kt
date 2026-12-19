@@ -26,19 +26,19 @@ class R7WatermarkVerification: Instrumentation() {
             File(output,name).outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG,100,it) }
         }
         fun colors(bitmap: Bitmap,rect: RectF): JSONObject {
-            var violet=0;var cyan=0;var magenta=0
+            var green=0;var cyan=0;var magenta=0
             for(y in floor(rect.top).toInt().coerceAtLeast(0) until ceil(rect.bottom).toInt().coerceAtMost(bitmap.height))
                 for(x in floor(rect.left).toInt().coerceAtLeast(0) until ceil(rect.right).toInt().coerceAtMost(bitmap.width)) {
                     val p=bitmap.getPixel(x,y);if(Color.alpha(p)<64) continue
                     val r=Color.red(p);val g=Color.green(p);val b=Color.blue(p)
-                    if(r>60 && b>150 && b>r+20 && r>g+15) violet++
+                    if(g>145 && g>r+30 && g>b+15) green++
                     if(g>130 && b>150 && r<130) cyan++
                     if(r>220 && b>120 && g<100 && r>b+20) magenta++
                 }
-            return JSONObject().put("violet",violet).put("cyan",cyan).put("magenta",magenta)
+            return JSONObject().put("green",green).put("cyan",cyan).put("magenta",magenta)
         }
         fun checkColors(row: JSONObject) {
-            check(row.getInt("violet")>3 && row.getInt("cyan")>3 && row.getInt("magenta")==0) { row.toString() }
+            check(row.getInt("green")>3 && row.getInt("cyan")>3 && row.getInt("magenta")==0) { row.toString() }
         }
         try {
             check(BuildConfig.DEBUG && BuildConfig.ADMOB_DEMO_ONLY)

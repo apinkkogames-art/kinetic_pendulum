@@ -6,7 +6,7 @@ Native Android music studio with a pendulum visualizer, Composer, 19 motion patt
 
 - Android application ID: `aulorganization.pendulum.music`. The existing Kotlin namespace and Room schema are intentionally retained. This new ID installs as a **separate application**; Android does not migrate creations from an older package automatically.
 - Composer includes **Tap tempo** beside the BPM slider. Tap at least twice; the recent four beats smooth the tempo, and a pause of more than two seconds starts a new measurement.
-- Shared UI surfaces use true black with magenta as the primary action color and cyan as a small highlight. Existing renderer palettes, music, camera modes and export flows remain intact.
+- Shared UI surfaces use true black with a mint-green/cyan neon gradient. The new circular orbit logo replaces the old triangular mark in the app shell and adaptive launcher. Home artwork and the Composer/Hand/Face video watermark follow the same colors. Existing renderer palettes, music, camera modes and export flows remain intact.
 - App Open, Native and Interstitial ad formats use Google's demo ad units in **every** build variant. The manifest and SDK initialization use Google's sample AdMob app ID. These IDs are for development and review, and must be replaced with IDs registered for this new package before a store release.
 
 ## Build

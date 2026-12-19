@@ -167,7 +167,7 @@ private val scheme=darkColorScheme(primary=Highlight,onPrimary=AppBackground,pri
 }
 @Composable private fun Brand() {
     Row(verticalAlignment=Alignment.CenterVertically) {
-        Image(painterResource(R.drawable.brand_mark_foreground),null,Modifier.size(28.dp))
+        Image(painterResource(R.drawable.brand_mark_neon_foreground),null,Modifier.size(28.dp))
         Spacer(Modifier.width(10.dp))
         Column { Text(stringResource(R.string.brand_top),fontWeight=FontWeight.Bold,fontSize=14.sp)
             Text(stringResource(R.string.brand_bottom),color=Secondary,fontSize=9.sp,letterSpacing=2.sp) }
@@ -183,12 +183,12 @@ private val scheme=darkColorScheme(primary=Highlight,onPrimary=AppBackground,pri
 @Composable private fun Home(create: ()->Unit,navigate: (String)->Unit) {
     val homeScroll = rememberScrollState()
     Box(Modifier.fillMaxSize()) {
-    Image(painterResource(R.drawable.bg_home_cyberfunk_full),null,Modifier.matchParentSize(),contentScale=ContentScale.Crop,colorFilter=StudioArtColorFilter)
+    Image(painterResource(R.drawable.bg_home_cyberfunk_neon),null,Modifier.matchParentSize(),contentScale=ContentScale.Crop)
     Box(Modifier.matchParentSize().background(Brush.verticalGradient(listOf(Color.Black.copy(alpha=.72f),Color.Black.copy(alpha=.38f),Color.Black.copy(alpha=.86f)))))
     Column(Modifier.fillMaxSize().verticalScroll(homeScroll).padding(horizontal=20.dp)) {
         Row(Modifier.fillMaxWidth().padding(top=10.dp,bottom=16.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.SpaceBetween) { Brand(); CogButton { navigate("settings") } }
         Box(Modifier.fillMaxWidth().heightIn(min=205.dp).clip(RoundedCornerShape(22.dp))) {
-            Image(painterResource(R.drawable.bg_home_premium),null,Modifier.matchParentSize(),contentScale=ContentScale.Crop,colorFilter=StudioArtColorFilter)
+            Image(painterResource(R.drawable.bg_home_premium_neon),null,Modifier.matchParentSize(),contentScale=ContentScale.Crop)
             Box(Modifier.matchParentSize().background(Brush.horizontalGradient(listOf(Color.Black.copy(alpha=.86f),Color.Black.copy(alpha=.24f)))))
             Column(Modifier.fillMaxWidth(.72f).padding(start=18.dp,top=23.dp,bottom=20.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
                 Eyebrow(stringResource(R.string.studio_home_kicker))
@@ -261,7 +261,7 @@ private val scheme=darkColorScheme(primary=Highlight,onPrimary=AppBackground,pri
     LaunchedEffect(page) { scroll.scrollTo(0) }
     Column(Modifier.fillMaxSize().verticalScroll(scroll).padding(horizontal=24.dp),horizontalAlignment=Alignment.CenterHorizontally) {
         Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.SpaceBetween) {
-            Image(painterResource(R.drawable.brand_mark),null,Modifier.size(30.dp))
+            Image(painterResource(R.drawable.brand_mark_neon),null,Modifier.size(30.dp))
             StudioTextButton(onClick=done) { Text(stringResource(R.string.skip),color=Secondary) }
         }
         Spacer(Modifier.height(12.dp))

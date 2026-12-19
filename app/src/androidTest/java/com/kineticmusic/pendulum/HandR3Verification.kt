@@ -496,16 +496,16 @@ class HandR3Verification: Instrumentation() {
                 // Signature safe-area pixels only; ignore top HUD and actual hand skeleton.
                 val left=(b.width*.605f).toInt();val right=(b.width*.965f).toInt()
                 val bottom=(b.height-maxOf(b.width*.035f,b.height*.045f)).toInt();val top=bottom-(b.width*.078f).toInt()
-                var cyan=0;var violet=0;var white=0
+                var cyan=0;var green=0;var white=0
                 for(y in top until bottom) for(x in left until right) {
                     val p=b.getPixel(x,y);val r=Color.red(p);val g=Color.green(p);val blue=Color.blue(p)
                     if(g>140 && blue>140 && r<125) cyan++
-                    if(r>60 && blue>150 && blue>r+20 && r>g+15) violet++
+                    if(g>145 && g>r+30 && g>blue+15) green++
                     if(r>170 && g>170 && blue>170) white++
                 }
-                check(cyan>3 && violet>3) { "Missing violet/cyan signature: ${file.name} $index $cyan/$violet" }
+                check(cyan>3 && green>3) { "Missing green/cyan signature: ${file.name} $index $cyan/$green" }
                 File(out,"${file.nameWithoutExtension}_$index.png").outputStream().use { b.compress(Bitmap.CompressFormat.PNG,100,it) }
-                frames.put(JSONObject().put("timeUs",t).put("width",b.width).put("height",b.height).put("cyan",cyan).put("violet",violet).put("white",white));b.recycle()
+                frames.put(JSONObject().put("timeUs",t).put("width",b.width).put("height",b.height).put("cyan",cyan).put("green",green).put("white",white));b.recycle()
             }
         } finally { retriever.release() }
         return JSONObject().put("file",file.name).put("frames",frames)

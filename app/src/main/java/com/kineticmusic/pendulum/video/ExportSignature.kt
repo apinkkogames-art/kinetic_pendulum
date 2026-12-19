@@ -6,14 +6,14 @@ import android.opengl.GLUtils
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
 
-/** R7 Pendulum Gate watermark; platform Canvas/typeface, no external assets.
+/** Mint/Cyan Pendulum watermark; platform Canvas/typeface, no external assets.
  * This decoration is shared by encoded Composer, Hand and Face video only.
  * Scene palettes, camera pixels, timing, bounds and export profiles are separate.
  */
 internal class ExportSignature {
     private val paint=Paint(Paint.ANTI_ALIAS_FLAG)
     private val typeface=Typeface.create("sans-serif-medium",Typeface.NORMAL)
-    // Same first-party silhouette/colors as the owner-approved R7 SVG master.
+    // Keep the original pendulum silhouette; match the neon-green shell and new title.
     // Paths and shaders are allocated once, never in a camera frame callback.
     private val gate=Path().apply {
         moveTo(136f,368f);lineTo(212f,148f);quadTo(224f,114f,256f,114f)
@@ -22,14 +22,13 @@ internal class ExportSignature {
     private val swing=Path().apply { moveTo(182f,309f);quadTo(224f,373f,305f,350f) }
     private val echo=Path().apply { moveTo(169f,337f);quadTo(220f,403f,313f,373f) }
     private val frameColor=LinearGradient(160f,356f,344f,150f,
-        intArrayOf(0xFF6035BF.toInt(),VIOLET,LILAC,VIOLET),floatArrayOf(0f,.46f,.72f,1f),Shader.TileMode.CLAMP)
+        intArrayOf(0xFF0B614A.toInt(),GREEN,MINT,CYAN),floatArrayOf(0f,.46f,.72f,1f),Shader.TileMode.CLAMP)
     private val armColor=LinearGradient(256f,166f,310f,292f,0xFFFCFAFF.toInt(),CYAN,Shader.TileMode.CLAMP)
     private val bobColor=RadialGradient(297f,280f,43f,
-        intArrayOf(0xFFE4FFFF.toInt(),CYAN,0xFF16519C.toInt()),floatArrayOf(0f,.6f,1f),Shader.TileMode.CLAMP)
-    // Lilac text has sufficient contrast on the translucent black plate, including
-    // over a bright camera frame. Deeper violet remains in the mark/accent bars.
+        intArrayOf(0xFFE7FFF8.toInt(),CYAN,0xFF0C5866.toInt()),floatArrayOf(0f,.6f,1f),Shader.TileMode.CLAMP)
+    // The black plate keeps the light title legible over bright Hand/Face camera frames.
     private val wordColor=LinearGradient(60f,0f,194f,0f,
-        intArrayOf(LILAC,LILAC,CYAN),floatArrayOf(0f,.45f,1f),Shader.TileMode.CLAMP)
+        intArrayOf(GREEN,MINT,CYAN),floatArrayOf(0f,.45f,1f),Shader.TileMode.CLAMP)
     fun bounds(width: Float,height: Float,oppositeCorner: Boolean=false): RectF {
         val w=width*.36f;val h=width*.078f;val inset=width*.035f
         val left=if(oppositeCorner) inset else width-inset-w
@@ -40,36 +39,36 @@ internal class ExportSignature {
         drawIn(canvas,bounds(width,height,oppositeCorner))
     fun drawIn(canvas: Canvas,rect: RectF) {
         canvas.save();canvas.translate(rect.left,rect.top);canvas.scale(rect.width()/256,rect.height()/56)
-        paint.shader=null;paint.alpha=255;paint.style=Paint.Style.FILL;paint.color=0xD9000000.toInt()
+        paint.shader=null;paint.alpha=255;paint.style=Paint.Style.FILL;paint.color=0xE6000000.toInt()
         canvas.drawRoundRect(0f,0f,256f,56f,14f,14f,paint)
         canvas.save();canvas.translate(-2f,-4f);canvas.scale(.125f,.125f)
         paint.style=Paint.Style.STROKE;paint.strokeCap=Paint.Cap.ROUND
         paint.color=Color.WHITE;paint.shader=frameColor;paint.strokeWidth=28f;canvas.drawPath(gate,paint)
-        paint.shader=null;paint.color=VIOLET;paint.strokeWidth=10f;canvas.drawLine(164f,390f,348f,390f,paint)
-        paint.color=LILAC;paint.strokeWidth=8f;canvas.drawPath(swing,paint)
+        paint.shader=null;paint.color=GREEN;paint.strokeWidth=10f;canvas.drawLine(164f,390f,348f,390f,paint)
+        paint.color=MINT;paint.strokeWidth=8f;canvas.drawPath(swing,paint)
         paint.alpha=166;paint.strokeWidth=4f;canvas.drawPath(echo,paint);paint.alpha=255
         paint.color=Color.WHITE;paint.shader=armColor;paint.strokeWidth=14f;canvas.drawLine(256f,166f,310f,292f,paint)
         paint.shader=null;paint.style=Paint.Style.FILL;paint.color=0xFFFCFAFF.toInt();canvas.drawCircle(256f,166f,16f,paint)
-        paint.color=VIOLET;canvas.drawCircle(256f,166f,6f,paint)
+        paint.color=GREEN;canvas.drawCircle(256f,166f,6f,paint)
         paint.color=Color.WHITE;paint.shader=bobColor;canvas.drawCircle(310f,292f,38f,paint)
         paint.shader=null;paint.style=Paint.Style.STROKE;paint.color=0xFFB4F9FF.toInt();paint.strokeWidth=2f
         canvas.drawCircle(310f,292f,38f,paint);canvas.restore()
         paint.style=Paint.Style.FILL;paint.color=Color.WHITE;paint.shader=wordColor
         paint.typeface=typeface;paint.textSize=19f;paint.letterSpacingCompat()
-        // Keep the existing plate/icon/baseline; fit the complete current title.
-        paint.textScaleX=minOf(1f,184f/paint.measureText("Kinetic: Pendulum Music"))
-        canvas.drawText("Kinetic: Pendulum Music",60f,33f,paint)
-        paint.shader=null;paint.color=VIOLET;canvas.drawRoundRect(61f,40f,75f,42f,1f,1f,paint)
-        paint.color=LILAC;canvas.drawRoundRect(79f,40f,93f,42f,1f,1f,paint)
+        // Keep the plate/icon/baseline and fit the exact new consumer title.
+        paint.textScaleX=minOf(1f,184f/paint.measureText("Kinetic Music: Pendulum"))
+        canvas.drawText("Kinetic Music: Pendulum",60f,33f,paint)
+        paint.shader=null;paint.color=GREEN;canvas.drawRoundRect(61f,40f,75f,42f,1f,1f,paint)
+        paint.color=MINT;canvas.drawRoundRect(79f,40f,93f,42f,1f,1f,paint)
         paint.color=CYAN;canvas.drawRoundRect(97f,40f,118f,42f,1f,1f,paint)
         canvas.restore()
     }
     // Canvas Paint uses textScaleX rather than TextPaint letter spacing; keep typography predictable.
     private fun Paint.letterSpacingCompat() { textScaleX=1f }
     private companion object {
-        const val VIOLET=0xFF8854FF.toInt()
-        const val LILAC=0xFFB779FF.toInt()
-        const val CYAN=0xFF19F1FF.toInt()
+        const val GREEN=0xFF69F7A0.toInt()
+        const val MINT=0xFF43E9C1.toInt()
+        const val CYAN=0xFF19D8EB.toInt()
     }
 }
 

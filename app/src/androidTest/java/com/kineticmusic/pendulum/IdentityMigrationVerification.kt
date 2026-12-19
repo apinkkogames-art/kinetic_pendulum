@@ -46,7 +46,7 @@ class IdentityMigrationVerification : Instrumentation() {
                 .put("default_telemetry_off", true).put("package", targetContext.packageName)
                 .put("database_path", targetContext.getDatabasePath("creations.db").path)
                 .put("app_private_data_path", targetContext.dataDir.path)
-            check(targetContext.getString(R.string.app_name) == "Kinetic: Pendulum Music")
+            check(targetContext.getString(R.string.app_name) == "Kinetic Music: Pendulum")
             runOnMainSync { vm.openNew(Composition(bpm=107, masterVolume=20)); vm.engine.play() }
             await("live playback") { vm.engine.playing }
             Thread.sleep(750)
