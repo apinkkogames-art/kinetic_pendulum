@@ -109,7 +109,7 @@ class ListingVioletCapture : Instrumentation() {
         }
         val hideTask=object: Runnable { override fun run() { if(hidePreview)activity?.window?.decorView?.let(::hide);handler.postDelayed(this,16) } }
         try {
-            check(BuildConfig.DEBUG && BuildConfig.ADMOB_DEMO_ONLY && targetContext.packageName=="com.arkhdev.kineticpendulum.consentqa")
+            check(BuildConfig.DEBUG && BuildConfig.ADMOB_DEMO_ONLY && targetContext.packageName=="aulorganization.pendulum.music.consentqa")
             app=targetContext.applicationContext as PendulumApplication
             runOnMainSync { app.privacy.settingsSafe(false) }
             activity=startActivitySync(Intent(targetContext,MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) as MainActivity

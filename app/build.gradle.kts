@@ -1,7 +1,4 @@
 import java.util.Properties
-import java.security.KeyStore
-import java.security.MessageDigest
-import java.security.cert.X509Certificate
 
 plugins {
     id("com.android.application")
@@ -9,13 +6,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
     id("com.google.devtools.ksp")
 }
-val kineticApplicationId = "com.arkhdev.kineticpendulum"
-val ownerKeyFile = file("D:/KINEKTIC MUSIC PENDULUM AKRH DEV/KEYSTORES/kinetic_arkhdev_upload.jks")
-val ownerKeyAlias = "kinetic_arkhdev_upload"
-val ownerStorePassword = providers.environmentVariable("KINETIC_UPLOAD_STORE_PASSWORD").orNull
-val ownerKeyPassword = providers.environmentVariable("KINETIC_UPLOAD_KEY_PASSWORD").orNull
-val uploadReady = ownerKeyFile.isFile && !ownerStorePassword.isNullOrBlank() && !ownerKeyPassword.isNullOrBlank()
-val expectedCertificate = "0329A5C23BA828FBEB921F5464FC740391CBEF52AE00565F2FABFA3B43EE91F9"
+val kineticApplicationId = "aulorganization.pendulum.music"
 val playBuildTypes = setOf("release", "standard", "closedTest")
 val isolatedQa = providers.gradleProperty("kineticIsolatedQa").getOrElse("false") == "true"
 val consentQa = providers.gradleProperty("kineticConsentQa").getOrElse("false") == "true"
@@ -26,10 +17,6 @@ require(externalTestTarget == null || externalTestTarget == kineticApplicationId
 require(!consentQa || isolatedQa) { "Consent QA must use its isolated package" }
 require(!ownerDebugApk || isolatedQa) { "Manually installable owner QA must use its isolated package" }
 val qaSuffix = if (ownerDebugApk) ".fixr3qa" else if (consentQa) ".consentqa" else ".monetizationqa"
-val productionUnits = mapOf(
-    "APP_OPEN" to "ca-app-pub-2977279147214946/2201231191",
-    "NATIVE" to "ca-app-pub-2977279147214946/4288338489",
-    "INTERSTITIAL" to "ca-app-pub-2977279147214946/9477085987")
 val demoUnits = mapOf("APP_OPEN" to "ca-app-pub-3940256099942544/9257395921",
     "NATIVE" to "ca-app-pub-3940256099942544/2247696110",
     "INTERSTITIAL" to "ca-app-pub-3940256099942544/1033173712")
@@ -38,7 +25,6 @@ val adLocal = Properties().apply {
     rootProject.file("local.properties").takeIf { it.isFile }?.inputStream()?.use { load(it) }
 }
 val sampleAdmobAppId = "ca-app-pub-3940256099942544~3347511713"
-val ownerAdmobAppId = "ca-app-pub-2977279147214946~7758690533"
 val adAudience = providers.gradleProperty("kineticAdsAudience").orNull ?: adLocal.getProperty("kineticAdsAudience", "UNKNOWN")
 require(adAudience in listOf("UNKNOWN", "GENERAL", "CHILD", "UNDER_AGE"))
 val umpGeography = providers.gradleProperty("kineticUmpGeography").getOrElse("NONE")
@@ -69,25 +55,14 @@ android {
             else -> kineticApplicationId
         }
     }
-    signingConfigs {
-        if (uploadReady) create("upload") {
-            storeFile = ownerKeyFile
-            storeType = "JKS"
-            keyAlias = ownerKeyAlias
-            storePassword = ownerStorePassword
-            keyPassword = ownerKeyPassword
-        }
-    }
     buildTypes {
         debug {
             if (isolatedQa) applicationIdSuffix = qaSuffix
             manifestPlaceholders["qaTestOnly"] = (!ownerDebugApk).toString()
             if(ownerDebugApk) versionNameSuffix = "-appopen-r4"
-            manifestPlaceholders["applicationLabel"] = "Kinetic: Pendulum Music QA"
-            // Consent QA uses the owner's App ID to fetch its real message, with demo units.
-            val qaAppId = if (consentQa) ownerAdmobAppId else sampleAdmobAppId
-            buildConfigField("String", "ADMOB_APP_ID", "\"$qaAppId\"")
-            manifestPlaceholders["admobAppId"] = qaAppId
+            manifestPlaceholders["applicationLabel"] = "Kinetic Music: Pendulum QA"
+            buildConfigField("String", "ADMOB_APP_ID", "\"$sampleAdmobAppId\"")
+            manifestPlaceholders["admobAppId"] = sampleAdmobAppId
             buildConfigField("boolean", "ADS_TEST_ENABLED", "true")
             buildConfigField("boolean", "ADMOB_DEMO_ONLY", "true")
             buildConfigField("String", "ADS_AUDIENCE", "\"$adAudience\"")
@@ -99,11 +74,11 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            if (uploadReady) signingConfig = signingConfigs.getByName("upload")
-            buildConfigField("String", "ADMOB_APP_ID", "\"$ownerAdmobAppId\"")
-            manifestPlaceholders["admobAppId"] = ownerAdmobAppId
-            buildConfigField("boolean", "ADS_TEST_ENABLED", "false")
-            buildConfigField("boolean", "ADMOB_DEMO_ONLY", "false")
+            // New application identity: no old app's upload certificate or live ad inventory.
+            buildConfigField("String", "ADMOB_APP_ID", "\"$sampleAdmobAppId\"")
+            manifestPlaceholders["admobAppId"] = sampleAdmobAppId
+            buildConfigField("boolean", "ADS_TEST_ENABLED", "true")
+            buildConfigField("boolean", "ADMOB_DEMO_ONLY", "true")
             buildConfigField("String", "ADS_AUDIENCE", "\"$adAudience\"")
             buildConfigField("String", "UMP_DEBUG_GEOGRAPHY", "\"NONE\"")
             buildConfigField("String", "UMP_TEST_DEVICES", "\"\"")
@@ -151,10 +126,9 @@ androidComponents.onVariants { variant ->
     if (versionCode != null) variant.outputs.forEach { it.versionCode.set(versionCode) }
 }
 android.buildTypes.configureEach {
-    val units = if (name in setOf("release", "standard")) productionUnits else demoUnits
     buildConfigField("boolean", "ADS_ENABLED", "true")
     buildConfigField("boolean", "ADS_QA_DIAGNOSTICS", (name !in playBuildTypes).toString())
-    units.forEach { (format, value) -> buildConfigField("String", "AD_UNIT_$format", "\"$value\"") }
+    demoUnits.forEach { (format, value) -> buildConfigField("String", "AD_UNIT_$format", "\"$value\"") }
 }
 val verifyQaIsolation by tasks.registering {
     doLast {
@@ -167,30 +141,17 @@ tasks.matching { it.name == "preDebugBuild" }.configureEach { dependsOn(verifyQa
 val verifyReleaseMode by tasks.registering {
     doLast {
         check(!isolatedQa && !consentQa && !optimizedQa && externalTestTarget==null) { "Isolated QA cannot build release" }
-        check(adAudience == "GENERAL") { "Release requires the existing GENERAL audience declaration" }
         check(umpGeography == "NONE" && umpDevices.isEmpty()) { "Release cannot force UMP test settings" }
-        check(productionUnits.values.toSet().size == 3)
+        check(demoUnits.values.toSet().size == 3)
         playBuildTypes.forEach { name ->
-            val demo = name == "closedTest"
             val fields = android.buildTypes.getByName(name).buildConfigFields
-            check(fields["ADMOB_DEMO_ONLY"]?.value == demo.toString())
-            val units = if (demo) demoUnits else productionUnits
-            units.forEach { (format, value) ->
+            check(fields["ADMOB_DEMO_ONLY"]?.value == "true")
+            check(fields["ADMOB_APP_ID"]?.value == "\"$sampleAdmobAppId\"")
+            demoUnits.forEach { (format, value) ->
                 check(fields["AD_UNIT_$format"]?.value == "\"$value\"")
             }
         }
-        check(uploadReady) {
-            "Arkh Dev upload key and KINETIC_UPLOAD_STORE_PASSWORD / KINETIC_UPLOAD_KEY_PASSWORD are required"
-        }
-        val store = KeyStore.getInstance("JKS")
-        ownerKeyFile.inputStream().use { store.load(it, checkNotNull(ownerStorePassword).toCharArray()) }
-        check(store.isKeyEntry(ownerKeyAlias))
-        check(store.getKey(ownerKeyAlias, checkNotNull(ownerKeyPassword).toCharArray()) != null)
-        val certificate = store.getCertificate(ownerKeyAlias) as X509Certificate
-        certificate.checkValidity()
-        val fingerprint = MessageDigest.getInstance("SHA-256").digest(certificate.encoded).joinToString("") { "%02X".format(it) }
-        check(fingerprint == expectedCertificate) { "Certificate does not match the Arkh Dev upload certificate" }
-        logger.lifecycle("Arkh Dev upload certificate verified.")
+        logger.lifecycle("Demo AdMob configuration verified; this build is for review, not store publication.")
     }
 }
 val playSigningTasks = playBuildTypes.flatMap {

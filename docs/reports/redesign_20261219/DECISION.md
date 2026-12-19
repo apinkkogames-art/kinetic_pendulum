@@ -1,0 +1,3 @@
+# Scoped decision — 2026-12-19
+
+The owner's direct request supplies the new Android application ID and authorizes demo ads and a visual redesign. This supersedes historical release-identity and production-ad assumptions only for this redesign. Keep the Kotlin/Room namespace and data schema, avoid changing musical timing or export behavior, and preserve archival evidence. The chosen incremental feature is Tap tempo in Composer. Release signing must be explicitly configured for the new application before a future store build; no old upload certificate is reused. The approved true-black stage and magenta/cyan design direction remain the visual boundary. Owner visual acceptance and native device tests remain pending.

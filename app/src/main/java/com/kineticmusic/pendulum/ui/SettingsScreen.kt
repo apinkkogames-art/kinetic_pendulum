@@ -70,7 +70,9 @@ import com.kineticmusic.pendulum.R
                             },shareTitle)) } catch (_: ActivityNotFoundException) { shareFailed=true }
                         }
                         PanelDivider()
-                        SettingsRow(stringResource(R.string.rate_app),icon=7) {
+                        SettingsRow(stringResource(R.string.rate_app),
+                            subtitle=if(com.kineticmusic.pendulum.BuildConfig.ADMOB_DEMO_ONLY) stringResource(R.string.rate_after_publish) else null,
+                            icon=7,enabled=!com.kineticmusic.pendulum.BuildConfig.ADMOB_DEMO_ONLY) {
                             rateFailed = !openAppRating(context)
                         }
                     }

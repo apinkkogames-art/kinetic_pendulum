@@ -76,7 +76,7 @@ class RepackR2Verification : Instrumentation() {
         try {
             check(BuildConfig.DEBUG && BuildConfig.ADMOB_DEMO_ONLY)
             check(targetContext.packageName=="com.arkhdev.kineticpendulum.consentqa")
-            check(BuildConfig.ADMOB_APP_ID=="ca-app-pub-2977279147214946~7758690533")
+            check(BuildConfig.ADMOB_APP_ID=="ca-app-pub-3940256099942544~3347511713")
             check(listOf(BuildConfig.AD_UNIT_NATIVE,BuildConfig.AD_UNIT_APP_OPEN,BuildConfig.AD_UNIT_INTERSTITIAL)
                 .all { it.startsWith("ca-app-pub-3940256099942544/") })
             val app=targetContext.applicationContext as PendulumApplication

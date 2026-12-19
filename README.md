@@ -1,19 +1,22 @@
-# Kinetic: Pendulum Melody — Mythic Coach replacement
+# Kinetic Music: Pendulum
 
-Owner-authorized release repack, 19 November 2026 (Asia/Jakarta).
-Application ID `com.akrh.mlb_guide`; version `2.4.7` / code `39` replaces the locally verified Mythic Coach `2.4.5` / `37`.
-Kotlin/Room namespace stays `com.kineticmusic.pendulum`. Minimum Android remains API 29; target/compile API 36.
+Native Android music studio with a pendulum visualizer, Composer, 19 motion patterns and templates, 20 instruments, 8 palettes, 12 songs, saved creations, WAV/MP4 export, and Hand/Face Music camera modes. The creative core works offline. Kotlin/Compose, OpenGL ES, Room and the existing audio engine remain in place.
 
-Release reads the ORIGINAL `D:\flutter_project\mlb_guide\android\key.properties` and its referenced `android\app\upload-keystore.jks` in place.
-No passwords/keystore are copied to this project or DELTA. Certificate SHA-256 is checked against the old signed AAB.
-Firebase plugins, SDKs, runtime sink, QA variant and `app/google-services.json` are removed.
-Production AdMob app and three format IDs are the ones supplied for this repack. Debug uses official demo IDs.
+## Redesign preview
 
-PowerShell release build: `.\gradlew.bat --no-daemon :app:bundleRelease :app:assembleRelease`
-Isolated demo QA: `.\gradlew.bat --no-daemon -PkineticIsolatedQa=true :app:assembleDebug :app:assembleDebugAndroidTest`
-The isolated debug package is `com.akrh.mlb_guide.monetizationqa`; never replace the owner's Mythic Coach installation for developer ad QA.
-No uninstall, clear-data, Play upload or console edits were performed. Older handovers/scripts describe historical identities and must not be used to sign this release.
+- Android application ID: `aulorganization.pendulum.music`. The existing Kotlin namespace and Room schema are intentionally retained. This new ID installs as a **separate application**; Android does not migrate creations from an older package automatically.
+- Composer includes **Tap tempo** beside the BPM slider. Tap at least twice; the recent four beats smooth the tempo, and a pause of more than two seconds starts a new measurement.
+- Shared UI surfaces use true black with magenta as the primary action color and cyan as a small highlight. Existing renderer palettes, music, camera modes and export flows remain intact.
+- App Open, Native and Interstitial ad formats use Google's demo ad units in **every** build variant. The manifest and SDK initialization use Google's sample AdMob app ID. These IDs are for development and review, and must be replaced with IDs registered for this new package before a store release.
 
-See `docs/reports/repack_mythic/` and `handover/repack_mythic/` for verification, deliverables and owner UAT.
+## Build
 
-R2: privacy URL `https://sites.google.com/view/kineticmelody`; localized Rate us opens the production Play listing. Consent QA uses `-PkineticIsolatedQa=true -PkineticConsentQa=true` (owner App ID, demo units, package `.consentqa`). Release rejects these QA flags. See `docs/reports/repack_mythic_r2/`.
+Use a JDK 17 toolchain and Android SDK 36 with the repository's Gradle wrapper. On the owner's Windows machine:
+
+```powershell
+.\gradlew.bat :app:testDebugUnitTest :app:assembleDebug
+```
+
+The `release` variant is currently unsigned and also uses demo ads. Provide a new signing setup and production IDs for `aulorganization.pendulum.music` before publishing. The old app's release signing assumptions have been removed from the build. The existing consent and ad placement policy continues to apply.
+
+Historical release handovers and archived reports under `docs/reports/` describe older application identities; they are evidence, not the current build configuration.

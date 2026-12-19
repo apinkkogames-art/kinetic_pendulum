@@ -207,15 +207,17 @@ class AdPolicyTest {
         assertTrue(ads.contains("BuildConfig.ADS_ENABLED")); assertTrue(ads.contains("BuildConfig.ADS_QA_DIAGNOSTICS"))
         assertTrue(ads.contains("SERVING_MODE_UNVERIFIED"))
     }
-    @Test fun finalBuildUsesOnlyOwnerApplicationIdentityAndProductionIsFailClosed() {
+    @Test fun newIdentityUsesDemoInventoryAndNeverBindsOldReleaseKey() {
         val app = File(".").canonicalFile.let { if(File(it,"src/main").exists()) it else File(it,"app") }
         val gradle = File(app, "build.gradle.kts").readText()
-        assertEquals("com.arkhdev.kineticpendulum", com.kineticmusic.pendulum.BuildConfig.PLAY_APPLICATION_ID)
+        assertEquals("aulorganization.pendulum.music", com.kineticmusic.pendulum.BuildConfig.PLAY_APPLICATION_ID)
         assertFalse(gradle.contains("applicationIdSuffix = \".debug\""))
         assertFalse(gradle.contains("applicationIdSuffix = \".adsqa\""))
-        assertTrue(gradle.contains("Arkh Dev upload key and KINETIC_UPLOAD_STORE_PASSWORD / KINETIC_UPLOAD_KEY_PASSWORD are required"))
-        assertTrue(gradle.contains("Certificate does not match the Arkh Dev upload certificate"))
-        assertTrue(gradle.contains("0329A5C23BA828FBEB921F5464FC740391CBEF52AE00565F2FABFA3B43EE91F9"))
+        assertTrue(gradle.contains("val kineticApplicationId = \"aulorganization.pendulum.music\""))
+        assertTrue(gradle.contains("demoUnits.forEach { (format, value) -> buildConfigField"))
+        assertFalse(gradle.contains("productionUnits"))
+        assertFalse(gradle.contains("ownerAdmobAppId"))
+        assertFalse(gradle.contains("kinetic_arkhdev_upload"))
         assertFalse(gradle.contains("com.google.firebase:"))
         assertFalse(File(app, "google-services.json").exists())
     }

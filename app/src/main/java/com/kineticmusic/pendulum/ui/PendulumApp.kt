@@ -184,17 +184,19 @@ private val scheme=darkColorScheme(primary=Highlight,onPrimary=AppBackground,pri
     val homeScroll = rememberScrollState()
     Box(Modifier.fillMaxSize()) {
     Image(painterResource(R.drawable.bg_home_cyberfunk_full),null,Modifier.matchParentSize(),contentScale=ContentScale.Crop,colorFilter=StudioArtColorFilter)
-    Box(Modifier.matchParentSize().background(Brush.verticalGradient(listOf(Color.Black.copy(alpha=.22f),Color.Transparent,Color.Black.copy(alpha=.12f)))))
-    Column(Modifier.fillMaxSize().verticalScroll(homeScroll).padding(horizontal=16.dp)) {
-        Row(Modifier.fillMaxWidth().padding(top=4.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.SpaceBetween) { Brand(); CogButton { navigate("settings") } }
-        Box(Modifier.fillMaxWidth().heightIn(min=194.dp)) {
+    Box(Modifier.matchParentSize().background(Brush.verticalGradient(listOf(Color.Black.copy(alpha=.72f),Color.Black.copy(alpha=.38f),Color.Black.copy(alpha=.86f)))))
+    Column(Modifier.fillMaxSize().verticalScroll(homeScroll).padding(horizontal=20.dp)) {
+        Row(Modifier.fillMaxWidth().padding(top=10.dp,bottom=16.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.SpaceBetween) { Brand(); CogButton { navigate("settings") } }
+        Box(Modifier.fillMaxWidth().heightIn(min=205.dp).clip(RoundedCornerShape(22.dp))) {
             Image(painterResource(R.drawable.bg_home_premium),null,Modifier.matchParentSize(),contentScale=ContentScale.Crop,colorFilter=StudioArtColorFilter)
-            Column(Modifier.fillMaxWidth(.57f).padding(vertical=20.dp),verticalArrangement=Arrangement.spacedBy(10.dp)) {
+            Box(Modifier.matchParentSize().background(Brush.horizontalGradient(listOf(Color.Black.copy(alpha=.86f),Color.Black.copy(alpha=.24f)))))
+            Column(Modifier.fillMaxWidth(.72f).padding(start=18.dp,top=23.dp,bottom=20.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
                 Eyebrow(stringResource(R.string.studio_home_kicker))
-                Text(stringResource(R.string.studio_home_title),fontSize=27.sp,lineHeight=30.sp,fontWeight=FontWeight.Medium,letterSpacing=(-1).sp)
-                Text(stringResource(R.string.studio_home_body),color=Secondary,fontSize=12.sp,lineHeight=17.sp)
+                Text(stringResource(R.string.studio_home_title),fontSize=28.sp,lineHeight=32.sp,fontWeight=FontWeight.Bold,letterSpacing=(-.7).sp)
+                Text(stringResource(R.string.studio_home_body),color=White.copy(alpha=.86f),fontSize=12.sp,lineHeight=18.sp)
             }
         }
+        Spacer(Modifier.height(12.dp))
         Primary(stringResource(R.string.create_melody),create,Modifier.fillMaxWidth())
         Row(Modifier.fillMaxWidth().padding(top=22.dp,bottom=10.dp),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.SpaceBetween) {
             Text(stringResource(R.string.studio_explore),fontWeight=FontWeight.Medium,fontSize=16.sp)
@@ -396,6 +398,7 @@ private val scheme=darkColorScheme(primary=Highlight,onPrimary=AppBackground,pri
                 0 -> {
                     IntControl(R.string.balls,c.balls,2,12,onCommit=model::commitEdit) { model.preview(model.state.value.composition.copy(balls=it)) }
                     IntControl(R.string.bpm,c.bpm,30,180,onCommit=model::commitEdit) { model.preview(model.state.value.composition.copy(bpm=it)) }
+                    TapTempoControl(c.bpm) { bpm -> model.edit(model.state.value.composition.copy(bpm=bpm)) }
                     IntControl(R.string.delta,c.delta,4,32,true,onCommit=model::commitEdit) { model.preview(model.state.value.composition.copy(delta=it)) }
                     val keys=listOf(R.string.note_c,R.string.note_cs,R.string.note_d,R.string.note_ds,R.string.note_e,R.string.note_f,R.string.note_fs,R.string.note_g,R.string.note_gs,R.string.note_a,R.string.note_as,R.string.note_b)
                     Choice(R.string.key,keys,c.root) { model.edit(c.copy(root=it)) }

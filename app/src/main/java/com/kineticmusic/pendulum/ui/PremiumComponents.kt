@@ -19,24 +19,24 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.*
 import com.kineticmusic.pendulum.R
 
-// R7: production Face Music colors; UI only, independent of GL/music palettes.
-internal val Accent=Color(0xFF8854FF)
-internal val Highlight=Color(0xFFB779FF)
-internal val PrimaryInk=Color(0xFF6035BF)
-internal val PrimaryEnd=Color(0xFF713ED6)
+// Shared shell identity; GL palettes, stored compositions and camera shaders stay independent.
+internal val Accent=Color(0xFFFF2BB5)
+internal val Highlight=Color(0xFF19F1FF)
+internal val PrimaryInk=Color(0xFF9B145E)
+internal val PrimaryEnd=Color(0xFFCB2689)
 internal val AppBackground=Color(0xFF000000)
-internal val Ink=Color(0xFF140E24)
-internal val ControlInk=Color(0xFF20162F)
-internal val Secondary=Color(0xFFC1B4D8)
+internal val Ink=Color(0xFF151019)
+internal val ControlInk=Color(0xFF261925)
+internal val Secondary=Color(0xFFD1C2CF)
 internal val White=Color(0xFFFCFAFF)
-internal val QuietBorder=Color(0xFF8976AA)
+internal val QuietBorder=Color(0xFF735968)
 internal val Danger=Color(0xFFFF8097)
 internal val PanelShape=RoundedCornerShape(12.dp)
-internal val StudioSurfaceBrush=Brush.linearGradient(listOf(Color(0xFF1B122B),Color(0xFF100B1E)))
-internal val StudioControlBrush=Brush.linearGradient(listOf(Color(0xFF271A3B),Color(0xFF171025)))
-internal val StudioSelectedBrush=Brush.linearGradient(listOf(Color(0xFF382351),Color(0xFF271B4F)))
+internal val StudioSurfaceBrush=Brush.linearGradient(listOf(Color(0xFF251525),Color(0xFF130F18)))
+internal val StudioControlBrush=Brush.linearGradient(listOf(Color(0xFF342134),Color(0xFF1A141F)))
+internal val StudioSelectedBrush=Brush.linearGradient(listOf(Color(0xFF613050),Color(0xFF3C2340)))
 internal val StudioPrimaryBrush=Brush.horizontalGradient(listOf(PrimaryInk,PrimaryEnd))
-internal val StudioBorderBrush=Brush.linearGradient(listOf(QuietBorder,Highlight.copy(alpha=.8f)))
+internal val StudioBorderBrush=Brush.linearGradient(listOf(QuietBorder,Accent.copy(alpha=.48f)))
 internal val StudioDestructiveBrush=Brush.horizontalGradient(listOf(Color(0xFF7C1838),Color(0xFF421127)))
 
 @Composable internal fun PremiumPanel(modifier: Modifier=Modifier,content: @Composable ColumnScope.()->Unit) {
@@ -61,11 +61,12 @@ internal val StudioDestructiveBrush=Brush.horizontalGradient(listOf(Color(0xFF7C
 }
 
 @Composable internal fun PremiumNavigation(current: String,navigate: (String)->Unit) {
-    Row(Modifier.navigationBarsPadding().fillMaxWidth().background(StudioSurfaceBrush).padding(horizontal=12.dp,vertical=4.dp),
+    Row(Modifier.navigationBarsPadding().fillMaxWidth().background(StudioSurfaceBrush).padding(horizontal=12.dp,vertical=6.dp),
         horizontalArrangement=Arrangement.spacedBy(4.dp)) {
         listOf("home" to R.string.home,"templates" to R.string.templates,"creations" to R.string.creations).forEachIndexed { index,(route,label) ->
             val active=current==route
             Column(Modifier.weight(1f).clip(RoundedCornerShape(12.dp))
+                .background(if(active) Accent.copy(alpha=.13f) else Color.Transparent)
                 .selectable(selected=active,role=Role.Tab,onClick={ navigate(route) })
                 .heightIn(min=48.dp).padding(horizontal=4.dp,vertical=4.dp),horizontalAlignment=Alignment.CenterHorizontally,
                 verticalArrangement=Arrangement.spacedBy(3.dp)) {

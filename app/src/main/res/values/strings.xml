@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Kinetic: Pendulum Music</string>
+    <string name="app_name" translatable="false">Kinetic Music: Pendulum</string>
     <string name="brand_top" translatable="false">Kinetic</string>
-    <string name="brand_bottom" translatable="false">PENDULUM MELODY</string>
+    <string name="brand_bottom" translatable="false">PENDULUM MUSIC</string>
     <string name="home">Home</string>
     <string name="templates">Templates</string>
     <string name="creations">My creations</string>
@@ -43,6 +43,11 @@
     <string name="visual">Visual</string>
     <string name="balls">Balls</string>
     <string name="bpm">BPM</string>
+    <string name="tap_tempo">Find your tempo</string>
+    <string name="tap_tempo_hint">Tap twice in time with your beat</string>
+    <string name="tap_tempo_next">Tap once more</string>
+    <string name="tap_tempo_action">Tap tempo</string>
+    <string name="rate_after_publish">Available when this app has its own store listing</string>
     <string name="delta">Tempo delta (1/X)</string>
     <string name="delta_value" translatable="false">1/%1$d</string>
     <string name="key">Root key</string>

@@ -1,0 +1,16 @@
+path,action,sha256,bytes,reason
+README.md,MODIFY,b300d3ea39f91d63e41281294ba82fb08bddf3c9e80209116e5835785344419b,1971,redesign / demo ads / tap tempo / handover
+app/build.gradle.kts,MODIFY,bd46849551c04f6c6344a3cdef0fd2013a086ed40d44940bad41c52cb0e0ca28,9961,redesign / demo ads / tap tempo / handover
+app/src/androidTest/java/com/kineticmusic/pendulum/ListingVioletCapture.kt,MODIFY,ddb354a219792adee4c702d74bdfb63f0cfd68cd85d3dc1d64ae028344bcc8a4,11068,redesign / demo ads / tap tempo / handover
+app/src/androidTest/java/com/kineticmusic/pendulum/RepackR2Verification.kt,MODIFY,09ea83b2d6586cda81ce8906dbc919eae5d40609bfcf519bf393656e51aac940,14327,redesign / demo ads / tap tempo / handover
+app/src/main/java/com/kineticmusic/pendulum/ui/PendulumApp.kt,MODIFY,7989f817b6a593be4b18e1dcb3cfe13f5d1bf402ff53aa1de58f140a9d095c7a,45466,redesign / demo ads / tap tempo / handover
+app/src/main/java/com/kineticmusic/pendulum/ui/PremiumComponents.kt,MODIFY,7befc960182d7732994e924d52b21cca7aae85adc81954e05ede704d40032b44,6678,redesign / demo ads / tap tempo / handover
+app/src/main/java/com/kineticmusic/pendulum/ui/SettingsScreen.kt,MODIFY,d738d501b325b20da056e6bde2074fde25f5f6baabc8722281e95ad2a8e22167,10634,redesign / demo ads / tap tempo / handover
+app/src/main/java/com/kineticmusic/pendulum/ui/StudioArtwork.kt,MODIFY,7f759d3da9387b753c98421bdebc42567fadfd383706c697693c29b943abeab0,916,redesign / demo ads / tap tempo / handover
+app/src/main/java/com/kineticmusic/pendulum/ui/TapTempo.kt,ADD,8a30a1a7a5ed203fa0ff1ffd6f1228778cd30ed23fbcc46442f7e44d4690e884,2222,redesign / demo ads / tap tempo / handover
+app/src/main/res/values/strings.xml,MODIFY,1ad6a447bbc3520a76f1d4db678bc4bbd0e543d0d1956871320d368bd776d0cd,8310,redesign / demo ads / tap tempo / handover
+app/src/test/java/com/kineticmusic/pendulum/ads/AdPolicyTest.kt,MODIFY,58b25f71f5b71f228087492e7b47119314517fa0eb695e48f8738f6715667061,15264,redesign / demo ads / tap tempo / handover
+app/src/test/java/com/kineticmusic/pendulum/ui/TapTempoTest.kt,ADD,a8cbb762a8dd760873c5b4e80f0c96d9a8250b1f3f37ade4d3df4a3d801ff3c2,699,redesign / demo ads / tap tempo / handover
+docs/reports/redesign_20261219/DECISION.md,ADD,9a76354894e54b29cf4fb8c2c305f5e465762ad24a301cff5c618ca6b09834a4,725,redesign / demo ads / tap tempo / handover
+docs/reports/redesign_20261219/IMPLEMENTATION.md,ADD,7fa8be3ea62210ff9b064799a210c9cd1ed738e5c95eaf8076247d34d5d70855,3413,redesign / demo ads / tap tempo / handover
+docs/reports/redesign_20261219/OWNER_UAT_ID.md,ADD,2edcef8512e8fd4d85d31a06af8d3c8ac9755e5406d00becdc8de60ec615400e,2122,redesign / demo ads / tap tempo / handover
