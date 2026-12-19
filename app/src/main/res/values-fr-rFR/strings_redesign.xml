@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_tempo">Trouvez votre tempo</string>
+    <string name="tap_tempo_hint">Touchez deux fois en rythme</string>
+    <string name="tap_tempo_next">Touchez encore une fois</string>
+    <string name="tap_tempo_action">Battre le tempo</string>
+    <string name="rate_after_publish">Disponible quand cette application aura sa propre page sur le store</string>
+</resources>

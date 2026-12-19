@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_tempo">テンポを決める</string>
+    <string name="tap_tempo_hint">リズムに合わせて2回タップ</string>
+    <string name="tap_tempo_next">もう一度タップ</string>
+    <string name="tap_tempo_action">テンポをタップ</string>
+    <string name="rate_after_publish">このアプリのストアページ公開後に利用できます</string>
+</resources>

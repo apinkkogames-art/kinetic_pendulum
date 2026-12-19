@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_tempo">템포 찾기</string>
+    <string name="tap_tempo_hint">박자에 맞춰 두 번 탭하세요</string>
+    <string name="tap_tempo_next">한 번 더 탭하세요</string>
+    <string name="tap_tempo_action">템포 탭</string>
+    <string name="rate_after_publish">이 앱의 스토어 페이지가 등록되면 사용할 수 있습니다</string>
+</resources>

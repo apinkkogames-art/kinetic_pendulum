@@ -1,0 +1,10 @@
+path,action,sha256,bytes,reason
+app/src/main/res/values-b+zh+Hant/strings_redesign.xml,ADD,675b33ba6ca6dd3e98dfa7799ea7f4846d94e2989a535272eedd81f1c9c73fc2,405,localized missing strings / handover
+app/src/main/res/values-de-rDE/strings_redesign.xml,ADD,f2eb2c174079586b314f880b8e11736a14175e146f0d997320e571056f367f88,412,localized missing strings / handover
+app/src/main/res/values-es-rES/strings_redesign.xml,ADD,e51af2def0a69f82bbe2fee26d58adea2b5a049f99e321f319867fb796c7bcd5,440,localized missing strings / handover
+app/src/main/res/values-fr-rFR/strings_redesign.xml,ADD,ee4f2fbc629c12377ee7a93b6871f20b920335b1896ed7b5552ad8ef5a72ac3f,436,localized missing strings / handover
+app/src/main/res/values-ja-rJP/strings_redesign.xml,ADD,1c246c3a30569e54f7d269bd1a1af78b169afd26c696183a0e7e8a9f75efc5ec,451,localized missing strings / handover
+app/src/main/res/values-ko-rKR/strings_redesign.xml,ADD,8308ecc58c9c4891c0306e3861aed6179cfca07583f8b20d70ca65bf6a01cc8d,442,localized missing strings / handover
+app/src/main/res/values-pt-rBR/strings_redesign.xml,ADD,a43d734001a5d893530f660550728b1a1d178bf9681194cb77cdc27ab6e2b6d3,431,localized missing strings / handover
+docs/reports/redesign_20261219/LINT_FIX.md,ADD,97308bbf25bb9f73dc2a6ec23faf64ef2f42fb63c41ea545d53151a58cca10f0,1713,localized missing strings / handover
+docs/reports/redesign_20261219/OWNER_UAT_LINT_ID.md,ADD,655d7d04ea54b8804be7ef2f5443614bf118fcb4c7431aac81a520319af7cab2,886,localized missing strings / handover

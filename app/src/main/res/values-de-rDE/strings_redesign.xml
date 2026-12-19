@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_tempo">Tempo bestimmen</string>
+    <string name="tap_tempo_hint">Zweimal im Takt tippen</string>
+    <string name="tap_tempo_next">Noch einmal tippen</string>
+    <string name="tap_tempo_action">Tempo tippen</string>
+    <string name="rate_after_publish">Verfügbar, sobald diese App einen eigenen Store-Eintrag hat</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tap_tempo">設定節奏</string>
+    <string name="tap_tempo_hint">跟著節拍點按兩次</string>
+    <string name="tap_tempo_next">再點按一次</string>
+    <string name="tap_tempo_action">點按節奏</string>
+    <string name="rate_after_publish">此應用程式擁有自己的商店頁面後即可使用</string>
+</resources>
